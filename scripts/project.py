@@ -19,6 +19,11 @@ import sys
 
 import numpy as np
 
+import datetime as dt
+
+import pandas as pd
+
+import contract as K
 import model as M
 
 B = 4000
@@ -42,11 +47,43 @@ def volumes(hist, kind, role):
 
 
 def q(arr):
-    lo, mid, hi = np.quantile(arr, [0.1, 0.5, 0.9])
-    return {"lo": float(lo), "median": float(mid), "hi": float(hi)}
+    lo, q25, mid, q75, hi = np.quantile(arr, [0.1, 0.25, 0.5, 0.75, 0.9])
+    return {"lo": float(lo), "q25": float(q25), "median": float(mid), "q75": float(q75), "hi": float(hi)}
 
 
-INFL = {"bat": 1.3, "pit": 1.0}  # noise multipliers calibrated by leave-one-out coverage
+INFL = {"bat": 1.3, "pit": 1.0}
+POSITION = {"teruaki-sato": "3B"}  # WAR positional assumption (defence itself = average)
+SIGNING_DATE = dt.date(2026, 12, 15)
+CONTRACT_YEARS = (3, 5, 7)
+
+
+def npb_seasons(slug: str) -> int:
+    w = pd.concat([pd.read_csv(M.P / "wiki_batting.csv"), pd.read_csv(M.P / "wiki_pitching.csv")])
+    return int(w[(w.slug == slug) & (w.league == "NPB")].season.nunique())
+
+
+def contract_block(slug, birthdate, war):
+    age = (SIGNING_DATE - dt.date.fromisoformat(birthdate)).days / 365.25
+    seasons = npb_seasons(slug)
+    amateur = K.is_international_amateur(age, seasons)
+    out = {"age_at_signing": age, "npb_seasons": seasons, "international_amateur": amateur}
+    if amateur:
+        out["note"] = ("Under 25 or fewer than six foreign pro seasons: international amateur rules apply. "
+                       "Minor-league contract only; signing bonus capped by the club's international bonus pool; "
+                       "release fee = 25% of the signing bonus.")
+        return out
+    rows = []
+    for n in CONTRACT_YEARS:
+        row = {"years": n}
+        for k in ("q25", "point", "q75"):
+            v = K.contract_value(war[k], n)
+            row[k] = v
+            row[f"fee_{k}"] = K.release_fee(v)
+        rows.append(row)
+    out["rows"] = rows
+    out["dollars_per_war"] = K.rate(war["point"])
+    out["war"] = war
+    return out  # noise multipliers calibrated by leave-one-out coverage
 
 
 def main(bat_variant="t3s", pit_variant="t3s_eradirect", out_name="projections.json"):
@@ -80,13 +117,36 @@ def main(bat_variant="t3s", pit_variant="t3s_eradirect", out_name="projections.j
                     arr = np.array([ln[s] for ln in lines])
                     res["stats"][s] = {"point": float(point[s]), **q(arr)}
                 if kind == "bat":
+                    pos = POSITION.get(r["slug"], "DH")
+                    wars = np.array([M.bat_war(lines[b], vol[b], lg, pos) for b in range(B)])
+                    war_point = M.bat_war(M.bat_line(pr, lg), float(np.median(vol)), lg, pos)
+                    res["war_assumption"] = f"position {pos}, average defence and baserunning"
+                else:
+                    rl = role or r.get("npb_role", "SP")
+                    wars = np.array([M.pit_war(ln, ln["IP"], lg, rl) for ln in lines])
+                    med_ip = float(np.median([ln["IP"] for ln in lines]))
+                    war_point = M.pit_war(point, med_ip, lg, rl)
+                    res["war_assumption"] = f"FIP-based, {'starter' if rl == 'SP' else 'reliever (no leverage credit)'}"
+                res["stats"]["WAR"] = {"point": float(war_point), **q(wars)}
+                # Contract band: performance uncertainty only, at the median playing time.
+                med = np.full(B, float(np.median(vol)))
+                fixed = mdl.simulate_lines(r, med, lg, role, B=B, infl=INFL[kind])
+                if kind == "bat":
+                    wf = np.array([M.bat_war(ln, med[0], lg, pos) for ln in fixed])
+                else:
+                    wf = np.array([M.pit_war(ln, ln["IP"], lg, rl) for ln in fixed])
+                res["war_at_median_time"] = q(wf)
+                res["contract"] = contract_block(r["slug"], r["birthdate"],
+                                                 {"point": float(war_point), "q25": float(np.quantile(wf, .25)), "q75": float(np.quantile(wf, .75))})
+                if kind == "bat":
                     res["stats"]["PA"] = q(vol)
                     res["stats"]["HR"] = q(np.array([ln["HR"] for ln in lines]))
                 else:
                     res["stats"]["IP"] = q(np.array([ln["IP"] for ln in lines]))
                 res["volume_pool_n"] = int(len(vol_pool))
                 out["players"].append(res)
-                print(f"{r['slug']:14s} {role or '':3s}", "  ".join(
+                print(f"{r['slug']:14s} {role or '':3s} WAR {war_point:.1f} [{res['stats']['WAR']['lo']:.1f}-{res['stats']['WAR']['hi']:.1f}]",
+                      {k: round(v, 1) for k, v in res["contract"].get("rows", [{}])[1].items()}, "  ".join(
                     f"{s} {res['stats'][s]['point']:.3f} [{res['stats'][s]['lo']:.3f}-{res['stats'][s]['hi']:.3f}]" for s in stats))
     out["mlb_baseline_seasons"] = [2023, 2024, 2025]
     (M.P / out_name).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")

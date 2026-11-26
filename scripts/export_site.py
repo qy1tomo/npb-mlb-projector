@@ -7,6 +7,7 @@ import json
 import numpy as np
 import pandas as pd
 
+import contract as K
 import model as M
 from project import INFL
 
@@ -109,6 +110,7 @@ def main():
     bat = pd.read_csv(M.P / "loo_bat.csv")
     pit = pd.read_csv(M.P / "loo_pit.csv")
     proj = json.loads((M.P / "projections.json").read_text())
+    comps = json.loads((M.P / "comps.json").read_text())
     bio = pd.read_csv(M.P / "wiki_bio.csv").set_index("slug")
     recs_b, _, _ = M.load("bat")
     recs_p, _, _ = M.load("pit")
@@ -145,7 +147,9 @@ def main():
                 "throws_bats_ja": bio.loc[slug, "throws_bats_ja"], "npb_team": npb_lines[0]["team"],
                 "npb_league": p["npb_league"], "npb_lines": npb_lines, "note": NOTES.get(slug, ""),
                 "wiki_source": bio.loc[slug, "source"], "scenarios": []}
-        players[slug]["scenarios"].append({"role": p["role"], "stats": p["stats"], "volume_pool_n": p["volume_pool_n"]})
+        players[slug]["scenarios"].append({"role": p["role"], "stats": p["stats"], "volume_pool_n": p["volume_pool_n"],
+                                           "contract": p["contract"], "war_assumption": p["war_assumption"]})
+        players[slug]["comps"] = comps.get(slug)
 
     fb, nb = factors("bat", BAT_V)
     fp, np_ = factors("pit", PIT_V)
@@ -175,6 +179,8 @@ def main():
                     "coverage": coverage(pit, PIT_V, PIT_STATS, INFL["pit"])},
         },
         "players": list(players.values()),
+        "contract_sources": {**K.SOURCE, "tiers": K.DOLLARS_PER_WAR[:2] + [[None, K.DOLLARS_PER_WAR[2][1]]],
+                             "decline": K.DECLINE, "inflation": K.INFLATION},
         "track_record": {
             "bat": track("bat", bat, BAT_V, BAT_STATS, INFL["bat"], recs_b),
             "pit": track("pit", pit, PIT_V, PIT_STATS, INFL["pit"], recs_p),

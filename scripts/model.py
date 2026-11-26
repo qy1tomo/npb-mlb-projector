@@ -461,3 +461,30 @@ def point_rates(model: Model, rec, lg, role=None):
         ln, ld = comp_rate(lg, comp)
         out[c] = (ln / ld) * np.exp(pl[c][0])
     return out
+
+
+# ---------------------------------------------------------------- WAR (simplified)
+RUNS_PER_WIN = 10.0
+REPL_RUNS_PER_600PA = 20.0
+POS_ADJ_162 = {"C": 12.5, "SS": 7.5, "2B": 2.5, "3B": 2.5, "CF": 2.5, "LF": -7.5, "RF": -7.5, "OF": -7.5, "1B": -12.5, "DH": -17.5}
+REPL_WINPCT = {"SP": 0.38, "RP": 0.47}
+
+
+def bat_war(line: dict, pa: float, lg: dict, pos: str) -> float:
+    """Batting runs + positional adjustment + replacement level; defence and baserunning = average."""
+    bat_runs = (line["wOBA"] - lg_woba(lg)) / WOBA_SCALE * pa
+    games = pa / 4.2
+    pos_runs = POS_ADJ_162.get(pos, 0.0) * games / 162
+    repl = REPL_RUNS_PER_600PA * pa / 600
+    return (bat_runs + pos_runs + repl) / RUNS_PER_WIN
+
+
+def pit_war(line: dict, ip: float, lg: dict, role: str) -> float:
+    """FIP-based: runs saved vs. a replacement pitcher whose team would play .380 (SP) / .470 (RP) ball."""
+    lg_ip = lg["IP"] if "IP" in lg else lg["IPouts"] / 3
+    lg_ra9 = 9 * lg["R"] / lg_ip
+    lg_era = 9 * lg["ER"] / lg_ip
+    w = REPL_WINPCT[role]
+    repl_ra9 = lg_ra9 * np.sqrt((1 - w) / w)
+    ra9 = line["FIP"] * lg_ra9 / lg_era
+    return ip / 9 * (repl_ra9 - ra9) / RUNS_PER_WIN

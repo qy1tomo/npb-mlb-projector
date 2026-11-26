@@ -1,0 +1,30 @@
+---
+interface Props { sc: any }
+const { sc } = Astro.props;
+const c = sc.contract;
+const war = sc.stats.WAR;
+const money = (v: number) => (v < 1 ? '$' + (v * 1000).toFixed(0) + 'K' : v >= 100 ? '$' + Math.round(v) + 'M' : '$' + v.toFixed(1) + 'M');
+---
+<p>Projected WAR: <span class="num"><strong>{war.point.toFixed(1)}</strong></span> (80% range <span class="num">{war.lo.toFixed(1)} to {war.hi.toFixed(1)}</span>; {sc.war_assumption}).</p>
+{c.international_amateur ? (
+  <p class="note warn">{c.note}</p>
+) : (
+  <>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Length</th><th>Guarantee</th><th>Middle half</th><th>Release fee</th></tr></thead>
+        <tbody>
+          {c.rows.map((r: any) => (
+            <tr>
+              <td>{r.years} years</td>
+              <td class="num"><strong>{money(r.point)}</strong></td>
+              <td class="num muted">{money(r.q25)}–{money(r.q75)}</td>
+              <td class="num">{money(r.fee_point)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">Guarantee = what the 2025–26 free-agent market paid for this much projected WAR ({money(c.dollars_per_war)} per WAR at his tier), with WAR falling 0.4 a year and future dollars growing 5% a year, the same convention as the source. “Middle half” = 25th–75th percentile of simulated performance at a typical workload. The release fee goes to his NPB club: 20% of the first $25M, 17.5% of the next $25M, 15% above $50M.</p>
+  </>
+)}

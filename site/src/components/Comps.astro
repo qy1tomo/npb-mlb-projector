@@ -1,0 +1,40 @@
+---
+import { fmt } from '../lib/format';
+interface Props { comps: any; kind: 'bat' | 'pit' }
+const { comps, kind } = Astro.props;
+const ratio = (v: number) => v.toFixed(2) + '×';
+const show = ['K', 'BB', 'HR'];
+---
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Player</th><th>Sim.</th>
+        {show.map((f) => <th>{f}</th>)}
+        <th>{kind === 'bat' ? 'Yr-1 wRC+*' : 'Yr-1 ERA'}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="self">
+        <td>This player</td><td></td>
+        {show.map((f) => <td class="num">{ratio(comps.profile[f])}</td>)}
+        <td>?</td>
+      </tr>
+      {comps.comps.map((c: any) => (
+        <tr>
+          <td class="who"><a href={`/track-record#${c.slug}`}>{c.name}</a><div class="muted small">MLB {c.mlb_season}{kind === 'pit' && c.mlb_role ? ` (${c.mlb_role})` : ''}</div></td>
+          <td class="num">{Math.round(c.similarity)}</td>
+          {show.map((f) => <td class="num">{ratio(c.profile[f])}</td>)}
+          <td class="num">{kind === 'bat' ? fmt('wRC+', c.mlb_year1['wRC+']) : fmt('ERA', c.mlb_year1.ERA)}<div class="muted small">{Math.round(c.mlb_volume)} {kind === 'bat' ? 'PA' : 'BF'}</div></td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small muted">K, BB, HR = his rate relative to his NPB league’s average. Profiles use the same three-season, league-relative NPB rates as the projection (1.20× = 20% above his league’s average). Similarity: 100 = identical profile, 50 = as alike as a typical pair of past movers.{kind === 'pit' ? ' Pitchers are matched only with pitchers who had the same NPB role.' : ''} Chosen from {comps.pool_size} past movers.</p>
+<style>
+  .self td { color: var(--muted); font-style: italic; }
+  td { vertical-align: top; }
+  td.who { white-space: normal; }
+  th, td { padding-left: 5px; padding-right: 5px; }
+</style>

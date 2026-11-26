@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ProjectionTable from '../../components/ProjectionTable.astro';
+import Comps from '../../components/Comps.astro';
+import Contract from '../../components/Contract.astro';
 import { players, SITE, seoTitle, roleLabel, headline, SITE_NAME, type Player } from '../../lib/data';
 import { fmt } from '../../lib/format';
 
@@ -23,6 +25,7 @@ const shareText = isBat
   : `${p.name} ${yr} MLB projection${p.scenarios.length > 1 ? ' (as SP)' : ''}: ${fmt('ERA', s0.ERA.point)} ERA, ${fmt('K%', s0['K%'].point)} K% (80% ERA range ${fmt('ERA', s0.ERA.lo)}–${fmt('ERA', s0.ERA.hi)})`;
 const shareUrl = `https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(url)}`;
 const weights = SITE.model.npb_year_weights;
+const cs = (SITE as any).contract_sources;
 const lgName = (l: string) => (l === 'CL' ? 'Central' : l === 'PL' ? 'Pacific' : 'NPB');
 ---
 <Base title={title} description={desc} ogImage={`/og/${p.slug}.png`}>
@@ -61,6 +64,23 @@ const lgName = (l: string) => (l === 'CL' ? 'Central' : l === 'PL' ? 'Pacific' :
       )}
     </section>
   ))}
+
+  {p.comps && (
+    <section>
+      <h2>Most similar past movers</h2>
+      <Comps comps={p.comps} kind={p.kind as 'bat' | 'pit'} />
+    </section>
+  )}
+
+  <h2>Rough contract estimate</h2>
+  <p class="small muted">A back-of-the-envelope value, not a prediction of what he will sign for. Real deals also reflect scarcity, age, injury history, opt-outs and how teams’ own projections differ from ours.</p>
+  {p.scenarios.map((sc) => (
+    <section>
+      {p.scenarios.length > 1 && <h3>{sc.role === 'SP' ? 'As a starter' : 'As a reliever'}</h3>}
+      <Contract sc={sc} />
+    </section>
+  ))}
+  <p class="small muted">Sources: $/WAR from <a href={cs.dollars_per_war_url}>{cs.dollars_per_war}</a>; release-fee rules from <a href={cs.posting_url}>MLB.com</a>. Our WAR is a simplified version (see <a href="/methodology#war">methodology</a>), so treat the dollars as a rough scale.</p>
 
   <h2>What goes in: his last three NPB seasons</h2>
   <p class="small muted">Each stat is compared with his league’s average that season, then the seasons are weighted {weights.join(' : ')} (most recent first). Shown with the league average in brackets.</p>

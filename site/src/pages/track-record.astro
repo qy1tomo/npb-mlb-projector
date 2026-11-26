@@ -52,7 +52,7 @@ const id = (k: string, s: string) => `${k}-${s.replace(/[^a-z]/gi, '')}`;
                       const st = r.stats[s];
                       const inside = within(st);
                       return (
-                        <tr>
+                        <tr id={s === g.stats[0] ? r.slug : undefined}>
                           <td class="who">
                             {r.name}{r.role && g.kind === 'pit' ? <span class="muted small"> {r.role}</span> : ''}
                             <div class="muted small">{r.mlb_season} {r.mlb_team} · {Math.round(r.volume)} {g.volLabel}{r.pre2012 && <span class="tag">pre-2012</span>}{r.short_season && <span class="tag" title="2020 MLB season was 60 games">60 g</span>}</div>

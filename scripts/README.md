@@ -15,7 +15,8 @@ Then:
 
 ```
 python3 validate_loo.py && python3 report_loo.py   # -> docs/validation.md
-python3 project.py                                 # -> data/processed/projections.json (t3s / t3s_eradirect)
+python3 project.py                                 # -> data/processed/projections.json (t3s / t3s_eradirect, WAR, contract)
+python3 comps.py                                   # -> data/processed/comps.json
 python3 export_site.py                             # -> site/src/data/site.json
 cd ../site && npm ci && npm run build              # -> site/dist (static)
 ```

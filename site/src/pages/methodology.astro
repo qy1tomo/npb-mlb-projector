@@ -81,6 +81,16 @@ const v = SITE.validation;
     <li><strong>Only post-2012 movers:</strong> fitting without the 2006–11 movers made forecasts worse, so they are included.</li>
   </ul>
 
+  <h2 id="comps">7. Similar past movers</h2>
+  <p>Each player’s NPB profile is the same set of league-relative rates the projection uses (strikeouts, walks, home runs, BABIP{', '}and for hitters the extra-base share). Each rate is put on a common scale (divided by its spread across past movers), and we take the straight-line distance between profiles. The three closest past movers are shown; pitchers are only matched with pitchers who had the same role in their final NPB season. Similarity 100 means an identical profile; 50 means as alike as a typical pair of past movers.</p>
+
+  <h2 id="war">8. WAR and the contract estimate</h2>
+  <p><strong>Hitters:</strong> WAR = (batting runs + position adjustment + replacement level) ÷ 10 runs per win. Batting runs come from the projected wOBA; the position adjustment uses the conventional values (e.g. +2.5 runs per 162 games at third base); replacement level is 20 runs per 600 PA. Defence and baserunning are assumed to be average.</p>
+  <p><strong>Pitchers:</strong> runs saved versus a replacement pitcher, using FIP on the run-average scale. A replacement starter is one whose team would play .380 ball (.470 for relievers), which with the Pythagorean rule means allowing about 28% (6%) more runs than average. Relievers get no extra credit for high-leverage innings, so their WAR is conservative.</p>
+  <p><strong>Contract:</strong> projected WAR × the dollars per WAR that 2025–26 free agents received at that WAR tier ({(SITE as any).contract_sources.tiers.map((t: any) => '$' + t[1] + 'M' + (t[0] === null ? ' below 1 WAR' : ' from ' + t[0] + ' WAR')).join(', ')}), per <a href={(SITE as any).contract_sources.dollars_per_war_url}>{(SITE as any).contract_sources.dollars_per_war}</a>. Like that analysis, WAR declines by 0.4 per year and future-year dollars grow by 5%. That analysis uses Steamer’s WAR; ours is simpler, so the dollars are a rough scale only.</p>
+  <p><strong>Release (posting) fee:</strong> 20% of the first $25M of guaranteed money, 17.5% of the next $25M, and 15% above $50M (<a href={(SITE as any).contract_sources.posting_url}>MLB.com</a>). Bonuses and options earned later add a 15% supplemental fee, which we do not estimate.</p>
+  <p><strong>Young players:</strong> a player under 25, or with fewer than six seasons in a recognised foreign league, is an international amateur: he can only sign a minor-league contract with a bonus limited by the club’s international bonus pool, and the release fee is 25% of that bonus. The site switches to this rule automatically (none of this year’s three qualify).</p>
+
   <h2>Limits</h2>
   <ul>
     <li><strong>Small sample:</strong> {m.bat.n_movers} hitters and {m.pit.n_movers} pitchers.</li>
