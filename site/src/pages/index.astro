@@ -36,7 +36,7 @@ const bm = v.bat.mae, pm = v.pit.mae;
   <p>We re-ran the model once for every past mover, each time leaving that player out, and compared the forecast with his actual first MLB season. For players who debuted in 2012 or later:</p>
   <div class="table-scroll">
     <table>
-      <thead><tr><th>Average miss</th><th>This model</th><th>No translation</th></tr></thead>
+      <thead><tr><th>Average miss</th><th class="wrap">This model</th><th class="wrap">No trans­lation</th></tr></thead>
       <tbody>
         <tr><td>Hitters, wRC+* ({bm.t3s.n} players)</td><td class="num">{fmt('wRC+', bm.t3s['wRC+'])}</td><td class="num muted">{fmt('wRC+', bm.naive['wRC+'])}</td></tr>
         <tr><td>Hitters, OBP</td><td class="num">{fmt('OBP', bm.t3s.OBP)}</td><td class="num muted">{fmt('OBP', bm.naive.OBP)}</td></tr>
@@ -49,6 +49,7 @@ const bm = v.bat.mae, pm = v.pit.mae;
 </Base>
 
 <style>
+  th.wrap { white-space: normal; width: 5.5em; }
   .lede { font-size: 1.05rem; color: var(--muted); max-width: 36em; }
   .plist { list-style: none; padding: 0; margin: 1.4rem 0 0; border-top: 1px solid var(--rule); }
   .plist li { border-bottom: 1px solid var(--rule); }
