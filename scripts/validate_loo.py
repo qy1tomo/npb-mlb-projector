@@ -52,8 +52,7 @@ def loo(kind: str, variants, coverage_for=()):
                         arr = np.array([ln[s] for ln in lines])
                         lo, hi = np.quantile(arr, [0.1, 0.9])
                         row[f"in{infl}_{s}"] = bool(lo <= act[s] <= hi)
-                        if infl == 1.0:
-                            row[f"lo_{s}"], row[f"hi_{s}"] = lo, hi
+                        row[f"lo{infl}_{s}"], row[f"hi{infl}_{s}"] = lo, hi
             rows.append(row)
         print(kind, v.name, "done", file=sys.stderr, flush=True)
     return pd.DataFrame(rows)

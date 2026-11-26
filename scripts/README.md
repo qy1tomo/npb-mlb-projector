@@ -10,3 +10,18 @@ python3 build_dataset.py        # -> data/processed/transitions_{bat,pit}.csv
 ```
 
 All HTTP goes through `polite.py` (per-host delay, on-disk cache in `data/raw/cache/`, git-ignored).
+
+Then:
+
+```
+python3 validate_loo.py && python3 report_loo.py   # -> docs/validation.md
+python3 project.py                                 # -> data/processed/projections.json (t3s / t3s_eradirect)
+python3 export_site.py                             # -> site/src/data/site.json
+cd ../site && npm ci && npm run build              # -> site/dist (static)
+```
+
+## Hosting (Cloudflare Pages)
+
+- Build command: `npm ci && npm run build`, root directory: `site`, output: `dist`.
+- `site/src/data/site.json` is committed, so the host does not need Python.
+- Environment variables: `SITE_URL` (canonical URL, e.g. https://example.com), `PUBLIC_CF_BEACON_TOKEN` (Cloudflare Web Analytics; optional).

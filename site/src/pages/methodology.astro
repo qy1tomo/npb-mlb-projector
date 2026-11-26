@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SITE_NAME } from '../lib/data';
+import { fmt } from '../lib/format';
+
+const m = SITE.model;
+const title = `How We Translate NPB Stats to MLB: Methodology | ${SITE_NAME}`;
+const desc = 'Plain-English explanation of the NPB-to-MLB translation: league-relative rates, translation factors from past movers, regression to the mean, bootstrap ranges, and the limits.';
+const batComp = [
+  ['K', 'Strikeouts per PA'], ['BB', 'Walks per PA'], ['HBP', 'Hit by pitch per PA'], ['HR', 'Home runs per PA'],
+  ['BABIP', 'Hits on balls in play (non-HR)'], ['XBH', 'Share of non-HR hits that go for extra bases'],
+];
+const pitComp = [
+  ['K', 'Strikeouts per batter faced'], ['BB', 'Walks per batter faced'], ['HBP', 'Hit batters per batter faced'],
+  ['HR', 'Home runs per batter faced'], ['BABIP', 'Hits allowed on balls in play'], ['ER', 'Earned runs per out (→ ERA)'],
+];
+const pct = (f: number) => (f >= 1 ? '+' : '−') + Math.abs(100 * (f - 1)).toFixed(0) + '%';
+const fb = m.bat.factors as any, fp = m.pit.factors as any;
+const v = SITE.validation;
+---
+<Base title={title} description={desc}>
+  <h1>Methodology</h1>
+  <p class="muted">Short version: we compare each player with his own league, learn from past NPB-to-MLB movers how much each skill shrinks or grows, and apply that to this year’s players. No machine-learning black box; every step is below.</p>
+
+  <h2>1. Compare with the league, not raw numbers</h2>
+  <p>NPB and MLB scoring levels change from year to year (NPB used a deader ball in 2011–12, for example). So we never translate a raw .300 average. For each skill we compute the player’s rate divided by his league’s average that season, for example:</p>
+  <p class="formula">NPB ratio = player’s K% ÷ Central League K% (same season)</p>
+  <p>The MLB side works the same way, against the MLB average (non-pitchers only for batting).</p>
+
+  <h2>2. Learn the translation from past movers</h2>
+  <p>For each skill, the translation factor is how the ratio changed, on average, for past movers between their last NPB season and first MLB season:</p>
+  <p class="formula">MLB ratio = translation factor × NPB ratio</p>
+  <p>The average is taken in logs and weighted by sample size: a player with 600 PA on both sides counts for much more than one with 100. Starters and relievers get separate pitching factors; the reliever factor is pulled toward the starter one because there are few relievers.</p>
+  <h3>Current factors (MLB ratio relative to NPB ratio)</h3>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Hitters ({m.bat.n_movers} movers)</th><th>Factor</th><th>Spread between players</th></tr></thead>
+      <tbody>{batComp.map(([k, d]) => (
+        <tr><td>{d}</td><td class="num">{fb[k].ALL.toFixed(2)} <span class="muted small">({pct(fb[k].ALL)})</span></td><td class="num muted">±{(100 * fb[k].tau).toFixed(0)}%</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Pitchers ({m.pit.n_movers} movers)</th><th>Starters</th><th>Relievers</th></tr></thead>
+      <tbody>{pitComp.map(([k, d]) => (
+        <tr><td>{d}</td><td class="num">{fp[k].SP.toFixed(2)}</td><td class="num">{fp[k].RP.toFixed(2)}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+  <p class="small muted">Example: a hitter whose strikeout rate was 1.2× the NPB average is expected to strike out about {(1.2 * fb.K.ALL).toFixed(2)}× the MLB average. “Spread” is how much individual players typically deviate from the average translation, on top of ordinary sampling noise.</p>
+
+  <h2>3. Use three NPB seasons and regress to the mean</h2>
+  <p>One season is noisy, especially after an injury. We combine the last three NPB seasons with weights {m.npb_year_weights.join(' : ')} (most recent first). Then each skill is pulled toward league average in proportion to how little data there is:</p>
+  <p class="formula">kept share = n ÷ (n + k)</p>
+  <p>where n is the plate appearances (or batters faced, or balls in play) and k is the usual sample at which that stat becomes half signal, half noise (strikeout rate stabilises fast, k ≈ 60 PA; batting average on balls in play slowly, k ≈ 820). These k values follow Russell Carleton’s published reliability studies.</p>
+
+  <h2>4. Rebuild the stat line</h2>
+  <p>Hitters: projected strikeout, walk, HBP and home-run rates, BABIP and extra-base share are recombined into AVG, OBP and SLG. wRC+* is computed from those with standard linear weights (BB 0.69, HBP 0.72, 1B 0.89, 2B 1.27, 3B 1.62, HR 2.10) against the {SITE.mlb_baseline_seasons[0]}–{SITE.mlb_baseline_seasons.at(-1)} MLB average. It has no park adjustment, so it is a wRC+-style index, not FanGraphs’ wRC+.</p>
+  <p>Pitchers: FIP = (13·HR + 3·(BB+HBP) − 2·K) ÷ IP + constant, using projected rates. ERA is translated directly from earned runs per out (in testing this beat converting from FIP by a small margin), so ERA and FIP can disagree.</p>
+  <p>Playing time is not translated. PA and innings ranges are what past movers in the same role actually got in year one.</p>
+
+  <h2>5. The 80% range</h2>
+  <p>We simulate {m.draws.toLocaleString('en-US')} seasons. Each simulation refits the translation on a random resample of past movers (bootstrap), then adds player-to-player spread and the binomial noise of a single MLB season. The 10th and 90th percentiles form the range. Tested on past movers, raw ranges were slightly too narrow for hitters, so hitter noise is scaled by {m.bat.noise_multiplier}× (pitchers {m.pit.noise_multiplier}×), which brings coverage close to 80%.</p>
+
+  <h2>6. What we tested and dropped</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Variant (2012+ debuts)</th><th>Hitter wRC+ miss</th><th>Pitcher FIP miss</th></tr></thead>
+      <tbody>
+        <tr><td>No translation</td><td class="num">{fmt('wRC+', v.bat.mae.naive['wRC+'])}</td><td class="num">{fmt('FIP', v.pit.mae.naive.FIP)}</td></tr>
+        <tr><td>Translation only, last season</td><td class="num">{fmt('wRC+', v.bat.mae.t1['wRC+'])}</td><td class="num">{fmt('FIP', v.pit.mae.t1.FIP)}</td></tr>
+        <tr><td>+ regression to the mean</td><td class="num">{fmt('wRC+', v.bat.mae.t1s['wRC+'])}</td><td class="num">{fmt('FIP', v.pit.mae.t1s.FIP)}</td></tr>
+        <tr><td><strong>+ three NPB seasons (used)</strong></td><td class="num"><strong>{fmt('wRC+', v.bat.mae.t3s['wRC+'])}</strong></td><td class="num"><strong>{fmt('FIP', v.pit.mae.t3s_eradirect.FIP)}</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Age adjustment:</strong> improved some stats and hurt others in testing; not used.</li>
+    <li><strong>Park adjustment:</strong> not tested — there are no openly licensed NPB park factors. Ballparks are a known source of error (both the NPB home park and the MLB destination).</li>
+    <li><strong>Only post-2012 movers:</strong> fitting without the 2006–11 movers made forecasts worse, so they are included.</li>
+  </ul>
+
+  <h2>Limits</h2>
+  <ul>
+    <li><strong>Small sample:</strong> {m.bat.n_movers} hitters and {m.pit.n_movers} pitchers.</li>
+    <li><strong>Selection bias:</strong> only players MLB teams chose to sign are in the data. The translation describes successful NPB players, which these players are, but it cannot see players who were never signed.</li>
+    <li><strong>League baselines:</strong> NPB averages include pitchers batting (the Central League had no DH through 2026). In testing, Central League pitchers were forecast about 0.5 FIP too high on average (16 pitchers; Pacific League pitchers about right), which is in the direction this would predict but not clearly beyond noise. No correction is applied yet. Hitters showed no clear league difference.</li>
+    <li><strong>Not modelled:</strong> defence, baserunning, injuries, team context, contract incentives on playing time.</li>
+  </ul>
+
+  <h2>Data</h2>
+  <ul class="small">
+    <li>Player season lines (NPB and MLB): Japanese Wikipedia articles, CC BY-SA 4.0, cross-checked against Retrosheet for every MLB season through 2025 (one strikeout discrepancy in 44 player-seasons; Retrosheet used).</li>
+    <li>NPB league totals 2005–2026: npb.jp team statistics, summed to league level.</li>
+    <li>MLB league totals 2006–2025: Retrosheet. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.</li>
+    <li>We did not use Baseball-Reference or FanGraphs data because their terms do not allow this kind of use.</li>
+    <li>Data accessed {SITE.data_accessed}. Every number on this site is rebuilt by scripts from these sources.</li>
+  </ul>
+</Base>
+
+<style>
+  .formula { font-family: var(--mono); font-size: 0.92rem; background: var(--panel); padding: 10px 12px; border-radius: 4px; overflow-x: auto; }
+</style>

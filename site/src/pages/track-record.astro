@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SITE_NAME } from '../lib/data';
+import { fmt, fmtErr, LABEL } from '../lib/format';
+
+const tr = SITE.track_record;
+const v = SITE.validation;
+const title = `NPB to MLB Projection Track Record: Forecast vs Actual | ${SITE_NAME}`;
+const desc = `How our NPB-to-MLB translation would have forecast Darvish, Tanaka, Ohtani, Yamamoto, Suzuki, Yoshida, Murakami and others — leave-one-out forecasts next to actual first MLB seasons.`;
+const groups = [
+  { kind: 'bat', title: 'Hitters', rows: tr.bat, stats: ['wRC+', 'OBP', 'SLG', 'AVG', 'K%', 'BB%'], volLabel: 'PA', mae: v.bat.mae.t3s, naive: v.bat.mae.naive, cov: v.bat.coverage },
+  { kind: 'pit', title: 'Pitchers', rows: tr.pit, stats: ['ERA', 'FIP', 'K%', 'BB%', 'K-BB%'], volLabel: 'BF', mae: v.pit.mae.t3s_eradirect, naive: v.pit.mae.naive, cov: v.pit.coverage },
+] as const;
+const within = (st: { act: number; lo: number; hi: number }) => !(st.act < st.lo || st.act > st.hi);
+const id = (k: string, s: string) => `${k}-${s.replace(/[^a-z]/gi, '')}`;
+---
+<Base title={title} description={desc}>
+  <h1>Track record</h1>
+  <p>For each NPB player who reached MLB since 2006 we fitted the model <strong>without him</strong> (leave-one-out), forecast his first MLB season from his NPB numbers, and put the forecast next to what actually happened. Nothing on this page was tuned to look good after the fact, but the method itself was chosen by comparing a handful of simple variants on these same players.</p>
+
+  <div class="note warn">
+    <strong>Read with care.</strong> There are only {tr.bat.length} hitters and {tr.pit.length} pitchers. Only players good enough to earn an MLB contract are here (selection bias), so the model learns how <em>successful</em> NPB players translate. Players who debuted before 2012 are included as extra evidence and marked <span class="tag">pre-2012</span>.
+    {tr.pending.length > 0 && <> {tr.pending.join(', ')}: first MLB season not yet in our open data sources; will be added.</>}
+  </div>
+
+  {groups.map((g) => (
+    <section>
+      <h2>{g.title}</h2>
+      <p class="small">Average miss for 2012+ debuts: {g.stats.slice(0, 2).map((s, i) => (
+        <>{i > 0 && '; '}{LABEL[s]} <span class="num">{fmt(s, (g.mae as any)[s])}</span> (no translation: <span class="num">{fmt(s, (g.naive as any)[s])}</span>)</>
+      ))}. Actual results fell inside the 80% range {g.stats.map((s, i) => (
+        <>{i > 0 && ', '}{Math.round(100 * (g.cov as any)[s])}% ({LABEL[s]})</>
+      ))} of the time.</p>
+
+      <div class="tabs" role="group" aria-label={`${g.title}: choose stat`}>
+        {g.stats.map((s, i) => (
+          <>
+            <input type="radio" name={`tab-${g.kind}`} id={id(g.kind, s)} checked={i === 0} class="sr" />
+            <label for={id(g.kind, s)}>{LABEL[s]}</label>
+          </>
+        ))}
+        <div class="panels">
+          {g.stats.map((s) => (
+            <div class={`panel p-${id(g.kind, s)}`}>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th>Player</th><th>Forecast <span class="muted">(80%)</span></th><th>Actual</th><th>Miss</th></tr>
+                  </thead>
+                  <tbody>
+                    {g.rows.map((r: any) => {
+                      const st = r.stats[s];
+                      const inside = within(st);
+                      return (
+                        <tr>
+                          <td class="who">
+                            {r.name}{r.role && g.kind === 'pit' ? <span class="muted small"> {r.role}</span> : ''}
+                            <div class="muted small">{r.mlb_season} {r.mlb_team} · {Math.round(r.volume)} {g.volLabel}{r.pre2012 && <span class="tag">pre-2012</span>}{r.short_season && <span class="tag" title="2020 MLB season was 60 games">60 g</span>}</div>
+                          </td>
+                          <td class="num">{fmt(s, st.pred)}<div class="muted small">{fmt(s, st.lo)}–{fmt(s, st.hi)}</div></td>
+                          <td class={`num ${inside ? '' : 'out'}`}>{fmt(s, st.act)}{!inside && <span class="sr"> (outside range)</span>}</td>
+                          <td class="num muted">{fmtErr(s, st.pred - st.act)}</td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <p class="small muted">Miss = forecast − actual. <span class="out">Underlined</span> actuals fell outside the 80% range. Small samples (e.g. fewer than 200 {g.volLabel}) are noisy by nature; the range accounts for that.</p>
+    </section>
+  ))}
+
+  <h2>Known blind spots</h2>
+  <ul class="small">
+    <li>Injuries and role changes: Ohtani’s 2017 NPB season was cut short, and several starters became MLB relievers (or the reverse).</li>
+    <li>Murakami and Okamoto (2026) are compared with the 2025 MLB league average until Retrosheet publishes 2026.</li>
+    <li>Players whose last NPB season was before 2005 (Ichiro, Hideki Matsui, …) are not included: we have no open league totals for those years.</li>
+  </ul>
+</Base>
+
+<style>
+  .tag { display: inline-block; font-size: 0.7rem; color: var(--muted); border: 1px solid var(--rule); border-radius: 3px; padding: 0 4px; margin-left: 6px; vertical-align: 1px; }
+  .out { text-decoration: underline; text-decoration-color: var(--bad); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .tabs { margin-top: 0.8rem; }
+  .tabs label { display: inline-block; padding: 4px 10px; margin: 0 4px 6px 0; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.85rem; cursor: pointer; color: var(--muted); }
+  .tabs input:checked + label { border-color: var(--ink); color: var(--ink); font-weight: 600; }
+  .tabs input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .panel { display: none; }
+  td { vertical-align: top; }
+  td.who { white-space: normal; }
+  .out { display: inline-block; }
+</style>
+
+<style is:global>
+  /* panel switching: one rule per stat id */
+  #bat-wRC:checked ~ .panels .p-bat-wRC, #bat-OBP:checked ~ .panels .p-bat-OBP, #bat-SLG:checked ~ .panels .p-bat-SLG,
+  #bat-AVG:checked ~ .panels .p-bat-AVG, #bat-K:checked ~ .panels .p-bat-K, #bat-BB:checked ~ .panels .p-bat-BB,
+  #pit-ERA:checked ~ .panels .p-pit-ERA, #pit-FIP:checked ~ .panels .p-pit-FIP, #pit-K:checked ~ .panels .p-pit-K,
+  #pit-BB:checked ~ .panels .p-pit-BB, #pit-KBB:checked ~ .panels .p-pit-KBB { display: block; }
+</style>

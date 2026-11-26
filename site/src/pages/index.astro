@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { players, SITE, SITE_NAME, headline, type Player } from '../lib/data';
+import { fmt } from '../lib/format';
+
+const yr = SITE.projection_season;
+const v = SITE.validation;
+const names = players.map((p) => p.name).join(', ');
+const title = `NPB to MLB Projections ${yr}: ${names} | ${SITE_NAME}`;
+const desc = `Projected ${yr} MLB stats for ${names}, translated from their NPB numbers with 80% ranges, plus a public track record of the same method on past NPB-to-MLB moves.`;
+function sub(p: Player) {
+  const s = p.scenarios[0].stats;
+  if (p.kind === 'bat') return `wRC+* ${fmt('wRC+', s['wRC+'].point)} (${fmt('wRC+', s['wRC+'].lo)}–${fmt('wRC+', s['wRC+'].hi)}) · K% ${fmt('K%', s['K%'].point)}`;
+  return `${fmt('ERA', s.ERA.lo)}–${fmt('ERA', s.ERA.hi)} ERA range · FIP ${fmt('FIP', s.FIP.point)} · K% ${fmt('K%', s['K%'].point)}${p.scenarios.length > 1 ? ' · as SP' : ''}`;
+}
+const bm = v.bat.mae, pm = v.pit.mae;
+---
+<Base title={title} description={desc}>
+  <h1>What NPB stars would hit and pitch in MLB</h1>
+  <p class="lede">Projected {yr} MLB rate stats for this offseason’s posted players. Every number comes with an 80% range, and the same method is scored in public on every NPB player who moved before them.</p>
+
+  <ol class="plist">
+    {players.map((p) => (
+      <li>
+        <a href={`/players/${p.slug}`}>
+          <span class="pname">{p.name}</span>
+          <span class="pmeta muted">{p.position} · {p.npb_team}</span>
+          <span class="pline num">{headline(p)}</span>
+          <span class="psub muted small">{sub(p)}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  <h2>Does it work?</h2>
+  <p>We re-ran the model once for every past mover, each time leaving that player out, and compared the forecast with his actual first MLB season. For players who debuted in 2012 or later:</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Average miss</th><th>This model</th><th>No translation</th></tr></thead>
+      <tbody>
+        <tr><td>Hitters, wRC+* ({bm.t3s.n} players)</td><td class="num">{fmt('wRC+', bm.t3s['wRC+'])}</td><td class="num muted">{fmt('wRC+', bm.naive['wRC+'])}</td></tr>
+        <tr><td>Hitters, OBP</td><td class="num">{fmt('OBP', bm.t3s.OBP)}</td><td class="num muted">{fmt('OBP', bm.naive.OBP)}</td></tr>
+        <tr><td>Pitchers, FIP ({pm.t3s_eradirect.n} players)</td><td class="num">{fmt('FIP', pm.t3s_eradirect.FIP)}</td><td class="num muted">{fmt('FIP', pm.naive.FIP)}</td></tr>
+        <tr><td>Pitchers, ERA</td><td class="num">{fmt('ERA', pm.t3s_eradirect.ERA)}</td><td class="num muted">{fmt('ERA', pm.naive.ERA)}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted">“No translation” assumes a player keeps his NPB performance relative to league average. Errors are weighted by MLB playing time. The samples are small and only include players good enough to be signed — see the <a href="/track-record">full track record</a> and <a href="/methodology">methodology</a>.</p>
+</Base>
+
+<style>
+  .lede { font-size: 1.05rem; color: var(--muted); max-width: 36em; }
+  .plist { list-style: none; padding: 0; margin: 1.4rem 0 0; border-top: 1px solid var(--rule); }
+  .plist li { border-bottom: 1px solid var(--rule); }
+  .plist a { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 14px 0; color: var(--ink); text-decoration: none; }
+  .plist a:hover .pname { text-decoration: underline; text-decoration-color: var(--accent); }
+  .pname { font-weight: 600; font-size: 1.1rem; }
+  .pmeta { grid-column: 1; font-size: 0.85rem; }
+  .pline { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 1.15rem; font-weight: 600; text-align: right; }
+  .psub { grid-column: 1 / -1; }
+  @media (max-width: 420px) {
+    .plist a { grid-template-columns: 1fr; }
+    .pline { grid-column: 1; grid-row: auto; text-align: left; }
+  }
+</style>

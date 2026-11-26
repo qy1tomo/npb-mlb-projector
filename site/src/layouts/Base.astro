@@ -1,0 +1,130 @@
+---
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import { SITE, SITE_NAME } from '../lib/data';
+
+interface Props {
+  title: string;          // full <title>
+  description: string;
+  ogImage?: string;       // path under /og
+  canonicalPath?: string;
+}
+const { title, description, ogImage = '/og/default.png', canonicalPath } = Astro.props;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site).toString();
+const ogUrl = new URL(ogImage, Astro.site).toString();
+const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
+const path = Astro.url.pathname.replace(/\.html$/, '');
+const nav = [
+  { href: '/', label: 'Projections' },
+  { href: '/track-record', label: 'Track record' },
+  { href: '/methodology', label: 'Methodology' },
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={SITE_NAME} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogUrl} />
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)" />
+  <slot name="head" />
+  {beacon && (
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: beacon })}></script>
+  )}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="/" class="wordmark">NPB<span aria-hidden="true">→</span><span class="sr">to</span>MLB Projector</a>
+      <nav aria-label="Main">
+        {nav.map((n) => (
+          <a href={n.href} aria-current={(n.href === '/' ? path === '/' || path === '/index' : path.startsWith(n.href)) ? 'page' : undefined}>{n.label}</a>
+        ))}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Independent project.</strong> Not affiliated with, endorsed by, or connected to Nippon Professional Baseball (NPB), Major League Baseball (MLB), or any club. Team names are used for identification only.</p>
+      <p>Projections are statistical estimates, not predictions of any individual outcome. Data accessed {SITE.data_accessed}.</p>
+      <p class="sources">
+        Player season lines: <a href="https://ja.wikipedia.org/">Japanese Wikipedia</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (our derived tables are shared under the same licence).
+        NPB league totals: <a href="https://npb.jp/">npb.jp</a> (league-level sums only).
+        The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at <a href="https://www.retrosheet.org">www.retrosheet.org</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #fbfaf7; --ink: #16181d; --muted: #5d6470; --faint: #8a909b; --rule: #e3e1db; --panel: #f3f1ec;
+    --accent: #1f4fbf; --accent-soft: #d6e0f7; --good: #1d7a46; --bad: #b3402a; --league: #8a909b;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      --bg: #121418; --ink: #e9e9e6; --muted: #a3a8b1; --faint: #7b808a; --rule: #2a2e35; --panel: #1a1d22;
+      --accent: #8fb0ff; --accent-soft: #23345c; --good: #5cc98a; --bad: #ef8a73; --league: #7b808a;
+    }
+  }
+  :root[data-theme='dark'] {
+    --bg: #121418; --ink: #e9e9e6; --muted: #a3a8b1; --faint: #7b808a; --rule: #2a2e35; --panel: #1a1d22;
+    --accent: #8fb0ff; --accent-soft: #23345c; --good: #5cc98a; --bad: #ef8a73; --league: #7b808a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); font-variant-numeric: tabular-nums; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  h1, h2, h3 { line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
+  h1 { font-size: 1.75rem; margin: 1.6rem 0 0.4rem; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 1.4rem 0 0.4rem; }
+  p { margin: 0.6rem 0; }
+  .muted { color: var(--muted); }
+  .small { font-size: 0.875rem; }
+  .num { font-family: var(--mono); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .site-header { border-bottom: 1px solid var(--rule); }
+  .header-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding-top: 12px; padding-bottom: 10px; }
+  .wordmark { font-weight: 600; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+  .wordmark span[aria-hidden] { color: var(--accent); margin: 0 1px; }
+  nav { display: flex; gap: 16px; font-size: 0.9rem; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a[aria-current='page'] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  main { padding-bottom: 3rem; }
+  .site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.8rem; padding: 1.2rem 0 2rem; }
+  .site-footer a { color: var(--muted); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  th { font-weight: 600; color: var(--muted); font-size: 0.8rem; text-transform: none; }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .note { background: var(--panel); border-left: 3px solid var(--accent); padding: 10px 12px; font-size: 0.92rem; margin: 1rem 0; }
+  .note.warn { border-left-color: var(--bad); }
+  .kicker { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 1.6rem; }
+  code { font-family: var(--mono); font-size: 0.9em; background: var(--panel); padding: 1px 4px; border-radius: 3px; }
+</style>

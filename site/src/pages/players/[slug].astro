@@ -1,0 +1,122 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectionTable from '../../components/ProjectionTable.astro';
+import { players, SITE, seoTitle, roleLabel, headline, SITE_NAME, type Player } from '../../lib/data';
+import { fmt } from '../../lib/format';
+
+export function getStaticPaths() {
+  return players.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Player };
+const yr = SITE.projection_season;
+const isBat = p.kind === 'bat';
+const keys = isBat ? ['AVG', 'OBP', 'SLG', 'ISO', 'K%', 'BB%', 'wRC+'] : ['ERA', 'FIP', 'K%', 'BB%', 'K-BB%', 'HR9'];
+const league = (isBat ? SITE.mlb_league_avg.bat : SITE.mlb_league_avg.pit) as Record<string, number>;
+const s0 = p.scenarios[0].stats;
+const title = `${seoTitle(p)}: ${headline(p)} | ${SITE_NAME}`;
+const desc = isBat
+  ? `${p.name}'s projected ${yr} MLB stats from his NPB record: ${headline(p)} (AVG/OBP/SLG), ${fmt('K%', s0['K%'].point)} K%, wRC+ ${fmt('wRC+', s0['wRC+'].point)} with 80% ranges. Track record and method included.`
+  : `${p.name}'s projected ${yr} MLB stats from his NPB record: ${fmt('ERA', s0.ERA.point)} ERA, ${fmt('FIP', s0.FIP.point)} FIP, ${fmt('K%', s0['K%'].point)} K% with 80% ranges. Track record and method included.`;
+const url = new URL(`/players/${p.slug}`, Astro.site).toString();
+const shareText = isBat
+  ? `${p.name} ${yr} MLB projection: ${headline(p)}, wRC+ ${fmt('wRC+', s0['wRC+'].point)} (80% range ${fmt('wRC+', s0['wRC+'].lo)}–${fmt('wRC+', s0['wRC+'].hi)})`
+  : `${p.name} ${yr} MLB projection${p.scenarios.length > 1 ? ' (as SP)' : ''}: ${fmt('ERA', s0.ERA.point)} ERA, ${fmt('K%', s0['K%'].point)} K% (80% ERA range ${fmt('ERA', s0.ERA.lo)}–${fmt('ERA', s0.ERA.hi)})`;
+const shareUrl = `https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(url)}`;
+const weights = SITE.model.npb_year_weights;
+const lgName = (l: string) => (l === 'CL' ? 'Central' : l === 'PL' ? 'Pacific' : 'NPB');
+---
+<Base title={title} description={desc} ogImage={`/og/${p.slug}.png`}>
+  <p class="kicker">{yr} MLB projection</p>
+  <h1>{p.name}</h1>
+  <p class="muted meta">{p.position} · {p.npb_team} ({lgName(p.npb_league)} League) · age {Math.floor(p.age_2027)} on June 30, {yr}</p>
+
+  <div class="headline">
+    {isBat ? (
+      <>
+        <div class="big num">{headline(p)}</div>
+        <div class="small muted">AVG / OBP / SLG · wRC+* {fmt('wRC+', s0['wRC+'].point)} (80% range {fmt('wRC+', s0['wRC+'].lo)}–{fmt('wRC+', s0['wRC+'].hi)})</div>
+      </>
+    ) : (
+      <>
+        <div class="big num">{fmt('ERA', s0.ERA.point)} <span class="unit">ERA</span> · {fmt('K%', s0['K%'].point)} <span class="unit">K%</span></div>
+        <div class="small muted">{p.scenarios.length > 1 ? 'As a starter. ' : ''}80% ERA range {fmt('ERA', s0.ERA.lo)}–{fmt('ERA', s0.ERA.hi)} · FIP {fmt('FIP', s0.FIP.point)}</div>
+      </>
+    )}
+  </div>
+
+  {p.note && <p class={`note ${p.scenarios.length > 1 ? 'warn' : ''}`}>{p.note}</p>}
+
+  {p.scenarios.map((sc) => (
+    <section>
+      <h2>{isBat ? 'Projected rate stats' : `Projected rate stats ${roleLabel(sc.role)}`}</h2>
+      <ProjectionTable stats={sc.stats} keys={keys} league={league}
+        caption={`Dot = projection. Band = 80% range. Dashed tick = MLB average (${SITE.mlb_baseline_seasons[0]}–${SITE.mlb_baseline_seasons.at(-1)}).`} />
+      {isBat ? (
+        <p class="small">Playing time is not projected from NPB. If he gets the plate appearances a typical NPB hitter got in his first MLB season
+          (median <span class="num">{fmt('PA', sc.stats.PA.median)}</span> PA, 80% range <span class="num">{fmt('PA', sc.stats.PA.lo)}–{fmt('PA', sc.stats.PA.hi)}</span>),
+          that is about <span class="num">{fmt('HR', sc.stats.HR.median)}</span> home runs (<span class="num">{fmt('HR', sc.stats.HR.lo)}–{fmt('HR', sc.stats.HR.hi)}</span>).</p>
+      ) : (
+        <p class="small">Innings are not projected from NPB. Past NPB pitchers used {roleLabel(sc.role)} threw a median of
+          <span class="num">{fmt('IP', sc.stats.IP.median)}</span> MLB innings in year one (80% range <span class="num">{fmt('IP', sc.stats.IP.lo)}–{fmt('IP', sc.stats.IP.hi)}</span>, {sc.volume_pool_n} pitchers).</p>
+      )}
+    </section>
+  ))}
+
+  <h2>What goes in: his last three NPB seasons</h2>
+  <p class="small muted">Each stat is compared with his league’s average that season, then the seasons are weighted {weights.join(' : ')} (most recent first). Shown with the league average in brackets.</p>
+  <div class="table-scroll">
+    {isBat ? (
+      <table>
+        <thead><tr><th>Season</th><th>Wt</th><th>PA</th><th>AVG</th><th>OBP</th><th>SLG</th><th>HR</th><th>K% (lg)</th><th>BB% (lg)</th></tr></thead>
+        <tbody>
+          {p.npb_lines.map((l, i) => (
+            <tr>
+              <td>{l.season} <span class="muted small">{l.team}</span></td>
+              <td>{weights[i]}</td>
+              <td>{l.line.PA}</td>
+              <td>{fmt('AVG', l.derived.AVG)}</td>
+              <td>{fmt('OBP', l.derived.OBP)}</td>
+              <td>{fmt('SLG', l.derived.SLG)}</td>
+              <td>{l.line.HR}</td>
+              <td>{fmt('K%', l.derived['K%'])} <span class="muted small">({fmt('K%', l.derived['lgK%'])})</span></td>
+              <td>{fmt('BB%', l.derived['BB%'])} <span class="muted small">({fmt('BB%', l.derived['lgBB%'])})</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : (
+      <table>
+        <thead><tr><th>Season</th><th>Wt</th><th>G/GS</th><th>IP</th><th>ERA (lg)</th><th>K% (lg)</th><th>BB% (lg)</th></tr></thead>
+        <tbody>
+          {p.npb_lines.map((l, i) => (
+            <tr>
+              <td>{l.season} <span class="muted small">{l.team}</span></td>
+              <td>{weights[i]}</td>
+              <td>{l.line.G}/{l.line.GS}</td>
+              <td>{Math.floor(l.line.IP)}{['', '.1', '.2'][Math.round((l.line.IP % 1) * 3) % 3]}</td>
+              <td>{fmt('ERA', l.derived.ERA)} <span class="muted small">({fmt('ERA', l.derived.lgERA)})</span></td>
+              <td>{fmt('K%', l.derived['K%'])} <span class="muted small">({fmt('K%', l.derived['lgK%'])})</span></td>
+              <td>{fmt('BB%', l.derived['BB%'])} <span class="muted small">({fmt('BB%', l.derived['lgBB%'])})</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )}
+  </div>
+
+  <h2>How much to trust this</h2>
+  <p>The translation is fitted on {isBat ? SITE.model.bat.n_movers : SITE.model.pit.n_movers} {isBat ? 'hitters' : 'pitchers'} who moved from NPB to MLB since 2006. That is a small sample, and only players good enough to get MLB contracts are in it. Read the 80% range, not just the centre: about one in five players should land outside it.</p>
+  <p>See how the same method did on every past mover in the <a href="/track-record">track record</a>, and the formulas in <a href="/methodology">methodology</a>.</p>
+
+  <p class="share"><a href={shareUrl} rel="noopener" target="_blank">Share on X</a></p>
+
+  <p class="small muted">Sources: NPB lines from <a href={p.wiki_source}>Japanese Wikipedia</a> (CC BY-SA 4.0); NPB league averages from npb.jp; MLB league averages from Retrosheet ({SITE.mlb_baseline_seasons[0]}–{SITE.mlb_baseline_seasons.at(-1)}). Accessed {SITE.data_accessed}. *wRC+ here is our own wRC+-style index without park adjustment, not FanGraphs’ wRC+.</p>
+</Base>
+
+<style>
+  .meta { margin-top: 0; }
+  .headline { margin: 1.2rem 0 0.4rem; }
+  .big { font-size: clamp(1.9rem, 8vw, 2.6rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+  .unit { font-size: 0.5em; color: var(--muted); font-family: var(--sans); font-weight: 400; letter-spacing: 0; }
+  .share a { display: inline-block; border: 1px solid var(--ink); color: var(--ink); padding: 6px 14px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; }
+</style>
