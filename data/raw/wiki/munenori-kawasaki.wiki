@@ -1,0 +1,706 @@
+{{Redirect|川崎宗則|陸軍軍人|川崎宗則 (陸軍軍人)}}
+{{Infobox baseball player
+| 選手名 = 川﨑 宗則
+| 所属球団 = 栃木ゴールデンブレーブス
+| 役職 = 選手兼テクニカルアドバイザー
+| 背番号 = 52
+| 画像 = Munenori Kawasaki.jpg <!-- 他の選手のページを見る限り、NPB・MLB経験者の独立リーグ時代の画像は、極力掲載しない傾向があるため、トップ画像はNPB・MLB時代のものを掲載すること。 -->
+| 画像サイズ = 280
+| 画像説明 = トロント・ブルージェイズ時代<br>（2013年4月24日）
+| 国籍 = {{JPN}}
+| 出身地 = [[鹿児島県]][[姶良郡]][[姶良町]]（現：[[姶良市]]）
+| 生年月日 = {{生年月日と年齢|1981|6|3}}
+| 没年月日 = 
+| 身長 = 180
+| 体重 = 75
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[遊撃手]]、[[二塁手]]、[[三塁手]]
+| プロ入り年度 = {{NPBドラフト|1999}}
+| ドラフト順位 = ドラフト4位
+| 初出場 = NPB / 2001年10月3日<br />MLB / 2012年4月7日<br />BCL / 2020年9月13日
+| 最終出場 = MLB / 2016年10月3日<br />NPB / 2017年7月23日
+| 年俸 = 
+| 経歴 = 
+* [[鹿児島県立鹿児島工業高等学校]]
+* [[福岡ソフトバンクホークス|福岡ダイエーホークス<br />福岡ソフトバンクホークス]] (2000 - 2011)
+* [[シアトル・マリナーズ]] (2012)
+* [[トロント・ブルージェイズ]] (2013 - 2015)
+* [[シカゴ・カブス]] (2016)
+* 福岡ソフトバンクホークス (2017)
+* [[味全ドラゴンズ]] (2019)
+* [[栃木ゴールデンブレーブス]] (2020, 2021 - )
+| 経歴補足題 = コーチ歴
+| 経歴補足 =
+* 味全ドラゴンズ (2019)
+| 派遣歴 = 
+
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2008年北京オリンピックの野球競技|2008年]]
+| WBC = [[2006 ワールド・ベースボール・クラシック|2006年]]、[[2009 ワールド・ベースボール・クラシック|2009年]]
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2006 ワールド・ベースボール・クラシック|2006]]|野球}}
+{{MedalGold|[[2009 ワールド・ベースボール・クラシック|2009]]|野球}}
+{{MedalBottom}}
+{{Infobox YouTube personality
+| name = 
+| logo = 
+| logo caption = 
+| image = 
+| caption = 
+| birth_name = 
+| birth_date = 
+| birth_place = 
+| death_date = 
+| death_place = 
+| nationality = 
+| occupation = 
+| website = 
+| pseudonym = 
+| channel_name = 
+| channel_url = UC85NQwArVIqCbDzfWVlK46A
+| channel_display_name = 【宗チャンネル】川﨑宗則・Munenori Kawasaki
+| channel_direct_url = 
+| years_active = 2021年2月16日 -
+| genre = [[野球]]、[[エンターテインメント]]
+| subscribers = 7.39万人
+| subscriber_date = 
+| views = 935万回
+| view_date = 
+| network = 
+| associated_acts = 
+| catchphrase(s) = 
+| silver_button = 
+| silver_year = 
+| gold_button = 
+| gold_year = 
+| diamond_button = 
+| diamond_year = 
+| ruby_button = 
+| ruby_year = 
+| stats_update = {{dts|2024-6-15}}
+}}
+'''川﨑 宗則'''（かわさき むねのり、[[1981年]]〈[[昭和]]56年〉[[6月3日]] - ）は、[[鹿児島県]][[姶良郡]][[姶良町]]（現：[[姶良市]]）の[[プロ野球選手]]（[[内野手]]）、コーチ、[[野球解説者]]。右投左打。愛称は「'''ムネリン'''」他（[[川﨑宗則#人物|後述]]）。
+
+== 経歴 ==
+=== プロ入り前 ===
+兄の影響で野球を始め、[[姶良市立重富小学校|重富小学校]]時代、「重富少年野球クラブ」という軟式野球の[[スポーツ少年団]]に入団<ref>政純一郎著『地域スポーツに夢をのせて: 鹿児島スポーツ事情』（南方新社）25ページ、2017年4月4日閲覧</ref>。当初は右打ちだったが、[[姶良市立重富中学校|重富中学校]]時代に[[イチロー]]の影響で左打ちに変更した<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/805642 |title=中学2年、川崎がイチローを知った日。「大体おかしいじゃん、カタカナだし」（川崎宗則） |website=Number Web |date=2014-03-26 |access-date=2023-04-24}}</ref>。
+
+高校は[[鹿児島県立鹿児島工業高等学校]]へ進学。[[阪神甲子園球場|甲子園]]への出場は叶わなかったものの、50m走で5秒9を記録するほどの俊足{{R|HS}}、同じ左打ち、安打数の多さから、地元球界ではイチローにちなんで「'''サツロー'''（'''薩摩のイチロー'''）」と呼ばれることもあった<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20180406-10 |title=心から願う川崎宗則らしい“電撃復帰” |website=週刊ベースボールONLINE |date=2018-04-06 |access-date=2023-04-24}}</ref>。
+
+{{by|1999年}}の[[プロ野球ドラフト会議|NPBドラフト会議]]にて[[福岡ソフトバンクホークス|福岡ダイエーホークス]]から4位指名を受け、契約金4000万円、年俸600万円（年俸は推定）という条件で入団。[[野球の背番号|背番号]]は'''52'''。
+
+=== ダイエー・ソフトバンク時代 ===
+'''{{by|2000年}}''' [[ウエスタン・リーグ]]公式戦に正遊撃手として起用。最終[[規定打席]]へ到達するとともに、チームトップ（リーグ5位）の打率.300を記録した。
+
+'''{{by|2001年}}''' ウエスタン・リーグ2位の29盗塁を記録。同年10月3日に一軍初出場。
+
+'''{{by|2002年}}''' ウエスタン・リーグ公式戦で打率.367を記録。最終規定打席をわずかに下回ったが、リーグの規定によって[[首位打者]]と認定された。9月には、正[[二塁手]]・[[井口資仁]]の戦線離脱に伴い、二塁手として一軍公式戦に出場。シーズン終了後に開催の[[第15回IBAFインターコンチネンタルカップ]]にも、[[第15回IBAFインターコンチネンタルカップ日本代表|日本代表]]のメンバーとして出場した。
+
+'''{{by|2003年}}''' [[鳥越裕介]]の故障により、「2番・遊撃手」で初の開幕先発出場。鳥越の復帰後は[[小久保裕紀]]の長期離脱で空いた[[三塁手]]に回り、初の規定打席到達で打率.294・2本塁打・51打点・30盗塁を記録し、チームのリーグ優勝・日本一に貢献。その陰にはイチローの師匠[[新井宏昌]]打撃コーチの熱血指導も有った。
+
+'''{{by|2004年}}''' 遊撃手のレギュラーに定着し、全試合フルイニング出場と打率3割を記録。最多安打（171本、[[三冠王]]を達成した[[松中信彦]]と同数）・[[最多盗塁 (日本プロ野球)|盗塁王]]（42個）・[[ベストナイン (日本プロ野球)|ベストナイン]]・[[ゴールデングラブ賞]]を獲得。同年から盗塁数と同数の[[車椅子]]を寄贈する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20091225-579406.html |title=赤星氏の思い継ぎ…川崎車いす44台寄贈 |website=日刊スポーツ |date=2009-12-25 |accessdate=2010-07-24}}</ref>「走れ!川崎プロジェクト」を立ち上げ、2006年末に[[吉武真太郎]]・[[吉本亮 (内野手)|吉本亮]]・[[山崎勝己]]・[[井手正太郎]]をメンバーに、自身がオーナーを務めて軟式野球チーム「宗rin's」を作って小・中学生と交流するなど、積極的に[[メセナ]]活動も行っている。
+
+[[ファイル:WBC2006 Munenori Kawasaki 2.jpg|200px|thumb|第1回WBCでの川﨑]]
+'''{{by|2006年}}''' シーズン開幕前の3月に開催された[[2006 ワールド・ベースボール・クラシック|第1回ワールド・ベースボール・クラシック]](WBC)の[[2006 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された<ref>[http://web.worldbaseballclassic.com/wbc/2013/rosters/index.jsp?team=usa&season=2006 2006 Tournament Roster]{{リンク切れ|date=2017年10月 |bot=InternetArchiveBot}} ''WBC公式サイト'' {{en icon}} 2015年9月6日閲覧</ref>。同大会では、遊撃手として優勝に貢献。決勝戦（対[[2006 ワールド・ベースボール・クラシック・キューバ代表|キューバ]]戦）では、6対5と1点差に迫られた9回表にイチローの安打で二塁から生還。その際、[[アリエル・ペスタノ]]のブロックのわずかな隙間から右手をねじ込んで生還し、「'''神の右手'''」として話題になったが、このプレーで右肘を負傷した。
+
+WBCでの怪我の影響で、シーズン復帰は4月中旬までずれ込んだ。シーズンでは2年ぶりの打率3割を記録し、2度目となるベストナイン・ゴールデングラブ賞を獲得。同年、鹿児島工業高校が[[第88回全国高等学校野球選手権大会]]に初出場した際、紫の刺繍で校名を縫い取ったスポーツバックを贈った（同校はベスト4に進出）。同年春、川崎は自主トレーニングでこの母校の野球部の後輩たちと一緒に練習を行なった（公式HPの日記より）。
+
+'''{{by|2007年}}''' シーズン中2度に亘る長期離脱の影響で、95試合の出場に留まり規定打席に到達しなかった。しかし打率.329を記録。
+
+'''{{by|2008年}}''' [[セ・パ交流戦]]で最多安打（37安打）・打率.366を記録。ソフトバンクの交流戦初優勝に貢献し、野手としては初の交流戦MVPに選出された。8月に開催された[[2008年北京オリンピックの野球競技|北京オリンピック]]の[[2008年北京オリンピックの野球競技・日本代表|野球日本代表]]に選出されたが、シーズン中から痛めていた左足の怪我を押して出場したため[[骨膜炎]]を発症。帰国後、左足第二中足骨の疲労骨折が判明。[[王貞治]]の監督最終試合であるシーズン最終戦（対[[東北楽天ゴールデンイーグルス]]戦）で復帰した。
+
+'''{{by|2009年}}''' シーズン開幕前の3月に開催された[[2009 ワールド・ベースボール・クラシック|第2回WBC]]の[[2009 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出され、2大会連続2度目の選出となった<ref>[http://web.worldbaseballclassic.com/wbc/2013/rosters/index.jsp?team=usa&season=2009 2009 Tournament Roster]{{リンク切れ|date=2017年10月 |bot=InternetArchiveBot}} ''WBC公式サイト'' {{en icon}} 2015年9月6日閲覧</ref>。同大会では、三塁手として5試合に出場。準決勝の[[2009 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ合衆国]]戦で「9番・三塁手」で先発出場し、2安打1打点1盗塁と勝利に貢献した。
+
+シーズンではリーグ2位で自己最多の44盗塁、犠打は球団記録を塗り替える43個を決めたが、打率.259（自己最低）に終わった。
+
+'''{{by|2010年}}''' 選手会長に就任。3月27日の対[[オリックス・バファローズ]]戦（[[福岡ドーム|福岡 Yahoo! JAPANドーム]]）で通算1000安打を達成し、3月31日から4月23日まで22試合連続安打を打って自己記録を更新、プロ入り11年目で初の月間MVPを獲得した。9月25日の対[[北海道日本ハムファイターズ]]戦（[[札幌ドーム]]）で1000試合出場を達成。[[ダルビッシュ有]]から内野安打を放って188安打とし、[[広瀬叔功]]のシーズン187安打を抜く球団新記録を達成し、190安打まで記録を伸ばした。このシーズンのダルビッシュとの対戦成績は19打数10安打打率.526と相性が良かった。2004年以来6年ぶりの全試合出場を果たし、チームのリーグ優勝に貢献したが、[[2010年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]第2戦以降は21打席連続無安打と不振に陥り、日本シリーズ進出はならなかった<ref>{{Cite web ja |url=https://web.archive.org/web/20101021051334/http://www.sponichi.co.jp/baseball/news/2010/10/20/07.html |title=第2戦以降は沈黙…川崎ガックリ「申し訳ない」 |website=スポニチ Sponichi Annex |date=2010-10-20 |accessdate=2023-04-24}}</ref>。
+
+オフでは11月5日に右肘関節遊離軟骨除去手術を受けた<ref>{{Cite web ja |url=https://web.archive.org/web/20101103233107/http://www.sponichi.co.jp/baseball/news/2010/10/31/25.html |title=川崎右ひじ手術へ 復帰までは2カ月 |website=スポニチ Sponichi Annex |date=2010-10-31 |accessdate=2011-02-09}}</ref>ほか、出身地の[[姶良市]]から「あいらふるさと大使」に任命された<ref>{{Cite web ja |title=「良いところアピール」ホークス川崎選手 姶良ふるさと大使に |website=西日本スポーツ|date=2011-01-07 |url=http://www.nishinippon.co.jp/nnp/item/219368 |accessdate=2011-02-09}}</ref>。同年、家畜伝染病・[[口蹄疫]]の被害を受けている[[宮崎県]]に義援金として100万円を寄付した<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/100611/bsl1006111827003-n1.htm |title=ソフトバンク・川崎、口蹄疫で義援金 |website=[[サンケイスポーツ|SANSPO.COM]] |date=2010-06-11 |accessdate=2010-07-24}} ソフトバンクは毎年春季[[キャンプ (日本プロ野球)|キャンプ]]を宮崎県で行っている。</ref>。
+
+'''{{by|2011年}}''' 8月22日に[[福岡市|福岡市内]]在住の一般女性と婚約したことを発表<ref>{{Cite web ja |url=http://www.softbankhawks.co.jp/news/detail/7839.html |title=川崎宗則選手、自身の婚約についてコメント |website=福岡ソフトバンクホークス・オフィシャルサイト |date=2011-08-22 |accessdate=2011-08-22}}</ref>。シーズンでは[[本多雄一]]・[[松田宣浩]]と共にフルイニング出場を達成、同一球団から3人がこの記録を達成するのは2リーグ制以後では初の快挙となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/10/23/kiji/K20111023001874680.html |title=２リーグ制移行初！本多、川崎、松田がフルイニング出場 |website=スポニチ Sponichi Annex |date=2011-10-23 |access-date=2023-04-24}}</ref>。シーズン前半は安打・出塁・盗塁ともに前年までの実績に比べ少なく1番打者として物足りなさも感じさせたが、シーズン後半には出塁・盗塁を増やし巻き返した。2011年レギュラーシーズンにおいてソフトバンクは3番[[内川聖一]]が先制打を放った試合は14勝3敗2分け、勝率.824<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/11/12/kiji/K20111112002010210.html |title=内川ワクワク「早い回から僕が打点を」 |website=スポニチ Sponichi Annex |date=2011-11-22 |access-date=2023-04-24}}</ref>と圧倒的な有利さを示しており、これは内川の勝負強さもさることながら、1番川﨑が出塁して2番本多が確実に犠牲バントで送る、あるいは2番本多が出塁して2盗するといった形で、内川の前に走者として二塁まで進んでいたことがいかに多かったかも示す。本多がリーグトップの53犠打を記録できたのも、川﨑の出塁あってこそであった。
+
+[[2011年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]の西武戦では初打席で[[帆足和幸]]から二塁打を放つなど12打数5安打打率.417と結果を残しチームのCS突破に貢献した<ref>{{Cite web ja |url=https://npb.jp/bis/2011/stats/idb1_hcs.html |title=2011年度 福岡ソフトバンクホークス個人打撃成績（クライマックスシリーズ） |website=NPB.jp 日本野球機構 |date=2011-11-22 |accessdate=2011-11-22}}</ref>。
+
+シーズンオフの12月1日には[[フリーエージェント (日本プロ野球)|海外FA権]]を行使し、[[トニー・アタナシオ]]を代理人として[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]を目指すことを表明<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20111201-871082.html |title=FA川崎「これは僕の意志」/一問一答 |website=日刊スポーツ |date=2011-12-01 |accessdate=2012-01-06}}</ref>。イチローのいるマリナーズ入りを強く希望し、叶わない場合はソフトバンクへの残留を希望した。
+
+=== マリナーズ時代 ===
+'''{{by|2012年}}'''1月5日、[[シアトル・マリナーズ]]とマイナー契約を結んだと明らかにした<ref>{{Cite web ja |url=http://www3.nhk.or.jp/news/html/20120105/t10015081701000.html |title=川崎選手 マリナーズと仮契約 |website=NHKニュース |date=2012-01-05 |accessdate=2012-01-06}}</ref>。日本凱旋試合直前までの[[スプリングトレーニング]]には招待選手として参加し打率.387を記録。3月6日の試合ではイチローと共に先発出場し、試合後には「きょうは僕の記念日。（初めて）イチローさんとバッティング練習から一緒だった。テンション上がります」とコメントした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/03/07/kiji/K20120307002776600.html |title=川崎興奮！初めてイチローと２、３番で並ぶ「きょうは僕の記念日」 |website=スポニチ Sponichi Annex |date=2012-03-07 |access-date=2023-04-24}}</ref>。26日には日本での開幕戦特別規則となるメジャー28人枠に昇格<ref>{{Cite web ja |url=http://www.daily.co.jp/mlb/2012/03/27/0004918550.shtml |title=川崎、開幕メジャー決定！感激の涙 |website=デイリースポーツオンライン |date=2012-03-27 |accessdate=2012-03-27}}</ref>。日本での開幕戦2試合では出場機会がなかったものの、その後のスプリングトレーニングでも好調を維持し、最終的に参加選手中最高となる打率.455、OPS1.012を記録し、本土開幕メジャー入りを果たす<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20120405/mlb12040509080008-n1.html |title=川崎、米開幕もメジャー「やるだけです」 |website=SANSPO.COM |publisher=産経新聞社 |date=2012-04-05 |accessdate=2012-04-06}}</ref>。
+
+[[画像:Munenori Kawasaki on August 6, 2012.jpg|thumb|right|200px|シアトル・マリナーズ時代<br />（2012年8月6日）]]
+4月7日の[[オークランド・アスレチックス]]戦で「9番・遊撃手」としてメジャーデビュー。初打席は遊ゴロに終わったものの、2打席目に[[バートロ・コローン]]からMLB初安打初打点を記録。試合後には「今日は絶対忘れられない日になる。（打った直後にベンチにいた）イチローさんから声が聞こえた。はっきり分からなかったが“いいぞ！”だったと思う。それが一番だったかもしれない」とコメントした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/04/08/kiji/K20120408003005630.html |title=川崎 イチローの声が一番嬉しかった！「今日は絶対忘れられない日」 |website=スポニチ Sponichi Annex |date=2012-04-08 |access-date=2023-04-24}}</ref>。4月30日に正[[捕手]]の[[ミゲル・オリボ]]が[[故障者リスト]]入りした際には、監督の[[エリック・ウェッジ]]の「打撃好調な[[ヘスス・モンテロ]]と[[ジョン・ジェイソ]]の2人を常時起用したい」という意向もあり、5月3日には三塁コーチの{{仮リンク|ジェフ・ダッツ|en|Jeff Datz}}から緊急時の捕手としての指導を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120504-944970.html |title=川崎捕手 正妻オリボＤＬで３番手 - ＭＬＢニュース |website=日刊スポーツ |date=2012-05-04 |access-date=2023-04-24}}</ref>。前半戦は主に代走や守備固めとして出場し、打率.185、出塁率.254の打撃成績で前半戦を折り返し、7月12日にはMLBOB協会が主催する[[ハート&ハッスル賞]]の候補に選出される<ref>[http://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120714982970.html 川崎「ハッピー」ハート＆ハッスル賞候補]日刊スポーツ、2012年7月14日。</ref>。最終的な受賞は逃したが、記念の盾を贈られた際には「アメリカで賞をもらうなんて思ってもいなかったので。眠れないと思います。抱いて寝ます」とコメントした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120923-1021674.html |title=川崎ハッスル！「眠れない。抱いて寝る」 - ＭＬＢニュース |website=日刊スポーツ |date=2012-09-23 |access-date=2023-04-24}}</ref>。後半戦も主に代走や守備固めとして出場し、打撃成績は23試合の出場で打率.205、出塁率.262を記録。守備ではシーズン通算で38試合の出場ながら遊撃守備で[[アルティメット・ゾーン・レーティング|UZR]]0.8、[[守備防御点|DRS]]±0を記録し、遊撃手を務めた日本人選手で初めて遊撃守備指標の数値が±0を下回ることなくシーズンを終えた。シーズン終了後には「（シーズン中に[[ニューヨーク・ヤンキース]]へトレードされた）イチローさんも頑張っていますね。僕ももっともっと頑張ろうと思う」とコメントした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20121004-1027472.html |title=川崎「イチローさん頑張っている。僕も」 - ＭＬＢニュース |website=日刊スポーツ |date=2012-10-04 |access-date=2023-04-24}}</ref>。10月24日に[[ロースター (MLB)#26人枠と40人枠|40人枠]]から外れ、[[フリーエージェント (プロスポーツ)|FA]]となり<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20121025-1037324.html |title=川崎、斎藤が40人枠外れる - ＭＬＢニュース |website=日刊スポーツ |date=2012-10-25 |access-date=2023-04-24}}</ref>、オフには代理人をSFX社のマイク・ビーバーに変更し<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2012/12/08/0005583623.shtml |title=川崎が代理人変更でメジャー再挑戦へ/大リーグ |website=デイリースポーツ online |date=2012-12-08 |access-date=2023-04-24 |archive-url=https://megalodon.jp/2013-0104-1810-58/www.daily.co.jp/mlb/2012/12/08/0005583623.shtml |archive-date=2013-01-04}}</ref>、「代理人に希望は伝えてある。ばたばたと決まるのが米国。イチローさんとまたやりたいという思いはある」と語った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130129-1078017.html |title=ムネリン「イチローさんとまたやりたい」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-01-29 |access-date=2023-04-24}}</ref>。
+
+=== ブルージェイズ時代 ===
+[[File:川﨑宗則 cropped from Kawasaki salutes the crowd. (8848315266).jpg|thumb|right|200px|トロント・ブルージェイズ時代<br />（2013年5月26日）]]
+'''{{by|2013年}}'''3月13日に[[トロント・ブルージェイズ]]とマイナー契約で合意したことが報じられ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130315-1097792.html |title=川崎がＢジェイズ イチと敵味方 - ＭＬＢニュース |website=日刊スポーツ |date=2013-03-15 |access-date=2023-04-24}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130317-1098855.html |title=ムネリン、イチ対戦が「モチベーション」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-03-17 |access-date=2023-04-24}}</ref>、18日に契約。[[ホセ・レイエス]]の故障者リスト入りに伴い、4月13日にメジャー契約となり[[ロースター (MLB)|25人枠]]に入る。同日の[[カンザスシティ・ロイヤルズ]]戦で先発出場し、第1打席で先制点となる犠飛を打ち、チームの勝利に貢献<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/04/15/kiji/K20130415005613700.html |title=川崎「命を燃やすに燃やしたい」昇格即先発で勝利に貢献 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |date=2013-04-15 |accessdate=2013-04-22}}</ref>。20日の[[ニューヨーク・ヤンキース]]戦では[[黒田博樹]]と対戦し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130421-1115467.html |title=ムネリン 黒田から安打「チェスト！」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-04-21 |access-date=2023-04-24}}</ref>、翌21日のヤンキース戦ではMLB移籍後初となる1番での先発出場を果たす<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/04/22/kiji/K20130422005661740.html |title=ムネリン メジャー初1番も「チェスト」 1安打1打点で勝利貢献 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |date=2013-04-22 |accessdate=2013-04-22}}</ref>。5月26日の[[ボルチモア・オリオールズ]]戦ではMLB移籍初のサヨナラ安打を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130528-1134077.html |title=川崎劇場！英会話本を手に叫ぶ - ＭＬＢニュース |website=日刊スポーツ |date=2013-05-28 |access-date=2023-04-24}}</ref>。6月21日のオリオールズ戦では[[トミー・ハンター]]からMLB初本塁打となる2点本塁打を打った。32歳でのMLB初本塁打はブルージェイズの選手としては最高齢であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130623-1146427.html |title=川崎、32歳メジャー１号はブ軍最高齢 - ＭＬＢニュース |website=日刊スポーツ |date=2013-06-23 |access-date=2023-04-24}}</ref>。25日にはホセ・レイエスの復帰に伴い[[ロースター (MLB)#マイナー・オプションとマイナー降格|マイナー・オプション]]が行使されAAA級[[バッファロー・バイソンズ|バッファロー]]に降格したが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130626-1148075.html |title=川崎マイナー降格「必死にやりたい」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-06-26 |access-date=2023-04-24}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130627-1148391.html |title=降格川崎、異例のあいさつ 球団が敬意 - ＭＬＢニュース |website=日刊スポーツ |date=2013-06-27 |access-date=2023-04-24}}</ref>、[[メルキー・カブレラ]]の故障者リスト入りに伴い27日に再昇格<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130628-1149073.html |title=川崎 わずか１日でメジャー再昇格決定 - ＭＬＢニュース |website=日刊スポーツ |date=2013-06-28 |access-date=2023-04-24}}</ref>。前半戦は67試合の出場で打率.213、出塁率.319の成績だった。6月から7月にかけては後頭部に[[円形脱毛症]]を発症していたと言う<ref>{{Cite web ja |url=https://www.daily.co.jp/opinion-d/2013/10/05/2p_0006394745.shtml |title=川崎が円形脱毛症と引き換えに得たもの(3)/オピニオンD |website=デイリースポーツ online |date=2013-10-05 |access-date=2023-04-24 |archive-url=https://megalodon.jp/2013-1015-1825-24/www.daily.co.jp/opinion-d/2013/10/05/2p_0006394745.shtml |archive-date=2013-10-15}}</ref>。7月13日に[[ブレット・ロウリー]]の復帰に伴い再降格し、[[エミリオ・ボニファシオ]]の移籍に伴い8月14日に再昇格。16日には[[ロースター (MLB)#育児リスト/父親リスト (Paternity List)|育休リスト]]入りし長男の誕生に立ち会う<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130821-1176508.html |title=パパムネリンがチーム合流「最高ですね」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-08-21 |access-date=2023-04-24}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/newsflash/mlb/2013/08/21/0006268767.shtml |title=ムネ、父親なった喜び語る「最高です」/大リーグ速報 |website=デイリースポーツ online |date=2013-08-21 |access-date=2023-04-24 |archive-url=https://megalodon.jp/2013-0821-1511-07/www.daily.co.jp/newsflash/mlb/2013/08/21/0006268767.shtml |archive-date=2013-08-21}}</ref>。9月21日の[[ボストン・レッドソックス]]戦では内野ゴロの判定を受けてヘルメットを地面にたたきつけるポーズを示し、初の退場処分を受ける<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130922-1193404.html |title=川崎退場に監督「サムライウォリアーだ」 - ＭＬＢニュース |website=日刊スポーツ |date=2013-09-22 |access-date=2023-04-24}}</ref>。後半戦は26試合の出場で打率.274、出塁率.348の成績を残しシーズンを終える。オフの10月31日に球団所有の年俸100万ドルの翌年の契約オプションを行使されず、FAとなった。12月24日にマイナー契約で再契約した<ref>[http://toronto.bluejays.mlb.com/news/article.jsp?ymd=20131224&content_id=66188962&vkey=pr_tor&c_id=tor Blue Jays sign Kawasaki] MLB.com</ref><ref>{{Cite web ja |url=http://hochi.yomiuri.co.jp/mlb/news/20131225-OHT1T00021.htm |title=川崎、ブルージェイズと再契約：ＭＬＢ |website=スポーツ報知 |date=2013-12-25 |access-date=2023-04-24 |archive-url=https://web.archive.org/web/20140101034523/http://hochi.yomiuri.co.jp/mlb/news/20131225-OHT1T00021.htm |archive-date=2014-01-01}}</ref>。
+
+'''{{by|2014年}}'''はAAA級バッファローで開幕を迎えた。[[マイサー・イズトゥリス]]の[[外側側副靱帯]]損傷による故障者リスト入りに伴い、4月15日にメジャー契約となり25人枠入りする<ref>{{Cite press release |url=http://toronto.bluejays.mlb.com/news/article.jsp?ymd=20140415&content_id=72143620&vkey=pr_tor&c_id=tor |title=Blue Jays roster moves |publisher=MLB.com (Toronto Blue Jays) |date=2014-04-15 |accessdate=2014-04-16}}</ref>が、故障者リスト入りしていたホセ・レイエスの復帰に伴い、4月18日にマイナー・オプションが行使されバッファローに降格<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140419-1287677.html |title=ムネリン「最高。下に行っても打ちます」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-04-19 |access-date=2023-04-24}}</ref>。6月17日にメジャーに昇格<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140618-1319575.html |title=ムネリン昇格「ちょっくら行って来ます」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-06-18 |access-date=2023-04-24}}</ref>。当日のヤンキース戦で先発出場し、[[田中将大]]とMLB移籍後初めて対戦し3打数無安打を喫した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140619-1320192.html |title=ムネリン、マー君との３年ぶり対決は完敗 - ＭＬＢニュース |website=日刊スポーツ |date=2014-06-19 |access-date=2023-04-24}}</ref>。6月はその後6試合連続安打を記録し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140701-1326681.html |title=ムネリン２の０ 連続試合安打６で止まる - ＭＬＢニュース |website=日刊スポーツ |date=2014-07-01 |access-date=2023-04-24}}</ref>、チームも首位に立つ好調だったが7月4日に2位に後退<ref>[http://gyao.yahoo.co.jp/mlb/newsdetail/2014-0705-0002/ 川崎がマルチ、ブルージェイズは延長サヨナラ負けで首位陥落]MLB.JP、2014年7月5日。</ref>。前半戦は26試合の出場で打率.284、本塁打なし、出塁率.344の成績で折り返す。7月も自己最長となる8試合連続安打を記録し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140721-1338006.html |title=川崎７戦連続安打 次はハトの恩返し期待 - ＭＬＢニュース |website=日刊スポーツ |date=2014-07-21 |access-date=2023-04-24}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140721-1337963.html |title=ムネリン２安打「あの１点は大きかった」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-07-21 |access-date=2023-04-24}}</ref>、22日のレッドソックス戦ではMLB移籍後初の三塁手として先発出場する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140723-1339254.html |title=ムネリン初の三塁先発も「どこでもやる」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-07-23 |access-date=2023-04-24}}</ref>。球団史上最長の延長19回、試合時間6時間37分となった8月10日の[[デトロイト・タイガース]]戦ではサヨナラの得点を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140812-1349539.html |title=ムネ「最高の日」延長19回サヨナラホーム - ＭＬＢニュース |website=日刊スポーツ |date=2014-08-12 |access-date=2023-04-24}}</ref>。その後も二塁手や三塁手として起用され、後半戦は55試合の出場で打率.243、本塁打なし、出塁率.318、1盗塁の成績を残す。チームはポストシーズン出場を狙う位置につけていたが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140912-1365375.html |title=川崎節全開「世界一しか考えていない」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-09-12 |access-date=2023-04-24}}</ref>進出を逃しシーズンを終えた。シーズン終了後、FAとなった。また、翌年の契約についてNPBとMLB両方を視野にいれていることを明らかにした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140929-1374711.html |title=ムネリン「日本もアメリカも両方視野に」 - ＭＬＢニュース |website=日刊スポーツ |date=2014-09-29 |access-date=2023-04-24}}</ref>。
+
+'''{{by|2015年}}'''1月16日にブルージェイズとマイナー契約で再契約したことが発表され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20150118-1423047.html |title=川崎、ブ軍残留 マイナー契約から再出発 - ＭＬＢニュース |website=日刊スポーツ |date=2015-01-18 |access-date=2023-04-24}}</ref>、AAA級バッファローで開幕を迎える。5月10日の[[ノーフォーク・タイズ|ノーフォーク]]戦では頭部に死球を受け途中交代し、14日に故障者リスト入りした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/05/15/kiji/K20150515010355140.html |title=頭部死球「死んだかと思った」ムネリンＤＬ入り 大事取って |website=スポニチ Sponichi Annex |date=2015-05-15 |access-date=2023-04-24}}</ref>。20日に復帰し、[[デボン・トラビス]]が左肩の炎症で故障者リスト入りしたことに伴い22日にメジャー契約となり25人枠入り<ref>{{Cite web ja |url=http://m.bluejays.mlb.com/news/article/125812632/shoulder-injury-lands-blue-jays-second-baseman-travis-on-15-day-dl |title=Shoulder injury lands Travis on 15-day DL |website=bluejays.com |date=2015-05-22 |accessdate=2015-05-22}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2015/05/22/post11463/ |title=川崎が今季初昇格即先発も ファンも歓喜「非公認マスコットが戻ってくる」 |website=Full-Count |date=2015-05-22 |accessdate=2015-05-22}}</ref>。25日にホセ・レイエスが故障者リストから復帰したことによりマイナー・オプションが行使されバッファローに降格したが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/05/27/kiji/K20150527010422580.html |title=ムネリン降格に指揮官複雑「元気なカワがいなくなるは寂しい」 |website=スポニチ Sponichi Annex |date=2015-05-27 |accessdate=2015-05-28}}</ref>、31日に[[スティーブ・トールソン]]の故障者リスト入りに伴い再昇格した<ref>{{Cite web ja |url=http://toronto.bluejays.mlb.com/team/transactions.jsp?c_id=tor#month=5&year=2015&team_id=141 |title=Transactions {{!}} bluejays.com: Team May 2015 |website=bluejays.com |date=2015-05-31 |accessdate=2015-06-01}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/06/01/kiji/K20150601010454640.html |title=ムネリン 7日で再昇格 イチローと今季初対面あるかも? |website=スポニチ Sponichi Annex |date=2015-06-01 |accessdate=2015-06-01}}</ref>。6月10日にチームの先発投手不足で[[スコット・コープランド]]が昇格したことに伴いバッファローに降格したが<ref>{{Cite web ja |url=http://www.sankei.com/sports/news/150610/spo1506100031-n1.html |title=【ＭＬＢ】川崎がマイナー降格「過去は振り返らない」 |website=産経ニュース |date=2015-06-10 |accessdate=2015-06-11 |archiveurl=https://web.archive.org/web/20150611014416/http://www.sankei.com/sports/news/150610/spo1506100031-n1.html |archivedate=2015-06-11}}</ref><ref>{{Cite web ja |url=http://toronto.bluejays.mlb.com/team/transactions.jsp?c_id=tor#month=6&year=2015&team_id=141 |title=Transactions {{!}} bluejays.com: Team |website=MLB.com |date=2015-06-10 |accessdate=2015-06-11}}</ref>、[[R.A.ディッキー]]の[[ロースター (MLB)#忌引リスト (Bereavement List) / 家族救急リスト (Family Medical Emergency List)|忌引リスト]]入りに伴い19日に再昇格し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1494825.html |title=ムネリン再昇格　同僚が「忌引リスト」入り |website=日刊スポーツ |date=2015-06-20 |accessdate=2015-06-20}}</ref>、26日にトラビスが故障者リストから復帰したことに伴い再降格<ref>{{Cite web ja |url=https://web.archive.org/web/20150627165523/http://www.sponichi.co.jp/baseball/news/2015/06/26/kiji/K20150626010619370.html |title=ムネリン 今季3度目マイナー降格…トラビスがDLから復帰のため |website=スポニチ Sponichi Annex |date=2015-06-26 |accessdate=2015-06-27}}</ref>。トラビスが再び故障者リスト入りしたことに伴い8月1日に再昇格したが<ref>{{Cite web ja |url=https://full-count.jp/2015/08/02/post15118/ |title=川崎宗則が再昇格 ブルージェイズGM「信頼できる内野手が必要だった」 |website=Full-Count |date=2015-08-02 |accessdate=2015-08-02}}</ref>、[[クリフ・ペニントン (野球)|クリフ・ペニントン]]がトレードで加入したことに伴い9日に再降格<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1520651.html |title=ブルージェイズ川崎マイナー降格「これがアメリカ」 |website=日刊スポーツ |date=2015-08-10 |accessdate=2015-08-10}}</ref>。9月1日には[[ロースター (MLB)#セプテンバー・コールアップ|セプテンバー・コールアップ]]に伴い再昇格する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1532044.html |title=ムネリン5度目メジャー昇格「こんな幸せなことは」 |website=日刊スポーツ |date=2015-09-02 |accessdate=2015-09-05}}</ref>。最終的には、メジャー4年目で自己最少の23試合出場に留まり、打率.214はワースト2位・盗塁0はメジャー初で、レギュラーシーズンを終えた。シーズン終了後の11月2日にFAとなった<ref>{{Cite web ja |url=http://m.bluejays.mlb.com/roster/transactions/ |title=Transactions {{!}} bluejays.com |website=MLB.com |language=en |date=2015-11-02 |accessdate=2015-11-03}}</ref>。
+
+=== カブス時代 ===
+[[File:Kawasaki Cubs.jpg|thumb|200px|シカゴ・カブス時代<br />（2016年11月3日）]]
+'''{{by|2016年}}'''1月21日に[[シカゴ・カブス]]とマイナー契約で合意したことが報じられた<ref>{{Cite web ja |url=http://www.tsn.ca/report-kawasaki-signs-deal-with-cubs-1.426357 |title=Report: Kawasaki signs deal with Cubs |website=TSN.ca |date=2016-01-21 |accessdate=2016-01-21}}</ref>{{Efn|[[#MLBStats|MLB公式プロフィール]]によると1月19日にマイナー契約を結んだことになっている。}}。3月29日にFAとなったが、当日中に新たにマイナー契約を結び直した<ref>{{Cite web ja |url=http://m.cubs.mlb.com/news/article/169581172/cubs-release-shane-victorino-two-other-vets |title=Cubs release, re-sign Victorino, Kawasaki and Parra |author=Carrie Muskat |website=MLB.com |language=en |date=2016-03-29 |accessdate=2016-03-31}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/03/30/kiji/K20160330012309830.html |title=川崎　開幕メジャーならず…カブスと再びマイナー契約結ぶ |website=スポニチ Sponichi Annex |date=2016-03-30 |accessdate=2016-03-31}}</ref>{{Refnest|group=注釈|自由契約とした理由は、川﨑が労使協定の「Article XX(B)フリーエージェント」に属しており、開幕5日前までに25人ロースター入りを保証するか、マイナーに留める場合は球団が選手に10万ドルのボーナスを支払う必要があるため。どちらも選択しない場合は FAとする必要があり<ref>{{Cite web ja |url=https://full-count.jp/2015/04/03/post9179/ |title=開幕マイナー決定の川崎宗則、メジャー昇格の可能性は？ |website=Full-Count |publisher=Creative2 |date=2015-04-03 |accessdate=2016-04-01}}</ref>、カブスは10万ドルを節約するために一旦FAとした<ref>{{Cite web ja |url=https://www.daily.co.jp/newsflash/mlb/2016/03/30/0008941502.shtml |title=ムネリン、開幕メジャーならず |website=デイリースポーツ |date=2016-03-30 |accessdate=2016-04-01}}</ref>。}}。同日の[[オークランド・アスレチックス]]とのスプリングトレーニングでは3点本塁打を打つなど活躍した<ref>{{Cite web ja |url=http://m.mlb.com/video/topic/7417714/v567828383/oakchc-kawasaki-homers-gets-silent-treatment |title=Kawasaki gets silent treatment |website=MLB.com |date= |accessdate=2016-03-31}}</ref>。4月3日にメジャー契約となり40人枠入りし、7日にAAA級[[アイオワ・カブス]]で開幕を迎えるが、[[カイル・シュワーバー]]の故障に伴い8日にメジャー昇格<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1629449.html |title=ムネリン緊急昇格「アイム・バック」 |website=日刊スポーツ |date=2016-04-10 |accessdate=2015-04-16}}</ref>。15日に[[ハビアー・バエズ]]が故障者リストから復帰したことに伴い[[ロースター (MLB)#マイナー・オプションとマイナー降格|マイナー・オプション]]を行使されアイオワに降格した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/04/16/kiji/K20160416012413470.html |title=ムネ マイナー降格 今後再昇格の可能性も |website=スポニチ Sponichi Annex |date=2016-04-16 |accessdate=2015-04-16}}</ref>。プロ入りから5年目以内の選手には4つ目のマイナー・オプションがあるため2016年シーズンも40人枠に残ったままマイナー降格は可能になっている<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/17267/ |title=カブス川崎が、今季もウェーバーを経由しないで降格される理由 |author=宇根夏樹 |website=ベースボールチャンネル |publisher=レッカ社 |date=2016-04-25 |accessdate=2016-04-26}}</ref>。7月9日にメジャーに再昇格したが、同月11日に再びマイナーへ降格した<ref>{{Cite web ja |url=https://full-count.jp/2016/07/12/post37940/ |title=川崎宗則、再びマイナーへ　今季2度目のメジャー昇格はわずか3日間 |website=Full-Count |date= |accessdate=2016-08-24}}</ref>。
+9月6日に同年3度目のメジャーへ昇格。ポストシーズンではアクティブ・ロースター入りはしなかったが前年同様チームには帯同しベンチ入りし、チームは[[ワールドシリーズ]]優勝。11月3日にFAとなった<ref><{{Cite web|和書|url=https://web.archive.org/web/20161123133417/http://www.sankei.com/sports/news/161104/spo1611040003-n1.html |title=【ＭＬＢ】上原浩治、田沢純一、川崎宗則がＦＡ　選手会が１３９人を発表　８日から交渉可能|work=産経ニュース|publisher=産経新聞社|date=2016-11-03|accessdate=2016-11-23}}</ref>。12月2日に第2子となる長女が誕生<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/173535 |title=川崎宗則　日米「どっちに転んでもおかしくない」 |website=東スポweb |date=2016-12-10 |accessdate=2017-04-03|archiveurl=https://web.archive.org/web/20230409103151/https://www.tokyo-sports.co.jp/articles/-/173535|archivedate=2023-04-09}}</ref>。
+
+'''{{by|2017年}}'''1月7日に、カブスとマイナー契約を結んだ。当初はスプリングトレーニングに招待選手として参加する予定だった{{R|MLBStats}}<ref>{{Cite web ja |url=http://m.mlb.com/news/article/214578038/cubs-announce-24-spring-non-roster-invitees/ |title=Kawasaki among Cubs' 24 spring NRIs |author=Daniel Kramer |website=MLB.com |language=en |date=2017-01-27 |accessdate=2017-02-08}}</ref>が、1月27日付でAAA級[[アイオワ・カブス]]に配属された{{R|MLBStats}}後に、3月28日付で契約を解除された<ref name="rumors20170328">{{Cite web ja |url=https://www.mlbtraderumors.com/2017/03/cubs-release-munenori-kawasaki.html |title=Cubs Release Munenori Kawasaki |website=MLB Trade Rumors |language=en |date=2017-03-28 |accessdate=2017-03-29}}</ref>。
+
+=== ソフトバンク復帰後 ===
+川﨑は、カブスからの自由契約を機に、日本球界へ6年ぶりに復帰することを模索。これに対して、川﨑の復帰に際して契約交渉の優先権を有するソフトバンク球団は、他球団より先に川﨑へ再入団を打診した<ref>[https://web.archive.org/web/20170429093101/http://www.sankei.com/sports/news/170401/spo1704010024-n1.html 川崎宗則が古巣ソフトバンクに復帰　「一番に声掛けてくれた」　1年契約、背番号52 産経ニュース 2017年4月1日 11時56分]</ref>。その結果、2017年3月31日にソフトバンクが川﨑の獲得を発表した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/03/31/kiji/20170331s00001007450000c.html |title=ソフトＢ 川崎獲得を発表 ６年ぶりの古巣 １日に入団会見 |website=スポニチ Sponichi Annex |date=2017-03-31 |access-date=2023-04-24}}</ref>。推定年俸9000万円に出来高の条件を加えた1年契約で、背番号はMLBへの移籍前と同じ'''52'''<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/195289 |title=川崎宗則 単年９０００万円で古巣復帰「うれしいことです」 |website=東スポWEB |date=2017-04-01 |access-date=2023-04-24|archiveurl=https://web.archive.org/web/20230409103150/https://www.tokyo-sports.co.jp/articles/-/195289|archivedate=2023-04-09}}</ref>。
+
+復帰直後は、体調やNPBでのブランクなどを考慮しながら、二軍での調整に専念。4月4日には、オリックスとのウエスタン・リーグ公式戦（[[HAWKSベースボールパーク筑後]]）に「1番・遊撃手」としてスタメンで復帰後初の公式戦出場を果たすと、1回裏の第1打席で復帰後初安打を放った<ref>{{Cite web ja |url=https://full-count.jp/2017/04/05/post64005/ |title=2軍で復帰戦臨んだ川崎宗則が「ショックだった」こと 「ここから突貫工事」 |website=Full-Count |date=2017-04-05 |access-date=2023-04-24}}</ref>。4月12日の対阪神戦（[[阪神鳴尾浜球場]]）で[[守屋功輝]]からNPB復帰後初本塁打を放つなど、同リーグの公式戦では、13試合の出場で打率.441、1本塁打、1二塁打、1三塁打、10盗塁という好成績を記録。4月28日の対オリックス戦（京セラドーム大阪）に、「1番・二塁手」としてスタメンでパ・リーグの公式戦へ6年ぶりに出場すると、7回表の第4打席で復帰後初安打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1814901.html |title=ソフトバンク川崎ただいま！日本球界復帰初安打 |website=日刊スポーツ |date=2017-04-28 |access-date=2023-04-24}}</ref>。以降の公式戦にも、川﨑のメジャー移籍後から[[今宮健太]]が正遊撃手として定着していることなどを背景に、二塁手として出場。5月11日の対オリックス戦（[[福岡ドーム|福岡ヤフオク!ドーム]]）3回裏の第2打席で[[ブランドン・ディクソン]]から中前安打を放ったことによって、MLB/NPB公式戦通算1500安打を達成した<ref name=":0">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1821790.html |title=ムネリン日米通算1500安打達成！今季初マルチ |website=日刊スポーツ |date=2017-05-11 |access-date=2023-04-24}}</ref>。しかし、両足の[[アキレス腱]]に痛みを抱えながらプレーを続けていたことから、治療に専念すべく7月24日に出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1861048.html |title=ソフトバンク川崎、両足アキレスけん痛で抹消 |website=日刊スポーツ |date=2017-07-24 |access-date=2023-04-24}}</ref>。以降は[[リハビリテーション|リハビリ]]組での調整となり、ようやく9月23日のウエスタン・リーグ（対阪神戦）で約2か月ぶりに実戦復帰し「1番・二塁手」で先発出場するが、その初球を先頭打者本塁打した打席の際に左ふくらはぎを攣り、その1打席のみで途中交代した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201709230000393.html |title=ムネリン２軍で復帰し先頭打者弾も左足つり途中交代 |website=日刊スポーツ |date=2017-09-23 |accessdate=2017-12-10}}</ref>。翌24日には再びリハビリ組での調整となり、クライマックスシリーズ以降のポストシーズンへの出場はならなかった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201709240000866.html |title=ソフトバンク川崎ＣＳ絶望　実戦復帰も再びリハビリ |website=日刊スポーツ |date=2017-09-25 |accessdate=2017-12-10}}</ref>。2017年シーズンは上記の怪我での離脱もあり、42試合の出場にどどまった。また、体調不良を理由にシーズン終了後の優勝祝賀パレードやファンフェスティバルなどの行事には参加しなかった<ref name="hochi20180125">{{Cite web ja |url=https://hochi.news/articles/20180124-OHT1T50171.html?page=1 |title=【ソフトバンク】川崎、キャンプ不参加濃厚　唯一契約未更改で練習再開メド立たず |website=スポーツ報知 |date=2018-01-25 |accessdate=2018-03-01}}</ref>。
+
+==== 2018年の動向 ====
+'''{{by|2018年}}'''シーズンも球団は契約を結ぶ見込みで保留選手名簿に川﨑を載せ<ref>{{Cite web ja |url=https://npb.jp/announcement/2017/reserved_h.html |title=2018年度 契約保留選手名簿（福岡ソフトバンクホークス） |website=NPB.jp 日本野球機構 |date=2017-12-02 |accessdate=2018-03-01}}</ref>、春季キャンプ前の1月中には契約交渉を行う予定だったが、体調不良を理由に契約未更改の状態が続いた<ref name="sanspo20180129">{{Cite web ja |url=http://www.sanspo.com/baseball/news/20180129/haw18012919050003-n1.html |title=ムネリンはキャンプ不参加か…体調不良で契約未更改　王会長「リーダーとして必要」 |website=SANSPO.COM（サンスポ） |date=2018-01-29 |accessdate=2018-03-01}}</ref>。結局、春季キャンプには姿を見せず、保留選手のままではあったものの、キャンプ終了直後の3月1日より球団公式サイトの選手名鑑から川﨑の名前が削除された。
+その後、シーズン開幕を4日後に控えた3月26日早朝になって、[[西日本スポーツ]]など複数のメディアが、「川﨑引退」の見出しとともに、川﨑が実際には前年の故障以来心身両面で復帰の目処が立っておらず、現役引退の意向を固めたことを報じた<ref>[http://www.nishinippon.co.jp/hawks/article/403690 ソフトＢ川崎が引退へ　日本復帰から１年　アキレス腱痛で離脱…心身ともに疲弊] 西日本新聞、2018年3月26日</ref><ref>[https://www.asahi.com/articles/ASL3V3QW0L3VTIPE008.html 川崎宗則、ソフトバンク退団へ　このまま引退の可能性] 朝日新聞 2018年3月26日</ref>。一方、同日にはスポーツライターの田尻耕太郎が[[Yahoo!ニュース]]に投稿した記事内で「川﨑が練習を再開した」と関係者から聞いたことを明かし、「もう少し冷静になって、正式な発表が行われるタイミングまで待ってほしい」とコメント<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/62ee873faf83b23f50b0c481b394ce35708f70c8 |title=「川崎宗則引退へ」報道は本当なのか？ 一方で真逆の情報も（田尻耕太郎） - 個人 |website=Yahoo!ニュース |date=2018-03-26 |access-date=2023-04-24}}</ref>。情報が錯綜する中、同日午後になって球団から公式発表があり、川﨑は引退こそ断言しなかったものの、[[自由契約]]という形でソフトバンクを退団することになった<ref name="hawks20180326">{{Cite web ja |url=http://www.softbankhawks.co.jp/news/detail/00001293.html |title=川﨑宗則選手の退団について |website=福岡ソフトバンクホークス オフィシャルサイト |date=2018-03-26 |accessdate=2018-03-26}}</ref>。そこで川﨑は球団を通して「昨年より怪我に加えて[[自律神経系]]の病気にもなっており、身体を動かすことを拒絶するようになってしまった。球団と協議した末、野球から離れて心と体の回復に努めることを決めた」という趣旨のコメントを発表した{{R|hawks20180326}}。なお、球団側は一旦は自由契約とするが今後も川﨑との話し合いは継続する意向を示しており{{R|hawks20180326}}、同日囲み取材に応じた球団取締役の三笠杉彦も「自由契約は本人からの希望で、その意向を尊重した。あれくらいの選手だから、今後に向けての話し合いは続けていきたいし、サポートできることがあればサポートしていきたい」と述べている<ref>{{Cite web ja |url=https://full-count.jp/2018/03/26/post115181/ |title=川崎退団を発表したホークス三笠取締役「今後もサポートしていきたい」 |website=Full-Count |date=2018-03-26 |access-date=2023-04-24}}</ref>。自由契約公示は3月27日に行われた。その後、同年に戦力外となった[[城所龍磨]]のトレーニングにサポーターとして参加した以外に人前に現れることがなかったが、12月17日に退団後初めて球団事務所を訪れ、現状を報告した<ref>{{Cite web ja |url=https://naigaitimes.com/entertainment-news/106640/ |title=元ソフトＢ川崎宗則氏、柳田の「チェスト」ムネに響いた「あれ、おれのだよ！」 |website=西日本スポーツ |date=2019-12-18 |accessdate=2019-05-10}}</ref>。
+
+=== 味全時代 ===
+[[ファイル:川﨑宗則 cropped from 黃敏惠市長參加味全龍「與龍共舞」開訓活動.jpg|thumb|right|150px|味全ドラゴンズ時代<br />（2019年8月17日）]]
+'''{{by|2019年}}'''7月9日に[[中華職業棒球大聯盟|CPBL]]に復帰が決定した[[味全ドラゴンズ]]の客員コーチに就任したことが発表された<ref>{{Cite web ja |url=https://web.archive.org/web/20190820022547/https://www.nishinippon.co.jp/nsp/item/n/525797/ |title=元ソフトバンク川崎宗則氏が台湾でコーチ就任　球団発表 |website=西日本スポーツ |publisher=西日本新聞社 |date=2019-07-10 |accessdate=2019-07-11}}</ref>。7月13日には選手としてもプレーすることが発表され、2年ぶりの現役復帰となった。なお、同チームは2019年中に公式戦へは参加せず、翌{{by|2020年}}シーズンに二軍のみ参戦予定。一軍の公式戦にも参加するのは{{by|2021年}}シーズンからの予定であった<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXLSSXK60153_T10C19A7000000/ |title=川崎宗則氏、台湾でコーチ就任　選手兼任を表明 |website=日本経済新聞 |date=2019-07-13 |accessdate=2019-08-20 |publisher=日本経済新聞社}}</ref>。8月17日のキャンプイン時に[[雲林県立斗六野球場|斗六野球場]]で行われた3イニング限定の特別試合「現役vsOB」でOBチームの一員として出場。遊撃手としてだけでなく[[投手]]としても登板し、最速140km/hを記録して体調の回復をアピールした<ref>{{Cite web ja |url=https://full-count.jp/2019/08/17/post505274/ |title=川崎宗則、"二刀流"で特別試合出場！最速140キロ＆三塁打で台湾ファン魅了 |website=Full-Count |date=2019-08-17 |accessdate=2019-08-20 |publisher=Creative2}}</ref>。[[2019年のアジアウインターベースボールリーグ|アジアウインターベースボールリーグ]]にも参加。「3番・[[指名打者]]」として出場した11月23日の開幕戦では第1打席で左翼へのライナー性の安打を放ったが、一塁への走塁時に右脚太もも裏を痛め、代走を送られた<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/720bc853392637008a9f5159bf6c00e9777cdb21 |title=打撃好調を維持しAWBに突入した川崎宗則　現役復帰したシーズンをどう締めくくるのか？ |website=Yahoo!ニュース 個人 |author=菊地慶剛 |date=2019-11-27 |accessdate=2020-06-16}}</ref>。結局安打はこの1本のみで3打数1安打、2試合のみの出場にとどまった<ref>{{Cite web ja |url=http://winter.cpbl.com.tw/players/person.html?player_id=K173&teamno=D01 |title=PLAYER 球員個人紀錄 川崎宗則 52 |language=zh |website=亞洲冬季棒球聯盟全球資訊網 |date= |accessdate=2020-06-16}}</ref>。
+
+'''{{by|2020年}}'''も味全は引き続き兼任コーチとしての契約を打診したが、川﨑は選手としての契約を希望。合意に至らず、選手としても、コーチとしても、所属しないことになった<ref>{{Cite web ja |url=https://web.archive.org/web/20200206214008/https://www.nishinippon.co.jp/nsp/item/n/581748/ |title=川崎宗則、台湾・味全と今季契約合意せず　現地報道 |website=西日本スポーツ |date=2020-02-05 |accessdate=2020-06-16}}</ref>。また、台湾で選手として活動する意向だったが<ref name="tospo200111">{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/178307 |title=ムネリン節健在　ただ今、絶賛就活中です！ |website=東スポWeb |date=2020-01-11 |accessdate=2020-09-13}}</ref>、[[2019年コロナウイルス感染症によるスポーツへの影響#野球|新型コロナウイルスの影響]]で台湾に渡ることができず、九州を拠点に独自でトレーニングを重ねた<ref name="fullcount20200824">{{Cite web ja |url=https://full-count.jp/2020/08/24/post873588/ |title=川崎宗則、今後は「独立か台湾で」　栃木の練習参加、去就どうなる？ |website=Full-Count |date=2020-08-24 |accessdate=2020-08-26}}</ref>。
+
+=== 独立リーグ・栃木時代 ===
+[[ファイル:川﨑宗則 cropped from 202306181331 DSCN9410.jpg|200px|thumb|栃木時代<br>（2023年6月18日）]]
+2020年8月24日から4日間、[[ベースボール・チャレンジ・リーグ|ルートインBCリーグ]]・[[栃木ゴールデンブレーブス]]の練習に参加。これはソフトバンク時代のコーチで、栃木の母体である[[エイジェック硬式野球部|エイジェック]]に所属する[[五十嵐章人]]の誘いを受けてのものだった{{R|fullcount20200824}}。初日の練習後、取材に対して今後の去就について「NPBは考えていない」<ref name="nikkansports20200824">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202008240000326.html |title=川崎宗則氏がＢＣ栃木で練習「ＮＰＢ考えていない」 |website=日刊スポーツ |date=2020-08-24 |accessdate=2020-08-28}}</ref>「独立か台湾でやろうと思っている」と明言{{R|fullcount20200824}}。栃木入団については「選択肢はある。4日間で決められたら決めたい」と回答していたが{{R|nikkansports20200824}}、練習期間終了後の28日、栃木と選手契約を結ぶことが球団より発表された（契約開始は9月1日）。背番号は'''52'''<ref>{{Cite web ja |url=https://tochigi-braves.jp/news/2020/08/28/6922/ |title=川﨑宗則選手契約合意のお知らせ |date=2020-08-28 |website=栃木ゴールデンブレーブス |accessdate=2020-08-28}}</ref>。9月7日に行われた会見では同席した[[西岡剛 (内野手)|西岡剛]]に「川﨑さんもプロ（NPB）を目指すんですよね」と話を振られ、「僕もプロを目指しますよ。台湾のね」と返している<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009070000299.html |title=ＢＣ栃木西岡明言「僕はまだプロ」ＮＰＢ復帰目指す |website=日刊スポーツ |date=2020-09-07 |accessdate=2020-09-07}}</ref>。
+
+9月13日の対[[茨城アストロプラネッツ]]戦（小山運動公園野球場）にて「2番・三塁手」でBCリーグ公式戦デビュー<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009130000321.html |title=ＢＣ栃木川崎宗則「２番三塁」西岡「4番一塁」先発 |website=日刊スポーツ |date=2020-09-13 |accessdate=2020-09-13}}</ref>。第1打席、大場駿太からの初球を右翼への本塁打にし<ref>{{Cite web ja |url=https://full-count.jp/2020/09/13/post896001/ |title=川崎宗則、独立Lデビュー初球を特大弾！　フルスイングの豪快アーチにスタンド騒然 |website=Full-Count |date=2020-09-13 |accessdate=2020-09-13}}</ref>、5回の守備から交代したもののこれが決勝点になり、ヒーローインタビューでは「人生一のホームランが栃木で打てて良かった」と語った<ref>{{Cite web ja |url=https://full-count.jp/2020/09/13/post896121/ |title=「人生一のホームラン」　川崎宗則、独立Lデビュー初球で決勝弾＆MVPの独壇場 |website=Full-Count |author=小西亮 |date=2020-09-13 |accessdate=2020-09-13}}</ref>。オフに栃木球団とは契約を解除した。
+
+'''{{by|2021年}}'''1月に公式[[Instagram]]アカウント、3月に公式[[YouTube]]チャンネル「宗チャンネル」を開設。現役選手としてプレーしつつ、メディア出演も含めて多様に発信していく方針<ref>{{Cite web ja |url=https://web.archive.org/web/20210309003048/https://www.nishinippon.co.jp/nsp/item/n/704052/ |title=40歳になるムネリンの今　新たな挑戦の数々 |website=西日本スポーツ |date=2021-03-09 |accessdate=2021-03-18}}</ref>。[[テレビ東京]]・[[フジテレビジョン|フジテレビ]]・[[ニッポン放送]]・[[J SPORTS]]のMLB解説者を務める。
+
+4月8日に栃木球団から再契約を結んだことが発表された<ref>{{Cite web ja |url=https://www.shimotsuke.co.jp/articles/-/437799 |title=栃木ＧＢ、川崎宗則と再契約へ　西岡との二遊間 今季も |website=下野新聞 |date=2021-04-08 |accessdate=2021-04-08}}</ref><ref>{{Cite web ja |url=https://tochigi-braves.jp/news/2021/04/08/7894/ |title=選手契約のお知らせ |date=2021-04-08 |website=栃木ゴールデンブレーブス |accessdate=2021-04-08}}</ref>。
+
+8月8日に[[宇都宮清原球場]]で行われた[[神奈川フューチャードリームス]]との公式戦では6回表に捕手として出場、投手の西岡剛とバッテリーを組んで1イニングを三者凡退、無失点（奪三振1）に抑えた<ref>{{Cite web ja |url=https://web.archive.org/web/20210809014924/https://www.shimotsuke.co.jp/articles/-/486354 |title=「世界一の二遊間」がバッテリーに 西岡、川崎が伝えたかったこと |website=[[下野新聞|下野新聞 SOON]] |date=2021-08-09 |access-date=2023-04-24}}</ref><ref>[https://web.archive.org/web/20210808212500/https://www.nishinippon.co.jp/nsp/item/n/782660/ 何刀流？ムネリンなんと捕手出場　盟友西岡と組み1回0封、元メジャー本塁打王も驚き「Whaaaaaat」]西日本スポーツ 2021年8月9日 同日閲覧</ref><ref>[https://baseball.omyutech.com/CupHomePageHistory.action?gameId=20210808947 BCリーグ2021公式戦 8/8 清原球場 栃木vs神奈川戦 試合経過]</ref>。
+
+'''{{by|2022年}}'''は52試合に出場、打率.261・打点12・盗塁5の成績を残した。
+
+'''{{by|2023年}}'''は43試合に出場、打率.269・打点12・盗塁8の成績を残した。
+
+'''{{by|2024年}}'''2月14日、球団より選手契約更新とテクニカルアドバイザー就任（3月1日付、コーチ職ではない）が発表された<ref>{{Cite web ja |url=https://tochigi-braves.jp/news/2024/02/14/11716/ |title=川﨑宗則選手 契約更新およびテクニカルアドバイザー就任のお知らせ |date=2024-02-14 |website=栃木ゴールデンブレーブス |accessdate=2024-02-16}}</ref>。今後は自身もプレーしながら選手のサポートやアドバイスを行う。36試合に出場、打率.346・打点6・盗塁2の成績を残した。
+
+'''{{by|2025年}}'''1〜2月、[[カリブ海]]沿岸諸国の[[ウィンターリーグ]]王者が集う国際大会・[[2025年のカリビアンシリーズ|第67回カリビアンシリーズ]]に、日本から招待された特別編成チーム "[[ジャパンブリーズ]]" の一員として出場した。チームは4戦全敗の最下位に沈み敗退したが<ref>{{Cite web ja |url=https://www.j-cast.com/2025/02/08501425.html?p=all |title=日本は4戦全敗でカリビアンシリーズ惨敗　チーム編成に疑問も...「相手に失礼」「大会に呼ばれなくなる」 |website=j-castニュース |date=2025-02-08 |accessdate=2025-02-08}}</ref><ref>{{Cite web ja |url=https://japanbreeze.jp/players/ |title=Players |website=Japan Breeze |date= |accessdate=2025-02-09}}</ref>、川﨑は開催国[[メキシコ]]のメディアや[[MLBネットワーク]]の記者とのインタビューに通訳なしで答えてファンの反響を呼び、また2試合で[[安打]]を放つ活躍を見せた<ref>中島大輔 「[https://sportiva.shueisha.co.jp/clm/baseball/npb/2025/02/07/43/ 43歳、川崎宗則が語る野球人生の『終活』 『電池はもう少ししたら切れるんで』]」 『[[Sportiva|web Sportiva]]』、2025年2月7日。2025年7月18日閲覧。</ref>。帰国後に開幕したレギュラーシーズンでは34試合に出場、打率.382・打点11・盗塁2の成績を残した。シーズンオフになる11月～12月は、中東・ドバイで開催する「[[ベースボール・ユナイテッド]]」に参戦、[[アラブ首長国連邦]]を拠点とする[[ミッドイースト・ファルコンズ]]に所属した。レギュラーシーンでは打率.367を記録し、新設された賞「エルビス・アンドラス・クラブハウス・アワード」を受賞<ref>{{Cite web ja |url=https://full-count.jp/2025/12/15/post1877865/ |title=NPB去り7年…“初の栄冠”に輝いた44歳が「かっけー」　異国で放った存在感「衰えないね」 |website=Full-Count |date=2025-12-12 |accessdate=2025-12-17}}</ref>、その後に行われたプレーオフで所属球団が優勝し、初代MVPに選出された<ref>{{Cite web ja |url=https://full-count.jp/2025/12/12/post1876652/ |title=44歳が異国で手にした“初代MVP”　SNS騒然「相変わらずかっこええ」「イキイキしてる」 |website=Full-Count |date=2025-12-15 |accessdate=2025-12-17}}</ref>。
+
+'''{{by|2026年}}'''2月2日から6日にかけて、[[中日ドラゴンズ]]の沖縄春季キャンプに「臨時コーチ兼選手」として参加した<ref>{{Cite web ja|url=https://hochi.news/articles/20260126-OHT1T51277.html?page=1|title=【中日】川崎宗則氏を異例の「臨時コーチ兼選手」として春季キャンプに招へい　練習にも参加し見て学ぶ機会設ける|website=スポーツ報知|date=2026-01-26|accessdate=2026-01-27}}</ref>。栃木のレギュラーシーズンでは20試合に出場、成績は打率.174・打点1・盗塁0だった。
+
+== 選手としての特徴 ==
+溌剌としたプレーと明るい性格でチームに貢献する[[ムードメーカー]]<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130421-1115558.html |title=イチも仰天“ムネリン旋風” - ＭＬＢニュース |website=日刊スポーツ |date=2013-04-21 |access-date=2023-04-24}}</ref>。投手が打ち込まれた際などには自らタイムを取って声をかけに行く光景がよく見られる<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20120414/mlb12041417390017-n1.html |title=声を張る川崎、ベンチで仲間を鼓舞 |website=SANSPO.COM |date=2012-04-14 |accessdate=2012-05-02}}出典の記事はあくまで一例であり、実際の試合でのこのような姿は枚挙に暇がない。</ref>。
+
+=== 打撃 ===
+[[File:WBC2006 Munenori Kawasaki 1.jpg|thumb|right|200px|川﨑の打撃フォーム]]
+MLBに移籍する以前からバットスピードとコンタクト能力はMLBのスカウトからも高い評価を得ており<ref>{{Cite book|和書|chapter=現役スカウト部長が見た日本チーム|title=[[月刊スラッガー]]|volume=2009年6月号|publisher=[[日本スポーツ企画出版社]]|page=52|id=雑誌15509-6}}</ref>、2010年には両リーグトップとなる546個のファウルを記録した<ref>{{Cite book ja |year=2011 |title=[[野球太郎|野球小僧]] 世界野球選手名鑑2011 |publisher=白夜書房 |page=24 |isbn=978-4-86191-710-3}}</ref>。ブルージェイズ移籍後の2013年には「ランナーがいない時は何とか塁に出ることを考えながらピッチャーに球数を投げさせることが今年の目標」として投手の球数を多くすることや出塁を強く意識するようになる<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/696727 |title=川崎宗則、青木宣親が高評価の理由。“Quality At Bat”という新潮流。 |website=Number Web |date=2013-09-27 |access-date=2023-04-24 |author=菊地慶剛}}</ref>。
+
+=== 守備・走塁 ===
+主に遊撃手として起用されるが、二塁手・三塁手としても出場経験がある。ダイエー・ソフトバンク時代は超一流と評されるグラブ捌きを持ち味としていた{{R|kawasaki2009}}一方で、2010年には守備イニング1000以上の遊撃手でワーストとなる[[レンジファクター|RF]]4.21をマークしたほか<ref>[http://www.baseball-lab.jp/data_po_p_6/ 守備「選手別」遊撃手データ]SMR Baseball Lab</ref>、[[UZR]]で両リーグワースト4位の-1.4<ref>{{Cite book|和書|title=月刊スラッガー|volume=2011年5月号|publisher=日本スポーツ企画出版社|page=45|id=雑誌15509-5}}</ref>、得点換算でもリーグの遊撃手中ワースト2位を記録するなど守備範囲はやや狭かった<ref>[http://www.baseball-lab.jp/column_detail/blog_id=8&id=22 守備を得点換算で評価する] {{webarchive |url=https://web.archive.org/web/20110806105732/http://www.baseball-lab.jp/column_detail/blog_id%3D8%26id%3D22 |date=2011-08-06}}SMR Baseball Lab、2010年12月6日。</ref>。MLB移籍後も2016年まででRngR（範囲）でマイナスを記録しているが、DPR（併殺）、ErrR（失策）でプラスを記録し、UZR+1.0、[[守備防御点|DRS]]+2と平均を上回る数値を記録。三塁手としてはUZR+1.9、DRS+1、二塁手としてはUZR+0.4、DRS-2を記録している<ref>{{Cite web ja |url=http://www.fangraphs.com/statss.aspx?playerid=13047&position=2B/SS |title=Munenori Kawasaki |website=FanGraphs Baseball |date= |accessdate=2016-11-10}}</ref>。
+
+走塁では力を抜いて走ることがほとんどなく<ref name="kawasaki2009">{{Cite book ja |author=小関順二、西尾典文、泉直樹 |year=2009 |title=プロ野球スカウティングレポート2009 |publisher=アスペクトムック |pages=228-229 |isbn=978-4-7572-1628-0}}</ref>、一塁到達3.83秒<ref>『野球小僧』2010年6月号、白夜書房、雑誌18801-6、127頁。</ref>、バント時には3.74秒を記録する脚力を誇る<ref>{{Cite book|和書|chapter=川崎宗則はくし型|title=『野球小僧』|volume=2007年2月号|publisher=白夜書房|page=174|id=雑誌18801-2}}</ref>。2006年にはベースボール・アメリカ誌で「最高の走者」に選ばれるなど、走塁面は海外からも高い評価を得ている<ref>{{Cite book|和書|chapter=2006日米野球ガイドブック|title=[[月刊スラッガー]]|volume=2006年12月号付録|publisher=[[日本スポーツ企画出版社]]|page=9|id=雑誌15509-12}}</ref>
+
+高校生時で50メートル走のタイムは5秒9、遠投120メートルの強肩を持つ<ref name="HS">『地域スポーツに夢をのせて―鹿児島スポーツ事情』、出版社: 南方新社(2004/6/11)、P.25</ref>。
+
+== 人物 ==
+愛称は「'''ムネリン'''」<ref>{{Cite web ja |url=https://news.mynavi.jp/article/20150413-a141/ |title=川崎宗則が視力の大切さを訴える特設サイトがオープン |website=マイナビニュース |date=2015-04-03 |accessdate=2015-10-31}}</ref>、「'''鷹のプリンス'''」<ref>{{Cite web ja |url=https://pacificleague.com/news/447 |title=帰ってきた「鷹のプリンス」。福岡ソフトバンクに川崎選手が6年ぶり復帰 |website=パ・リーグ.com |date=2017-04-01 |accessdate=2021-01-11}}</ref>、
+MLBでは「'''ムーニー (Moony)'''」、「'''リトル・パピ (Little Papi)'''」など<ref>{{Cite web ja |url=http://bleacherreport.com/articles/2140299-blue-jays-munenori-kawasaki-talks-about-michael-jordan-in-hilarious-interview |title=Blue Jays' Munenori Kawasaki Talks About Michael Jordan in Hilarious Interview |author=Kyle Newport |website=Bleacher Report |language=en |date=2014-07-24 |accessdate=2016-07-11}}</ref>。また、日本人では初となるMLB公認表彰（Munenori Kawasaki Award for Being Munenori Kawasaki：ムネノリ・カワサキでいることによるムネノリ・カワサキ賞）に冠された<ref>{{Cite web ja |url=http://m.mlb.com/cutfour/2015/12/13/157550256 |title=Celebrate the most fun moments of the 2015 MLB season with the Cut4 Tips of the Cap |website=MLB.com |language=en |date=2015-12-14 |accessdate=2016-07-11}}</ref>（後述）。
+
+好きな言葉は[[示現流|薩摩示現流]]の掛け声『'''チェスト'''』。子供の頃から父親に「ムネ、チェスト行けよ！」と声をかけられていたという<ref name="df7">『週刊プロ野球データファイル』2011年7号、ベースボール・マガジン社、雑誌27741-6/1、9-10頁。</ref>。
+
+子供の頃は父親の影響で[[読売ジャイアンツ|巨人]]ファンであり、好きな選手は[[原辰徳]]、[[岡崎郁]]、[[篠塚和典]]、[[高橋由伸]]だったという<ref>{{Cite web ja |url=https://love-spo.com/sports-talk/munerin007_20230403.html |title=ジャイアンツファンだった川﨑宗則。少年時代に応援していた選手とは？ |website=ラブすぽ |date=2023-04-04 |access-date=2023-05-26}}</ref>。
+
+[[イチロー]]の大ファンとして知られており、イチロー本人から「（川﨑は）イチローマニアですね」と言われるほど。所属先は違っても一緒に自主トレする事は多々有った（08年1月は、イチローの以前の所属先のオリックスの後輩で成人式直後・高卒3年目のシーズンを控えた[[岡田貴弘]]がパートナーに選ばれ一緒に出来なかった）「イチロー（'''51'''）の一つ後の番号」という思い入れから{{R|df7}}、背番号'''52'''には強いこだわりを持っており、ダイエー・ソフトバンク時代は背番号変更を打診されても断り続け、日本代表でも'''52'''を着けた。2011年オフに海外FA権を行使してのメジャー挑戦を表明した際にも「イチロー選手と同じチームを希望しています」と語り<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20111202-871292.html |title=川崎マリナーズ一本「イチローさんと」 - ＭＬＢニュース |website=日刊スポーツ |date=2011-12-02 |access-date=2023-04-24}}</ref>、念願かなってマリナーズと契約した。背番号52は既に[[ジョージ・シェリル]]が使用していたため'''61'''をつけることになったが、「逆から読めばイチロー。素晴らしい番号をいただいた」とコメントした<ref>[http://www.sanspo.com/mlb/news/120213/mla1202130501000-n1.htm 川崎、背番は61「逆から読めばイチロー」]SANSPO.COM、2012年2月13日</ref>。
+
+2012年7月23日にイチローが[[ニューヨーク・ヤンキース]]に移籍した際には、当日こそコメントを避けた<ref>[http://www.sanspo.com/baseball/news/20120724/mlb12072418330025-n1.html 川崎、兄貴分イチローの移籍に元気なし]サンスポ、2012年7月24日。</ref>が、翌日に「ショックではないです。イチローさんが元気にプレーしているのが一番うれしい。イチローさんが覚悟を決めてのこと。すごく応援したい。この6か月間は貴重な経験ができました」とコメント<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/07/25/kiji/K20120725003755550.html |title=川崎 ようやくコメント イチローの新番号は「逆から読んだらイチサン！」 |website=スポニチ Sponichi Annex |date=2012-07-25 |access-date=2023-04-24}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120725-989005.html |title=川崎「イチローさん元気にプレーが一番」 - ＭＬＢニュース |website=日刊スポーツ |date=2012-07-25 |access-date=2023-04-24}}</ref>。一方のイチローは移籍についての会見で、川﨑を始めとしたマリナーズの選手たちについて「そのことも迷った中の要素です。ただ、ムネ（川﨑）とはスプリングトレーニングからずっと一緒にやってきて、いい時間を共有できたと認識している。一緒の場所にいることが必ずしも一緒にやっているということではない。違う場所にいても一緒にやることはできる」と語った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120725-988833.html |title=イチロー「一番勝っているチーム」へ／一問一答 |website=日刊スポーツ |date=2012-07-25 |accessdate=2012-07-25}}</ref>。イチローがNPB/MLB通算4000安打を達成した際には対戦相手として二塁手で出場しており、川﨑のもとに左翼から記念ボールが返球され「ボールを盗もうと思ったんですよね。隠そうとしたけど、審判にダメだといわれた。僕は『アイ・キャント・スピーク・イングリッシュ』といってごまかそうとしたんですけど、やっぱりダメでしたね」と語っている<ref>[http://www.zakzak.co.jp/sports/baseball/news/20131016/bbl1310161153006-n1.htm ムネリン、イチロー４０００安打記念ボール「盗もうと思った」　ゲスト解説で“秘話”]zakzak、2013年10月16日</ref>。
+
+また、[[ダルビッシュ有]]とはプライベートでも親交があり<ref>[http://www.sanspo.com/baseball/news/20120410/mlb12041016330030-n1.html 川崎、ダルから安打も「今日はやられました」]サンケイスポーツ、2012年4月10日。</ref>、川﨑の主催するホークス選手が中心の軟式野球チーム『宗rinズ』に緊急参戦したこともある<ref name="df46">『週刊プロ野球データファイル』2012年46号、ベースボール・マガジン社、雑誌27741-3/7、5-6頁。</ref>。
+
+[[ファイル:川﨑宗則 cropped from Kawasaki reads from a translated notebook while being interviewed. (8847693183).jpg|thumb|right|200px|メモ帳を見ながら英語で話す川崎]]
+MLB移籍後2年を経ても英語はあまり話せなかったが、「彼には語学の壁はない。なぜなら笑いとジェスチャーと片言でコミュニケーションをとるから」と評され、旺盛なサービス精神もあってチームメイトや現地のファンからも愛されていた<ref>[http://extramustard.si.com/2013/05/16/16-reasons-we-love-blue-jays-shortstop-munenori-kawasaki/ 16 Reasons to Treasure Blue Jays Shortstop Munenori Kawasaki, the Jewel of MLB] SI.com 2013年5月18日</ref>。特に2年目のシーズンとなったトロントの地では高い人気を得ており、地元総合ウェブサイト「The Score」には『川﨑が愛される7つの理由』というコラム記事が掲載され<ref>{{Cite web ja |url=https://nikkan-spa.jp/427942 |title=人気爆発！ムネリンがトロントで愛される7つの理由 |website=日刊SPA! |date=2013-04-23 |accessdate=2013-11-04}}</ref>、ヒーローインタビューでの立ち居振る舞いが「Greatest postgame interview ever?（史上最高のポストゲームインタビューか）」とMLB公式サイトを含む複数のスポーツニュースで取り上げられ<ref>{{Cite web ja |url=https://nikkan-spa.jp/447804 |title=ムネリン、前代未聞の組織票でオールスター出場？ |website=日刊SPA! |date=2013-05-30 |accessdate=2013-11-04}}</ref>、3A降格後の8月13日にも、出場試合で「川﨑Tシャツデー」というプロモーションが行われた<ref>{{Cite web ja |url=https://nikkan-spa.jp/494675 |title=「カワサキ・エフェクト」の由来とは？ムネリン第1子誕生で地元はフィーバー |website=日刊SPA! |date=2013-08-20 |accessdate=2013-11-04}}</ref><ref>{{Cite web ja |url=http://www.plus-blog.sportsnavi.com/jsmlb/article/165 |title=マイナーでも大人気！川崎Tシャツデー |website=J SPORTS MLB NAVI |date=2013-08-07 |accessdate=2013-11-04}}</ref>。2015年末のMLB公式動画サイト「CUT4」では、「2015年シーズンに最もファンやリーグを盛り上げた選手」として川﨑がトリで紹介され、記事中で「最高の賞として、'''川﨑宗則賞'''を贈る」という賛辞が綴られた<ref name="fullcount20151214">{{Cite web ja |url=https://full-count.jp/2015/12/14/post23675/ |title=川崎宗則はもはや“殿堂入り”!?　MLB公式動画サイトで「カワサキ賞」を受賞 |website=Full-Count |date=2015-12-14 |accessdate=2015-12-14}}</ref>。また「CUT4」は同時に、所属するブルージェイズがア・リーグの優勝決定戦進出直後に川崎が受けたインタビュー動画を「歴史に残るインタビュー」と紹介している{{R|fullcount20151214}}<ref>{{Cite web ja |url=http://m.mlb.com/cutfour/2015/10/15/154590566 |title=Munenori Kawasaki breaks down his keys to an ALCS victory in yet another legendary interview |author=Michael Clair |website=Cut4 |publisher=MLB.com |language=en |date=2015-10-15 |accessdate=2015-12-21}}</ref>。自身は英語でインタビューに応じていたが、「もし通訳をつけてもらえるなら絶対につけてもらった方がいい」と話したことがある<ref>{{Cite web ja |url=https://full-count.jp/2016/01/14/post24615/2/ |title=全球団でスペイン語通訳常駐へ―MLB通訳事情、あの川崎も「つけた方がいい」 |website=Full-Count |publisher=Creative2 |date=2016-01-14 |accessdate=2024-04-24}}</ref>。[[大谷翔平]]の通訳に関しても「絶対必要ですよ」「日本語って難しいんですよ。ニュアンスが。それを自分で英語でしゃべって、違うふうに解釈されるストレスを抱えたくないんですよね、大谷選手も」「僕も勘違いされてから、よう文句言われましたよ、逆に。こっちは冗談のつもりで言っているのに、違うとか。あるんですよね」「勉強をちゃんとせないかんな、と思いました。何してたんだ、俺は。中学校とか」と述べている<ref>{{Cite web ja |url=https://www.sponichi.co.jp/entertainment/news/2021/07/14/kiji/20210714s00041000465000c.html |title=ムネリン 大谷翔平の通訳論争に「絶対必要」　自身は身振りで交流も「よう文句言われました」 |website=スポニチ Sponichi Annex 芸能 |publisher=スポーツニッポン |date=2021-07-14 |accessdate=2024-04-24}}</ref>。
+
+[[ホセ・バティスタ (外野手)|ホセ・バティスタ]]は「いきなり日本語で話しかけてきた時には驚いたけど、今はもう慣れたよ（笑）。ムネ（川﨑）は英語やスペイン語がうまくしゃべれなくてもボディランゲージを交え、一生懸命に話すから何を伝えようとしているかが大体分かる。とてもユニークで、みんなを笑わせるムードメーカーでもあるし、最高のチームメイトさ。メジャーリーガーの中にはヘンなプライドが邪魔をして周りに溶け込もうとしないヤツがいるけれど、彼はそうじゃない。ああいう姿勢はわれわれも見習う必要性がある」と話した<ref>{{Cite web ja |url=https://www.itmedia.co.jp/makoto/articles/1506/25/news018_2.html |title=赤坂8丁目発 スポーツ246：一流メジャーリーガーをも虜にするブルージェィズ・川崎のスゴさ |website=ITmedia ビジネスオンライン |date=2015-06-25 |accessdate=2015-07-29}}</ref>。
+
+17年オフにソフトバンクを退団後にプレーをしていなかった期間、2019年4月15日より活動している[[YouTuber]]「野球大好きマスクマン」の正体が川﨑本人ではないかと国内外で推測されていたが<ref>{{Cite web ja |url=https://newtalk.tw/news/view/2019-04-29/239748 |title=水管出現蒙面棒球網紅　球迷熱議猜測：難道「他」復出了 |website=新頭殼 Newtalk |date=2019-04-29 |accessdate=2019-05-10 |language=zh}}</ref><ref>{{Cite web ja |url=https://naigaitimes.com/entertainment-news/106640/ |title=謎の“野球系ユーチューバー”はメジャー経験もあるあの人？「どこかで見たようなスローイング…」と話題 |website=リアルライブ |date=2019-05-10 |accessdate=2019-05-10}}</ref>、同年9月に台湾メディアから質問された際や<ref>{{Cite web ja |url=https://www.nownews.com/news/20190919/3640314/ |title=中職／川崎首戰無安打還被三振：我狀態恢復百分百！ |website=NOWnews 今日新聞 |date=2019-09-19 |accessdate=2019-11-27 |language=zh}}</ref>2020年1月に国内で[[本多雄一]]とトークショーを行った際に否定している{{R|tospo200111}}<ref>{{Cite web ja |url=https://web.archive.org/web/20200228051225/https://www.nishinippon.co.jp/nsp/item/n/574823/ |title=本人？川崎宗則が覆面ユーチューバーに言及「迷惑」「次は承知せん」 |website=西日本スポーツ |date=2020-01-11 |accessdate=2020-09-13}}</ref>。
+
+鹿児島工業高校在学時に、[[電気工事士|第二種電気工事士]]資格を取得している<ref>{{Cite web ja |url=http://www.city.aira.lg.jp/hisho/closeup/munenori-kawasaki.html |title=マイホームタウンアイラ／姶良ふるさと大使・川﨑宗則選手 |website=姶良市 |date= |access-date=2023-04-24}}</ref>。2015年から2018年まで、ツールボックス社の第二種電気工事士試験の問題集の表紙キャラクターとして起用された<ref>[http://radicalsuzuki.jp/newtopics/page/4 カバーイラスト似顔絵を担当した書籍発売]ラジカル鈴木公式サイト、2016年11月30日</ref><ref>{{Cite web ja |url=http://www.koya-o.com/Koya-O/News/entori/2017/11/20_dizhong_dian_qi_gong_shi_shi_bi_ji_shi_yansuitto_he_ge_zhuang_hua.html |title=『第２種電気工事士筆記試験すい〜っと合格』 装画 |website=www.koya-o.com |date=2017-11-20 |access-date=2023-04-24}}</ref>。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{| {{年度別打撃成績|リーグ=日本プロ野球}}
+|-
+|style="text-align:center;"|{{by2|2001}}
+|rowspan="11" style="text-align:center; white-space:nowrap;"|[[福岡ソフトバンクホークス|ダイエー<br />ソフトバンク]]
+|1||5||4||1||0||0||0||0||0||1||0||0||0||0||1||0||0||0||0||.000||.200||.000||.200
+|-
+|style="text-align:center;"|{{by2|2002}}
+|36||122||112||13||26||4||5||0||40||8||3||2||6||0||4||0||0||21||1||.232||.259||.357||.616
+|-
+|style="text-align:center;"|{{by2|2003}}
+|133||568||493||78||145||17||9||2||186||51||30||'''16'''||28||2||41||0||4||74||8||.294||.352||.377||.729
+|-
+|style="text-align:center;"|{{by2|2004}}
+|'''133'''||'''633'''||'''564'''||87||'''171'''||19||'''8'''||4||218||45||'''42'''||'''14'''||15||3||48||0||3||63||8||.303||.359||.387||.746
+|-
+|style="text-align:center;"|{{by2|2005}}
+|102||458||399||53||108||12||3||4||138||36||21||10||22||3||26||0||8||52||4||.271||.326||.346||.672
+|-
+|style="text-align:center;"|{{by2|2006}}
+|115||513||449||69||140||21||'''7'''||3||184||27||24||9||27||0||32||0||5||54||2||.312||.364||.410||.774
+|-
+|style="text-align:center;"|{{by2|2007}}
+|95||427||383||57||126||12||7||4||164||43||23||8||10||1||29||1||4||46||3||.329||.381||.428||.809
+|-
+|style="text-align:center;"|{{by2|2008}}
+|99||457||424||55||136||16||6||1||167||34||19||9||6||5||16||3||6||40||5||.321||.350||.394||.744
+|-
+|style="text-align:center;"|{{by2|2009}}
+|143||640||540||73||140||26||8||4||194||34||44||'''17'''||'''43'''||3||47||1||7||90||8||.259||.325||.359||.684
+|-
+|style="text-align:center;"|{{by2|2010}}
+|'''144'''||662||'''602'''||74||190||27||5||4||239||53||30||11||10||0||43||1||7||86||6||.316||.350||.397||.765
+|-
+|style="text-align:center;"|{{by2|2011}}
+|'''144'''||'''655'''||'''603'''||71||161||19||'''7'''||1||197||37||31||10||9||4||36||0||3||84||5||.267||.310||.327||.637
+|-
+|style="text-align:center;"|{{by2|2012}}
+|style="text-align:center;"|[[シアトル・マリナーズ|SEA]]
+|61||115||104||13||20||1||0||0||21||7||2||2||2||0||8||0||1||18||2||.192||.257||.202||.459
+|-
+|style="text-align:center;"|{{by2|2013}}
+|rowspan="3" style="text-align:center;"|[[トロント・ブルージェイズ|TOR]]
+|96||289||240||27||55||6||5||1||74||24||7||1||10||3||32||0||4||41||5||.229||.326||.308||.634
+|-
+|style="text-align:center;"|{{by2|2014}}
+|82||274||240||31||62||7||1||0||71||17||1||0||8||1||22||0||2||49||3||.258||.327||.296||.623
+|-
+|style="text-align:center;"|{{by2|2015}}
+|23||34||28||6||6||2||0||0||8||2||0||1||2||0||4||0||0||6||1||.214||.313||.286||.598
+|-
+|style="text-align:center;"|{{by2|2016}}
+|rowspan="1" style="text-align:center;"|[[シカゴ・カブス|CHC]]
+|14||26||21||3||7||2||0||0||9||1||2||0||0||0||4||0||1||5||1||.333||.462||.429||.890
+|-
+|style="text-align:center;"|{{by2|2017}}
+|rowspan="1" style="text-align:center;"|ソフトバンク
+|42||156||137||22||33||10||0||0||43||4||0||2||4||1||11||0||3||37||0||.241||.309||.314||.623
+|-
+!colspan="2"|[[日本プロ野球|NPB]]：12年
+|1187||5296||4710||653||1376||183||65||27||1770||373||267||108||180||22||334||6||50||647||50||.292||.344||.376||.720
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：5年
+|276||738||633||80||150||18||6||1||183||51||12||4||22||4||70||0||9||119||12||.237||.320||.289||.609
+|}
+* 2018年度シーズン終了時。
+* 各年度の'''太字'''はリーグ最高。
+* ダイエー（福岡ダイエーホークス）は、2005年にソフトバンク（福岡ソフトバンクホークス）に球団名を変更。
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small"
+|-
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!球<br /><br />団!!打<br /><br />率!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!打<br /><br />点!!盗<br /><br />塁
+|-
+|2001||20||rowspan="11"|NPB||rowspan="11"|パ・リーグ
+| - || - || - || - || - || - || - 
+|-
+|2002||21
+| - || - || - || style="background:#cc9966;"|3位|| - || - || - 
+|-
+|'''2003'''||22
+| - || - || - || style="background:silver;"|2位|| - || - || style="background:#cc9966;"|3位
+|-
+|'''2004'''||23
+| - ||style="background:gold;"|1位|| - ||style="background:gold;"|1位|| - || - ||style="background:gold;"|1位
+|-
+|'''2005'''||24
+| - || - || - ||8位|| - || - ||4位
+|-
+|'''2006'''||25
+|6位||10位|| - ||style="background:gold;"|1位|| - || - ||4位
+|-
+|2007||26
+| - || - || - ||style="background:silver;"|2位|| - || - ||8位
+|-
+|'''2008'''
+|27||style="background:#cc9966;"|3位|| - || - || style="background:#cc9966;"|3位|| - || - ||6位
+|-
+|'''2009'''
+|28|| - || - || - ||style="background:silver;"|2位|| - || - || style="background:silver;"|2位
+|-
+|'''2010'''
+|29||7位||style="background:#cc9966;"|3位|| - ||5位|| - || - ||4位
+|-
+|'''2011'''
+|30|| - ||5位|| - ||style="background:gold;" |1位|| - || - ||5位
+|-
+|2012||31||rowspan="5"|MLB||rowspan="4"|ア・リーグ
+| - || - || - || - || - || - || - 
+|-
+|2013||32
+| - || - || - || - || - || - || - 
+|-
+|2014||33
+| - || - || - || - || - || - || - 
+|-
+|2015||34
+| - || - || - || - || - || - || - 
+|-
+|2016||35||ナ・リーグ
+| - || - || - || - || - || - || - 
+|-
+|2017||36||rowspan="1"|NPB||rowspan="1"|パ・リーグ
+| - || - || - || - || - || - || - 
+|}
+* '''太字'''年度は規定打席到達年度。
+* -は10位未満（打率、OPSは規定打席未到達の場合も-と表記）。
+* ダイエー（福岡ダイエーホークス）は、2005年にソフトバンク（福岡ソフトバンクホークス）に球団名を変更。
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em"
+!年<br /><br />度!!style="width:6%"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2006 ワールド・ベースボール・クラシック|2006]]
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|8||32||27||6||7||1||0||1||11||5||2||0||2||0||2||0||1||1||0||.259||.333||.407
+|-
+|style="text-align:center;"|[[2009 ワールド・ベースボール・クラシック|2009]]
+|5||7||7||3||3||0||0||0||3||1||1||0||0||0||0||0||0||0||0||.429||.429||.429
+|-
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[一塁手|一塁]]（1B）!!colspan="6"|[[二塁手|二塁]]（2B）!!colspan="6"|[[三塁手|三塁]]（3B）!!colspan="6"|[[遊撃手|遊撃]]（SS）
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2001
+|rowspan="11" style="text-align:center; white-space:nowrap;"|ダイエー<br />ソフトバンク
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||1||3||4||0||1||1.000
+|-
+|style="text-align:center;"|2002
+|1||16||0||0||2||1.000||24||45||77||1||10||.992||colspan="6" style="text-align:center;"|-||10||15||17||2||1||.941
+|-
+|style="text-align:center;"|2003
+|colspan="6" style="text-align:center;"|-||1||1||4||0||0||1.000||75||38||114||8||11||.950||85||89||182||6||47||.978
+|-
+|style="text-align:center;"|'''2004'''
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||8||2||6||1||1||.889||132||227||'''376'''||10||'''87'''||.984
+|-
+|style="text-align:center;"|2005
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||102||'''170'''||283||6||61||.987
+|-
+|style="text-align:center;"|'''2006'''
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||115||164||356||12||65||.977
+|-
+|style="text-align:center;"|2007
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||94||121||294||6||40||.986
+|-
+|style="text-align:center;"|2008
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||99||113||309||11||51||.975
+|-
+|style="text-align:center;"|2009
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||143||209||442||9||78||.986
+|-
+|style="text-align:center;"|2010
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||'''144'''||193||412||14||72||.977
+|-
+|style="text-align:center;"|2011
+|colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||'''144'''||209||396||'''12'''||62||.981
+|-
+|style="text-align:center;"|2012
+|style="text-align:center;"|SEA
+|colspan="6" style="text-align:center;"|-||10||6||13||0||3||1.000||1||0||0||0||0||----||38||50||65||0||13||1.000
+|-
+|style="text-align:center;"|2013
+|rowspan="3" style="text-align:center;"|TOR||colspan="6" style="text-align:center;"|-||18||26||45||1||6||.986||colspan="6" style="text-align:center;"|-||60||79||136||5||39||.977
+|-
+|style="text-align:center;"|2014
+|colspan="6" style="text-align:center;"|-||64||78||139||5||25||.977||19||6||37||2||1||.956||4||2||2||0||0||1.000
+|-
+|style="text-align:center;"|2015
+|colspan="6" style="text-align:center;"|-||17||9||29||0||6||1.000||5||1||4||0||0||1.000||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2016
+|rowspan="1" style="text-align:center;"|CHC
+|colspan="6" style="text-align:center;"|-||10||10||14||1||6||.960||1||0||0||0||0||.---||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2017
+|rowspan="1" style="text-align:center; white-space:nowrap;"|ソフトバンク
+|colspan="6" style="text-align:center;"|-||37||67||87||1||12||.994||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2"|NPB
+|1||16||0||0||2||1.000||62||113||168||2||22||.993||83||40||120||9||12||.947||1069||1513||3071||88||565||.981
+|-
+!colspan="2"|MLB
+|colspan="6" style="text-align:center;"|-||119||129||240||7||49||.981||24||7||41||2||1||.960||102||131||203||5||52||.985
+|}
+* 2018年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* NPB時代の'''太字年'''は[[ゴールデングラブ賞]]受賞
+* ダイエー（福岡ダイエーホークス）は、2005年にソフトバンク（福岡ソフトバンクホークス）に球団名を変更
+
+=== タイトル ===
+* [[最多盗塁 (日本プロ野球)|盗塁王]]：1回（2004年）
+* [[最多安打 (日本プロ野球)|最多安打]]：1回（2004年）
+
+=== 表彰 ===
+; NPB
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（2004年、2006年）
+* [[ゴールデングラブ賞]]：2回（2004年、2006年）
+* [[セ・パ交流戦]] 最優秀選手賞（MVP）：1回（2008年）
+* 月間MIP賞：1回（2008年6月）
+* [[月間MVP (日本プロ野球)|月間MVP]]：1回（2010年3・4月）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]優秀選手賞：1回（2005年第1戦）
+
+; その他
+* [[福岡県]]栄誉賞：1回（2006年）<ref>{{Cite web ja |url=http://www.pref.fukuoka.lg.jp/uploaded/life/60886_10661499_misc.pdf |title=大関魁皇関に対する県民栄誉賞贈呈について |format=PDF |website=福岡県新社会推進部県民文化スポーツ課 |date= |accessdate=2017-09-08}}</ref>
+* [[福岡市]]スポーツ栄誉賞：2回（2006年、2009年）<ref>{{Cite web ja |url=http://think-health-navi.city.fukuoka.lg.jp/sports/sports-promotion/general/sports-awards/sports-honor-award |title=福岡市スポーツ栄誉賞 |website=福岡市 健康づくり・スポーツサイト |publisher=福岡市 |date= |accessdate=2017-09-08}}</ref>
+* ムネノリ・カワサキでいることによるムネノリ・カワサキ賞（2015年）{{R|fullcount20151214}}
+* [[Men's Beauty アワード]] LUCIDO賞（2024年<ref>{{Cite web ja|url=https://www.nikkansports.com/entertainment/news/202408310000310.html|title=大谷翔平、Men's Beautyアワード受賞　短いVTRで登場に川崎宗則「１分は欲しい」|website=日刊スポーツ|date=2024-08-31|accessdate=2025-12-21}}</ref>）
+* [[エルビス・アンドラス]]・クラブハウス・アワード（2025年）
+* [[ベースボール・ユナイテッド|ユナイテッドシリーズ]]MVP（2025年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初出場・初先発出場：2001年10月3日、対[[オリックス・バファローズ|オリックス・ブルーウェーブ]]28回戦（[[神戸総合運動公園野球場|グリーンスタジアム神戸]]）、「2番・遊撃手」で先発出場
+* 初打点：同上、6回表に[[エド・ヤーナル]]から遊ゴロの間に記録
+* 初安打：2002年6月15日、対[[大阪近鉄バファローズ]]11回戦（[[大阪ドーム]]）、6回表に[[ジェレミー・パウエル]]から左前適時打
+* 初盗塁：2002年6月19日、対[[埼玉西武ライオンズ|西武ライオンズ]]11回戦（[[西武ドーム]]）、5回表に二盗（投手：[[土肥義弘]]、捕手：[[伊東勤]]）
+* 初本塁打：2003年7月28日、対大阪近鉄バファローズ17回戦（[[福岡ドーム]]）、3回裏に[[門倉健]]から右越2ラン
+; 節目の記録
+* 200盗塁：2009年9月6日、対埼玉西武ライオンズ21回戦（福岡Yahoo! JAPANドーム）、1回裏に二盗（投手：[[野上亮磨]]、捕手：[[炭谷銀仁朗|銀仁朗]]） ※史上67人目
+* 1000安打：2010年3月27日、対[[オリックス・バファローズ]]2回戦（福岡Yahoo! JAPANドーム）、7回裏に[[金子千尋]]から右翼線へ2点適時二塁打 ※史上255人目
+* 1000試合出場：2010年9月25日、対[[北海道日本ハムファイターズ]]24回戦（[[札幌ドーム]]）、1番・遊撃手として先発出場 ※史上438人目
+* 250盗塁：2011年7月9日、対[[千葉ロッテマリーンズ]]7回戦（福岡Yahoo! JAPANドーム）、4回裏に二盗（投手：[[大谷智久]]、捕手：[[里崎智也]]） ※史上42人目
+; その他の記録
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：8回（{{NPBオールスター|2004年|2005年|2006年|2007年|2008年|2009年|2010年|2011年}}）
+* [[規定打席]]未達者における１シーズン安打数：126安打（2007年。規定打席数=446に対し、当年実績=427）
+
+==== MLB ====
+; 初記録
+* 初出場・初先発出場：2012年4月7日、対[[アスレチックス (MLB)|オークランド・アスレチックス]]4回戦（[[オークランド・アラメダ・カウンティ・コロシアム]]）、「9番・遊撃手」で先発出場
+* 初打席：同上、3回表に[[バートロ・コローン]]から遊ゴロ
+* 初安打・初打点：同上、4回表にバートロ・コローンから左前適時打
+* 初盗塁：2012年6月13日、対[[サンディエゴ・パドレス]]2回戦（[[T-モバイル・パーク|セーフコ・フィールド]]）、3回裏に二盗（投手：[[ジェイソン・マーキー]]、捕手：[[ヘスス・モンテロ]]）
+* 初本塁打：2013年6月21日、対[[ボルチモア・オリオールズ]]8回戦（[[ロジャーズ・センター]]）、7回裏に[[トミー・ハンター]]から右越2ラン
+
+==== NPB/MLB通算 ====
+* 1500安打：2017年5月11日、対オリックス・バファローズ8回戦（福岡ヤフオク!ドーム）、3回裏に[[ブランドン・ディクソン]]から中前安打<ref name=":0" />
+
+=== 独立リーグでの打撃成績 ===
+{| {{年度別打撃成績|リーグ=ベースボール・チャレンジ・リーグ}}
+|-
+|{{by2|2020}}
+|rowspan="7" style="text-align:center; white-space:nowrap"|[[栃木ゴールデンブレーブス|栃木]]
+|11||30||24||3||5||1||0||1||9||4||0||2||0||1||5||-||0||4||1||.208||.333||.375||.708
+|-
+|{{by2|2021}}
+|45||120||97||16||21||3||0||0||24||11||10||3||0||3||19||-||1||15||3||.216||.342||.247||.589
+|-
+|{{by2|2022}}
+|52||133||115||12||30||4||1||0||36||12||5||2||3||2||12||-||1||19||4||.261||.331||.313||.644
+|-
+|{{by2|2023}}
+|43||112||93||12||25||1||0||0||26||12||8||3||5||0||13||-||1||12||2||.269||.364||.280||.644
+|-
+|{{by2|2024}}
+|36||92||78||9||27||3||0||0||30||6||2||3||4||0||8||-||2||4||4||.346||.420||.385||.805
+|-
+|{{by2|2025}}
+|34||92||76||11||29||7||0||0||36||11||2||2||4||1||10||-||1||9||2||.382||.455||.474||.928
+|-
+|{{by2|2026}}
+|20||48||46||2||8||1||0||0||9||1||0||0||1||0||1||-||0||5||2||.174||.191||.196||.387
+|-
+!colspan="2"|通算：7年
+|241||627||529||65||145||20||1||1||170||57||27||15||17||7||68||-||6||68||18||.274||.359||.321||.680
+|}
+* 2026年度シーズン終了時
+
+=== 背番号 ===
+* '''52'''（2000年 - 2011年、2017年、2019年 - ）
+* '''61'''（2012年）
+* '''66'''（2013年 - 2016年）
+
+=== 登場曲 ===
+* 『[[夏の思い出 (ケツメイシの曲)|夏の思い出]]』 / [[ケツメイシ]]（2005年夏場まで）
+* 『[[BIG MAMA (Soul Campの曲)|Big Mama]]』 / [[Soul Camp]]（2005年夏以降）
+* 『[[バンザイ 〜好きでよかった〜]]』 / [[ウルフルズ]]（2006年開幕～5月頭頃）
+* 『[[Catch The Wave (アルバム)|Catch The Wave]]』 / [[Def Tech]]（2006年5月のみ）
+* 『[[サンライズ (BENNIE Kの曲)|サンライズ]]』 / [[BENNIE K]]（2006年6月～7月頃）
+* 『[[サルビアのつぼみ/You'll be alright with 槇原敬之|サルビアのつぼみ]]』 / [[HOME MADE 家族]]（2006年9月以降）
+* 『[[サヨナラ (MCUの曲)|サヨナラ]]』 / [[MCU (ラッパー)|MCU]]（2007年オープン戦のみ）
+* 『[[止まらないHa〜Ha]]』 / [[矢沢永吉]]（2007年開幕以降、6月下旬より第1打席目に使用）
+* 『[[道 (GReeeeNの曲)|道]]』 / [[GReeeeN]]（2007年6月下旬より第2打席目以降に使用）
+* 『福岡WALKER』 / [[Natural Radio Station]] （2008年開幕～）
+* 『LIFE STYLE』 / Natural Radio Station（2008年4月～、第2打席のみ使用）
+* 『[[:en:Like That (Memphis Bleek song)|Like That]]』 / [[:en:Memphis Bleek|Memphis Bleek]]（2008年6月3日のみ?）
+* 『[[YOU ARE MY STAR]]』 / [[AI (歌手)|AI]] （2009年）
+* 『[[:en:To Be with You|To Be with YOU]]』 / [[MR. BIG (アメリカのバンド)|MR. BIG]] （2010年）
+* 『[[チェスト (曲)|チェスト]]』 / [[ORANGE RANGE]]（2011年）
+* 『[[ULTIMATE WHEELS]]』 / [[KAT-TUN]] （2011年7月20日のみ）
+* 『Good Feeling』 / [[フロー・ライダー]] （2013年）
+* 『El Teke Teke』 / Crazy Design ft.Calrlitos Wey （2014年, 2017年 - ）
+* 『Intoxicated（Radio Edit）』 / Martin Solveig & GTA（2017年 - ）
+<ref>{{Cite web ja |url=http://www.softbankhawks.co.jp/team/music/index.html |title=チーム情報 球場使用曲一覧 |website=福岡ソフトバンクホークスオフィシャルサイト |date= |accessdate=2017-06-04}}</ref>
+
+=== 代表歴 ===
+* [[2006 ワールド・ベースボール・クラシック 日本代表]]
+* [[2008年北京オリンピックの野球競技・日本代表|2008年オリンピック野球日本代表]]
+* [[2009 ワールド・ベースボール・クラシック 日本代表]]
+
+== 関連情報 ==
+=== 出演 ===
+==== テレビ番組 ====
+* [[サンデーモーニング]]（不定期出演、[[TBSテレビ|TBS]]）
+* [[ライオンのグータッチ]]（2020年10月17日、[[フジテレビジョン|フジテレビ]]）
+* [[相席食堂]]（2021年9月7日、[[朝日放送テレビ]]）- [[栃木県]][[高根沢町]]・[[那珂川町]]・[[那須塩原市]]
+* [[マンデーMLB]]（2022年シーズンレギュラー出演、[[BSテレビ東京|BSテレ東]]）
+* [[ワースポ×MLB]]（2022年不定期出演、[[NHK BS1]]）
+* なお、[[大谷翔平]]関連の話題がある時や野球日本代表の国際試合（WBCなど）がある時は、ワイドショー番組<!---TBS『ひるおび』など--->に出演することがある。
+
+==== ドラマ ====
+* [[八月は夜のバッティングセンターで。]]第3話（2021年7月22日、[[テレビ東京]]）本人 役<ref>{{Cite web ja |url=https://full-count.jp/2021/07/15/post1109276/ |title=川崎宗則、“ムネリン本人役”でドラマ俳優デビュー　40歳で挑戦「最初で最後」 |website=Full-Count |date=2021-07-15 |accessdate=2021-07-22}}</ref>
+* [[下剋上球児]] 第7話（2023年11月26日、TBS） - 三重西高校野球部の監督 役<ref>{{Cite web ja |url=https://natalie.mu/eiga/news/549774 |title=野球、サイコー!!! 川崎宗則が「下剋上球児」出演、対戦校の監督役 |website=映画ナタリー |publisher=ナターシャ |date=2023-11-20 |accessdate=2023-11-20}}</ref>
+* [[ナースが婚活]] 第4話（2024年2月2日、テレビ東京）- 今村一郎 役
+* [[藤子・F・不二雄 SF短編ドラマ#Season2|藤子・F・不二雄 SF短編ドラマ シーズン2]]「[[じじぬき]]」（2024年5月12日、[[NHK BS]]） - 剛田選手 役<ref>{{Cite web ja |url=https://natalie.mu/eiga/news/566139 |title=「藤子・F・不二雄SF短編ドラマ」シーズン2放送、キャストに浜野謙太、渡辺大知ら |website=映画ナタリー |publisher=ナターシャ |date=2024-03-22 |accessdate=2024-03-22}}</ref>
+
+==== ラジオ番組 ====
+* 川﨑宗則の今日もヨロシコ（2004年 - 2009年〈1月から3月の期間限定放送〉、[[CROSS FM]]） - 川﨑の[[ディスクジョッキー|ナビゲーター]]で、近況報告や裏話、ファンからの質問などに答える人気企画。
+* [[オールナイトニッポンGOLD|川﨑宗則のオールナイトニッポンGOLD]]（2014年1月30日、[[ニッポン放送]]）
+
+==== ウェブテレビ番組 ====
+* [[ABEMAスポーツタイム]]（2023年7月2日 -、ABEMA） - メインコメンテーター<ref>{{Cite web ja |url=https://full-count.jp/2023/06/28/post1402670/ |title=新番組「ABEMA スポーツタイム」が7月2日スタート 日向坂46・影山優佳さんら出演 |website=Full-Count |date=2023-06-28 |access-date=2023-07-23}}</ref>
+
+==== 舞台 ====
+* 青空メロディーズ～We are baseball girls!!～（2024年2月2日、大塚・萬劇場） - 川崎宗則 役<ref>{{Cite web ja |title=女子野球チーム『青空メロディーズ』オフィシャルサイト {{!}} お知らせ |url=https://aozora-melodies.com/news/aozora-melodies.com |website=女子野球チーム『青空メロディーズ』オフィシャルサイト {{!}} お知らせ |date=2024-01-30 |access-date=2024-07-21}}</ref>
+* 青空メロディーズ〜2nd melody〜（2024年7月24日、新宿村LIVE）<ref>{{Cite web ja |title=女子野球チーム『青空メロディーズ』オフィシャルサイト {{!}} お知らせ |url=https://aozora-melodies.com/news/aozora-melodies.com |website=女子野球チーム『青空メロディーズ』オフィシャルサイト {{!}} お知らせ |date=2024-05-24 |access-date=2024-07-21}}</ref>
+
+==== CM・広告 ====
+* [[ヨドバシカメラ]]（いずれも2004年ごろ）
+** [[ヨドバシ博多|マルチメディア博多]]
+** マルチメディア[[川崎ルフロン]]「ホークスの川﨑も応援します篇」
+* 株式会社アトラックス パルテノンマンション（2004年12月 - 2005年3月ごろ）
+* [[タカミヤ (福岡県)|タカミヤ]] - [[釣具のポイント]]（釣り用品チェーン）
+* [[西日本鉄道]] - かつては、ライバル球団・[[埼玉西武ライオンズ]]の前身・西鉄ライオンズの親会社だった。
+* [[サントリーフーズ|ゲータレード]]（[[朝青龍明徳]]、[[阿部勇樹]]、[[澤野大地]]、[[平光清]]などと共演）
+* [[ソフトバンクモバイル]]
+** [[ホワイトプラン]]「ホワイト・バット篇」「ホワイト・身長篇」（[[2007年]]1月、[[松中信彦]]、[[斉藤和巳]]、[[和田毅]]と共演）
+** [[911SH]]、[[911T]]（2007年3月17日、斉藤和巳、[[的場直樹]]と共演）
+* 株式会社THINC ホワイトスリー（体臭、口臭、便臭対策用[[健康食品]]）
+* 財団法人[[日本防炎協会]]（2008年10月、防炎品普及啓発用ポスター）
+* [[ACジャパン|公共広告機構]] 「川﨑選手、キーパーになる」（2008年〈九州地域限定〉、[[松田宣浩]]、[[山崎勝己]]、[[大場翔太]]と共演） - 現役のホークスの選手では[[和田毅]]以来のCM起用である。
+* [[ポカリスエット]]（2009年、[[中島裕之]]と共演）
+* [[キリン (企業)|キリン]] [[氷結 (チューハイ)|氷結]]（2017年）
+* [[国民健康保険団体連合会]]（九州地方<!--佐賀、長崎、福岡-->）（2017年12月 - 2018年11月）<ref>{{Cite web ja |url=http://www.city.uto.kumamoto.jp/q/aview/52/15594.html |title=国民健康保険に関するテレビCMについて(川崎宗則さん出演) |website=[[宇土市]] |date=2017-12-01 |accessdate=2018-03-26}}</ref>
+
+=== 書籍 ===
+==== 著書 ====
+* {{Cite book|和書|title=逆境を笑え 野球小僧の壁に立ち向かう方法|publisher=[[文藝春秋]]|year=2014|month=3|isbn=978-4163900414|url=https://books.bunshun.jp/ud/book/num/9784163900414}}
+* {{Cite book|和書|title=閃きを信じて ～Don't think too much～|publisher=[[ぴあ]]|year=2016|month=3|isbn=978-4835628837|url=http://piabook.com/shop/g/g9784835628837/}}
+* {{Cite book|和書|title=「あきらめる」から前に進める。|publisher=[[KADOKAWA]]|year=2022|month=3|isbn=978-4046056665|url=https://www.kadokawa.co.jp/product/322111000857/}}
+
+; 共著
+* {{Cite book|和書|title=証言 佐々木朗希「完全試合」全投球』|publisher=[[宝島社]]|year=2022|month=7|isbn=978-4299032348|url=https://tkj.jp/book/?cd=TD032348}}（[[槙原寛己]]・[[吉井理人]]・[[五十嵐亮太]]との共著）
+
+==== 関連書籍 ====
+* {{Cite book|和書|title=52(fifty two)川﨑宗則：オフィシャルbook|author=橋本清|authorlink=橋本清|publisher=[[徳間書店]]|year=2010|month=3|isbn=978-4198629229}}
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist}}
+=== 出典 ===
+{{Reflist|3|refs=
+<ref name="MLBStats">[[#MLBStats|MLB公式プロフィール]]参照。2017年2月8日閲覧。</ref>
+}}
+
+== 関連項目 ==
+* [[鹿児島県出身の人物一覧]]
+* [[福岡ソフトバンクホークスの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 K]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[日本人のマイナーリーグ選手一覧]]
+* [[栃木ゴールデンブレーブスの選手一覧]]
+
+== 外部リンク ==
+{{Commonscat|Munenori Kawasaki}}
+{{Anchors|MLBStats}}{{MLBstats |mlb=493128 |espn=32047 |br=k/kawasmu01 |fangraphs=13047 |cube=53323 |brm=kawasa001mun}}
+* [https://www.milb.com/player/munenori-kawasaki-493128 Munenori Kawasaki stats] MiLB.com {{en icon}}
+{{NPB|41345111|川﨑宗則}}
+{{BASEBALLstats|cpbl=0000002031}}
+* {{Official website|https://www.munenori-kawasaki.com/|川﨑宗則オフィシャルホームページ}}
+* {{Instagram|mune.kawasaki.official|川﨑宗則OFFICIAL Instagram}}
+* {{YouTube channel|title=宗チャンネル / 川﨑宗則|user=channel/UC85NQwArVIqCbDzfWVlK46A}}
+
+{{栃木ゴールデンブレーブス}}
+{{Navboxes|title=業績
+|list1=
+{{日本プロ野球交流戦MVP}}
+{{パシフィック・リーグ最多安打}}
+{{パシフィック・リーグ盗塁王}}
+{{パシフィック・リーグ ベストナイン (遊撃手)}}
+{{パシフィック・リーグ ゴールデングラブ (遊撃手)}}
+}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#006; color:#fff;
+|list1=
+{{第15回IBAFインターコンチネンタルカップ日本代表}}
+{{2006 ワールド・ベースボール・クラシック 日本代表}}
+{{2007 アジア野球選手権大会 日本代表}}
+{{北京オリンピック野球日本代表}}
+{{2009 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{福岡ダイエーホークス1999年ドラフト指名選手}}
+{{Normdaten}}
+
+{{baseball-biography-stub}}
+{{リダイレクトの所属カテゴリ
+|header=この記事は以下のカテゴリでも参照できます
+|redirect1=サツロー
+|1-1=人物の愛称
+|1-2=野球の愛称
+|redirect2=薩摩のイチロー
+|2-1=人物の愛称
+|2-2=野球の愛称
+|redirect3=ムネリン
+|3-1=人物の愛称
+|3-2=野球の愛称
+|redirect4=鷹のプリンス
+|4-1=人物の愛称
+|4-2=野球の愛称
+}}
+
+{{デフォルトソート:かわさき むねのり}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:在カナダ外国人の野球選手]]
+[[Category:在台外国人の野球選手]]
+[[Category:福岡ソフトバンクホークス及びその前身球団の選手]]
+[[Category:シアトル・マリナーズの選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:トロント・ブルージェイズ傘下の選手]]
+[[Category:トロント・ブルージェイズの選手]]
+[[Category:シカゴ・カブス傘下の選手]]
+[[Category:シカゴ・カブスの選手]]
+[[Category:味全ドラゴンズ及び味全棒球隊の選手]]
+[[Category:栃木ゴールデンブレーブスの選手]]
+[[Category:盗塁王 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:アジアシリーズ選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2006 ワールド・ベースボール・クラシック選手]]
+[[Category:2009 ワールド・ベースボール・クラシック選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:2008年北京オリンピック出場選手]]
+[[Category:日本の野球指導者]]
+[[Category:日本のバスケットボールに関する人物]]
+[[Category:野球解説者]]
+[[Category:鹿児島県立鹿児島工業高等学校出身の人物]]
+[[Category:在カナダ日本人]]
+[[Category:在台日本人]]
+[[Category:鹿児島県出身のスポーツ選手]]
+[[Category:姶良市出身の人物]]
+[[Category:1981年生]]
+[[Category:存命人物]]

@@ -1,0 +1,412 @@
+{{current sports transaction}}
+{{記事名の制約|title={{JIS2004フォント|伊藤大&#xfa45;}}}}
+{{Infobox baseball player
+| 選手名 = {{JIS2004フォント|伊藤 大&#xfa45;}}
+| 所属球団 = 北海道日本ハムファイターズ
+| 役職 = 
+| 背番号 = 17
+| 画像 =Hiromi Ito Fighters2026.jpg
+| 画像サイズ = 260
+| 画像説明 = 2026年9月19日 [[エスコンフィールドHOKKAIDO]]
+| 国籍 = {{JPN}}
+| 出身地 = [[北海道]][[茅部郡]][[鹿部町]]
+| 生年月日 = {{生年月日と年齢|1997|8|31}}
+| 没年月日 = 
+| 身長 = 176
+| 体重 = 85
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2020}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = 2021年3月31日
+| 最終出場 = 
+| 年俸 = 3億4000万円（2026年）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/team/koukai-fighters.html |title=日本ハム - 契約更改 - プロ野球 |website=日刊スポーツ |date= |accessdate=2025-12-28}}</ref>
+| 経歴 = 
+* [[駒澤大学附属苫小牧高等学校]]
+* [[駒澤大学硬式野球部|駒澤大学]]（中退）
+* [[北洋大学|苫小牧駒澤大学]]
+* [[北海道日本ハムファイターズ]] (2021 - )
+|代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2020年東京オリンピックの野球競技|2021年]]
+| WBC = [[2023 ワールド・ベースボール・クラシック|2023年]]、[[2026 ワールド・ベースボール・クラシック|2026年]]
+}}
+{{Infobox YouTube personality
+| name = 伊藤 大海
+| logo = 
+| logo caption = 
+| image = 
+| caption = 
+| birth_name = 
+| birth_date = {{生年月日と年齢|1997|8|31}}
+| birth_place = {{JPN}}<br />[[北海道]][[茅部郡]][[鹿部町]]
+| death_date = 
+| death_place = 
+| nationality = 
+| occupation = [[プロ野球選手]]
+| website = 
+| pseudonym = 
+| channel_name = 
+| channel_url = UCpIOCEle_INP9TnXHrsR8AQ
+| channel_display_name = 伊藤大海チャンネル
+| channel_direct_url = 
+| years_active = 2019年10月21日 -
+| genre = [[スポーツ]]
+| subscribers = 2.09万人
+| subscriber_date = 
+| views = 78.7万回
+| view_date = 
+| network = 
+| associated_acts = 
+| catchphrase(s) = 
+| silver_button = 
+| silver_year = 
+| gold_button = 
+| gold_year = 
+| diamond_button = 
+| diamond_year = 
+| ruby_button = 
+| ruby_year = 
+| stats_update = {{dts|2026-10-12}}
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalCompetition|[[オリンピックの野球競技|オリンピック]]}}
+{{MedalGold|[[2020年東京オリンピックの野球競技|2020]]|野球}}
+{{MedalBottom}}
+'''伊藤 大海'''（いとう ひろみ、[[1997年]][[8月31日]] - ）は、[[北海道]][[茅部郡]][[鹿部町]]出身の[[プロ野球選手]]（[[投手]]）。右投左打。[[北海道日本ハムファイターズ]]所属。
+
+名前の正確な表記は旧字体を使用した「{{JIS2004フォント|大&#xFA45;}}」<ref>{{Cite tweet |number=1418050548599644167 |title=海の日！ |user=hiromi151 |author=伊藤大海 |accessdate=2022-02-24}}</ref><ref>{{Cite web ja |url=https://npb.jp/bis/players/51355153.html |title=個人年度別成績 |website=NPB.jp 日本野球機構 |date= |accessdate=2022-06-29}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+祖父と父が[[タコ箱]][[漁師]]の家系<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210219-PHLG5TU3NJKC3F5VVIDGCTW65I/ |title=日本ハムＤ１位・伊藤、祖父と父はタコつぼ漁師　「元気なうちは」まだ継ぐつもりはない |website=SANSPO.COM |date=2021-02-19 |accessdate=2021-02-20 |page=1}}</ref>に次男として生まれる。父は同郷の元[[プロ野球選手]]・[[盛田幸妃]]と同級生であり、幼少期には盛田から直接指導を受けたこともある<ref name="hochi20201026">{{Cite web ja |url=https://hochi.news/articles/20201026-OHT1T50270.html?page=1 |title=【日本ハム】球団初 道産子ドラ１の伊藤大海、新球場開幕投手に名乗り |website=スポーツ報知 |date=2020-10-27 |accessdate=2021-09-08}}</ref>。
+
+小学校では鹿部クラップーズに<ref name="sponichi20201026">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/10/26/kiji/20201026s00001728421000c.html |title=日本ハム、苫小牧駒大・伊藤を単独1位指名　北海道で花開いた　23歳の侍守護神 |website=スポーツニッポン |date=2020-10-26 |accessdate=2021-01-17}}</ref>、中学校では函館東シニアに所属した{{R|sponichi20201026}}。
+
+中学卒業後は[[駒澤大学附属苫小牧高等学校]]に入学し、2年春に[[第86回選抜高等学校野球大会]]へ出場。初戦の[[創成館高等学校]]戦で完封勝利を挙げた。1学年下には[[若林楽人]]がいた。
+
+その後は[[駒澤大学]]に進学し[[駒澤大学硬式野球部|硬式野球部]]へ入部したが、「4年間プレーするビジョンを描けなかった」として1年時の10月に中途退学{{R|sponichi20201026}}<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/hs_other/2020/06/20/___split_42/ |title=「キャッチボールは必要？」。ドラフト候補が考えたいきなり全力投球の調整法 |website=web Sportiva |date=2020-06-20 |accessdate=2021-09-08}}</ref>。翌春に苫小牧駒澤大学（現・[[北洋大学]]）へ再入学した。[[北海道学生野球連盟]]の規定で公式戦への出場が1年間できなかったが{{R|sponichi20201026}}、この間を強化期間と位置付けてトレーニングを積み、2年時に公式戦デビューを果たしてリーグ戦で6勝を記録すると、大学日本代表に選出されて3年時に抑えを務めた{{R|sponichi20201026}}。
+
+{{by|2020年}}10月26日に行われた[[2020年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]では、[[北海道日本ハムファイターズ]]から1位指名を受け{{R|hochi20201026}}、契約金1億円＋出来高払い、[[年俸]]1500万円（金額は推定）で入団に合意した<ref>{{Cite web ja |url=https://hochi.news/articles/20201201-OHT1T50165.html?page=1 |title=【日本ハム】ドラフト1位伊藤大海が苫小牧漁港で仮契約 名産のホッキ貝を手に飛躍誓う |website=スポーツ報知 |date=2020-12-01 |accessdate=2021-09-08}}</ref>。日本ハムが北海道に移転した2004年から初めてとなる、北海道出身のドラフト1位入団選手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012130000563.html |title=日本ハム１位伊藤大海 目指す「17」を永久欠番に |website=日刊スポーツ |date=2020-12-13 |accessdate=2021-02-11}}</ref>。[[野球の背番号|背番号]]は'''17'''<ref name="fighters20201213">{{Cite web ja |url=https://www.fighters.co.jp/news/detail/00002998.html |title=北広島市で2020年新入団発表を開催 |website=北海道日本ハムファイターズ |date=2020-12-13 |accessdate=2025-03-09}}</ref>。
+
+=== 日本ハム時代 ===
+[[File:Fs Itoh Hiromi 20211007.jpg|thumb|200px|2021年10月7日 [[大阪ドーム|京セラドーム大阪]]]]
+'''{{by|2021年}}'''は開幕ローテーション入りを果たし、3月31日の[[埼玉西武ライオンズ]]戦でプロ初登板初先発。6回4安打1失点、毎回の8奪三振と好投するも勝敗はつかなかった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/04/01/kiji/20210401s00001173177000c.html |title=日本ハム・ドラ1伊藤　プロ初登板で6回1失点好投、コーチも舌巻く器用さと大胆さで堂々投球 |website=スポーツニッポン |date=2021-04-01 |accessdate=2021-09-08}}</ref>。その後は球団記録・NPB新人記録である[[木田勇]]の「初登板の初回から23イニング連続奪三振」に並ぶ快投を続けたが、なかなか勝ち星に恵まれなかった<ref>{{Cite web ja |url=https://hochi.news/articles/20210421-OHT1T50247.html?page=1 |title=【日本ハム】伊藤大海のプロ初勝利が９回２死から消滅　守護神・杉浦が逆転サヨナラ２ラン被弾 |website=スポーツ報知 |date=2021-04-21 |accessdate=2021-09-08}}</ref>。4月28日の[[福岡ソフトバンクホークス]]戦でも6回4安打無失点と好投し、5試合目の先発登板でようやくプロ初勝利を挙げた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210429-ZX7GRGLM4FM6ZM4XD5RRYZTSHM/ |title=日本ハムＤ１位・伊藤、全５戦ＱＳ男ようやくプロ１勝　３連勝導いた６回０封 |website=サンスポ |date=2021-04-29 |accessdate=2021-09-08}}</ref>。交流戦では3勝・防御率0.90で2冠に輝き日本生命賞を受賞すると<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/17/kiji/20210617s00001173317000c.html |title=交流戦史上初の新人投手2冠の日本ハム・伊藤　日本生命賞受賞「素直にうれしい」 |website=スポーツニッポン |date=2021-06-17 |accessdate=2021-09-08}}</ref>、5月28日の[[中日ドラゴンズ]]戦から7月9日の[[千葉ロッテマリーンズ]]戦までの6試合で6勝を記録<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210710-RZCIHTGKJZINDHBUV5QFIEQVWE/ |title=日本ハムＤ１位・伊藤、７回０封７勝　西崎以来３４年ぶり新人６連勝 |website=サンスポ |date=2021-07-10 |accessdate=2021-09-08}}</ref>。東京オリンピックではリリーフとして活躍し（[[#東京オリンピック|詳細後述]]）、レギュラーシーズン再開後は調整登板を経ずに一軍で先発起用となったが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108160000828.html |title=「肝っ玉侍」日本ハム伊藤大海が後半戦初先発へ　五輪で武器の精神力再認識 |website=日刊スポーツ |date=2021-08-17 |accessdate=2023-06-17}}</ref>、先発予定試合が2連続で雨天中止となるハプニングに見舞われた<ref>{{Cite web ja |url=https://hochi.news/articles/20210819-OHT1T51101.html?page=1 |title=【日本ハム】オリックス戦は天候不良で中止　伊藤大海の五輪後初先発はお預け |website=スポーツ報知 |date=2021-08-19 |accessdate=2023-06-17}}</ref>。後半戦初先発となった8月20日の[[東北楽天ゴールデンイーグルス]]戦では自己ワーストとなる10安打6失点を喫したが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/08/21/kiji/20210821s00001173446000c.html |title=日本ハム・伊藤　五輪後初先発も5回を投げて自己ワースト10安打6失点で自身7連勝ならず |website=スポーツニッポン |date=2021-08-21 |accessdate=2021-09-08}}</ref>、同29日の西武戦では9回4安打3四球9奪三振無失点、自己最多となる134球の熱投でプロ初完投・初完封を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/08/30/kiji/20210830s00001173174000c.html |title=日本ハム・伊藤大海　初完投が初完封！新人トップ8勝目　新人王争いオリ宮城を猛追 |website=スポーツニッポン |date=2021-08-30 |accessdate=2021-09-08}}</ref>。レギュラーシーズン最終戦かつ[[栗山英樹]]監督が指揮を執る最後の試合となった10月30日のロッテ戦では7回1失点の好投で10勝目を挙げ、パ・リーグ新人で唯一の2桁勝利を達成。球団新人としては2006年の[[八木智哉]]以来であった<ref>{{Cite web ja |url=https://hochi.news/articles/20211030-OHT1T51148.html?page=1 |title=【日本ハム】伊藤大海が７度目挑戦で２ケタ勝利　規定投球回も到達 |website=スポーツ報知 |date=2021-10-30 |accessdate=2021-10-30}}</ref>。ルーキーイヤーは一軍で23試合全てに先発登板して17度の[[クオリティ・スタート|QS]]を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202110300001026.html |title=日本ハム伊藤大海「少しでも恩返し出来たのなら」球団15年ぶり新人２桁勝利 |website=日刊スポーツ |date=2021-10-30 |accessdate=2021-10-30}}</ref>。安定した投球で年間を通して先発ローテーションを守り、規定投球回に到達し、10勝9敗・防御率2.90と好成績を残した<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=49712 |title=【2021主力選手通信簿｜日本ハム】東京五輪でも活躍の伊藤は納得の最高評価。だが、西川や大田らは不甲斐ない結果に＜SLUGGER＞ |website=THE DIGEST |date=2021-12-03 |accessdate=2022-02-26}}</ref>。オフに2600万円増の推定年俸4100万円で契約を更改し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112070000644.html |title=日本ハム伊藤大海4100万円サイン「プロ野球選手の流れも勉強できた」 |website=日刊スポーツ |date=2021-12-07 |accessdate=2021-12-08}}</ref>、[[NPB AWARDS|NPB AWARDS 2021]]では13勝4敗、防御率2.51を残した[[宮城大弥]]に最優秀新人は譲ったが、パ・リーグの[[最優秀新人 (日本プロ野球)|新人特別賞]]を受賞した<ref>{{Cite web ja |url=https://hochi.news/articles/20211215-OHT1T51142.html?page=1 |title=【日本ハム】伊藤大海が新人特別賞を受賞「苦しい時期もありましたが、少しは報われたかな」 |website=スポーツ報知 |date=2021-12-15 |accessdate=2021-12-15}}</ref>{{Efn2|パ・リーグの新人特別賞は9年ぶり、球団では[[片岡篤史]]以来29年ぶり4人目<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/114110/ |title=史上最も熱い新人王争い。過去の新人王＆新人特別賞を振り返り激戦の行方を占う【プロ野球新人王2021】 |website=ベースボールチャンネル |date=2021-12-14 |accessdate=2022-02-26}}</ref>。}}。
+
+'''{{by|2022年}}'''は1月30日に無症状ながら新型コロナウイルス陽性判定を受け<ref>{{Cite web ja |url=https://baseballking.jp/ns/310676/ |title=日本ハムが3投手の新型コロナ陽性を発表…上沢、伊藤、田中はキャンプ地で自主隔離 |website=BASEBALL KING |date=2022-01-30 |accessdate=2022-03-28}}</ref>、春季キャンプに出遅れたものの、開幕一軍入りを果たした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202203240000877.html |title=【一覧】パ・リーグ開幕1軍登録選手 |website=日刊スポーツ |date=2022-03-24 |accessdate=2022-03-28}}</ref>。ソフトバンクとの開幕カードは[[新庄剛志|BIGBOSS]]の方針で小刻みな継投が行われ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/27/kiji/20220327s00001173021000c.html |title=日本ハム・新庄監督　2戦連続マシンガン継投　方程式づくりが目的と明かす |website=スポーツニッポン |date=2022-03-27 |accessdate=2022-03-28}}</ref>、伊藤は開幕戦で4番手として5回裏から登板。これがレギュラーシーズンでは初のリリーフ登板となり<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/25/kiji/20220325s00001173789000c.html |title=新庄BIGBOSS“奇策”ズバリ　伊藤大海、プロ入り初の中継ぎ登板　4番手で5回から登板 |website=スポーツニッポン |date=2022-03-25 |accessdate=2022-03-28}}</ref>、2イニングを無失点に抑え、プロ初ホールドを挙げた<ref>{{Cite web ja |url=https://npb.jp/bis/2022/games/s2022032500583.html |title=2022年3月25日 【公式戦】 試合結果 （福岡ソフトバンクvs北海道日本ハム） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-03-28}}</ref>。4月2日の[[オリックス・バファローズ]]戦でシーズン初先発となり、6回2失点と試合を作るも敗戦投手<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/03/kiji/20220403s00001173140000c.html |title=日本ハム・大海　今季初先発6回2失点も悔しい初黒星「降りることなく投げ切りたかった」 |website=スポーツニッポン |date=2022-04-03 |accessdate=2022-07-02}}</ref>。続く同8日の楽天戦では自己ワーストの6四死球を与え、6回3失点で敗戦投手となった<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/453050 |title=【日本ハム】伊藤が四球禍からの脱却目指す「2戦2敗のピッチャーなので。6四死球やばいなってずっと思ってます」 |website=中日スポーツ |date=2022-04-15 |accessdate=2022-07-02}}</ref>。4月15日の先発予定試合が雨天中止となり、翌16日のロッテ戦は自身初のスライド登板となったものの<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/15/kiji/20220415s00001173558000c.html |title=日本ハム伊藤大海　前回登板制球難の悪夢に「きのう寝られなかったので…」あすは雪辱果たす |website=スポーツニッポン |date=2022-04-15 |accessdate=2022-07-02}}</ref>、5回3失点（自責点2）でシーズン初勝利を挙げた<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/454507 |title=「不快な思いをさせ…」球審からおしかりの伊藤大海、再度の“土下座”にファンはドンマイ【日本ハム】 |website=中日スポーツ |date=2022-04-16 |accessdate=2022-07-02}}</ref>。その後もやや不安定な投球が続いたが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/22/kiji/20220422s00001173664000c.html |title=新庄日本ハム今季最多12得点　万波！近藤！石井！だ3発　大海は10安打浴びるも粘投2勝目 |website=スポーツニッポン |date=2022-04-22 |accessdate=2022-07-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/05/06/kiji/20220506s00001173092000c.html |title=日本ハム・大海　6回途中6失点で3敗目「イニングの途中でマウンドを降りる形になり、悔しい」 |website=スポーツニッポン |date=2022-05-06 |accessdate=2022-07-02}}</ref>、5月13日のソフトバンク戦では9回3安打2四球6奪三振無失点の好投でシーズン初の完封勝利<ref>{{Cite web ja |url=https://baseballking.jp/ns/323519/ |title=日本ハム・伊藤大海が今季初完封で4勝目　鷹・千賀との至極の投手戦を制す |website=BASEBALL KING |date=2022-05-13 |accessdate=2022-07-02}}</ref>。続く同20日の西武戦でも7回2失点と好投して勝利投手となるなど<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/05/21/kiji/20220521s00001173144000c.html |title=日本ハム・大海「粗品の呪い」はねのけリーグトップタイ5勝目 |website=スポーツニッポン |date=2022-05-21 |accessdate=2022-07-02}}</ref>調子が上向いたが、6月2日の[[広島東洋カープ]]戦の3回裏に打球が右足すねに直撃<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/06/02/0015353899.shtml |title=日本ハム・伊藤　打球直撃でスタンドどよめき　ど根性続投、ピンチ切り抜ける |website=デイリースポーツ |date=2022-06-02 |accessdate=2022-07-02}}</ref>。志願の続投で4回まで無失点に抑えるも、5回裏に2者連続四球を与えて降板となり、リリーフ陣がこの回に逆転を許したことで敗戦投手となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/03/kiji/20220602s00001173873000c.html |title=日本ハム・伊藤　打球直撃続投も5回に連続四球与え無念の降板 |website=スポーツニッポン |date=2022-06-03 |accessdate=2022-07-02}}</ref>。6月6日に出場選手登録を抹消され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/06/kiji/20220606s00001173456000c.html |title=日本ハム・伊藤が出場選手登録抹消　2日の広島戦で右足に打球直撃 |website=スポーツニッポン |date=2022-06-06 |accessdate=2022-07-02}}</ref>、同18日のロッテ戦で一軍復帰を果たし、6回3失点と粘投したものの敗戦投手<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=4591 |title=大海「悔しいですね」2週間ぶり復帰戦で今季5敗目 |website=道新スポーツ |date=2022-06-18 |accessdate=2022-07-02}}</ref>。続く6月25日のソフトバンク戦でも6回2失点と試合を作るも打線の援護が無く、自身3連敗となったが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/25/kiji/20220625s00001173637000c.html |title=日本ハム　零封負けで今季初の7連敗…伊藤は6回2失点ながら打線の援護なく6敗目 |website=スポーツニッポン |date=2022-06-25 |accessdate=2022-07-02}}</ref>、7月2日のオリックス戦では9回5安打4四球4奪三振無失点と好投し、シーズン2度目の完封勝利を挙げた<ref>{{Cite web ja |url=https://baseballking.jp/ns/329756/ |title=日本ハム、オリ山本攻略で連勝　代打・上川畑が大仕事、伊藤は完封で6勝目 |website=BASEBALL KING |date=2022-07-02 |accessdate=2022-07-02}}</ref>。9月2日の楽天戦でシーズン10勝目を挙げ、球団では34年ぶり（1988年の[[西崎幸広]]以来）となる新人から2年連続2桁勝利を達成するも<ref>{{Cite web ja |url=https://hochi.news/articles/20220902-OHT1T51208.html?page=1 |title=【日本ハム】伊藤大海が球団３４年ぶりの新人から２年連続２ケタ勝利到達 |website=スポーツ報知 |date=2022-09-01 |accessdate=2022-09-01}}</ref>、同5日にBIGBOSSは「多分先発だからペース配分している。1回だけならおもしろいんじゃないかな」と伊藤のクローザー適正テストを行う考えを公表<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/09/06/0015613803.shtml |title=新庄Ｂボス　伊藤大海の抑えテスト構想を明かす「２、３年で３億円いける」 |website=デイリースポーツ |date=2022-09-06 |accessdate=2022-09-26}}</ref>。本人の先発希望もあり、一度は白紙となったが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202209180000596.html |title=【日本ハム】新庄監督、伊藤大海の“抑えテスト”を断念　本人の「希望は先発」受け入れ白紙に |website=日刊スポーツ |date=2022-09-18 |accessdate=2022-09-26}}</ref>、9月24日の西武戦でベンチ入りし、BIGBOSSは再度伊藤を抑えで起用する方針を明かすと<ref>{{Cite web ja |url=https://hochi.news/articles/20220924-OHT1T51290.html?page=1 |title=【日本ハム】ビッグボスが伊藤大海を抑え起用へ　１度は白紙も「気が変わった。ちょっと見てみたい」 |website=スポーツ報知 |date=2022-09-24 |accessdate=2022-09-26}}</ref>、同26日の楽天戦では1点リードの9回表に登板し、2奪三振を含む三者凡退の内容でプロ初セーブを記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/09/26/kiji/20220926s00001173573000c.html |title=日本ハム・新庄監督が有言実行　救援テストで伊藤大海がプロ初セーブ！1点差9回に完璧救援 |website=スポーツニッポン |date=2022-09-26 |accessdate=2022-09-26}}</ref>。BIGBOSSも「力あるでしょ？やっぱり真っすぐで、ああやって空振りが取れるっていうね」と大絶賛した一方、連投への耐性やリリーフとしての体力面が未知数であることから、翌年の起用法については明言を避けた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/09/26/0015672920.shtml |title=新庄ビッグボス　「体力的にどうなのかも分からない」　伊藤の来季抑え起用は明言せず |website=デイリースポーツ |date=2022-09-26 |accessdate=2022-10-08}}</ref>。この年は2年連続となる規定投球回に到達し、26試合（23先発）の登板で10勝9敗1ホールド1セーブ・防御率2.95を記録した<ref>{{Cite web ja |url=https://npb.jp/bis/2022/stats/pit_p.html |title=2022年度 パシフィック・リーグ 個人投手成績（規定投球回以上） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-10-08}}</ref>。オフの11月に開催された侍ジャパンシリーズ2022の日本代表に選出されており<ref>{{Cite web ja |url=https://baseballking.jp/ns/342345/ |title=侍ジャパン、11月の強化試合代表メンバーを発表　栗山監督「ベストメンバーを選んだつもり」 |website=BASEBALL KING |date=2022-10-04 |accessdate=2022-12-08}}</ref>、同シリーズの最終戦は[[札幌ドーム]]で開催され<ref>{{Cite web ja |url=https://hochi.news/articles/20221110-OHT1T51260.html?page=1 |title=【侍ジャパン】完封白星でＷＢＣ本戦に向け４戦全勝フィニッシュ　佐々木朗希４回無失点　岡本和真＆塩見泰隆が猛打賞 |website=スポーツ報知 |date=2022-11-10 |accessdate=2022-12-08}}</ref>、この年限りでの本拠地移転が決まっている札幌ドームのマウンドで、1イニングを三者凡退に抑えてシーズンを終えた<ref>{{Cite web ja |url=https://baseballking.jp/ns/346948/ |title=侍J伊藤大海「感慨深い」札幌ラス投　来春WBCへ「気持ちは人一倍ある」 |website=BASEBALL KING |date=2022-11-11 |accessdate=2022-12-08}}</ref>。オフに4400万円増となる推定年俸8500万円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/12/08/0015874449.shtml |title=日本ハム・伊藤大海　大幅アップの８５００万円で更改　来季は「支配者」に |website=デイリースポーツ |date=2022-12-08 |accessdate=2022-12-08}}</ref>。
+
+'''{{by|2023年}}'''は開幕前に開催された第5回WBCでリリーフとして活躍し（[[#第5回WBC|詳細後述]]）、開幕まで1週間を切った3月24日にチームへ合流した<ref>{{Cite web ja |url=https://hochi.news/articles/20230325-OHT1T51046.html?page=1 |title=【日本ハム】ＷＢＣ優勝に貢献した伊藤大海がチームに合流「優勝に向かう」 |website=スポーツ報知 |date=2023-03-25 |accessdate=2023-06-17}}</ref>。本人の強い希望もあってチームでは先発起用となり<ref>{{Cite web ja |url=https://hochi.news/articles/20230204-OHT1T51258.html?page=1 |title=【日本ハム】伊藤大海は先発起用か…金村暁氏が「ＧＡＯＲＡ」で言及 |website=スポーツ報知 |date=2023-02-04 |accessdate=2023-06-17}}</ref>、二軍での調整登板を経て、開幕5試合目のロッテ戦でシーズン初登板初先発<ref>{{Cite web ja |url=https://hochi.news/articles/20230403-OHT1T51243.html?page=1 |title=【日本ハム】伊藤大海、５日今季初登板初先発　ＷＢＣの「疲れはない」スピード調整も「大丈夫そう」 |website=スポーツ報知 |date=2023-04-03 |accessdate=2023-06-17}}</ref>。この試合は5回無失点で勝敗は付かなかったが<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230405-J3V7AXBP6RKJVBJWWHK7IQ2QSM/ |title=日本ハム・伊藤大海　今季初先発で５回３安打無失点も勝ち負けつかず「次はいいリズムをもってこられるように」 |website=サンスポ |date=2023-04-05 |accessdate=2023-06-17}}</ref>、その後は乱調が続き<ref>{{Cite web ja |url=https://hochi.news/articles/20230412-OHT1T51308.html?page=1 |title=【日本ハム】伊藤大海が７回途中５失点で今季初黒星「やりたいことが出来なかったのが悔しい」 |website=スポーツ報知 |date=2023-04-12 |accessdate=2023-06-17}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/04/19/0016262532.shtml |title=日本ハム・伊藤　２敗目に「魂を燃やしきれていない」次戦へ「自分がしっかりすればチームもいい方向に行く」 |website=デイリースポーツ |date=2023-04-19 |accessdate=2023-06-17}}</ref>、4月25日のオリックス戦でも4回0/3を6安打5四球6失点という内容で敗戦投手<ref>{{Cite web ja |url=https://npb.jp/bis/2023/games/s2023042501373.html |title=2023年4月25日 【公式戦】 試合結果 （北海道日本ハムvsオリックス） |website=NPB.jp 日本野球機構 |date= |accessdate=2023-06-17}}</ref>。防御率5.82で開幕3連敗となった<ref>{{Cite web ja |url=https://baseballking.jp/ns/368889/ |title=日本ハム、逆転負けで今季ワースト借金9…伊藤6失点KOで3敗目、防御率5.82 |website=BASEBALL KING |date=2023-04-25 |accessdate=2023-06-17}}</ref>。開幕時はリリーフだった[[北山亘基]]<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/04/14/0016242431.shtml |title=日本ハム・新庄監督　北山を先発に配置転換「面白いかなと思って」北山自身も「ありがたいこと」 |website=デイリースポーツ |date=2023-04-14 |accessdate=2023-06-17}}</ref>・[[鈴木健矢]]<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304160001220.html |title=【日本ハム】鈴木健矢が満塁ピンチ脱出の好投「チャンス生かしたい」20日ロッテ戦で今季初先発 |website=日刊スポーツ |date=2023-04-16 |accessdate=2023-06-17}}</ref>・[[コナー・メネズ|メネズ]]が先発へ転向したチーム事情もあり<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/28/kiji/20230428s00001173033000c.html |title=日本ハム・メネズが先発転向　30日ソフトバンク戦に登板濃厚　ポンセ＆金村離脱で白羽の矢 |website=スポーツニッポン |date=2023-04-28 |accessdate=2023-06-17}}</ref>、BIGBOSS改め[[新庄剛志]]監督は「次も悪かったら考える。他にも投げたいピッチャーはいるので<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304250001467.html |title=【日本ハム】６失点KO伊藤大海に新庄監督「次も悪かったら考える。他にも投げたいピッチャー」 |website=日刊スポーツ |date=2023-04-25 |accessdate=2023-06-17}}</ref>」と先発ローテーションの剥奪を示唆<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/25/kiji/20230426s00001173106000c.html |title=日本ハム・伊藤　5回途中6失点　新庄監督は「次もこういう投球だったら考える」 |website=スポーツニッポン |date=2023-04-26 |accessdate=2023-06-17}}</ref>。ただ、続く5月2日の西武戦で7回1失点と好投し、シーズン初勝利を挙げて<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230503-SCNQ6GZOX5N7FJMIPWCLMKJZQI/ |title=日本ハム・伊藤大海、やっと勝った　開幕３４日目「ラストチャンス」で！侍投手「先発」最遅 |website=サンスポ |date=2023-05-03 |accessdate=2023-06-17}}</ref>以降は復調し、6月17日の中日戦では7回3失点で勝利投手<ref>{{Cite web ja |url=https://full-count.jp/2023/06/17/post1397576/ |title=マルティネスが古巣撃ち決勝3ラン　日本ハムが2連勝でカード勝ち越し、伊藤大海3勝目 |website=Full-Count |date=2023-06-17 |accessdate=2023-06-17}}</ref>。また、5回表の第2打席では左中間へ適時二塁打を放ち、プロ初安打・初打点を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202306170000700.html |title=【日本ハム】伊藤大海がプロ初安打初打点「泥くさく」“本業”の投球は初回から乱調も持ち直す |website=日刊スポーツ |date=2023-06-17 |accessdate=2023-06-17}}</ref>。その後も先発ローテーションを回っていたが、後半戦初先発となった7月22日のオリックス戦で打球直撃の影響もあり、5回3失点で降板すると<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11005 |title=伊藤大海　左足に打球直撃も粘投　１点リード死守してリリーフにバトン |website=道新スポーツ |date=2023-07-22 |accessdate=2023-10-06}}</ref>、以降は2試合連続でノックアウトを喫した<ref>{{Cite web ja |url=https://hochi.news/articles/20230729-OHT1T51174.html?page=1 |title=【日本ハム】１点差負けで連勝は３でストップ　伊藤大海は自己最短３回４失点ＫＯ |website=スポーツ報知 |date=2023-07-29 |accessdate=2023-10-06}}</ref><ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11238 |title=伊藤　続く苦心のマウンド　五回途中ＫＯで４戦勝ちなし |website=道新スポーツ |date=2023-08-05 |accessdate=2023-10-06}}</ref>。続く8月12日のソフトバンク戦で7回無失点と好投し、勝利投手となって<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11362 |title=伊藤大海　好投の陰に先輩の助言「上沢さんのおかげです」　７回無失点で６勝目 |website=道新スポーツ |date=2023-08-12 |accessdate=2023-10-06}}</ref>以降は、自身初の無四球完封<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202308260001252.html |title=【日本ハム】伊藤大海が今季初完封で７勝目「抑えてやろうっていう気持ちに」野村の好返球に感謝 |website=日刊スポーツ |date=2023-08-26 |accessdate=2023-10-06}}</ref>を含む3試合連続完投を記録したが<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11679 |title=伊藤大海が３戦連続完投も８敗目　右腕を奮い立たせる本拠地ブルペンにある後輩たちからの〝メッセージ〟 |website=道新スポーツ |date=2023-09-02 |accessdate=2023-10-06}}</ref>、9月10日の西武戦では味方の失策に苛立ち、ベースカバーを怠るなど、6失点を喫して自己ワーストの2回1/3で降板となり、敗戦投手<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/09/10/0016796826.shtml |title=日本ハム　自己最短ＫＯの伊藤に建山コーチ苦言「エラーを引きずってイライラ」「改善しないと」 |website=デイリースポーツ |date=2023-09-10 |accessdate=2023-10-06}}</ref>。[[建山義紀]]投手コーチは「打たれる打たれないじゃない。エラーだったり、自分がコントロールできないことにイライラしている。投手としての責任を果たしていない。次の登板は決められない」と先発ローテーションの剥奪を示唆したが<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/766766 |title=建山投手コーチ、自滅ＫＯ伊藤大海にローテ剥奪示唆「投手としての責任を果たしていない」【日本ハム】 |website=中日スポーツ |date=2023-09-10 |accessdate=2023-10-06}}</ref>、中7日で9月18日のソフトバンク戦に先発すると、7回1失点と力投し、入団から3年連続となる規定投球回に到達<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11898 |title=７回１失点と力投した伊藤大海　規定投球回の到達に「体だけは丈夫。親に感謝しています」 |website=道新スポーツ |date=2023-09-18 |accessdate=2023-10-06}}</ref>。この年は24試合の先発登板で7勝10敗・防御率3.46という成績であった<ref>{{Cite web ja |url=https://npb.jp/bis/2023/stats/idp1_f.html |title=2023年度 北海道日本ハムファイターズ 個人投手成績（パシフィック・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2023-10-06}}</ref>。オフのファンフェスティバルでは、新庄監督から2024年シーズンの開幕投手に指名された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202311230001055.html |title=【日本ハム】新庄監督が伊藤大海を開幕投手に指名　ファン感で発表　伊藤「来年優勝しましょう」 |website=日刊スポーツ |date=2023-11-23 |accessdate=2024-03-29}}</ref>。12月5日の契約更改交渉では、2500万円増となる推定年俸1億1000万円でサインした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202312050000970.html |title=【日本ハム】伊藤大海2500万円増の１億1000万円　自主トレ「エスコンでやります」のワケ |website=日刊スポーツ |date=2023-12-06 |accessdate=2024-03-29}}</ref>。
+
+'''{{by|2024年}}'''は前年の予告通り、ロッテとの開幕戦でシーズン初登板初先発。6回4安打1四球9奪三振無失点の好投でシーズン初勝利を挙げた<ref>{{Cite web ja |url=https://pacificleague.com/news/59774 |title=北海道日本ハムが2019年以来の開幕戦勝利　伊藤大海は6回9奪三振0封 |website=パ・リーグ.com |date=2024-03-29 |accessdate=2024-03-29}}</ref>。3・4月は5試合の先発登板で3勝0敗・防御率1.41と好成績を収め、自身初の[[月間MVP (日本プロ野球)|月間MVP]]を受賞<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240510-WW2K6DP6HNIFLCC76A773ZNZ5U/ |title=日本ハム・伊藤大海が４年目で初の月間ＭＶＰ「実現できてよかった」 |website=サンスポ |date=2024-05-10 |accessdate=2024-06-13}}</ref>。5月に入ると、3試合連続で8安打3四死球と走者を背負う苦しい投球{{Efn2|5日のオリックス戦・6回2/3を3失点<ref name="pacific20240505">{{Cite web ja |url=https://pacificleague.com/news/61202 |title=北海道日本ハムが8回に一挙4得点！　終盤の逆転劇でカード勝ち越し |website=パ・リーグ.com |date=2024-05-05 |accessdate=2024-06-13}}</ref>→12日のロッテ戦・6回4失点<ref name="pacific20240512">{{Cite web ja |url=https://pacificleague.com/news/61456 |title=最後は水野達稀が決めた！　9回に3得点の北海道日本ハムサヨナラ勝利 |website=パ・リーグ.com |date=2024-05-12 |accessdate=2024-06-13}}</ref>→19日のロッテ戦・7回3失点（自責点2<ref name="pacific20240519">{{Cite web ja |url=https://pacificleague.com/news/61723 |title=岡大海がサヨナラ弾！　接戦を制した千葉ロッテカード勝ち越し |website=パ・リーグ.com |date=2024-05-19 |accessdate=2024-06-13}}</ref>）}}で敗戦投手の権利を持って降板したが、いずれもチームが試合終盤に同点に追いつき、黒星は免れた{{R|pacific20240505|pacific20240512|pacific20240519}}。6月5日の広島戦では0-1で迎えた6回裏に自身の悪送球もあって2点を失い<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/05/kiji/20240605s00001173544000c.html |title=日本ハム・伊藤　7回3失点で今季初黒星、自ら悪送球で追加点献上　チーム零敗で3連勝ならず |website=スポーツニッポン |date=2024-06-05 |accessdate=2024-06-13}}</ref>、7回3失点（自責点1）でシーズン初黒星。開幕からの連勝が4で止まったものの<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202406050001709.html |title=【日本ハム】伊藤大海、大谷翔平に並べず　開幕投手の無傷5連勝逃し「どっかのタイミングで」 |website=日刊スポーツ |date=2024-06-05 |accessdate=2024-06-13}}</ref>、続く同12日の中日戦では9回3安打無四死球7奪三振無失点、二塁を踏ませない快投<ref>{{Cite web ja |url=https://pacificleague.com/news/62597 |title=伊藤大海が今季初完封で5勝目！　投打がかみ合い北海道日本ハムが連敗ストップ |website=パ・リーグ.com |date=2024-06-12 |accessdate=2024-06-13}}</ref>でシーズン初完投初完封勝利を挙げた{{Efn2|球数は98球であり、100球未満の完封「[[マダックス (記録)|マダックス]]」を自身初めて達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/13/kiji/20240613s00001173077000c.html |title=日本ハム・伊藤大海　98球マダックス達成　球団ではダル以来の新人から4年連続完封勝利 |website=スポーツニッポン |date=2024-06-13 |accessdate=2024-06-13}}</ref>。}}。リーグ戦再開後は、7月28日の西武戦でも無四死球完封を記録した一方<ref>{{Cite web ja |url=https://npb.jp/bis/2024/games/s2024072801677.html |title=2024年7月28日 【公式戦】 試合結果 （北海道日本ハムvs埼玉西武） |website=NPB.jp 日本野球機構 |date= |accessdate=2024-10-08}}</ref>、6回以下を5失点以上と試合をつくれない登板も多く<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202406290000905.html |title=【日本ハム】今季ワースト４連敗…貯金ついに１　伊藤大海は自己最多７失点で２敗目 |website=日刊スポーツ |date=2024-06-29 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/7a825e00b22048c2a5d0a9608fa7fe06 |title=【日本ハム】4連敗で借金3...オリックスに抜かれ5位転落　直近10試合は1勝8敗1分　伊藤大海が6回途中5失点で3敗目 |website=日テレNEWS NNN |date=2024-07-07 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20240721-FASKN5ATWFJ7HOID67N4RG7V7A/ |title=日本ハム・伊藤大海が五回途中で５失点ＫＯ　それでも打線が奮起して前半戦を５連勝締め |website=サンスポ |date=2024-07-21 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://baseballking.jp/ns/443910/ |title=日本ハム、今季3度目の同一カード3連敗…3被弾の伊藤6回途中5失点で4敗目 |website=BASEBALL KING |date=2024-08-18 |accessdate=2024-10-08}}</ref>、特に得点圏での被本塁打が目立った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/29/kiji/20240629s00001173150000c.html |title=ソフトバンク・近藤健介「自分でも驚きのホームラン」2戦連発の13号3ラン！リーグ単独トップ |website=スポーツニッポン |date=2024-06-29 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20240707-OHT1T51145.html?page=1 |title=【オリックス】杉本裕太郎、勝ち越し２ラン！一挙４得点で逆転 |website=スポーツ報知 |date=2024-07-07 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://pacificleague.com/news/64107 |title=ソトが逆転の12号3ラン！　リーグ独走の62打点 |website=パ・リーグ.com |date=2024-07-21 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20240818-BUHURJ5OCFGNDPJTJY3X4Z6EP4/ |title=オリックス・杉本裕太郎が２打席連発　勝ち越し３ランに「力み過ぎないように力を抜くことを意識」 |website=サンスポ |date=2024-08-18 |accessdate=2024-10-08}}</ref>。ただ、本人も「勝たせてもらっているという印象がかなり強い」と話したように<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409030001733.html |title=【日本ハム】伊藤大海が自己最多の11勝目「勝たせてもらっている印象がかなり強い」 |website=日刊スポーツ |date=2024-09-04 |accessdate=2024-10-08}}</ref>、チームが好調なこともあってタイトル争いに加わり<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/09/kiji/20240909s00001173199000c.html |title=パ・リーグのし烈な最多勝争い！有原航平か、伊藤大海か、早川隆久か…ダークホースは？ |website=スポーツニッポン |date=2024-09-09 |accessdate=2024-10-08}}</ref>、シーズン終盤には2試合連続完封を記録<ref>{{Cite web ja |url=https://pacificleague.com/news/65755 |title=伊藤大海が9回4安打無四死球10奪三振0封！　サヨナラ勝利で今季3度目の完封を記録 |website=パ・リーグ.com |date=2024-09-10 |accessdate=2024-10-08}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409180001539.html |title=【日本ハム】伊藤大海プロ入り初２戦連続完封勝利「次も楽しみたい」勝利数、勝率で単独トップ |website=日刊スポーツ |date=2024-09-18 |accessdate=2024-10-08}}</ref>。9月26日の楽天戦では3試合連続完封こそ逃したが、1失点完投で自己最多の14勝目を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409260001446.html |title=【日本ハム】伊藤大海３試合連続完投でリーグトップ14勝目！　道産子開幕投手がCS決めた！！ |website=日刊スポーツ |date=2024-09-26 |accessdate=2024-10-08}}</ref>。9・10月は5試合の先発登板で4勝1敗・防御率1.32と好成績を収め、自身2度目の月間MVPを受賞<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202410220000238.html |title=【日本ハム】伊藤大海が３、４月に続き９、10月度の月間MVP受賞「真ん中は何してたのかな」 |website=日刊スポーツ |date=2024-10-22 |accessdate=2024-10-22}}</ref>。この年は26試合の先発登板で'''14勝'''5敗・防御率2.65<ref>{{Cite web ja |url=https://npb.jp/bis/2024/stats/pit_p.html |title=2024年度 パシフィック・リーグ 個人投手成績（規定投球回以上） |website=NPB.jp 日本野球機構 |date= |accessdate=2024-10-22}}</ref>、リーグトップの'''勝率.737'''を記録し{{Efn2|その他、リーグ1位の'''4完封'''・'''3無四球試合'''、同1位タイの'''5完投'''、同2位の161奪三振、同3位の176回1/3を記録した<ref>{{Cite web ja |url=https://npb.jp/bis/2024/stats/llp_p.html |title=2024年度 パシフィック・リーグ リーダーズ（投手部門） |website=NPB.jp 日本野球機構 |date= |accessdate=2024-10-22}}</ref>。}}、自身初タイトルとなる[[最多勝利 (日本プロ野球)|最多勝利]]と[[勝率第一位投手|最高勝率]]を獲得した<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=17829 |title=【祝福メッセージ】鹿部町で暮らす伊藤大海の両親　プロ４年目で初タイトルを手にした息子へ |website=道新スポーツ |date=2024-10-09 |accessdate=2024-10-22}}</ref>。ポストシーズンでは、ソフトバンクとの[[2024年のパシフィック・リーグクライマックスシリーズ|CSファイナルステージ]]第1戦に先発したが、5回2/3を4失点で敗戦投手となった<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/972834 |title=日本ハム・伊藤大海、「リズムをつくりきれなかった」6回途中4失点　新庄監督の再登板予告にリベンジ誓う |website=中日スポーツ |date=2024-10-16 |access-date=2024-10-18}}</ref>。オフに倍増となる推定年俸2億2000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412040000957.html |title=【日本ハム】伊藤大海「目指すは絶対的エース」倍増２億2000万円も控えめ「僕自身が認めてない」 |website=日刊スポーツ |date=2024-12-04 |accessdate=2024-12-20}}</ref>。
+
+'''{{by|2025年}}'''はソフトバンクとの開幕4試合目（本拠地開幕戦<ref>{{Cite web |url=https://www.nikkansports.com/baseball/news/202503310001028.html |title=【日本ハム】白星リレーで「金村まで大きいプレッシャーに」本拠開幕戦の伊藤大海タカ狩り誓う |publisher=日刊スポーツ |date=2025-04-01 |accessdate=2025-04-09}}</ref>）でシーズン初登板初先発となったが、5回9安打1四球4奪三振5失点と精彩を欠く内容で敗戦投手<ref>{{Cite web |url=https://pacificleague.com/news/2025/4/70825 |title=モイネロが7回1失点の好投　柳田悠岐と今宮健太にも本塁打生まれ鷹が今季初勝利 |publisher=パ・リーグ.com |date=2025-04-01 |accessdate=2025-04-09}}</ref>。ただ、続く4月8日の楽天戦では9回4安打1四球2失点<ref>{{Cite web |url=https://pacificleague.com/news/2025/4/71051 |title=9回に清宮幸太郎が勝ち越し打！　北海道日本ハムが連敗を「3」でストップ |publisher=パ・リーグ.com |date=2025-04-08 |accessdate=2025-04-09}}</ref>、自己最多となる13奪三振の快投でシーズン初勝利を完投で飾った<ref>{{Cite web |url=https://www.nikkansports.com/baseball/news/202504080001414.html |title=【日本ハム】伊藤大海が自己最多13奪三振で今季初完投勝利！連敗３で止める半袖快投！ |publisher=日刊スポーツ |date=2025-04-08 |accessdate=2025-04-09}}</ref>。この試合を含め、自身5連勝を記録<ref name="sanspo20250520">{{Cite web |url=https://www.sanspo.com/article/20250520-6KOVJKBZMVNJLIJ7D4F7WTVNWA/ |title=日本ハム・伊藤、完投実らず2敗目　5失点で連勝5で止まる「勝負どころで球が甘くなった。もったいなかった」 |publisher=サンスポ |date=2025-05-20 |accessdate=2025-06-21}}</ref> した一方、4月終了時点でリーグワーストの被本塁打5と被弾が多く<ref>{{Cite web |url=https://npb.jp/bis/2025/stats/lp_hr_p.html |title=2025年度 パシフィック・リーグ 【被本塁打】 リーダーズ（投手部門） |publisher=日本野球機構 |date= |accessdate=2025-06-21 |archive-url=https://web.archive.org/web/20250430210510/https://npb.jp/bis/2025/stats/lp_hr_p.html |archive-date=2025-04-30}}</ref>、自身の連勝が止まった5月20日のソフトバンク戦{{R|sanspo20250520}}でも[[川瀬晃]]に決勝ソロ本塁打を被弾し、5失点完投負け<ref>{{Cite web |url=https://www.sponichi.co.jp/baseball/news/2025/05/21/kiji/20250520s00001173395000c.html |title=日本ハム・伊藤大海　志願の完投も5失点で2敗目　痛恨ソロ被弾「詰めの甘さが出た」 |publisher=Sponichi Annex |date=2025-05-21 |accessdate=2025-06-21}}</ref>。その後も長打による失点が目立って<ref>{{Cite web |url=https://web.archive.org/web/20250611060709/https://news.yahoo.co.jp/articles/92b0c74355c69261b175fcdef1c23799d9ad5056 |title=【日本ハム】DeNAに競り負け連敗...伊藤が113球完投負け3敗目 度会&石上適時打の2失点 バウアーに完投許す 清宮幸適時打の1点のみ |publisher=Yahoo!ニュース |date=2025-06-06 |accessdate=2025-06-21}}</ref><ref>{{Cite web |url=https://www.daily.co.jp/baseball/2025/06/13/0019105316.shtml?pg=2 |title=日本ハム・伊藤　今季ワースト６失点ＫＯ　同学年の森下との投げ合いに敗れ「それも悔しいですけど、チームが負けたことの方が申し訳ない」 |publisher=デイリースポーツ |date=2025-06-13 |accessdate=2025-06-21}}</ref> 約1か月間、白星から遠ざかっていたが、6月20日の中日戦<ref>{{Cite web |url=https://pacificleague.com/news/2025/6/73711 |title=伊藤大海は約1カ月ぶりの白星なるか　2試合連続先制打の上川畑大悟に期待 |publisher=パ・リーグ.com |date=2025-06-19 |accessdate=2025-06-21}}</ref> で9回5安打1四球7奪三振無失点と好投し、シーズン7勝目をシーズン初完封で飾った<ref>{{Cite web |url=https://pacificleague.com/news/2025/6/73754 |title=伊藤大海が今季初完封で7勝目！　5安打7奪三振1四球の好投 |publisher=パ・リーグ.com |date=2025-06-20 |accessdate=2025-06-21}}</ref>。本人が「ただイニング食って三振をそこそこ取ってというピッチャーになってしまっている。改善していかないと」と話したように<ref>{{Cite web |url=https://www.nikkansports.com/baseball/news/202507270002029.html |title=【日本ハム】伊藤大海「僕が戦犯。リードを守り切れず、ふがいない」３点の援護追いつかれ猛省 |publisher=日刊スポーツ |date=2025-07-27 |accessdate=2025-10-10}}</ref>、7月終了時点ではリーグトップの投球回と奪三振を記録していた一方<ref name="stats20250731">{{Cite web |url=https://npb.jp/bis/2025/stats/pit_p.html |title=2025年度 パシフィック・リーグ 個人投手成績 |publisher=日本野球機構 |date= |accessdate=2025-10-10 |archive-url=https://web.archive.org/web/20250731231437/https://npb.jp/bis/2025/stats/pit_p.html |archive-date=2025-07-31}}</ref>、17先発で4失点以上の登板が4度あり<ref name="stats2025gamebypitch">{{Cite web |url=https://pacificleague.com/player/521012/stats?season=2025#gameByPitching |title=【公式】伊藤大海(北海道日本ハム)｜個人成績 |publisher=パ・リーグ.com |date= |accessdate=2025-10-10}}</ref>、投高打低の環境もあって防御率2.89は規定到達者11人中8位{{R|stats20250731}}。ただ、8月以降は10先発で防御率1.88{{Efn2|計72回を投げて18失点（自責点15{{R|stats2025gamebypitch}}）}}、4失点以上の登板は一度もなく{{R|stats2025gamebypitch}}、シーズン終盤にはプロ入り後初めて中4日で先発登板するなど<ref>{{Cite web |url=https://www.sponichi.co.jp/baseball/news/2025/09/22/kiji/20250921s00001173427000c.html?page=1 |title=日本ハム・伊藤　22日ロッテ戦でプロ初の中4日「責務を全うする」最大3試合の登板を想定しての策 |publisher=Sponichi Annex |date=2025-09-22 |accessdate=2025-10-10}}</ref>、登板間隔を詰めての先発登板が続いた<ref>{{Cite web |url=https://www.nikkansports.com/baseball/news/202510040001553.html |title=【日本ハム】伊藤大海８回粘投も15勝ならず「気持ちを切り替えて」日本一へリスタート切る |publisher=日刊スポーツ |date=2025-10-04 |accessdate=2025-10-10}}</ref>。この年はチームで唯一開幕から先発ローテーションで回り続け<ref>{{Cite web |url=https://npb.jp/news/detail/20251010_03.html |title=【パCSファーストS展望】熾烈な優勝争いを繰り広げた日本ハム、オリックスは投手陣が踏ん張れるか |publisher=日本野球機構 |date=2025-10-10 |accessdate=2025-10-10}}</ref>、27試合の先発登板で'''14勝'''8敗・防御率2.52、リーグ最多の'''195奪三振'''<ref>{{Cite web |url=https://npb.jp/bis/2025/stats/pit_p.html |title=2025年度 パシフィック・リーグ 個人投手成績 |publisher=日本野球機構 |date= |accessdate=2025-10-10}}</ref>{{Efn2|'''6完投'''と'''196回2/3'''もリーグトップを記録した<ref>{{Cite web |url=https://hochi.news/articles/20251008-OHT1T51168.html?page=1 |title=【侍ジャパン】日本ハム・伊藤大海が選出「特別な舞台でプレーできることをうれしく思う」 |publisher=スポーツ報知 |date=2025-10-08 |accessdate=2025-10-10}}</ref>。}}とエースとしてフル回転し、2年連続となる最多勝と自身初の[[最多奪三振 (日本プロ野球)|最多奪三振]]のタイトルを獲得<ref>{{Cite web |url=https://www.nikkansports.com/baseball/news/202510070001329.html |title=【日本ハム】伊藤大海「推奨はしないです」投げ込まない調整で12球団最多投球回のシーズン総括 |publisher=日刊スポーツ |date=2025-10-07 |accessdate=2025-10-10}}</ref>。[[沢村栄治賞]]も初受賞した。3項目での沢村賞受賞は短縮シーズンで受賞した[[大野雄大]]を除いて歴代受賞者の中で史上最少での獲得だった。また、最後の旧選考基準（2026年から改正）の中での受賞者となった<ref name="hochi.news">{{Cite web ja |url=https://hochi.news/articles/20251027-OHT1T51177.html |title=沢村賞の選考基準が来季から完投数１０→８、２００イニング→１８０に変更　堀内恒夫委員長は「野球を取り巻く環境の変化」 |website=スポーツ報知 |date=2025-10-27 |accessdate=2025-10-27}}</ref>。
+
+== 代表経歴 ==
+=== 東京オリンピック ===
+2021年7月5日、コンディション不良により[[2020年東京オリンピックの野球競技・日本代表|東京オリンピック日本代表]]を辞退した[[菅野智之]]に代わって代表に選出され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/07/05/kiji/20210705s00001004129000c.html |title=日本ハム・伊藤大海　侍ジャパン・菅野の代役大抜てき　先発最近5戦5勝で中継ぎ&抑え適性◎ |website=Sponichi Annex |date=2021-07-05 |accessdate=2021-09-08}}</ref>、中継ぎとして起用された。準決勝・決勝では試合終盤の僅差の場面を任され、2試合とも無失点の好救援で日本の金メダル獲得に大きく貢献した<ref>{{Cite web ja |url=https://www.nikkansports.com/olympic/tokyo2020/baseball-softball/news/202108100000829.html |title=強心臓！日本ハム伊藤大海、駒大苫小牧の大先輩を「マー君」と呼んでいた |website=日刊スポーツ |date=2021-08-10 |accessdate=2021-09-08}}</ref>。
+
+=== 第5回WBC ===
+2023年1月26日に[[2023 ワールド・ベースボール・クラシック|第5回WBC]]出場メンバー30名が発表され、リリーフとして選出された<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/252120 |title=【ＷＢＣ】日本ハム・伊藤大海がリリーフとして侍選出「使い勝手のいい投手になれたら」 |website=東スポ |date=2023-01-26 |accessdate=2023-03-22}}</ref>。[[2023 ワールド・ベースボール・クラシック・イタリア代表|イタリア]]との準々決勝では、5回に2点を失い、なおも二死一・三塁という場面で降板した[[大谷翔平]]の後を受けて登板<ref name="digest20230318">{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=66115 |title=「普通に誤審だろ！」伊藤大海への“ボール判定”が物議！MLB公式が「ストライク判定」も、球審の「手は上がらず」【WBC】 |website=THE DIGEST |date=2023-03-18 |accessdate=2023-03-22}}</ref>。この試合は、前年の[[2022年のワールドシリーズ|ワールドシリーズ]]第2戦でボール/ストライクの正確性100%を記録したことで知られていた{{仮リンク|パット・ホバーグ|en|Pat Hoberg}}が球審を務めていたが<ref name="jcast20230317">{{Cite web ja |url=https://www.j-cast.com/2023/03/17458119.html?p=all |title=「どう見てもストライク」伊藤大海6球目のボール判定物議　日本同点危機、解説も「取ってほしい」 |website=J-CAST ニュース |date=2023-03-17 |accessdate=2023-03-22}}</ref>、MLB公式サイトのチャート図ではストライクを通過していた、2ボール2ストライクから投じた6球目のストレートはボール判定{{R|digest20230318}}。球場は大歓声からどよめきに変わる異様な雰囲気となったが{{R|jcast20230317}}、7球目もストレートを投じてショートフライに打ち取り、好救援を見せた<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=8705 |title=侍ジャパン好救援の伊藤大海　先発・大谷から頭ポンポン　素顔は弟思いのお兄ちゃん |website=道新スポーツ |date=2023-03-17 |accessdate=2023-03-22}}</ref>。[[2023 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ]]との決勝戦でも2点リードの6回に登板し、三者凡退に抑える好救援<ref>{{Cite web ja |url=https://hochi.news/articles/20230322-OHT1T51068.html?page=1 |title=【侍ジャパン】伊藤大海、好リリーフ６回１イニングを３者凡退　マウンドで吠える |website=スポーツ報知 |date=2023-03-22 |accessdate=2023-03-22}}</ref>で3大会ぶりとなる世界一に貢献した。
+
+=== 第3回プレミア12 ===
+'''{{by|2024年}}'''10月9日、[[2024 WBSCプレミア12|第3回プレミア12]]の[[2024 WBSCプレミア12 日本代表|日本代表]]に選出されたが<ref>{{Cite web ja |url=https://www.fighters.co.jp/news/detail/202400607294.html |title=4選手が「ラグザス presents 第3回WBSCプレミア12」侍ジャパンに選出 |website=北海道日本ハムファイターズ |date=2024-10-09 |accessdate=2024-10-22}}</ref>、右足関節捻挫のため、同28日に出場辞退が発表された<ref>{{Cite web ja |url=https://www.sanspo.com/article/20241028-EQFP22WRQNIHNJDYVJV5FOG4FY/ |title=侍ジャパン、日本ハム・清宮幸太郎ら4選手を代替メンバーとして選出　伊藤大海、岡本和真らは故障でプレミア12を辞退 |website=サンスポ |date=2024-10-28 |accessdate=2024-12-20}}</ref>。
+
+== 選手としての特徴 ==
+{| class="wikitable floatright" style="text-align:center; font-size:small;"
+|+ 2023年シーズンの投球データ<ref>{{Cite web ja |url=https://web.archive.org/web/20240302015138/https://spaia.jp/baseball/npb/player/2000079 |title=伊藤　大海（北海道日本ハムファイターズ）：プロ野球 選手名鑑【SPAIA】 |website=SPAIA |date= |accessdate=2024-03-02}}</ref>
+! 球種 !! 配分<br />[[百分率|%]] !! 平均球速<br />[[キロメートル毎時|km/h]] !! 被打率
+|-
+! [[速球|ストレート]]
+| 39.8 || 147.2 || .301
+|-
+! [[スライダー (球種)|スライダー]]
+| 21.7 || 132.1 || .182
+|-
+! [[フォークボール#スプリットフィンガード・ファストボール|スプリット]]
+| 16.2 || 140.8 || .192
+|-
+! [[カット・ファスト・ボール|カットボール]]
+| 10.0 || 143.4 || .320
+|-
+! [[カーブ (球種)|カーブ]]
+| {{0}}5.8 || 111.7 || .333
+|-
+! [[速球#ツーシーム・ファストボール|ツーシーム]]
+| {{0}}4.1 || 145.5 || .227
+|-
+! [[チェンジアップ]]
+| {{0}}2.5 || 125.7 || .375
+|}
+
+投球フォームは[[オーバースロー]]<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=103-20201026-08 |title=【ドラフト】北海道日本ハムファイターズ・1位 伊藤大海(苫小牧駒澤大) クローザー適性も高い右の豪腕／プロ野球ドラフト会議 |website=週刊ベースボールONLINE |date=2020-10-26 |accessdate=2021-09-08}}</ref>。[[クイックモーション]]のタイムがNPB平均より0.3秒遅く、苦手としている<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2024/02/16/0017336919.shtml |title=日本ハム　伊藤大海「去年はほぼクイックしていないぐらい」オフに習得　建山コーチ「０・２秒変わったている、とんでもない縮まり方」 |website=デイリースポーツ |date=2024-02-16 |accessdate=2024-03-02}}</ref>。
+
+[[速球|ストレート]]の最速はアマチュア時代に156km/h<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/10/26/kiji/20201026s00001173458000c.html |title=日本ハム1位の苫小牧駒大・伊藤「一つの縁」に喜び　目標は「宮西投手」 |website=スポーツニッポン |date=2020-10-26 |accessdate=2021-01-17}}</ref>、プロ入り後は154km/hを計測<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202410160001503.html |title=【日本ハム】新庄監督「まだまだまだぁ」初戦落とすも前向き 伊藤大海の第5戦以降の先発示唆 |website=日刊スポーツ |date=2024-10-16 |accessdate=2024-12-28}}</ref>。変化球については、厳密に言えば6種類あるという[[スライダー (球種)|スライダー]]<ref>{{Cite web ja |url=https://hochi.news/articles/20210701-OHT1T51280.html?page=1 |title=【日本ハム】伊藤大海が「６種類」のスライダーを駆使して７回１失点の好投　自身５連勝で６勝目 |website=スポーツ報知 |date=2021-07-01 |accessdate=2021-09-14}}</ref>を筆頭に、[[フォークボール|スプリット]]、[[カーブ (球種)|カーブ]]、[[チェンジアップ]]、[[速球#ツーシーム・ファストボール|ツーシーム]]、[[カット・ファスト・ボール|カットボール]]<ref>{{Cite web ja |url=https://hochi.news/articles/20210202-OHT1T50256.html?page=1 |title=【日本ハム】ドラ１伊藤大海“７色の変化球”披露 栗山監督「楽しみ。いい感じできている」 |website=スポーツ報知 |date=2021-02-03 |accessdate=2021-09-19}}</ref>、さらには最遅53km/hを計測した[[カーブ (球種)|スローカーブ]]<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/08/05/0016665867.shtml |title=日本球界最遅？日本ハム・伊藤が超ビックリ53キロスローボール エスコンＦが大きくどよめく |website=デイリースポーツ |date=2023-08-05 |accessdate=2024-04-13}}</ref>{{Efn2|このスローカーブは後に伊藤自ら「サミングボール」と名付けた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/02/19/0016064156.shtml |title=侍・伊藤、超遅球命名「サミングボール」　憧れダルと並んで投球「吸収していきたい」 |website=デイリースポーツ |date=2023-02-19 |accessdate=2023-02-19}}</ref>。}}と非常に多彩な球種を投げ分ける<ref>{{Cite web ja |url=https://www.hokkaido-np.co.jp/article/475000 |title=＜日ハムドラフト＞１位　伊藤大海　１０球種操る１５５キロ右腕 |website=北海道新聞 |date=2020-10-27 |accessdate=2021-01-17|archiveurl=https://web.archive.org/web/20201101123616/https://www.hokkaido-np.co.jp/article/475000|archivedate=2020-11-01}}</ref>。
+
+== 人物 ==
+愛称は「'''ヒロ'''」<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202101190000664.html |title=栗山監督「ヒロミは岡ちゃん」ドラ１伊藤をヒロ呼び |website=日刊スポーツ |date=2021-01-19 |accessdate=2021-09-28}}</ref>、「'''ひろみん'''」<ref>{{Cite web ja |url=https://twitter.com/hiromi151/status/1528641524937805824?s=20 |title=伊藤大海 Twitter 2022年5月22日 |website=Twitter |date= |access-date=2023-05-09}}</ref>、「'''ミスター・ホワイトスモーク'''」<ref name="daily20230316">{{Cite web ja |url=https://www.daily.co.jp/baseball/wbc2023/2023/03/16/0016148458.shtml?pg=2 |title=侍Ｊ 伊藤大海の７球に大谷翔平も熱狂 解説では「ミスター・ホワイトスモーク」と紹介 |website=デイリースポーツ online |date= |access-date=2023-05-09}}</ref>など。
+
+幼少期から日本ハムのファンで、[[ダルビッシュ有]]のファンでもある<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASNBV6QW0NBVUTQP01J.html |title=日本ハム「初」の道産子1位、伊藤大海「ファンです」 |website=朝日新聞 |date=2020-10-26 |accessdate=2020-10-26}}</ref>。
+
+プロ入り前の2019年10月に[[YouTube]]チャンネルを開設し、野球少年や高校球児のためにトレーニング法などを積極的に公開した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210219-PHLG5TU3NJKC3F5VVIDGCTW65I/2/ |title=日本ハムＤ１位・伊藤、祖父と父はタコつぼ漁師　「元気なうちは」まだ継ぐつもりはない |website=SANSPO.COM |date=2021-02-19 |accessdate=2021-02-20 |page=2}}</ref>。日本ハムで同僚となった[[吉田輝星]]も伊藤のことを「[[YouTuber]]として気になっていた。思っていたよりも真面目」と、キャンプ初日に伊藤をいじっている<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202102020000778.html |title=吉田輝星７日初実戦先発へ　栗山監督「魂が見えた」 |website=日刊スポーツ |date=2021-02-03 |accessdate=2021-02-20}}</ref>。
+
+[[ファイル:Hiromi Ito 20220727 All-star game 1.jpg|サムネイル|[[ロジンバッグ]]を使う伊藤。粉が舞っている（2022年7月27日、[[2022年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]）]]
+2021年、東京オリンピックの[[野球大韓民国代表|韓国代表]]との準決勝で相手ベンチから[[ロジンバッグ]]をつけすぎているという指摘を受けた直後、全く気にしていない素振りで伊藤が再びロジンをつけた姿が話題となり、対戦相手の韓国国内からは非難の声が上がった<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=45029 |title=「呆れた言い訳だ」伊藤大海の“ロジン問題”が韓国で物議！「打者の視界を白い粉で曇らせた」【東京五輪】 |website=THE DIGEST |date=2021-08-06 |accessdate=2021-09-21}}</ref>。登板後、それに対して伊藤は自身の[[Twitter]]で「'''#追いロジン'''」を添えて、自身が汗をかきやすい体質であることの告白と共に意見を発信した。このハッシュタグがトレンド入りし大きな反響を呼び、伊藤の代名詞にもなっている<ref>{{Cite web ja |url=https://hochi.news/articles/20210810-OHT1T51136.html?page=1 |title=【日本ハム】「追いロジン」伊藤大海が金メダルお披露目　ＳＮＳ中傷問題に「僕もいっぱい来た」 |website=スポーツ報知 |date=2021-08-10 |accessdate=2021-09-08}}</ref>。第5回WBCでは中継のアナウンスで、ロジンバックを多めにつけて白い粉が舞いながら投げる姿から「'''ミスター・ホワイトスモーク'''」の愛称で紹介されている{{R|daily20230316}}。
+
+[[2020年東京オリンピックの野球競技|東京オリンピック 野球]][[2020年東京オリンピックの野球競技・日本代表|日本代表]]（[[野球日本代表|侍ジャパン]]）として金メダルを獲得した栄誉をたたえ、2021年12月16日、北海道鹿部町の鹿部町役場前に記念のゴールドポスト（第30号）が設置された（[[ゴールドポストプロジェクト]]<ref>{{Cite web ja |url=https://www.kantei.go.jp/jp/singi/tokyo2020_suishin_honbu/gold_post_project/index.html |title=ゴールドポストプロジェクト |website=内閣官房 オリンピック・パラリンピックレガシー推進室 |date= |accessdate=2022-06-07}}</ref>）。
+
+日本ハム入団後の打席では“大海”つながりでかつて在籍した[[岡大海]]の応援歌が演奏されている（2023年から）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202306030000533.html |title=【日本ハム】伊藤大海の応援歌は「エースを狙え」岡“大海”を踏襲！思わぬ快足ぶりに場内騒然 |website=日刊スポーツ |date=2023-06-03 |access-date=2023-06-17 |author=木下大輔}}</ref>。
+
+2023年12月15日、一般女性との結婚を発表した<ref>{{Cite web ja |url=https://hochi.news/articles/20231215-OHT1T51133.html?page=1 |title=【日本ハム】伊藤大海が一般女性との結婚発表「支えてくれる家族とともに、1球でも多く投げ続けます」 |website=スポーツ報知 |date=2023-12-15 |accessdate=2024-01-22}}</ref>。
+
+2024年4月19日までに発売されていた「2024プロ野球チップス第1弾」の付属カードで、伊藤の身長が「176ｍ」と誤表記されていたことが分かり、発売元の[[カルビー]]が謝罪<ref name="sponichi20240420">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/04/20/kiji/20240419s00001173770000c.html |title=日本ハム伊藤 粘りの7回3失点！野球チップスの身長「176m」誤表記には「夢を見させてもらって感謝」 |website=スポニチ Sponichi Annex |date=2024-04-19 |access-date=2024-04-21}}</ref>。この件について伊藤は「一瞬でも背が高い夢を見せてくれたので感謝したいです」とコメントした{{R|sponichi20240420}}。
+
+2025年12月15日、第一子(男児)が誕生したことを発表した。出産日は非公開。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{Npby|2021}}
+|rowspan="6" style="text-align:center; white-space:nowrap;"|[[北海道日本ハムファイターズ|日本ハム]]
+|23||23||1||1||0||10||9||0||0||.526||610||146.0||125||8||53||1||6||141||1||0||51||47||2.90||1.22
+|-
+|style="text-align:center;"|{{Npby|2022}}
+|26||23||2||'''2'''||0||10||9||1||1||.526||653||155.2||140||5||49||0||5||112||5||0||60||51||2.95||1.21
+|-
+|style="text-align:center;"|{{Npby|2023}}
+|24||24||3||1||2||7||10||0||0||.412||649||153.1||147||11||41||0||'''8'''||134||2||0||64||59||3.46||1.23
+|-
+|style="text-align:center;"|{{Npby|2024}}
+|26||26||'''5'''||'''4'''||'''3'''||'''14'''||5||0||0||'''.737'''||710||176.1||150||14||39||0||3||161||1||0||60||52||2.65||1.07
+|-
+|style="text-align:center;"|{{Npby|2025}}
+|27||'''27'''||'''6'''||1||0||'''14'''||8||0||0||.636||'''797'''||'''196.2'''||'''179'''||15||29||3||8||'''195'''||4||0||60||55||2.52||1.06
+|-
+|style="text-align:center;"|{{Npby|2026}}
+|26||26||3||1||'''2'''||10||10||0||0||.500||'''731'''||'''172.2'''||'''184'''||16||34|||0||4||159||0||1||66||'''61'''||3.18||1.26
+|-
+!colspan="2"|通算：6年
+|152||149||20||10||7||65||51||1||1||.560||4150||1000.2||925||69||245||4||34||902||13||1||361||325||2.92||1.17
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別投手（先発）成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!完<br /><br />投!!完<br /><br />封!!勝<br /><br />利!!勝<br /><br />率!!投<br />球<br />回!!奪<br />三<br />振!!防<br />御<br />率
+|-
+|style="text-align:center;"|'''2021'''||24
+| rowspan="6" style="text-align:center; white-space:nowrap;" |[[パシフィック・リーグ|パ・リーグ]]
+|6位||style="background: #c96;"|3位||6位||8位|| - ||style="background: #c96;"|3位||4位
+|-
+|style="text-align:center;"|'''2022'''||25
+|4位||style="background:gold;"|1位||5位||6位||4位||9位||5位
+|-
+|style="text-align:center;"|'''2023'''||26
+|style="background:silver;"|2位||4位|| - ||9位||7位||5位||8位
+|-
+|style="text-align:center;"|'''2024'''||27
+|style="background:gold;"|1位||style="background:gold;"|1位||style="background:gold;"|1位||style="background:gold;"|1位||style="background: #c96;"|3位||style="background:silver;"|2位||6位
+|-
+|style="text-align:center;"|'''2025'''||28
+|style="background:gold;"|1位||5位||style="background:gold;"|1位||7位||style="background:gold;"|1位||style="background:gold;"|1位||7位
+|-
+| style="text-align: center;" |'''2026'''||29
+|style="background:silver;"|2位||4位||9位||7位||style="background:gold;"|1位||style="background:silver;"|2位||7位
+|}
+* - は10位未満（防御率における規定投球回未達も - と表記）
+* '''太字'''は規定投球回到達年度
+
+=== オリンピックでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align: center;"
+!年<br /><br />度!![[オリンピックの野球競技|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />丨<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />丨<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2020年東京オリンピック|2021]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||0||1||0||0||21||5.0||4||0||2||0||0||5||0||0||0||0||0.00
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align: center;"
+!年<br /><br />度!![[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />丨<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />丨<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align: center;"|[[2023 ワールド・ベースボール・クラシック|2023]]<ref>{{Cite web|title=2023 WBC Player Pitching Stats|url=https://www.mlb.com/world-baseball-classic/stats/pitching/japan/2023|website=MLB.com|accessdate=2026-05-09|language=en}}</ref>
+|rowspan="2" style="text-align: center;"|[[野球日本代表|日本]]
+|3||0||0||0||0||7||2.1||0||0||0||0||0||3||0||0||0||0||0.00
+|-
+|style="text-align: center;"|[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web|title=2026 WBC Player Pitching Stats|url=https://www.mlb.com/world-baseball-classic/stats/pitching/japan/2026|website=MLB.com|accessdate=2026-05-09|language=en}}</ref>
+|2||0||0||'''1'''||0||17||4.0||4||2||0||0||1||7||0||0||5||5||11.25
+|}
+* '''太字'''は大会最高
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em; text-align:center;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2021
+| rowspan="6" style="text-align:center; white-space:nowrap;" |日本ハム
+|23||6||28||'''2'''||4||.944
+|-
+|style="text-align:center;"|2022
+|26||11||20||2||0||.939
+|-
+|style="text-align:center;"|2023
+|24||10||'''34'''||1||2||.978
+|-
+|style="text-align:center;"|2024
+|26||9||25||1||1||.971
+|-
+| style="text-align: center;" |'''2025'''
+|27
+|14
+|'''28'''
+|2
+|2
+|.955
+|-
+| style="text-align: center;" |2026
+|26
+|8
+|20
+|2
+|1
+|.933
+|-
+! colspan="2" |通算
+|152||58||155||10||10||.955
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* '''太字年'''は[[ゴールデングラブ賞]]受賞年
+
+=== タイトル ===
+* [[最多勝利 (日本プロ野球)|最多勝利]]：2回（2024年、2025年）
+* [[最多奪三振 (日本プロ野球)|最多奪三振]]：1回（2025年）
+* [[勝率第一位投手|最高勝率]]：1回（2024年）
+
+=== 表彰 ===
+* [[沢村栄治賞]]：1回（2025年）{{Efn2|沢村賞旧選考基準最後の受賞、2025年までの旧選考基準（7項目）で3項目での受賞は2020年の短縮シーズンを除き歴代史上最少達成での受賞<ref name="hochi.news"/>、短縮シーズンも含めると最少タイ（他は[[大野雄大]]）<ref>{{Cite web ja |url=https://www.yomiuri.co.jp/sports/npb/20201123-OYT1T50086/ |title=プロ野球・沢村賞、中日・大野雄大投手が初の受賞 |website=読売新聞 |date=2020-11-23 |accessdate=2020-11-23}}</ref>}}
+* [[ゴールデングラブ賞]]：1回（投手部門：2025年）
+* [[パシフィック・リーグ|パ・リーグ]] 連盟特別表彰：1回（新人特別賞：2021年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：3回（投手部門：2024年3・4月<ref name="npb_award_202404">{{Cite web ja |url=https://npb.jp/award/2024/month/win_pl4.html |title=2024年3、4月度「大樹生命月間MVP賞」受賞選手　（パシフィック・リーグ） |website=日本野球機構 |date=2024-05-10 |accessdate=2024-10-22}}</ref>・9・10月<ref name="npb_award_202409">{{Cite web ja |url=https://npb.jp/award/2024/month/win_pl9.html |title=2024年9、10月度「大樹生命月間MVP賞」受賞選手　（パシフィック・リーグ） |website=日本野球機構 |date=2024-10-22 |accessdate=2024-10-22}}</ref>、2026年5月<ref name="npb_award_202605">{{Cite web ja |url=https://npb.jp/award/2026/month/win_pl5.html|title=2026年5月度「大樹生命月間MVP賞」受賞選手　（パシフィック・リーグ）|website=日本野球機構|accessdate=2026-07-08}}</ref>）
+* [[最優秀バッテリー賞]]：1回
+** 2025年 捕手：[[伏見寅威]]<ref>{{Cite web|date=2025-10-21|title=日本ハム・伊藤＆伏見が史上初“道産子バッテリー”で最優秀バッテリー賞！約束実現「何よりうれしい」|publisher=スポニチSponichiAnnex|url=https://www.sponichi.co.jp/baseball/news/2025/10/21/articles/20251021s00001173219000c.html|access-date=2025-11-1}}</ref>
+* [[セ・パ交流戦]] 日本生命賞：1回（2021年）<ref>{{Cite web ja |url=https://npb.jp/interleague/2021/award.html |title=日本生命セ・パ交流戦 2021 表彰選手 |website=NPB.jp 日本野球機構 |date=2021-06-17 |accessdate=2021-06-17}}</ref>
+
+=== 記録 ===
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2021年3月31日、対[[埼玉西武ライオンズ]]2回戦（[[札幌ドーム]]）、6回1失点で勝敗つかず<ref>{{Cite web|和書|url=https://www.fighters.co.jp/gamelive/hero/2021033101/|title=試合戦評 (ゲームレポート)||date=2021-03-31|accessdate=2025-07-23|website=北海道日本ハムファイターズ}}</ref>
+* 初奪三振：同上、1回表に[[金子侑司]]から見逃し三振
+* 初勝利・初先発勝利：2021年4月28日、対[[福岡ソフトバンクホークス]]5回戦（[[福岡ドーム|福岡PayPayドーム]]）、6回無失点<ref>{{Cite web|和書|url=https://www.fighters.co.jp/gamelive/hero/2021042801/|title=試合戦評 (ゲームレポート)||date=2021-04-28|accessdate=2025-07-23|website=北海道日本ハムファイターズ}}</ref>
+* 初完投・初完投勝利・初完封：2021年8月29日、対埼玉西武ライオンズ14回戦（[[西武ドーム|メットライフドーム]]）、9回4被安打3与四球9奪三振<ref>{{Cite web|和書|url=https://www.fighters.co.jp/gamelive/hero/2021082901/|title=試合戦評 (ゲームレポート)||date=2021-08-29|accessdate=2025-07-23|website=北海道日本ハムファイターズ}}</ref>
+* 初ホールド：2022年3月25日、対福岡ソフトバンクホークス1回戦（福岡PayPayドーム）、5回裏に4番手で救援登板、2回無失点
+* 初セーブ：2022年9月26日、対[[東北楽天ゴールデンイーグルス]]25回戦（札幌ドーム）、9回表に2番手で救援登板・完了、1回無失点
+;; 打撃記録
+* 初打席：2021年6月6日、対[[読売ジャイアンツ]]3回戦（[[東京ドーム]]）、3回表に[[菅野智之]]から投ゴロ
+* 初安打・初打点：2023年6月17日、対[[中日ドラゴンズ]]2回戦（[[ナゴヤドーム|バンテリンドーム ナゴヤ]]）、5回表に[[松葉貴大]]から左越適時二塁打<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202306170000700.html |title=【日本ハム】伊藤大海がプロ初安打初打点　“本業”の投球は初回から乱調も持ち直す |website=日刊スポーツ |date=2023-06-17 |accessdate=2023-06-17}}</ref>
+; 節目の記録
+* 1000投球回：2026年9月26日、対[[オリックス・バファローズ]]25回戦（[[大阪ドーム|京セラドーム大阪]]）、8回裏一死目に[[紅林弘太郎]]から空振り三振 ※史上380人目<ref>{{Cite web|title=◎伊藤大海が１０００投球回＝プロ野球・日本ハム|url=https://sp.m.jiji.com/article/show/3875843|website=時事通信ニュース|access-date=2026-09-26|language=ja}}</ref>
+; その他の記録
+* 23イニング連続奪三振：2021年3月31日、対埼玉西武ライオンズ2回戦（札幌ドーム）1回表 - 2021年4月21日、対[[千葉ロッテマリーンズ]]5回戦（[[千葉マリンスタジアム|ZOZOマリンスタジアム]]）4回裏 ※[[木田勇]]に並びNPB新人タイ記録
+* プロ初登板イニングから23イニング連続奪三振：同上 ※NPB史上最長記録
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：2回（{{NPBオールスター|2022年|2026年}}）
+* [[開幕投手]]：2回（2024年、2026年）
+* [[マダックス (記録)|マダックス]]
+** 2024年6月12日、対中日ドラゴンズ戦
+** 2024年7月28日、対埼玉西武ライオンズ戦※1シーズンで1投手が「マダックス」を複数回達成するのは、NPBでは21年ぶり<ref name="nikkansports20240728">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202407280001138.html |title=【日本ハム】快挙！伊藤大海、球団58年ぶり今季２度目マダックス　楽天早川ら参考に直球微修正 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2024-07-28 |accessdate=2024-07-29}}</ref>
+
+=== 背番号 ===
+* '''17'''（2021年{{R|fighters20201213}} - ）
+
+=== 登場曲 ===
+* 「Shine」[[ジャグワー・ツイン|Jagwar Twin]]（2021年）
+* 「[[Emotions (MAN WITH A MISSIONの曲)|Emotions]]」[[MAN WITH A MISSION]]（2022年 - 2023年）
+* 「[[唱 (Adoの曲)|唱]]」[[Ado]]（2024年 - ）
+* 「It's Time（feat.Bruce Buffer）」Laidback Luke, [[Steve Aoki]]（2024年 - ）
+
+=== 代表歴 ===
+* [[2020年東京オリンピックの野球競技・日本代表]]
+* [[2023 ワールド・ベースボール・クラシック日本代表]]
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+== 関連情報 ==
+=== 野球以外での受賞 ===
+* [[anan]] AWARD 2025 アスリート部門（2025年） - [[松本剛 (野球)|松本剛]]、[[山﨑福也]]、[[水谷瞬]]、[[田宮裕涼]]とともに「[[2025年の北海道日本ハムファイターズ|北海道日本ハムファイターズ]]」として<ref>{{Cite web ja|url=https://hochi.news/articles/20201125-OHT1T50148.html?page=1|title=【日本ハム】３児の父・中田翔がペアレンティングアワード受賞　喜びは打点王超え「全然こっちの賞の方が」|website=スポーツ報知|date=2020-11-25|accessdate=2025-11-27}}</ref>
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[北海道出身の人物一覧]]
+* [[北海道日本ハムファイターズの選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Hiromi Itoh}}
+{{NPB|51355153|{{JIS2004フォント|伊藤大&#xfa45;}}}}
+{{BASEBALLstats |brjpn=itoh--002hir |cube=239449}}
+* [https://www.event-fighters.jp/entertainment/player/17/ 17 伊藤 大海 選手名鑑] - 北海道日本ハムファイターズオフィシャルサイト
+* [https://sp.baseball.findfriends.jp/player/19970076/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|hiromi151}}
+* {{Instagram|hiromi0831.17}}
+* {{YouTube|c=UCpIOCEle_INP9TnXHrsR8AQ|伊藤大{{JIS2004フォント|&#xfa45;}}チャンネル}}
+
+{{北海道日本ハムファイターズの選手・スタッフ}}
+{{Navboxes|title= 業績
+|list1=
+{{沢村栄治賞}}
+{{日本プロ野球交流戦優秀選手}}
+{{パシフィック・リーグ最多勝投手}}
+{{パシフィック・リーグ最優秀勝率投手}}
+{{パシフィック・リーグ最多奪三振}}
+{{パシフィック・リーグ ゴールデングラブ (投手)}}
+{{パシフィック・リーグ ゴールデングラブ|2025}}
+{{パシフィック・リーグ 最優秀バッテリー賞}}
+{{北海道日本ハムファイターズ開幕投手|北海道日本ハムファイターズ}}
+}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#003; color:#fff;
+|list1=
+{{2018 ハーレムベースボールウィーク 日本代表}}
+{{2019年日米大学野球選手権大会日本代表}}
+{{2020年東京オリンピック野球日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{北海道日本ハムファイターズ2020年ドラフト指名選手}}
+
+{{デフォルトソート:いとう ひろみ}}
+[[Category:日本の野球選手]]
+[[Category:駒澤大学附属苫小牧高等学校出身の野球選手]]
+[[Category:駒澤大学硬式野球部の選手]]
+[[Category:北海道学生野球連盟の選手]]
+[[Category:北海道日本ハムファイターズ及びその前身球団の選手]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:最多勝利 (NPB)]]
+[[Category:勝率第一位投手]]
+[[Category:沢村栄治賞]]
+[[Category:野球日本代表選手]]
+[[Category:日米大学野球選手権大会日本代表選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:日本のオリンピック金メダリスト]]
+[[Category:野球のオリンピックメダリスト]]
+[[Category:2020年東京オリンピックのメダリスト]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:北海道出身のスポーツ選手]]
+[[Category:1997年生]]
+[[Category:存命人物]]

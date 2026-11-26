@@ -1,0 +1,443 @@
+{{current sports transaction}}
+{{画像改訂依頼|ヘッダ画像|[[メジャーリーグベースボール|MLB]]時代 (2024-)|date=2025年3月|cat=野球選手}}
+{{Infobox baseball player
+| 選手名 = 今永 昇太
+| 所属球団 =
+| 背番号 =
+| 画像 = Imanaga pitching form 3.jpg
+| 画像サイズ = 
+| 画像説明 = 横浜DeNAベイスターズ時代<br />（2023年7月15日、[[横浜スタジアム]]にて）
+| 国籍 = {{JPN}}
+| 出身地 = [[福岡県]][[北九州市]][[八幡西区]]
+| 生年月日 = {{生年月日と年齢|1993|9|1}}
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|5|10}}
+| 体重 = {{ポンドとkg (体重用変換)|175}}
+| 利き腕 = 左
+| 打席 = 左
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2015}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = [[日本野球機構|NPB]] / {{by|2016年}}3月29日<br />[[メジャーリーグベースボール|MLB]] / {{by|2024年}}4月1日
+| 最終出場 = <!--NPB / {{by|2023年}}10月15日<br />（[[2023年のセントラル・リーグクライマックスシリーズ|セ・リーグ クライマックスシリーズ]]ファーストステージ第2戦）<br />MLB / -->
+| 年俸 = $22,025,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/86203|title=Shota Imanaga &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[福岡県立北筑高等学校]]
+* [[駒澤大学硬式野球部|駒澤大学]]
+* [[横浜DeNAベイスターズ]] (2016 - 2023)
+* [[シカゴ・カブス]] (2024 - 2026)
+| 派遣歴 = 
+* [[キャンベラ・キャバルリー]] (2018)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2023 ワールド・ベースボール・クラシック|2023年]]
+| プレミア12 = [[2019 WBSCプレミア12|2019年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalGold|[[2019 WBSCプレミア12|2019]]|}}
+{{MedalCompetition|[[アジアプロ野球チャンピオンシップ]]}}
+{{MedalGold|[[2017 アジア プロ野球チャンピオンシップ|2017]]|}}
+{{MedalBottom}}
+'''今永 昇太'''（いまなが しょうた、[[1993年]][[9月1日]] - ）は、[[福岡県]][[北九州市]][[八幡西区]]出身の[[プロ野球選手]]（[[投手]]）。左投左打<ref>{{Cite web ja |url=https://www.mlb.com/cubs/news/shota-imanaga-cubs-deal |title=Cubs finalize 4-year deal with Japanese lefty Imanaga |website=MLB.com |date=2024-01-13 |accessdate=2024-01-13 |language=en}}</ref>。
+
+{{by|2016年}}から{{by|2023年}}までは[[日本野球機構|NPB]]の[[横浜DeNAベイスターズ]]に所属し、実働8年間で165試合に[[登板]]、64[[勝利投手|勝]]50[[敗戦投手|敗]]、7[[完封]]、1021[[三振|奪三振]]、[[防御率]]3.18の成績を記録し、最終年の2023年には[[セントラル・リーグ]][[最多奪三振 (日本プロ野球)|最多奪三振]]のタイトルを獲得した<ref>[https://sp.baseball.findfriends.jp/player/19930012/ 今永昇太（カブス） | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。{{by|2024年}}から[[日本人選手のメジャーリーグ挑戦|MLBに挑戦]]、{{by|2025年}}現在はカブスでプレーしている。[[野球日本代表|日本代表]]では{{by|2017年}}の[[2017 アジア プロ野球チャンピオンシップ|アジア プロ野球チャンピオンシップ]]優勝、{{by|2019年}}の[[2019 WBSCプレミア12|プレミア12]]優勝、{{by|2023年}}の[[2023 ワールド・ベースボール・クラシック|WBC]]優勝に貢献した。
+
+[[愛称]]は「'''投げる哲学者'''<ref name="sanspo.com">{{Cite web ja |url=https://www.sanspo.com/article/20160915-OQTGKSSQ2FP3LOAC5JJ3O7MIHQ/ |title=【球界ここだけの話(665)】DeNAの投げる哲学者・今永の名言集「一つ一つのボールに意味がある」 |website=サンケイスポーツ |date=2016-09-15 |accessdate=2021-09-16}}</ref>」「'''マイク・イマナガ2世'''（Mike Imanaga II）<ref>{{Cite news|title=Why Shōta Imanaga's locker has name Mike Imanaga II on it|url=https://www.nbcchicago.com/news/sports/mlb/chicago-cubs/why-shota-imanagas-locker-has-name-mike-imanaga-ii-on-it/3464377/|newspaper=NBC Chicago|date=2024-06-14|accessdate=2025-03-05|language=en}}</ref><ref>{{Cite news|title=今永昇太、本拠地ロッカーの新ネームプレート「マイク・イマナガ２世」が話題 命名の理由とは?|url=https://www.nikkansports.com/baseball/mlb/news/202406160000201.html|newspaper=日刊スポーツ|date=2024-06-16|accessdate=2025-03-05}}</ref>」。DeNA時代の2018年には、現役のプロ野球選手として初めて[[:Category:北九州市特命大使|北九州市特命大使（スポーツ）]]を委嘱された<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/item/394309/ |title=スポーツ大使に今永投手　北九州市 |website=西日本新聞 |date=2018-02-15 |accessdate=2024-01-10}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20180219-FOXZD33SHFK5HD47QDWPAGFQHA/ |title=DeNA・今永、北九州市スポーツ大使就任「老後を暮らしたい」 |website=サンケイスポーツ |date=2018-02-19 |accessdate=2018-03-02}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[北九州市立永犬丸西小学校|永犬丸西小学校]]時代に[[ソフトボール]]を始めると、[[北九州市立永犬丸中学校]]への進学後に[[軟式野球]]部へ所属。投手としては身体が小さく、野球強豪校からのスカウトを受けるほどの成績も残せなかったため、中学卒業後は自宅の近くの公立校・[[福岡県立北筑高等学校]]へ入学した<ref name="野球太郎no017p84">『[[野球太郎]]』No.017 [[廣済堂出版]]、2015年、[[雑誌コード|雑誌]]69412-14, P84。</ref>。
+
+北筑高校では硬式野球部に所属。同校は下校時刻が19時30分のため「平日の練習時間を2時間半に限る」という環境<ref>{{Cite web ja |url=https://www.hb-nippon.com/2014/05/20140505no188/ |title=駒澤大学　今永 昇太選手（北筑出身） |website=高校野球ドットコム |publisher=WoodStock |date=2014-05-02 |accessdate=2024-05-04}}</ref>の下で、1年生だった{{by|2009年}}の秋から対外試合に登板した。在学中は春夏ともに[[阪神甲子園球場]]での[[日本の高校野球#全国大会|全国大会]]出場は果たせなかったが、3年生だった{{by|2011年}}には春季福岡県大会の[[折尾愛真中学校・高等学校|折尾愛真高校]]との1回戦で14三振を奪い、[[日本野球機構|NPB]]球団のスカウトからの注目を集めた<ref name="weeklybaseball20160127">{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=085-20160127-01 |title=DeNA・今永昇太 無類の負けず嫌いでプロでもエースを目指す |website=週刊ベースボールONLINE |publisher=ベースボール・マガジン社 |date=2016-01-27 |accessdate=2016-07-19}}</ref>。[[第93回全国高等学校野球選手権大会|同年の夏の甲子園]]を控えた[[全国高等学校野球選手権福岡大会|福岡県予選]]では4回戦で、[[福岡県立小倉高等学校|小倉高校]]を相手に最高[[球速]]144&nbsp;[[キロメートル毎時|km/h]]の[[速球]]を武器に好投したものの、1-2で惜敗し甲子園出場できなかった<ref>{{Cite web ja |url=https://www.hb-nippon.com/2011/07/22/1694350/ |title=小倉vs北筑 2011年夏の大会　第93回福岡大会 4回戦 |website=高校野球ドットコム |date=2011-07-21 |accessdate=2020-05-15}}</ref>。高校卒業前に[[中日ドラゴンズ]]から「下位になるけど、指名させて欲しい」旨を伝えられたこともあったが<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/653090 |title=中田宗男の「スカウト虚々実々」無名の高校時代に指名意志伝えるも…DeNA今永の“中日入り”なぜ幻と消えたのか 雨の熊本で輝いていた才能 |website=中日スポーツ |date=2023-03-14 |accessdate=2023-03-14}}</ref>、[[2011年度新人選手選択会議 (日本プロ野球)|同年のプロ野球ドラフト会議]]ではどの球団からも指名されず、卒業後は[[駒澤大学]]へ進学した。
+
+[[駒澤大学硬式野球部]]では、1年生だった{{by|2012年}}の春から[[東都大学野球連盟|東都大学リーグ]]の公式戦に登板<ref name="野球太郎no017p85">『[[野球太郎]]』No.017 [[廣済堂出版]]、2015年、[[雑誌コード|雑誌]]69412-14, P85。</ref>。同年のリーグ戦では、当時4年生だった[[戸柱恭孝]]とバッテリーを組むこともあった。2年生だった{{by|2013年}}の春季リーグ戦から[[エース (野球)|エース]]の座に就く{{R|野球太郎no017p85}}。3年生だった{{by|2014年}}には春季リーグ戦で3試合連続完封勝利を記録する{{R|baseballking20160310}}と、秋季リーグ戦では、MVP、最優秀投手、ベストナインの3冠を獲得するとともにチーム26季振りの優勝に貢献{{R|野球太郎no017p85}}。在学中はリーグ戦通算46試合に登板。18勝16敗、防御率2.03、281奪三振という成績を残した。
+[[File:今永 (14038078196) (cropped).jpg|thumb|150px|大学時代の今永]]
+大学4年生時の{{by|2015年}}に「大学ナンバーワンの左腕投手」と評価される一方で、左肩を痛めて春季リーグ戦の登板を回避した<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/169382/5 |title=ベイ１位今永を育てたのはハーレー乗りの父と音楽教師の母 |website=日刊ゲンダイDIGITAL |publisher=日刊ゲンダイ |date=2015-11-14 |accessdate=2015-11-14}}</ref>。秋季リーグ戦で復帰したが調子が上がらずチームも最下位となり、同期4年生投手の[[原樹理]]を擁する[[東洋大学硬式野球部|東洋大学]]に入替戦で敗れ2部に降格する{{R|baseballking20160310}}。その影響でNPB入りを真剣に悩んだことから、[[プロ志望届]]を提出したのは、締切の2日前だった<ref name="47news20160531">{{Cite web ja |url=https://www.47news.jp/topics/entertainment/2016/05/post_8661.php |title=注目集めるDeNAの新人今永　大学野球で鍛えられた即戦力左腕 |website=47NEWS |publisher=共同通信 |date=2016-05-31 |accessdate=2016-07-19 |archiveurl=https://web.archive.org/web/20160810094534/https://www.47news.jp/topics/entertainment/2016/05/post_8661.php |archivedate=2016-08-10}}</ref><ref name="野球太郎no017p85-p86">『[[野球太郎]]』No.017 [[廣済堂出版]]、2015年、[[雑誌コード|雑誌]]69412-14, P85-P86。</ref>。
+
+[[2015年度新人選手選択会議 (日本プロ野球)|2015年ドラフト会議]]で、[[横浜DeNAベイスターズ]]から1巡目で単独指名された。担当スカウトは[[武居邦生]]<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202111080000668.html |title=ＤｅＮＡ武居邦生スカウトが勇退　山崎康晃、今永昇太、上茶谷大河らを発掘 |website=日刊スポーツ |date=2021-11-09 |accessdate=2022-04-13}}</ref>。[[契約金]]1億[[円 (通貨)|円]]、[[年俸]]1500万円（金額は推定）という条件で入団した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/11/18/kiji/K20151118011528130.html |title=ＤｅＮＡ　ドラ１今永と合意　契約金１億円、年俸1500万円 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |date=2015-11-18 |accessdate=2015-11-18}}</ref>。[[野球の背番号|背番号]]は'''21'''。
+
+同年のドラフト会議で、大学時代の先輩だった[[戸柱恭孝]]（大学卒業後に[[NTT西日本硬式野球部|NTT西日本]]に所属）もDeNAから4巡目指名を受けた。
+
+このドラフト会議では[[阪神タイガース]]も1位で今永を指名する予定だったが、当時[[プロ野球監督|監督]]に就任したばかりの[[金本知憲]]の意向で、1位指名を今永から[[髙山俊]]に変更したという<ref>{{Cite web|和書|url=https://full-count.jp/2025/10/26/post1852317/|title=2年連続、直前で変更された阪神の1位指名　“お預け”になった2選手…元スカウト明かす裏側|work=Full-Count|publisher=[[Creative2|株式会社Creative2]]|date=2025-10-26|accessdate=2025-10-27}}</ref>。
+
+=== DeNA時代 ===
+[[File:20151128 Shouta Imanaga pitcher of the Yokohama DeNA BayStars, at Yokohama Stadium.JPG|thumb|150px|2015年11月28日、横浜スタジアムにて]]
+'''{{by|2016年}}'''は、3月29日の対[[読売ジャイアンツ]]戦（[[横浜スタジアム]]）で、先発投手として公式戦にデビュー。この試合から5試合の先発登板のうち、4試合で[[クオリティ・スタート|クオリティ・スタート (QS)]] を達成しながら開幕4連敗を喫した<ref name="unlucky">{{Cite web ja |url=https://www.baseballchannel.jp/npb/17501/ |title=プロ初勝利が遠いDeNA今永昇太。5試合で4回QS達成も援護率0.50 |website=BASEBALL KING |date=2016-05-06 |accessdate=2016-07-19}}</ref>。ただし、4敗目を喫した4月29日の対[[阪神タイガース]]戦（甲子園）で、前身球団を含めたDeNAの新人投手としては公式戦最多タイ記録の14奪三振を達成した。NPBの新人投手が公式戦で14個以上の三振を奪いながら敗戦投手になった事例は、史上4例目だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1639594.html |title=14Kで新人黒星…DeNA今永は4人目の不運な男 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |date=2015-11-18 |accessdate=2015-11-18}}</ref>。この試合までの通算防御率が2.45（[[セントラル・リーグ]]5位）だったのに対して、登板1試合当たりの[[Run support|得点援護率 (RS)]] は同リーグ[[規定投球回]]到達投手で最低の数値 (0.50) にとどまった{{R|unlucky}}。5月6日の対[[広島東洋カープ]]戦（[[MAZDA Zoom-Zoom スタジアム広島]]）でプロ初勝利を挙げてからは、6月12日の対[[オリックス・バファローズ]]戦（[[大阪ドーム|京セラドーム大阪]]）まで、6試合の先発登板で5連勝を記録した。前身球団を含めたDeNAの新人投手による5連勝では、[[横浜DeNAベイスターズ|横浜大洋ホエールズ]]時代の{{by|1982年}}に右腕の[[金沢次男]]が全て救援で達成して以来2人目の快挙。左腕の新人投手および、全て先発による達成は、球団史上初めてだった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1661900.html |title=DeNA今永5連勝、82年金沢次男以来34年ぶり |website=日刊スポーツ |date=2016-06-12 |accessdate=2016-07-19}}</ref>。「時間を取ってコンディションを整えることが最優先」という首脳陣の方針で、6月中旬から一時二軍で調整に専念した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1665693.html |title=DeNA今永2軍再調整　ラミレス監督がプラン変更 |website=日刊スポーツ |date=2016-06-19 |accessdate=2016-07-19}}</ref>が、7月に一軍へ復帰。8月以降の先発登板では、7試合続けてQSを達成した。レギュラーシーズンの公式戦全体では、22試合の登板で8勝9敗と負け越したものの、防御率2.93という成績を記録。8勝目を挙げた9月19日の対広島戦（横浜）で、チームを史上初の[[2016年のセントラル・リーグクライマックスシリーズ]]進出に導いた<ref name="analysis">{{Cite web ja |url=https://sports.yahoo.co.jp/column/detail/201609190008-spnavi |title=DeNAを初CSへ導いたラミレス監督　選手起用で見られた計画性とデータの重視 |website=スポーツナビ |date=2016-09-20 |accessdate=2016-10-05}}</ref>。[[ポストシーズン]]では、巨人との[[2016年のセントラル・リーグクライマックスシリーズ|CS]]ファーストステージ第2戦（10月9日・[[東京ドーム]]）に先発すると、7回を2被安打1失点という内容で好投<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1722205.html |title=ラミレス監督、敗戦も今永評価「期待以上の投球」 |website=日刊スポーツ |date=2016-10-09 |accessdate=2016-10-09}}</ref>。ファーストステージを突破して臨んだ広島とのファイナルステージでは、1勝3敗（アドバンテージを含む）で迎えた第4戦（10月15日・マツダスタジアム）に先発。しかし、1回裏に打者11人から6安打で6失点を喫し、この回の終了後に交代した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1724676.html |title=DeNA今永1回猛攻浴び6失点KO「申し訳ない」 |website=日刊スポーツ |date=2016-10-15 |accessdate=2016-10-15}}</ref>。結局、チームはこの試合に敗れたため、[[日本シリーズ]]への進出に至らなかった。
+
+[[File:横浜DeNAベイスターズ投手の今永昇太。横浜スタジアムにて。.jpeg|thumb|200px|2016年5月26日、横浜スタジアムにて]]
+
+'''{{by|2017年}}'''は、本拠地[[開幕戦]]となった4月4日の対巨人戦に、先発投手としてシーズン初登板。同点で迎えた7回表に左脚を痛めて緊急降板した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1802611.html |title=DeNA今永が緊急降板　7回途中左足痛め負傷退場 |website=日刊スポーツ |date=2017-04-04 |accessdate=2017-04-20}}</ref>。翌日に練習へ復帰した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1802997.html |title=DeNA今永「問題ない」負傷降板の翌日即練習復帰 |website=日刊スポーツ |date=2017-04-05 |accessdate=2017-04-20}}</ref>が、続く4月12日の対阪神戦（横浜）では、プロ入り後自己ワーストの8失点でシーズン初黒星を喫した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2017/04/12/0010090252.shtml |title=DeNA・今永、自己ワースト8失点でKO「勝ちを意識してしまった」 |website=デイリースポーツオンライン |publisher=デイリースポーツ |date=2017-04-12 |accessdate=2017-04-20}}</ref>。次に先発した4月19日の対広島戦（マツダ）では、1被安打・4与四球という内容でシーズン初勝利をプロ初完投・初完封で記録。NPBの一軍公式戦に先発した投手が、初回無死に1安打を許しただけで9回完封勝利を収めた事例は、DeNAのOBである[[川村丈夫]]が横浜時代の{{by|1998年}}4月3日に対阪神戦（横浜）で記録して以来19年ぶりだった<ref name="nikkansports20170420">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1810414.html |title=今永、連続27アウト　ほぼノーヒッター |website=日刊スポーツ |date=2017-04-20 |accessdate=2017-04-20}}</ref>。8月10日の対[[東京ヤクルトスワローズ]]戦（[[明治神宮野球場]]）で前年を上回る9勝目を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1869934.html |title=DeNAが連勝、今永9勝目　ヤクルトは石山が誤算 |website=日刊スポーツ |date=2017-08-10 |accessdate=2017-08-11}}</ref>と、次に登板した8月17日の対[[中日ドラゴンズ]]戦（横浜）で10勝目に到達した。球団の左投手による一軍公式戦でのシーズン2桁勝利は、[[土肥義弘]]が横浜時代の{{by|2005年}}に達成して以来13年ぶり。生え抜きの左投手に限れば、[[吉見祐治]]が横浜時代の{{by|2002年}}に達成して以来15年ぶりだった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1873742.html |title=DeNA今永10勝　制球難もイニング間に重心修正 |website=日刊スポーツ |date=2017-08-18 |accessdate=2017-08-23}}</ref>。レギュラーシーズン全体では、一軍公式戦でチームトップの11勝を記録。セ・リーグの最終[[規定投球回]]に到達した左投手ではトップ（右投手を含めればリーグ5位）の防御率2.98を記録するなど、先発陣の一角で安定した投球を続けると共に、チームの2年連続[[2017年のセントラル・リーグクライマックスシリーズ|CS]]進出に貢献した。
+
+ポストシーズンでは、阪神とのCSファーストステージ第2戦（10月15日・甲子園）に先発登板。試合前から雨が降り続き、グラウンドコンディションが極度に悪い状況で登板。3回を投げ3失点という結果に終わった（勝ち負けは付かず）。のちにチームがファーストステージを突破したため、広島とのファイナルステージ（マツダ）で先発登板を予定していた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171022-W2ZKFOYCWNJYZC7VCTTQEGG33Y/ |title=DeNA・今永、恵みの雨!"中6日"スライド先発「いい方向にとらえたい」 |website=SANSPO.COM |publisher=サンケイスポーツ |date=2017-10-22 |accessdate=2017-10-24}}</ref>。しかし、登板を予定していた第4戦が[[平成29年台風第21号]]接近の影響で2日順延したことから、[[アレックス・ラミレス]]監督は登板間隔の空いた今永を中継ぎで起用することを決断。10月23日の第4戦で、1点リードの7回裏から登板。救援登板はレギュラーシーズンを含めてもプロ入り後初めてだったが、2回を無失点で凌いだ<ref>{{Cite web ja |url=https://web.archive.org/web/20171023230756/https://www.jiji.com/jc/article?k=2017102301527&g=bsb |title=DeNA・今永、完璧リリーフ＝プロ野球CS |website=時事ドットコム |publisher=時事通信社 |date=2017-10-23 |accessdate=2017-10-24}}</ref>。チームのファイナルステージ突破を経て臨んだ[[福岡ソフトバンクホークス]]との[[2017年の日本シリーズ|日本シリーズ]]では、地元の[[福岡ドーム|福岡ヤフオク!ドーム]]で開催された第2戦（10月29日）と第6戦（11月4日）に先発で登板。いずれの試合でも勝敗が付かなかったものの、第2戦では合計10個、第6戦ではスタメン全員から合計11個の三振を奪った。日本シリーズ史上、1つのシリーズで2桁奪三振を2回、および2試合連続で記録した投手は[[2007年の日本シリーズ|2007年]]の[[ダルビッシュ有]]以来2人目だった<ref name="daily20171104">{{Cite web ja |url=https://www.daily.co.jp/baseball/2017/11/04/0010705362.shtml |title=DeNA・今永、ダルビッシュ以来、史上2人目の2試合連続2ケタ奪三振 |website=デイリースポーツ |date=2017-11-04 |accessdate=2017-11-05}}</ref>。チームは日本シリーズ制覇を逃した。
+
+日本シリーズ終了後に開催された[[2017 アジア プロ野球チャンピオンシップ|第1回アジア プロ野球チャンピオンシップ]]の[[2017 アジア プロ野球チャンピオンシップ 日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20171012_4.html |title=大会出場メンバー25名を発表 3監督が記者会見で意気込みを語る |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2017-10-12 |accessdate=2017-10-22}}</ref>。同大会では[[2017 アジア プロ野球チャンピオンシップ チャイニーズタイペイ代表|チャイニーズタイペイ]]との予選リーグ最終戦（11月16日）に先発すると、6回を無失点に抑えた。18個のアウト中12個のアウトを奪三振で記録する好投でチームの決勝進出、および優勝に貢献した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171119-UFGRNBOJLZOLNJLXOUL24LUR7A/ |title=侍J・今永、台湾打線を圧倒12K!四回ピンチも「むしろチャンス」3者連続K |website=サンケイスポーツ |date=2017-11-17 |accessdate=2017-11-21}}</ref>。
+
+'''{{by|2018年}}'''は、シーズン開幕前の3月に[[ナゴヤドーム]]で開催された[[野球オーストラリア代表|オーストラリア代表]]との強化試合の日本代表に選出された。3月3日の試合に3回表からの救援登板で、2イニングを無失点に抑えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201803030000818.html |title=稲葉ジャパンがフル代表1勝、千賀ら6人完封リレー |website=日刊スポーツ |date=2018-03-03 |accessdate=2018-12-24}}</ref>。
+
+シーズンでは日本代表からDeNAに復帰後から左肩に違和感を覚え、一軍公式戦へのシーズン初登板は4月24日の対広島戦（横浜）まで持ち越された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201804240000789.html |title=DeNA首位陥落、今季初先発今永「粘れなかった」 |website=日刊スポーツ |date=2018-04-24 |accessdate=2018-12-24}}</ref>。その後の先発登板試合でも本調子には程遠く、一軍と二軍を往復<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/column/bankisha/news/201809070000866.html |title=DeNA低迷打破にはラミレス監督の「寛容さ」必要 |website=日刊スポーツ |date=2018-09-08 |accessdate=2018-12-24}}</ref>。一軍公式戦の先発登板16試合で3勝10敗、防御率7.10と不振を極めたため、9月中旬からは、レギュラーシーズンで初めて中継ぎ要員へ転向した。転向後の一軍公式戦では7試合の登板で1勝1敗4ホールド、防御率3.68を記録するなど若干持ち直したものの、シーズン全体ではセ・リーグ最多の11敗を喫した。シーズン終了後の11月18日に臨んだ契約交渉では、プロ入り後初めて球団から減俸を提示され、推定年俸6700万円（前年から1700万円減）という条件で契約を更改<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/11/19/kiji/20181118s00001173488000c.html |title=DeNA今永　初の年俸ダウン「プロとして恥ずかしいシーズン」 |website=スポーツニッポン |date=2018-11-18 |accessdate=2019-12-05}}</ref>。更改後の11月中旬から12月末までは、自身の希望に沿って、[[オーストラリアン・ベースボールリーグ]]の[[キャンベラ・キャバルリー]]に派遣された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811190000090.html |title=DeNA今永、巻き返しへ　豪冬リーグで武者修行 |website=日刊スポーツ |date=2018-11-19 |accessdate=2018-12-24}}</ref>。オーストラリア滞在中、6試合に先発し、4勝0敗、防御率0.51で57奪三振を記録しながら、1与四球という圧倒的な成績を残した<ref>{{Cite web ja |url=https://full-count.jp/2018/12/30/post273858/ |title=DeNA今永、豪州最終登板で6回1H13K無失点の快投　16打者連続凡退の圧巻劇 |website=Full-Count |date=2018-12-30 |accessdate=2020-01-28}}</ref>。
+
+'''{{by|2019年}}'''は、シーズン開幕前の3月に開催された[[野球メキシコ代表|メキシコ]]との強化試合に日本代表に選出された。3月9日の試合で2回を無失点に抑えている<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/03/09/kiji/20190309s00001004306000c.html |title=侍J、強化試合初戦はメキシコに逆転負け　吉田正先制打、先発今永快投も救援陣崩れる |website=スポーツニッポン |date=2019-03-19 |accessdate=2019-12-05}}</ref>。
+
+シーズンでは入団後初めてのレギュラーシーズン[[開幕投手]]として、3月30日の対中日戦（横浜）に先発。8回無失点の好投でシーズン初勝利を挙げるとともに、チームに8年ぶりの本拠地開幕戦勝利をもたらした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/03/30/kiji/20190329s00001173537000c.html |title=筒香5打点!先制打&3ラン　8年ぶり本拠開幕戦勝利「最後まで戦い抜く」 |website=スポーツニッポン |date=2019-03-29 |accessdate=2019-12-05}}</ref>。5試合に先発した5月は、リーグトップタイの4勝（1敗）、リーグ2位の月間防御率1.78を記録するなど好調で、セ・リーグ投手部門の[[月間MVP_(日本プロ野球)|月間MVP]]を初めて受賞した<ref>{{Cite web ja |url=https://npb.jp/award/2019/month/win_cl5.html#pit |title=2019年5月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-09-16}}</ref>。さらに、セ・リーグの監督推薦選手として[[2019年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に初出場<ref>{{Cite web ja |url=https://npb.jp/allstar/2019/roster.html |title=マイナビオールスターゲーム2019出場者 |website=NPB.jp 日本野球機構 |date= |accessdate=2021-09-16}}</ref>。リーグ戦の再開後は、[[山口俊]]などとの間で、[[最多勝利 (日本プロ野球)|最多勝利]]・[[最優秀防御率 (日本プロ野球)|最優秀防御率]]・[[最多奪三振 (日本プロ野球)|最多奪三振]]のタイトルを争った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/08/26/kiji/20190826s00001173029000c.html |title=DeNA今永、巨人山口との決戦制し3冠　球団初快挙へ盤石6回零封12勝「もう一波乱を」 |website=スポーツニッポン |date=2019-08-26 |accessdate=2019-12-05}}</ref>。結局はタイトルと無縁であったが、チームトップ（リーグ2位）の13勝、リーグトップの3完封勝利を記録するなど、チームの2年ぶり[[2019年のセントラル・リーグクライマックスシリーズ|CS]]進出に貢献。本拠地・横浜スタジアムで初めて開催されたCSでは、阪神とのファーストステージ3試合中2試合に救援で登板したが、ステージの突破までには至らなかった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/10/06/kiji/20191006s00001173391000c.html |title=DeNA、2位の意地見せた!勝利まであと1人で山崎同点弾被弾もその裏、乙坂が代打サヨナラ2ラン |website=スポーツニッポン |date=2019-10-06 |accessdate=2019-12-05}}</ref>。
+
+オフの11月に開催された[[2019 WBSCプレミア12|第2回WBSCプレミア12]]の[[2019 WBSCプレミア12 日本代表|日本代表]]に選出された。同大会では11月14日のメキシコ戦で6回を1失点に抑えた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/11/14/kiji/20191114s00001004064000c.html |title=侍J・今永　ソロ被弾だけ毎回8Kでメキシコ封じ！6回1安打1失点「気合入れて投げました」 |website=スポーツニッポン |date=2019-11-14 |accessdate=2019-12-05}}</ref>。12月5日に前年から6900万円増となる推定1億3600万円で契約を更改。前身球団を含むDeNAの左腕投手では史上最高額となった<ref name="torikizoku">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/12/06/kiji/20191205s00001173552000c.html |title=DeNA・今永、球団左腕最高1億3600万円で更改　大幅昇給の使い道は? |website=スポーツニッポン |date=2019-12-06 |accessdate=2019-12-06}}</ref>。
+
+'''{{by|2020年}}'''は、前年に続いて開幕投手に選ばれたが、6月19日の対広島戦（横浜）では5回2失点で敗戦投手になり、球団として[[遠藤一彦]]以来の開幕戦連勝とはならなかった。その後も[[先発ローテーション]]の一角を担うも、本来の状態には及ばず、8月16日に出場選手登録を抹消。熟考の結果、10月5日に左肩のクリーニング手術を受けた<ref name="sponichi20201217">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/12/17/kiji/20201217s00001173196000c.html |title=DeNA今永 3600万円ダウンの1億円更改 10月に左肩手術も「大台に残していただいた」 |website=スポーツニッポン |date=2020-12-17 |accessdate=2021-09-16}}</ref>。この年は9試合の登板に終わるも、5勝3敗を記録した。オフでは「離脱するまでは若い選手を引っ張ってくれた」（三原代表）との評価を受け、3600万円減の年俸推定1億円で契約を更改した{{R|sponichi20201217}}。前任の[[石田健大]]からの指名を受け、2021年から選手会長に就任することも発表された<ref>{{Cite web ja |url=https://hochi.news/articles/20201205-OHT1T50243.html?page=1 |title=【ＤｅＮＡ】今永昇太、来季選手会長　１０月左肩手術も「２月中に全力投球」 |website=スポーツ報知 |date=2020-12-16 |accessdate=2022-05-17}}</ref>。
+
+'''{{by|2021年}}'''は、キャンプから順調にリハビリを重ね、5月23日の対ヤクルト戦（神宮）で一軍復帰登板<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105230001523.html |title=DeNA今永ほろ苦復帰登板5回途中6失点KO「良い球と悪い球はっきり」 |website=日刊スポーツ |date=2021-05-24 |accessdate=2021-09-16}}</ref>。6月13日の対[[北海道日本ハムファイターズ]]戦（[[札幌ドーム]]）で、前年8月以来309日ぶりの勝利を収めた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106130000896.html |title=DeNA今永「温める」温熱と振動を与える機械で肩ケアし309日ぶり白星 |website=日刊スポーツ |date=2021-06-13 |accessdate=2021-09-16}}</ref>。9月19日の対中日戦(横浜)では9回4安打6奪三振無四球1失点の好投で763日ぶりの完投勝利を飾った<ref>{{Cite web ja |url=https://full-count.jp/2021/09/19/post1135136/ |title=DeNA今永、完全復活の763日ぶり完投勝利 今季打率は驚異の.276 |website=Full-Count |date=2021-09-19 |accessdate=2022-02-22}}</ref>。最終的には19試合を投げて5勝5敗と貯金こそ作れなかったが、防御率は3.08、120 2/3回と110奪三振はともにチームトップだった<ref name="nikkansports20211222">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112220000586.html |title=ＤｅＮＡ今永昇太は現状維持１億「気持ちあることだけ話した」メジャー願望 |website=日刊スポーツ |date=2021-12-22 |accessdate=2022-02-22}}</ref>。一方で被本塁打16本はリーグワースト5位と課題を残した。この年は40打席に立ち[[打率]].270と10打席以上立ったセ・リーグの投手では最も高い打率を残した{{R|hbnippon20211231}}。12月22日には現状維持となる推定年俸1億円で契約更改し、「契約の話をする前に『アメリカ自体に今永自身は興味があるのか』と（三原球団代表から）投げてもらった。まさか聞かれるとは思っていなかった。『あります』と答えた。」と将来的な[[メジャーリーグベースボール|MLB]]へ願望を口にした{{R|nikkansports20211222}}。
+
+'''{{by|2022年}}'''は、春季キャンプ中に左腕の肉離れが判明し、開幕は出遅れる<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/463665 |title=「野球選手の中で多いけがではない」1軍復帰のDeNA今永、左前腕の肉離れだった「不安はない」 |website=中日スポーツ |date=2022-05-02 |accessdate=2022-05-06}}</ref>。5月6日に一軍登録され広島戦（マツダ）にてシーズン初先発登板<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202205060001111.html |title=【DeNA】今永昇太「緊張」今季初登板は６回３失点勝敗つかず　倉本好守で勢い最速150キロ |website=日刊スポーツ |date=2022-05-06 |accessdate=2022-05-06}}</ref>。5月17日の中日戦（バンテリン）で9回4安打13奪三振の無失点に抑え、3年ぶりの完封勝利で1勝目を飾った<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220517-U5VZRWRFRFJUDBXW3D6ZZ6LC34/ |title=ＤｅＮＡ・今永、３季ぶり完封　チームは連敗「３」でストップ |website=サンスポ |date=2022-05-17 |accessdate=2022-05-17}}</ref>。6月7日の北海道日本ハムファイターズ戦（札幌ドーム）で史上85人目の[[ノーヒットノーラン]]を達成した<ref>{{Cite web ja |url=https://www.baystars.co.jp/news/2022/06/0607_03.php |title=今永 昇太選手がノーヒットノーランを達成！ |website=横浜DeNAベイスターズ |date=2022-06-07 |accessdate=2022-06-08}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/06/07/0015368107.shtml |title=ＤｅＮＡ・今永がノーノー！今季３人目、四球１つだけの準完全　球団５２年ぶり４人目 |website=デイリースポーツ |date=2022-06-07 |accessdate=2022-06-07}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/06/07/0015368139.shtml |title=今永がノーヒットノーランプロ野球史上８５人目 |website=デイリースポーツ online |date=2022-06-07 |accessdate=2022-06-07}}</ref>{{Efn2|球団では前身の大洋ホエールズ時代の1970年に[[鬼頭洋]]が対ヤクルトアトムズ戦で達成して以来52年ぶりであるが<ref>『2023 ベースボール・レコード・ブック 日本プロ野球記録年鑑』編集・発行：[[ベースボール・マガジン社]]、2022年12月31日第1版第1刷発行。6頁「2022年プロ野球回顧」、{{ISBN|978-4583115467}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20220607-OHT1T51172.html?page=1 |title=【ＤｅＮＡ】今永昇太、ノーヒットノーラン達成 |website=スポーツ報知 |date=2022-06-07 |accessdate=2022-06-07}}</ref>、当時の大洋の本拠地は[[川崎球場]]であったため、横浜への本拠地移転後（{{by|1978年}}以降）および「ベイスターズ」への球団名変更後（{{by|1993年}}以降）ではいずれも初である。また札幌ドーム・ならびに[[北海道]]での達成は史上初である<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/07/kiji/20220607s00001173633000c.html |title=DeNA・今永がノーヒットノーラン達成　北海道では史上初、球団では大洋時代の鬼頭以来52年ぶり4人目 |website=スポニチアネックス |date=2022-06-07 |accessdate=2022-06-08}}</ref>。交流戦でノーヒットノーランを達成した事例は、2012年の[[杉内俊哉]]以来10年ぶり3度目である<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/485234 |title=今永がノーヒットノーラン　プロ野球史上８５人目 |website=中日新聞 |date=2022-06-07 |accessdate=2022-06-08 |archiveurl=https://web.archive.org/web/20220608043505/https://www.chunichi.co.jp/article/485234 |archivedate=2022-06-08}}</ref>。今永の達成により、全てのセ・リーグチームが21世紀以降にノーヒットノーラン達成者を出したことになった。}}。8月には、5勝0敗で防御率1.25という成績を挙げ、球団としては1999年の[[川村丈夫]]以来、左投手では1957年の[[権藤正利]]以来となる月間5勝を記録し、自身2度目となる月間MVPを受賞<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202209070000348.html |title=【DeNA】今永昇太２度目の月間MVP受賞「狙ってとれるものではない」８月５試合先発で５勝 |website=日刊スポーツ |date=2022-09-07 |accessdate=2022-10-05}}</ref>。8月にチームが18勝6敗で2位に浮上した躍進の一翼を担う<ref>{{Cite web ja |url=https://www.kanaloco.jp/sports/baseball/baystars/article-935169.html |title=ＤｅＮＡファン選出８月ＭＶＰは今永　月間５勝チーム貢献 |website=カナロコ |date=2022-09-06 |accessdate=2022-10-05}}</ref>。最終登板となった10月1日の巨人戦（横浜）で、7回を無失点に抑えて勝利を挙げ、3年ぶりに規定投球回にも到達し、11勝4敗の成績を残した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210010001513.html |title=【DeNA】今永昇太「CSのつもりでマウンドに上がった」11勝目＆３年ぶり規定投球回 |website=日刊スポーツ |date=2022-10-02 |accessdate=2022-10-05}}</ref>。先発投手陣の柱としてチームの3年ぶりクライマックスシリーズ進出に大きく貢献。防御率、QS率はリーグ3位、WHIPはリーグトップと抜群の安定感を見せた。オフの12月8日に契約更改を行い、4000万円増の単年契約で推定年俸1億4000万円で更改し、今後も球団とMLB挑戦に向けて協議を重ねることを明かした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202212080000622.html |title=【DeNA】今永昇太4000万増「球団の方も前向きに」来オフ以降のメジャー挑戦へ協議継続 |website=日刊スポーツ |date=2022-12-08 |accessdate=2022-12-09}}</ref>。
+
+'''{{by|2023年}}'''は、[[2023 ワールド・ベースボール・クラシック|ワールド・ベースボール・クラシック（WBC）]]の日本代表に選出された<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230106-5JPCOYDUQBNJNBQDVZF4AGG6VE/ |title=ＷＢＣ侍ジャパンのメンバー先行発表　ダルビッシュ有、大谷翔平、佐々木朗希、村上宗隆ら１２人 |website=サンスポ |date=2023-01-06 |accessdate=2023-03-23}}</ref>。同大会では左のエースとしてマウンドを託され<ref>{{Cite web ja |url=https://times.abema.tv/articles/-/10069823 |title=第2先発じゃもったいない！侍ジャパン・左のエース今永の奪三振ショーが頼もしい「今永ヤバいって」「えぐい球投げるな」 |website=ABEMA NEWS |date=2023-03-03 |accessdate=2023-03-23}}</ref>、1次ラウンドの[[2023 ワールド・ベースボール・クラシック韓国代表|韓国]]戦では2番手として登板し、3回1失点でリードを守り抜き<ref>{{Cite web ja |url=https://baseballking.jp/ns/359558/ |title=重要な“第2先発”全うした今永昇太は声援に感謝「知らない力を出させてもらった」 |website=BASEBALL KING |date=2023-03-11 |accessdate=2023-03-23}}</ref>、準々決勝の[[2023 ワールド・ベースボール・クラシック・イタリア代表|イタリア]]戦では1イニング2奪三振と要所を締める投球を見せた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/samurai/wbc2023/news/202303160001729.html |title=【WBC】今永昇太が好リリーフで流れ引き寄せ　最速154キロ直球を軸にイタリア打線を寸断 |website=日刊スポーツ |date=2023-03-16 |accessdate=2023-03-23}}</ref>。決勝戦の[[2023 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ]]戦では先発として登板し、[[トレイ・ターナー]]にソロ本塁打こそ打たれたものの1失点に抑えて勝利投手となり、日本の優勝に貢献した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/samurai/wbc2023/news/202303220001545.html |title=【WBC】今永昇太「打たれた後の歓声とか感情はずっと頭に焼きついてく」決勝戦先発堂々務める |website=日刊スポーツ |date=2023-03-22 |accessdate=2023-03-23}}</ref>。帰国後は、4月21日の広島戦（マツダ）でシーズン初登板し、8回無失点の好投で1勝目を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304210001346.html |title=【DeNA】今永昇太今季初登板で初勝利　２位浮上「芸術品を見てるような感じ」三浦監督も心酔 |website=日刊スポーツ |date=2023-04-21 |accessdate=2023-06-04}}</ref>。7月7日の巨人戦（東京ドーム）では、巨人打線から自己最多タイの7者連続を含め、自己最多で球団タイ記録の15奪三振を記録し、7回1失点で勝利投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202307070001336.html |title=【DeNA】「今バウアー」だ今永昇太、７回15Ｋ熱投　バウアー助言も胸にピンチで球速アップ |website=日刊スポーツ |date=2023-07-07 |accessdate=2023-07-08}}</ref>。9月13日の[[中日ドラゴンズ]]戦（横浜スタジアム）で、初回一死に中日の[[ブライト健太]]から空振り三振を記録し、NPB史上8番目の速さで通算1000奪三振を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/09/13/kiji/20230913s00001173551000c.html |title=DeNA・今永 通算1000奪三振！史上8位のスピード到達、156人目 米10球団スカウト熱視線 |website=スポニチ Sponichi Annex |date=2023-09-13 |access-date=2023-09-13}}</ref>。同年はシーズン計174奪三振を記録し、[[最多奪三振 (日本プロ野球)|最多奪三振]]を受賞<ref>{{Cite web ja |url=https://npb.jp/award/2023/cl.html |title=2023年度 表彰選手（セントラル・リーグ）」 |website=NPB.jp 日本野球機構 |date=2023-10-04 |access-date=2023-10-04}}</ref>。プロ8年目で初めてタイトルを獲得した。シーズン終了後の11月11日、[[ポスティングシステム]]を利用する[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]が承認された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/11/11/kiji/20231111s00001173228000c.html |title=DeNAが今永昇太のポスティングによる大リーグ挑戦を容認　米メディアは100億円超の契約を予想 |website=スポニチ |date=2023-11-11 |access-date=2023-11-11}}</ref>。
+
+[[File:Shota Imanaga in 2023 WBC.jpg|thumb|right|150px|[[2023 ワールド・ベースボール・クラシック|WBC]][[2023 ワールド・ベースボール・クラシック日本代表|日本代表]] (2023年3月16日 [[東京ドーム]])]]
+
+=== カブス時代 ===
+'''{{by|2024年}}'''1月11日、[[シカゴ・カブス]]が契約を結んだと正式に発表した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/01/11/kiji/20240112s00001007069000c.html |title=カブス 今永昇太との契約を正式発表 4年契約 SNSでは日本語で「ようこそシカゴ・カブスへ！」 |website=スポニチ Sponichi Annex |date=2024-01-11 |access-date=2024-01-11}}</ref>。背番号は'''18'''<ref>{{Cite web ja |url=https://full-count.jp/2024/01/12/post1499622/ |title=カブス、今永昇太との4年契約を正式発表　背番号「18」に決定、鈴木誠也と共闘 |website=Full-Count |date=2024-01-12 |access-date=2024-01-12}}</ref>。複雑な契約オプションだが、選手意思で最長4年の契約が保証されるため、報道上では4年総額5300万ドル（約77億円）となっており、日本選手渡米時の歴代5位となる大型契約となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/01/11/kiji/20240110s00001007645000c.html |title=今永 カブスと最大5年総額116億円で合意 誠也と共闘！4月いきなり侍対決6連戦 |website=スポニチ Sponichi Annex |date=2024-01-11 |access-date=2024-01-11}}</ref>{{Efn2|契約詳細は以下の通り<ref>{{Cite web ja |url=https://legacy.baseballprospectus.com/compensation/cots/national-league-central/chicago-cubs/ |title=CHICAGO CUBS |language=en |website=Cot's Baseball Contracts |date= |accessdate=2024-04-30}}</ref><ref>{{Cite web ja |url=https://www.yomiuri.co.jp/sports/mlb/20240111-OYT1T50078/ |title=MLB：カブス入り報道の今永昇太、４年総額７７億円で契約…複数の米メディア |website=読売新聞 |date=2024-01-11 |accessdate=2024-01-13}}</ref>。
+* 契約ボーナス：100万ドル
+* 2024年：900万ドル
+* 2025年：1300万ドル。球団（2028年まで3年5700万ドル）、選手（1年1500万ドル）双方が契約延長オプションを持つ。
+** 選手が2026年のオプションを行使した場合、球団側に新たな契約延長オプション（2028年まで2年4200万ドル）が発生。
+** 球団が2年4200万ドルの契約延長オプションを行使しない場合、選手側に1年1500万ドル（2027年）の契約延長オプションが発生。
+** 球団側が何れかのオプションを行使した場合、[[ノートレード条項]]が発動
+* 出来高
+** 各年の[[サイ・ヤング賞]]投票の順位が、1位で100万ドル、2～3位で50万ドル、4～10位で25万ドル
+** [[最優秀新人選手賞 (MLB)|ルーキー・オブ・ザ・イヤー]]獲得で25万ドル
+** 契約期間終了後は（[[ロースター (MLB)#サービスタイム|サービスタイム]]に関わらず）FAとなる
+* DeNAへの譲渡金：982.5万ドル + 契約延長分（2028年）の年俸の15%}}。
+
+4月1日のホーム開幕戦にメジャー初登板初先発し、6回9奪三振無四球無失点の好投でメジャー初勝利を挙げた<ref>{{Cite web ja |url=https://origin.daily.co.jp/mlb/2024/04/02/0017497828.shtml |title=カブスの今永昇太、地元ファン熱狂のメジャー初登板初勝利　6回無失点無四球9K　六回2死までノーヒットの快投　驚異のスプリット空振り率80％ |website=デイリースポーツ online |date=2024-04-02 |accessdate=2024-04-03}}</ref>。4月は4勝0敗、防御率0.98を記録し、4月の[[ルーキー・オブ・ザ・マンス]]に選出された{{R|hochi20240504}}。ルーキーながら7月16日の[[MLBオールスターゲーム]]に選出され、4回裏に1イニング登板しア・リーグ打線を三者凡退に封じた。なお、日本人の新人投手がオールスターゲームで登板したのは、1995年の[[野茂英雄]]以来であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202407170001179.html |title=【MLBオールスター】今永昇太「夢のようなふわっとした気持ち」晴れ舞台で１回無失点完璧投球 |website=日刊スポーツ |date=2024-07-18 |accessdate=2024-07-18}}</ref>。9月1日の[[ワシントン・ナショナルズ]]戦で148奪三振目を記録し、2002年の[[マーク・プライアー]]による同147個の球団新人記録を更新した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/01/kiji/20240901s00001007042000c.html |title=カブス・今永が11勝目 球団新人記録更新148K 10日からは敵地ドジャース戦 |website=スポニチ Sponichi Annex |date=2024-09-01 |access-date=2024-09-21}}</ref>。9月5日の[[ピッツバーグ・パイレーツ]]戦では、7回を被安打ゼロ奪三振7に抑え、中継ぎの[[ネイト・ピアーソン|ピアソン]]、[[:en:Porter Hodge|ホッジ]]と共に継投で[[ノーヒットノーラン]]を達成した<ref>{{Cite web ja |url=https://news.tv-asahi.co.jp/news_sports/articles/900007801.html |title=今永“継投”ノーヒットノーラン達成 ダルビッシュは98日ぶり復帰 MLBスーパープレー |website=テレ朝 news |date=2024-09-08 |accessdate=2024-09-16}}</ref>。9月22日のナショナルズ戦では、7回を無失点で抑えて勝利投手になり、日本人左腕初の15勝目となった<ref>{{Cite web ja |url=https://full-count.jp/2024/09/23/post1598988/ |title=今永昇太、日本人左腕初＆ナ新人最多15勝目 7回無失点4K快投…防御率2.91 |website=Full-Count |date=2024-09-23 |accessdate=2024-09-24}}</ref>。11月15日、[[オールMLBチーム]]のセカンドチーム（先発投手）に選出された<ref>{{Cite web ja |url=https://baseballking.jp/ns/460097/ |title=カブス・今永昇太が「オールMLB」セカンドチーム入り！　MLB1年目投手の選出は史上初快挙 |website=Full-Count |date=2024-11-15 |accessdate=2024-11-15}}</ref>。なお、MLB1年目の投手の選出は、同年ファーストチームに選出された[[ポール・スキーンズ]]（パイレーツ）と共に史上初である。
+
+'''{{by|2025年}}'''はMLBで自身初の開幕投手に抜擢され<ref>{{Cite web |title=カブス今永 ドジャースとの開幕戦で開幕投手 “非常に光栄” {{!}} NHK |url=https://news.web.nhk/newsweb/na/na-k10014727781000 |website=NHKニュース |date=2025-02-20 |access-date=2025-03-18 |last=日本放送協会}}</ref>、[[ロサンゼルス・ドジャース]]の[[山本由伸]]との史上初の日本人開幕投手対決が実現した。3月18日に[[東京ドーム]]で行われた開幕戦では、今永は4回無安打無失点で降板した<ref>{{Cite web ja|url=https://www.nikkansports.com/baseball/mlb/news/202503180002102.html |title=カブス監督が今永昇太を称賛「エクセレントの一言だ」先発し４回無安打無失点 チームは逆転負け |website=日刊スポーツ |date=2025-03-18 |access-date=2025-03-18}}</ref>。5月4日に左の[[ハムストリングス]]を痛めて故障者リスト入りし、6月26日のセントルイス・カージナルス戦で53日ぶりに復帰。5回無失点被安打1で、4勝目を挙げた<ref>{{Cite web ja |url= https://www.chunichi.co.jp/article/1089089 |title=今永昇太、53日ぶり復帰登板は二塁を踏ませない圧巻の5回1安打無失点で4勝目　心配された直球は最速148キロとほぼ完全回復 |website=東京中日スポーツ |date=2025-06-27 |accessdate=2025-11-24}}</ref>。25試合に先発し9勝8敗、防御率3.73、117奪三振だった。この年は自身初のポストシーズン出場も果たしたが、[[サンディエゴ・パドレス]]戦と[[ミルウォーキー・ブルワーズ]]戦の計2試合で登板し1敗、防御率は8.10だった。11月、カブスが3年5700万ドル（約87億4000万円）のオプションを行使する権利を破棄したことで、今永に1年1525万ドル（約23億4000万円）のオプションを行使するかどうかの権利が発生したが、今永側もこれを拒否し、一度[[フリーエージェント (プロスポーツ)#メジャーリーグベースボール|フリーエージェント]](FA)となった。その後、カブスが[[クオリファイング・オファー]]（QO）を提示し、今永はこれを受諾したため、単年2202万5000ドル（約34億円）で再契約を結んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202511190000108.html
+|title=今永昇太ら史上最多４選手がQOを受け入れチームに残留 来季年俸33億円で来オフに再びFA |website=日刊スポーツ |date=2025-11-19 |accessdate=2025-11-24}}</ref>。
+
+'''{{by|2026年}}'''も先発ローテーションを守り抜き、11勝10敗、防御率3.77、174奪三振を記録。シーズン終了後に完全[[フリーエージェント (プロスポーツ)|FA]]となった<ref>{{cite web|url=https://www.reuters.com/jp/life/sports/BXUNKTHMUVNLXITSVAL2LWYSWY-2026-10-30/|title=ＭＬＢ＝鈴木と今永、菅野がフリーエージェントに|date=2026年10月30日|accessdate=2026年11月14日|website=Reuters.jp|publisher=|language=}}</ref>。
+
+== 選手としての特徴 ==
+[[File:Shota_Imanaga_pitching_form2.jpg|thumb|180px|2022年8月30日、横浜スタジアムにて。2021年よりソックスを見せるオールドスタイルに変更している。]]
+
+{| class="wikitable floatleft" style="text-align:center; font-size:small;"
+|+ 2023年の投球データ<ref>{{Cite web ja |url=https://tokyudx.com/simanaga/ |title=今永昇太投手｜球速・球種・被打率│2023 |website=球速ドットコム |date= |accessdate=2023-10-13}}</ref>
+! 球種 !! 配分<br />[[百分率|%]] !! 平均球速<br />[[キロメートル毎時|km/h]]
+|-
+! [[速球|ストレート]]
+| 52.4 || 147.7
+|-
+! [[チェンジアップ]]
+| 15.6 || 133.3
+|-
+! [[スライダー (球種)|スライダー]]
+| 14.9 || 131.2
+|-
+! [[カーブボール|カーブ]]
+| 7.8 || 115.7
+|-
+! [[速球#ツーシーム・ファストボール|ツーシーム]]
+| 5.1 || 147.4
+|-
+! [[カット・ファスト・ボール|カットボール]]
+| 4.1 || 139.8
+|}
+[[スリークォーター]]<ref>{{Cite web ja |url=https://www.nhk.or.jp/kitakyushu-blog/100/288713.html |title=ハートは熱く、頭は冷静に！ ～今永昇太投手（横浜DeNAベイスターズ）～ |website=ハレピョンブログ |date=2018-01-19 |accessdate=2019-07-14 |archiveurl=https://web.archive.org/web/20190714080057/https://www.nhk.or.jp/kitakyushu-blog/100/288713.html |archivedate=2019-07-14}}</ref>から伸びのある[[速球|ストレート]]<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXMZO13705230W7A300C1911E00/ |title=伸びる直球、筒香もうなる　DeNA今永昇太(上) |website=日本経済新聞 |date=2017-03-12 |accessdate=2021-06-27}}</ref>、[[スライダー (球種)|スライダー]]、[[チェンジアップ]]、[[カーブ (球種)|カーブ]]を投げ分ける<ref name="野球太郎no017p15">『[[野球太郎]]』No.017 [[廣済堂出版]]、2015年、[[雑誌コード|雑誌]]69412-14, P15。</ref>。ストレートの平均回転数は2,400[[rpm (単位)|rpm]]台を計測し、MLBの平均値（2,200rpm台）より上だった<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/861661?page=2 |title=カブス・今永昇太はなぜ“面白いように”空振りが取れる？「防御率0.84」快進撃の秘密を五十嵐亮太が解き明かす「下から浮き上がるイメージ」（2／3） |website=Number Web |date=2024-05-20 |accessdate=2025-01-12}}</ref>。リリーフ時には自己最速154km/h・最高回転数2,678rpmを記録した<ref>{{Cite web ja |url=https://hochi.news/articles/20230310-OHT1T51291.html?page=1 |title=【侍ジャパン】第２先発・今永昇太が３回１失点、毎回の３奪三振と好投 最速１５４キロを計時 |website=スポーツ報知 |date=2023-03-10 |access-date=2023-03-10}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/03/10/kiji/20230310s00001004847000c.html |title=侍・今永昇太 メジャートップ級2678回転の極上直球で「世界」デビュー |website=スポーツニッポン |date=2023-03-10 |accessdate=2024-01-10}}</ref>。2019年からは、後輩の[[東克樹]]から伝授された130km/h台前半で変化するチェンジアップ（スプリットチェンジ）<ref>{{Cite web ja |url=https://hochi.news/articles/20190902-OHT1T50005.html?page=1 |title=【DeNA】今永、単独トップ13勝目　三冠で沢村賞見えた　ラミレス監督「No.1投手と証明した試合」 |website=スポーツ報知 |date=2019-09-02 |accessdate=2019-09-16}}</ref>や、140km/h前後で変化する高速スライダーを軸にした投球スタイルにしている<ref>{{Cite web ja |url=https://spaia.jp/column/baseball/mlb/7970?page=2 |title=カーショウ球速低下も「スラッター」で勝負　サイヤング賞左腕の“進化” |website=SPAIA |date=2019-05-31 |accessdate=2018-09-16}}</ref>。チェンジアップは同じ握りから140km/h前後の高速チェンジアップも投げ分ける<ref>{{Cite web ja |url=https://hochi.news/articles/20210912-OHT1T51226.html?page=1 |title=【ＤｅＮＡ】今永昇太が８回１失点で後半戦初勝利「チェンジを見せ球にフォークに切り替えた」 |website=スポーツ報知 |date=2021-09-12 |accessdate=2021-09-16}}</ref>。
+
+DeNAに1位指名された際には投球スタイルが[[杉内俊哉]]に似ていると紹介された{{R|野球太郎no017p15}}<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/npb/2015/draft/profile/imanaga-shota.html |title=2015年プロ野球ドラフト |website=スポニチ Sponichi Annex |date= |accessdate=2021-09-16 |archiveurl=https://web.archive.org/web/20151024230739/https://www.sponichi.co.jp/baseball/npb/2015/draft/profile/imanaga-shota.html |archivedate=2015-10-24}}</ref>。ストレートは高校2年生の秋から、[[肩甲骨]]の柔軟な動きを意識したトレーニングの成果によって球速が短期間で大きく向上し、3年生の時には常時140km/h台を計測するようになった<ref name="baseballking20160310">{{Cite web ja |url=https://baseballking.jp/ns/column/61500 |title=DeNAのドラ1左腕・今永昇太　“浮き沈み”と向き合ってきた男の強さ |website=BASEBALL KING |date=2016-03-10 |accessdate=2016-07-19}}</ref>{{R|weeklybaseball20160127}}。
+
+連投が相次いだ大学時代は、体調が万全な時に奪三振の山を築く一方で、スタミナが切れた時に集中打を打たれる傾向が頻繁に見られた{{R|47news20160531}}。DeNAへ入団1年目（2016年）に監督へ就任したラミレスは、今永を先発に立てた同年の公式戦で投球数が85 - 100球前後へ達するまでに今永を交代させる方針を取った。「若い投手は（1試合あたりの投球数を）ある程度制限することが将来につながる」との持論によるもので、6月上旬から今永が不調に転じると、休養やコンディション調整を目的に二軍への降格を即断。今永も1か月余りにわたっての二軍調整を経て一軍へ復帰すると、レギュラーシーズンの終盤まで先発で好投を続けた。以上の方針について、チームのクライマックスシリーズ進出決定後には「二軍で過ごした経験がなければ、今、元気に一軍で投げられているとは到底思えない。『ラミレス監督には本当に大事に起用していただいたな』と思っています」との言葉でラミレスに感謝の意を示している{{R|analysis}}。
+
+投手ながら打撃も良く2023年シーズン終了時点で通算打率は276打数51安打で打率.185を記録しており、特に2021年シーズンは37打数10安打で打率.270を記録した<ref name="hbnippon20211231">{{Cite web ja |url=https://www.hb-nippon.com/2021/12/31/1677287/ |title=投手「首位打者」はDeNA今永、申告敬遠トップは...12球団データ番外編 |website=高校野球ドットコム |date=2021-12-31 |accessdate=2022-10-05}}</ref>。
+{{Clear|left}}
+
+== 人物 ==
+[[File:Samurai japan 2023 jersey.jpg|2023 ワールド・ベースボール・クラシック 監督選手のサイン入りの今永のユニフォーム|thumb|220x124px|right]]
+取材やヒーローインタビューの際の特徴的な言い回しにより、「投げる哲学者」の異名が付けられ、ファンやマスコミの間で定着している<ref name="sanspo.com"/>。
+
+使用しているグラブには北筑高校野球部の当時の井上勝也監督の言葉である「逆境こそ覚醒のとき」と入れており、その言葉をずっと大切にしている<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=008-20170821-01 |title=DeNA・今永昇太　ミズノのグラブ 「逆境こそ覚醒のとき」マウンドでともに戦う相棒 |website=週刊ベースボールONLINE |date=2017-08-17 |accessdate=2022-10-05}}</ref>。
+
+グラブをはじめ野球道具は[[ミズノ]]製品を使用し、2017年よりブランドアンバサダー契約を結んでいる<ref>{{Cite web ja |url=https://www.hb-nippon.com/2017/11/bsinfo2071128002/ |title=炭谷銀仁朗、今永昇太など7名のプロ選手が新たに『ミズノ ブランド アンバサダー契約』を締結！ |website=高校野球ドットコム |date=2017-11-29 |accessdate=2022-10-05}}</ref>。
+
+プロ野球の応援歌が好きで日頃から車の中で他球団の応援歌を聴いており、試合登板中にピンチになるとマウンド上で自ら対戦チームのチャンステーマを口ずさみ、自己暗示をかけることもある<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=114-20200628-01 |title=今永昇太コラム　第6回「開幕投手」 |website=週刊ベースボールONLINE |date=2020-06-19 |accessdate=2023-06-24}}</ref>。
+
+両親ともに中学校の教師で、5歳上の兄も小学校教師をしている<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/169382 |title=ベイ１位今永を育てたのはハーレー乗りの父と音楽教師の母 |website=日刊ゲンダイDIGITAL |date=2016-10-17 |accessdate=2023-03-23}}</ref>。三人兄姉の次男で4歳上に姉がいる<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=114-20200601-01 |title=今永昇太コラム　第4回　「小中学校の思い出」 |website=週刊ベースボールONLINE |date=2020-05-23 |accessdate=2023-03-23}}</ref>。父は2022年6月に他界している<ref>{{Cite web ja |url=https://hochi.news/articles/20220620-OHT1T51183.html?page=1 |title=【ＤｅＮＡ】今永昇太の父・孝司さんが死去　球団が発表 |website=スポーツ報知 |date=2022-06-20 |accessdate=2023-03-23}}</ref>。
+
+2023年10月27日に自身初の著書「今永昇太のピッチングバイブル」が発売された<ref>{{Cite web ja |url=https://x.com/bbm_sportsbooks/status/1706794410607071283 |title=WBC世界一の最強サウスポーが自身初の著書で語る“投球”のメカニック——『#今永昇太のピッチングバイブル』10月27日発売（予定） |website=ベースボール・マガジン社公式X |date=2023-09-27 |access-date=2023-09-29}}</ref>。
+
+地元で親しんでいた[[資さんうどん]]のファンであることを公言しており、2025年3月13日に[[神田明神]]で開催されたシカゴ・カブスの必勝祈願の際に自ら依頼して同社のキッチンカーを呼び、チームメイトに振る舞った。その後同月26日から1年間、同社の公式アンバサダーとなることが発表された<ref>{{Cite press release|和書|date=2025-03-26|url=https://prtimes.jp/main/html/rd/p/000000246.000037031.html|title= 北九州のソウルフード「資さんうどん」初の公式アンバサダーにメジャーリーガー今永昇太選手が就任！|publisher=PR TIMES|accessdate=2025-03-26}}</ref>。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{|{{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{by2|2016}}
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[横浜DeNAベイスターズ|DeNA]]
+|22||22||0||0||0||8||9||0||0||.471||541||135.1||108||16||38||1||2||136||1||0||47||44||2.93||1.08
+|-
+|style="text-align:center;"|{{by2|2017}}
+|24||24||3||2||0||11||7||0||0||.611||600||148.0||115||13||52||2||5||140||3||0||49||49||2.98||1.13
+|-
+|style="text-align:center;"|{{by2|2018}}
+|23||16||1||0||0||4||'''11'''||0||4||.267||402||84.2||108||18||38||6||4||80||6||0||77||64||6.80||1.72
+|-
+|style="text-align:center;"|{{by2|2019}}
+|25||25||3||'''3'''||0||13||7||0||0||.650||684||170.0||128||18||56||'''8'''||4||186||2||0||59||55||2.91||1.08
+|-
+|style="text-align:center;"|{{by2|2020}}
+|9||9||0||0||0||5||3||0||0||.625||224||53.0||47||2||17||1||1||63||2||0||24||19||3.23||1.21
+|-
+|style="text-align:center;"|{{by2|2021}}
+|19||19||1||0||1||5||5||0||0||.500||476||120.0||97||16||26||3||4||110||0||0||43||41||3.08||1.03
+|-
+|style="text-align:center;"|{{by2|2022}}
+|21||21||3||'''2'''||1||11||4||0||0||.733||560||143.2||106||14||29||1||3||132||3||0||37||36||2.26||'''0.94'''
+|-
+|style="text-align:center;"|{{by2|2023}}
+|22||22||2||0||0||7||4||0||0||.636||596||148.0||132||17||24||4||4||'''174'''||2||0||46||46||2.80||1.05
+|-
+|style="text-align:center;"|{{mlby|2024}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[シカゴ・カブス|CHC]]
+|29||29||0||0||0||15||3||0||0||.833||694||173.1||149||27||28||0||3||174||3||0||66||56||2.91||1.02
+|-
+|style="text-align:center;"|{{mlby|2025}}
+|25||25||0||0||0||9||8||0||0||.529||567||144.2||117||31||26||0||1||117||3||0||62||60||3.73||0.99
+|-
+!colspan="2"|[[日本野球機構|NPB]]：8年
+|165||158||13||7||2||64||50||0||4||.561||4083||1002.2||841||114||280||26||27||1021||19||0||382||354||3.18||1.01
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：2年
+|54||54||0||0||0||24||11||0||0||.686||1261||318.0||266||58||54||0||4||291||6||0||128||116||3.28||1.00
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別投手（先発）成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"text-align:center;"
+![[年度|年<br /><br />度]]!![[年齢|年<br /><br />齢]]!![[リーグ|リ<br />｜<br />グ]]!![[完投|完<br /><br />投]]!![[完封|完<br /><br />封]]!![[勝利|勝<br /><br />利]]!![[勝率|勝<br /><br />率]]!![[投球回|投<br />球<br />回]]!![[奪三振|奪<br />三<br />振]]!![[防御率|防<br />御<br />率]]
+|-
+|-
+|2016||23||rowspan="8"|[[セントラル・リーグ|セ・リーグ]]
+| - || - || - || - || - || - || - 
+|-
+|'''2017'''||24
+| - || - || - || - || - || - || - 
+|-
+|2018||25
+| - || - || - || - || - || - || - 
+|-
+|'''2019'''||26
+| - ||style="background:gold;"|1位|| - || - || - || - || - 
+|-
+|2020||27
+| - || - || - || - || - || - || - 
+|-
+|2021||28
+| - || - || - || - || - || - || - 
+|-
+|'''2022'''||29
+|4位||style="background:gold;"|1位||style="background:#c96;"|3位||style="background:silver;"|2位|| - ||5位||style="background:#c96;"|3位
+|-
+|'''2023'''||30
+|7位|| - || - || - ||8位||style="background:gold;"|1位|| - 
+|-
+|'''2024'''||31||rowspan="2"|[[ナショナル・リーグ|ナ・リーグ]]
+| - || - ||style="background:#c96;"|3位|| - || - || - ||style="background:#c96;"|3位
+|-
+|2025||32
+| - || - || - || - || - || - || - 
+|}
+* - は10位未満（防御率、勝率の規定投球回未達も-と表記）
+* '''太字年度'''は規定投球回到達年度
+
+=== WBSCプレミア12での投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2019 WBSCプレミア12|2019]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|2||2||1||0||0||33||9.0||5||1||1||0||0||12||0||0||1||1||1.00
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2023 ワールド・ベースボール・クラシック|2023]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||1||1||0||0||25||6.0||7||2||0||0||0||7||0||0||2||2||3.00
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2016
+|rowspan="8" style="text-align:center; white-space:nowrap;"|DeNA
+|22||5||17||1||1||.957
+|-
+|style="text-align:center;"|2017
+|24||12||31||1||3||.977
+|-
+|style="text-align:center;"|2018
+|23||4||20||1||1||.960
+|-
+|style="text-align:center;"|2019
+|25||10||25||1||0||.972
+|-
+|style="text-align:center;"|2020
+|9||5||9||2||1||.875
+|-
+|style="text-align:center;"|2021
+|19||5||17||1||0||.957
+|-
+|style="text-align:center;"|2022
+|21||11||21||0||0||'''1.000'''
+|-
+|style="text-align:center;"|2023
+|22||9||21||0||2||'''1.000'''
+|-
+|style="text-align:center;"|2024
+|rowspan="2" style="text-align:center; white-space:nowrap;"|CHC
+|29||4||14||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2025
+|25||6||8||2||0||.875
+|-
+!colspan="2"|NPB
+|165||61||161||7||8||.969
+|-
+!colspan="2"|MLB
+|54||10||22||2||1||.941
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== タイトル ===
+* [[最多奪三振 (日本プロ野球)|最多奪三振]]：1回（2023年）
+
+=== 表彰 ===
+; NPB
+* [[月間MVP (日本プロ野球)|月間MVP]]：2回（投手部門：2019年5月<ref>{{Cite web ja |url=https://npb.jp/award/2019/month/win_cl5.html |title=2019年5月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-20}}</ref>、2022年8月<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl8.html |title=2022年8月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-20}}</ref>）
+; MLB
+* [[ルーキー・オブ・ザ・マンス]]：1回（2024年4月<ref name="hochi20240504">{{Cite web ja |url=https://hochi.news/articles/20240504-OHT1T51024.html?page=1 |title=「今永昇太は神」月間最優秀新人賞受賞に称賛続々「MLB最高の投手」「防御率ヤバイ」「月間MVPでしょう！」 |website=スポーツ報知 |date=2024-05-04 |accessdate=2024-05-04}}</ref>）
+* [[オールMLBチーム]] ※日本人4人目　セカンドチーム（先発投手）：1回（2024年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2016年3月29日、対[[読売ジャイアンツ]]1回戦（[[横浜スタジアム]]）、7回5安打3本塁打4失点（自責点3）で敗戦投手<ref>{{Cite web ja |url=https://www.sanspo.com/article/20160330-PQDZVFUJWNN4ZLNLUVPSGJI72Y/ |title=ＤｅＮＡドラ１・今永、プロ初登板４失点で黒星…チームは３連敗 |website=サンケイスポーツ |date=2016-03-30 |accessdate=2022-06-07}}</ref>
+* 初奪三振：同上、1回表に[[長野久義]]から空振り三振
+* 初勝利・初先発勝利：2016年5月6日、対[[広島東洋カープ]]6回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、7回無失点9奪三振<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1643194.html |title=ＤｅＮＡ今永初勝利…やっと「過去の自分に勝てた」 |website=日刊スポーツ |date=2016-05-07 |accessdate=2022-06-07}}</ref>
+* 初完投勝利・初完封勝利：2017年4月19日、対広島東洋カープ2回戦（MAZDA Zoom-Zoom スタジアム広島）、9回1安打無失点7奪三振{{R|nikkansports20170420}}
+* 初ホールド：2018年9月22日、対[[中日ドラゴンズ]]25回戦（横浜スタジアム）、7回表に2番手で救援登板、1回無失点
+;; 打撃記録
+* 初打席・初安打：2016年3月29日、対読売ジャイアンツ1回戦（横浜スタジアム）、3回裏に[[アーロン・ポレダ]]から三塁内野安打
+* 初打点：2016年5月6日、対広島東洋カープ6回戦（MAZDA Zoom-Zoom スタジアム広島）、2回表に[[横山弘樹]]投手からスクイズバント
+; 節目の記録
+* 1000奪三振：2023年9月13日、対中日ドラゴンズ22回戦（横浜スタジアム）、1回表に[[ブライト健太]]から空振り三振 ※史上156人目
+* 1000投球回：2023年9月30日、対[[東京ヤクルトスワローズ]]25回戦（[[明治神宮野球場]]）、4回裏に[[長岡秀樹]]を投併殺打 ※史上367人目<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230930-SG2RDXJ5VZPB3B7A5ECKVKYXXI/ |title=ＤｅＮＡ・今永昇太が通算１０００投球回を達成　生え抜き左腕では１９９６年の野村弘樹以来５人目 |website=サンケイスポーツ |date=2023-09-30 |accessdate=2023-09-30}}</ref>
+* 通算50勝利：2022年7月1日、対[[東京ヤクルトスワローズ]]10回戦（明治神宮野球場）<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220702-BKBG7U6CE5LC7ORND3SSVRNOLI/ |website=サンスポ |title=今永がほえた！通算50勝 DeNA4連勝でヤクルトのM点灯阻止 |date=2022-07-02 |accessdate=2022-12-05}}</ref>
+; その他の記録
+* [[ノーヒットノーラン]]：2022年6月7日、対[[北海道日本ハムファイターズ]]1回戦（[[札幌ドーム]]）、9回117球9奪三振1四球無失点 ※史上85人目96度目、球団史上52年ぶり4人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/07/kiji/20220607s00001173633000c.html |title=DeNA・今永がノーヒットノーラン達成　北海道では史上初、球団では大洋時代の鬼頭以来52年ぶり4人目 |website=Sponichi Annex |date=2022-06-07 |accessdate=2022-06-07}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/06/07/0015368107.shtml |title=ＤｅＮＡ・今永がノーノー！今季３人目、四球１の準完全もクール「何者でもない一投手を |website=デイリースポーツ |date=2022-06-07 |accessdate=2022-06-07}}</ref>、許した走者が1人のみだった（[[完全試合#準完全試合|準完全試合]]）のは史上17人目18度目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206180000704.html |title=【西武】51年ぶり屈辱…今季２度目のノーノーくらう「なんだよ。1敗は1敗」辻監督自嘲気味 |website=日刊スポーツ |date=2022-06-18 |accessdate=2022-06-19}}</ref>
+* 日本シリーズ21奪三振：[[2017年の日本シリーズ|2017年]] ※6試合シリーズとしては[[山口高志]]（[[1975年の日本シリーズ|1975年]]）と並ぶ最多タイ記録
+* 日本シリーズで2桁奪三振：2回（2017年第2戦、第6戦） ※[[ダルビッシュ有]]と並ぶ最多タイ記録{{R|daily20171104}}
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：2回（{{NPBオールスター|2019年|2023年}}）
+* [[開幕投手]]：2回（2019年、2020年）
+
+==== MLB ====
+; 初記録
+* 初登板・初先発登板・初勝利・初先発勝利：2024年4月1日、対[[コロラド・ロッキーズ]]1回戦（[[リグレー・フィールド]]）、6回2安打無失点
+* 初奪三振：同上、1回表に[[ブレンダン・ロジャース (野球)|ブレンダン・ロジャース]]から空振り三振
+; その他の記録
+* [[MLBオールスターゲーム]]出場：1回（{{MLBオールスター|2024年}}）
+
+=== 背番号 ===
+* '''21'''（2016年 - 2023年）
+* '''18'''（2024年 - ）
+
+=== 登場曲 ===
+* 「[[PLAY THE GAME]]」[[ロードオブメジャー]]（2016年前半）
+* 「{{仮リンク|DADDY (PSYの曲)|en|Daddy (Psy song)|label=DADDY}}」[[PSY]]（2016年後半）
+* 「Juicy Wiggle」[[Redfoo]]（2017年前半）
+* 「[[Uptown Funk]] ft. [[Bruno Mars]]」[[Mark Ronson]]（2017年前半）
+* 「[[ハンドクラップ]]」[[フィッツ・アンド・ザ・タントラムズ]]（2017年後半）
+* 「[[We Will Rock You]]」[[クイーン (バンド)|Queen]]（2018年）
+* 「On Fire」[[AK-69]], 般若 & [[青山テルマ]]（2019年 - ）
+
+=== 代表歴 ===
+* [[2017 アジア プロ野球チャンピオンシップ 日本代表]]
+* [[2019 WBSCプレミア12 日本代表]]
+* [[2023 ワールド・ベースボール・クラシック 日本代表]]
+
+== 関連情報 ==
+=== 著書 ===
+* 今永昇太のピッチングバイブル（2023年10月27日、[[ベースボール・マガジン社]]、ISBN 978-4583116358）
+
+== 脚注 ==
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[福岡県出身の人物一覧]]
+* [[駒澤大学の人物一覧]]
+* [[横浜DeNAベイスターズの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 I]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[ノーヒットノーラン達成者一覧]]
+
+== 外部リンク ==
+{{commonscat|Shota Imanaga}}
+*{{Sports links}}
+{{NPB|01305132}}
+{{MLBstats}}
+* [https://sp.baseball.findfriends.jp/player/19930012/ 選手情報] - 週刊ベースボールONLINE
+* {{Instagram|shotaimanaga|Shota Imanaga}}
+
+{{Navboxes|title= 業績
+|list1=
+{{セントラル・リーグ最多奪三振}}
+{{横浜DeNAベイスターズ開幕投手|横浜DeNAベイスターズ}}
+{{シカゴ・カブス開幕投手}}
+{{日本プロ野球ノーヒットノーラン達成者}}
+}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表
+|titlestyle =background:#003; color:#fff
+|list1=
+{{2017 アジア プロ野球チャンピオンシップ 日本代表}}
+{{2019 WBSCプレミア12日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{横浜DeNAベイスターズ2015年ドラフト指名選手}}
+
+{{Normdaten}}
+
+{{デフォルトソート:いまなか しようた}}
+[[Category:日本の野球選手]]
+[[Category:駒澤大学硬式野球部の選手]]
+[[Category:横浜DeNAベイスターズ及びその前身球団の選手]]
+[[Category:キャンベラ・キャバルリーの選手]]
+[[Category:シカゴ・カブスの選手]]
+[[Category:最多奪三振 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:2019 WBSCプレミア12選手]]
+[[Category:WBSCプレミア12優勝選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:MLBの日本人選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:北九州市特命大使|スいまなか しようた]]
+[[Category:福岡県出身のスポーツ選手]]
+[[Category:北九州市出身の人物]]
+[[Category:1993年生]]
+[[Category:存命人物]]

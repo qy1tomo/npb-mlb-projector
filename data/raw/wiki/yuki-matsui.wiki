@@ -1,0 +1,384 @@
+{{画像改訂依頼|ヘッダ画像|[[サンディエゴ・パドレス]]時代 (2024-)|date=2025年3月|cat=野球選手}}
+{{Infobox baseball player
+| 選手名 = 松井 裕樹
+| 所属球団 = サンディエゴ・パドレス
+| 背番号 = 1
+| 画像 = Y_matsui20220515.jpg
+| 画像説明 = 東北楽天ゴールデンイーグルス時代<br />（2022年5月15日、[[西武ドーム|ベルーナドーム]]にて）
+| 国籍 = {{JPN}}
+| 出身地 = [[神奈川県]][[横浜市]][[青葉区 (横浜市)|青葉区]]
+| 生年月日 = {{生年月日と年齢|1995|10|30}}
+| 身長 = {{フィートとcm (身長用変換)|5|8}}
+| 体重 = {{ポンドとkg (体重用変換)|165}}
+| 利き腕 = 左
+| 打席 = 左
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2013}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = NPB / 2014年4月2日<br />MLB / 2024年3月20日
+| 最終出場 = 
+| 年俸 = $5,750,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/86416|title=Yuki Matsui &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[桐光学園中学校・高等学校|桐光学園高等学校]]
+* [[東北楽天ゴールデンイーグルス]] (2014 - 2023)
+* [[サンディエゴ・パドレス]] (2024 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = 
+| WBC = [[2017 ワールド・ベースボール・クラシック|2017年]]、[[2023 ワールド・ベースボール・クラシック|2023年]]
+| プレミア12 = [[2015 WBSCプレミア12|2015年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalBronze|[[2015 WBSCプレミア12|2015]]}}
+{{MedalBottom}}
+
+'''松井 裕樹'''（まつい ゆうき、[[1995年]][[10月30日]] - ）は、[[神奈川県]][[横浜市]][[青葉区 (横浜市)|青葉区]]出身の[[プロ野球選手]]（[[投手]]）。左投左打。[[メジャーリーグベースボール|MLB]]の[[サンディエゴ・パドレス]]所属。
+
+== 概要 ==
+[[投手]]として個人では[[日本野球機構|NPB]]で合計3個のタイトル{{Efn2|[[最多セーブ投手 (日本プロ野球)|最多セーブ投手]]3個}}を獲得している<ref>[https://sp.baseball.findfriends.jp/player/19950014/ 松井裕樹（パドレス） | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。
+
+[[野球日本代表|日本代表]]では、2023年の[[2023 ワールド・ベースボール・クラシック|WBC]]優勝に貢献している。
+
+妻は[[俳優|女優]]の[[石橋杏奈]]<ref name="anna">{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/00001684.html |title=【松井裕樹選手】入籍に関して |publisher=東北楽天ゴールデンイーグルス |date=2018-12-13 |accessdate=2018-12-13}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[ファイル:Yuki Matsui (Toko Gakuen High School).jpg|right|thumb|2013年7月14日 [[桐光学園中学校・高等学校|桐光学園高校]]時代]]
+[[横浜市立山内小学校]]<ref>{{Cite web ja |title=青葉区出身 松井裕樹投手 東北へ 卒業式で特別賞 |website=タウンニュース 青葉区版 |date=2014-03-06 |url=https://www.townnews.co.jp/0101/2014/03/06/227556.html |accessdate=2020-04-01}}</ref>2年時に「元石川サンダーボルト」で野球を始める。左利きだが、野球を始めた頃は二塁と三塁を守り、3年時の終わりに投手をやるようになる<ref>{{Cite web ja |url=https://www.zakzak.co.jp/article/20180810-IESRGI2S5BKVPCMGJQ27PVCE4A/ |title=【甲子園レジェンド　１００分の１の夏】楽天・松井裕樹　大会新記録「２２三振」を奪った夏を振り返る　「あれがなかったら、プロはなかった」 |website=ZAKZAK |date=2018-08-09 |accessdate=2022-08-23}}</ref>。当時は地元球団・[[横浜DeNAベイスターズ|横浜ベイスターズ]]のジュニアチームに加入することが目標で、6年時に同級生でチームメイトの[[楠本泰史]]と一緒にベイスターズジュニアのセレクションを受け揃って合格。[[NPB12球団ジュニアトーナメント]]に出場した{{R|fullcount20171222|nikkansports20120817}}。[[横浜市立山内中学校]]への進学後は、楠本と共に「青葉緑東シニア」へ所属。3年時には、全国大会での優勝を経験した{{R|nikkansports20120817}}<ref name="sponichi20120810">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/10/kiji/K20120810003872870.html |title=「手元で消えた」…桐光・松井 縦スライダー10連続!22K |website=Sponichi Annex |date=2012-08-09 |accessdate=2012-08-15}}</ref>。
+
+[[桐光学園中学校・高等学校|桐光学園高校]]へ進学すると、1年夏の[[全国高等学校野球選手権神奈川大会]]に柏原史陽とのダブルエースで出場。[[茂木栄五郎]]や[[若林晃弘]]を擁する[[桐蔭学園高等学校|桐蔭学園高校]]との準決勝では、先発投手として4回1失点という内容でチームの決勝進出に貢献した<ref>{{Cite web ja |title=桐光学園 5-4 桐蔭学園 |url=https://vk.sportsbull.jp/koshien/game/2011/416/49846/ |publisher=スポーツブル |date= |accessdate=2021-07-02}}</ref>。[[横浜中学校・高等学校|横浜高校]]との決勝では、[[乙坂智]]や[[近藤健介]]、[[柳裕也]]などを擁する横浜打線を相手に4回無失点と好投。5回裏から柏原が登板したが、チームは延長10回の末に1―2でサヨナラ負けを喫した<ref>{{Cite web ja |title=横浜 2-1 桐光学園 |url=https://vk.sportsbull.jp/koshien/game/2011/416/49858/ |publisher=スポーツブル |date= |accessdate=2021-07-02}}</ref>。1年秋からエースとして一本立ちを果たすと、冬場に下半身の強化へ取り組んだ{{R|sponichi20120810}}。高校2年夏の[[第94回全国高等学校野球選手権大会|第94回全国高等学校野球選手権]]神奈川大会では、準々決勝で横浜打線から被安打3で11三振を奪い、横浜の4季連続優勝を阻止した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120726-989318.html |title=桐光2年エースが横浜破る／神奈川大会 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-26 |accessdate=2021-07-02}}</ref>。桐蔭学園との決勝では、[[齊藤大将]]との投手戦を15奪三振で制し、チームを5年ぶりの全国大会出場へ導いた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120730-991885.html |title=桐光V！エース松井6戦68K／神奈川大会 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-30 |accessdate=2021-07-02}}</ref>。[[第94回全国高等学校野球選手権大会|本大会]]では、[[愛媛県立今治西高等学校|今治西高校]]との1回戦で、大会史上最多の'''10連続奪三振'''と'''1試合22奪三振{{efn2|延長戦を含めれば、1958年の[[第40回全国高等学校野球選手権大会|第40回大会]]の準々決勝の[[徳島県立徳島商業高等学校|徳島商業高等学校]] 対 [[富山県立魚津高等学校|魚津高等学校]]戦で徳島商の[[板東英二]]が延長18回で25奪三振を記録したのが最多（参考記録）である<ref>{{Cite news ja |date=2026-07-28 |title=板東英二さん死去…86歳　甲子園で25奪三振、日本アカデミー賞最優秀助演男優賞も  |url=https://www.sanspo.com/article/20260728-PAAEDT6Z2RDV5IBGFA26SJHAMU/ |access-date=2026-07-28 |newspaper=サンケイスポーツ |agency=産経デジタル}}</ref>。}}'''を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120809-997864.html |title=桐光学園・松井が22奪三振新記録／詳細 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-09 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120809-997895.html |title=桐光松井「ちょっとできすぎ」／一問一答 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-09 |accessdate=2021-07-02}}</ref><ref name="nikkansports20120810">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120810-998146.html |title=桐光でも松井伝説 10連続&22K／甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-10 |accessdate=2021-07-02}}</ref>。ウイニングボールは、記録翌日の8月10日から[[甲子園歴史館]]に展示された<ref>{{Cite web ja |url=http://www.daily.co.jp/baseball/2012/08/15/0005296494.shtml |title=桐光学園・松井のWボール“殿堂入り” |website=デイリースポーツ online |date=2012-08-15 |accessdate=2012-08-15 |archiveurl=https://web.archive.org/web/20120815042146/http://www.daily.co.jp/baseball/2012/08/15/0005296494.shtml |archivedate=2012-08-15}}</ref>。2回戦の[[常総学院中学校・高等学校|常総学院高校]]戦でも19奪三振を挙げて2試合で41奪三振、これまで[[板東英二]]が持っていた2試合計での最多奪三振記録を更新した{{R|nikkansports20120817}}。2試合連続の毎回奪三振は、[[第82回全国高等学校野球選手権大会|2000年の選手権大会]]で[[坂元弥太郎]]が記録して以来、史上5度目のことであった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/17/kiji/K20120817003918480.html |title=計41Kは板東英二超え!松井 対策立てられても19K |website=Sponichi Annex |date=2012-08-17 |accessdate=2012-08-18}}</ref>。3回戦の対[[沖縄県立浦添商業高等学校|浦添商業高校]]戦では相手が打席で投手よりに立ち、[[ソフトボール]]のようなノーステップ打法を取り入れてきたことから<ref>{{Cite web ja |url=http://hochi.yomiuri.co.jp/baseball/hs/news/20120819-OHT1T00270.htm |title=浦添商、“ソフトボール打法”も完封阻止がやっと…夏の甲子園 |website=スポーツ報知 |publisher=報知新聞社 |date=2012-08-20 |accessdate=2013-10-01 |archiveurl=https://web.archive.org/web/20120830190254/http://hochi.yomiuri.co.jp/baseball/hs/news/20120819-OHT1T00270.htm |archivedate=2012-08-30}}</ref>3回二死まで三振がなく1回戦から続いた毎回奪三振は途切れたが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120819-1003097.html |title=桐光学園・松井が3戦53奪三振／甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-19 |accessdate=2021-07-02}}</ref>、8回から6連続三振に取るなどで最終的に12奪三振を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120820-1003417.html |title=三振王子！松井「打たせて」12K／甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-20 |accessdate=2021-07-02}}</ref>。前日に[[スーパー銭湯]]での温冷交代浴や、[[酸素カプセル]]の使用、マッサージなどで体調を整えて臨んだ<ref name="sponichi20120821">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/21/kiji/K20120821003945670.html |title=負けても凄かった松井　奪三振率は驚異の17.00 |website=Sponichi Annex |date=2012-08-21 |accessdate=2013-08-28}}</ref>準々決勝の対[[八戸学院光星高等学校|光星学院高校]]戦でも15奪三振を奪ったが、両チーム無失点で迎えた8回に3失点を喫して敗退した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120820-1003624.html |title=松井「気力だけ」で15Kも涙／甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-20 |accessdate=2021-07-02}}</ref>。大会通算成績は36イニングを投げ防御率2.25、奪三振率17.00。1大会通算68奪三振は夏の甲子園では歴代3位の記録であり<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/20/kiji/K20120820003942090.html |title=号泣止まらず 桐光学園・松井 577球68Kで終戦「3年生に申し訳ない」 |website=Sponichi Annex |date=2012-08-20 |accessdate=2012-08-25}}</ref>、左腕投手としては[[第87回全国高等学校野球選手権大会|2005年]]に[[辻内崇伸]]が記録した65奪三振を更新し1大会での史上最多記録となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120820-1003629.html |title=松井歴代3位68K左腕では1位/甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-20 |accessdate=2021-07-02}}</ref>。秋の神奈川大会では準々決勝の対[[平塚学園高等学校|平塚学園高校]]戦で9回を2安打2失点12奪三振を記録するも敗退し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120923-1021639.html |title=松井12Kも敗退 センバツ絶望／高校野球 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-09-23 |accessdate=2021-07-02}}</ref>、翌年の[[選抜高等学校野球大会|選抜大会]]出場は逃す。プロ野球の複数球団から翌年のドラフト1巡目指名候補に挙げられたが、2年時1月に行われた公開練習の記者会見で進路については未定と答えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130111-1070499.html |title=桐光・松井、進路は「世界一左腕になる」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-01-11 |accessdate=2021-07-02}}</ref>。2年冬は走り込みやウエイトトレーニングを増やし<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130422-1115888.html |title=桐光・松井　狙って12連続K／高校野球 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-04-22 |accessdate=2021-07-02}}</ref>下半身の強化に取り組む<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130504-1121876.html |title=桐光・松井15アウト中12K／高校野球 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-05-04 |accessdate=2021-07-02}}</ref>。3年春には[[スライダー (球種)|スライダー]]を使用しない投球<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130421-1115511.html |title=松井スラ封印で6者連続K／高校野球 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-04-21 |accessdate=2021-07-02}}</ref>や[[チェンジアップ]]の精度向上にも取り組み<ref name="nikkansports20130810">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130702-1150921.html |title=桐光・松井 浦学を1安打18K27人斬り |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-02 |accessdate=2021-07-02}}</ref>、7月には[[浦和学院高等学校|浦和学院高校]]との練習試合で9回を1安打無失点、18奪三振、無四球の快投を見せた{{R|nikkansports20130810}}。3年夏の選手権神奈川大会では、準々決勝の対横浜高校戦で[[淺間大基]]、[[髙濱祐仁]]に本塁打を打たれ、8回を8安打3失点、10奪三振、高校時代の最速149km/hを記録する投球を見せるも敗退<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130726-1163098.html |title=桐光・松井号泣…2被弾敗退／神奈川大会 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-26 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/07/26/kiji/K20130726006295680.html |title=松井号泣 10Kも2発で終戦　自己最速149キロ「勝たなきゃ意味ない」 |website=Sponichi Annex |date=2013-07-26 |accessdate=2013-08-28}}</ref>。横浜のコーチの[[小倉清一郎]]によると、横浜はスライダーの見極め対策や球威対策に取り組み、さらに配球の偏りや投球フォームの崩れ、クイックモーションでの投球を分析して試合に臨んでいたという<ref>{{Cite web ja |title=独占手記 横浜高コーチが明かした桐光・松井の致命的弱点 |website=日刊ゲンダイDIGITAL |date=2013-07-27 |url=https://www.nikkan-gendai.com/articles/view/sports/143660 |accessdate=2015-12-01}}</ref>。8月には[[第26回AAA世界野球選手権大会日本代表]]に選出され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20130822-1177151.html |title=V腕高橋、桐光・松井ら高校日本代表に |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-08-22 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/08/25/kiji/K20130825006483280.html |title=日本代表エースに指名！松井「どれだけ通用するか楽しみ」 |website=Sponichi Annex |date=2013-08-25 |accessdate=2013-08-28}}</ref>、予選1次ラウンドの[[野球台湾代表|台湾]]戦<ref name="nikkansports20130902">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130902-1182718.html |title=松井12K世界デビュー1勝／18UW杯 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-09-02 |accessdate=2021-07-02}}</ref>、予選2次ラウンドの[[野球韓国代表|韓国]]戦<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130906-1184666.html |title=松井、直球で韓国6回0封／18UW杯 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-09-06 |accessdate=2021-07-02}}</ref>、決勝の[[野球アメリカ合衆国代表|アメリカ]]戦で先発<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20130909-1186306.html |title=日本準V あと1歩…松井の夢／18UW杯 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-09-09 |accessdate=2021-07-02}}</ref>。
+
+2013年9月27日に[[プロ志望届]]を[[日本学生野球協会]]へ提出することを表明<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2013/news/p-bb-tp0-20130928-1196236.html |title=松井12球団ＯＫ、国内一本「挑戦したい」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-09-28 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2013/news/f-bb-tp0-20130927-1196093.html |title=桐光学園・松井「力試したい」／一問一答 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-09-27 |accessdate=2021-07-02}}</ref>し、翌月（10月24日）開催の[[2013年度新人選手選択会議_(日本プロ野球)|NPBドラフト会議]]では、[[東北楽天ゴールデンイーグルス]]、[[中日ドラゴンズ]]、[[福岡ソフトバンクホークス]]、[[横浜DeNAベイスターズ]]、[[北海道日本ハムファイターズ]]から1位指名を受けた。指名の重複による抽選で楽天が交渉権を獲得し<ref>{{Cite web ja |url=https://www.asahi.com/articles/TKY201310240189.html |title=松井、楽天が交渉権 大瀬良は広島 ドラフト会議 |website=朝日新聞デジタル |publisher=朝日新聞社 |date=2013-10-24 |accessdate=2013-10-24 |archiveurl=https://web.archive.org/web/20131025000900/https://www.asahi.com/articles/TKY201310240189.html |archivedate=2013-10-25}}</ref>、1億円に出来高分5000万円を加えた契約金と、年俸1500万円（金額は推定）という条件で契約した。なお、「自分の野球の原点は高校野球にある。そこで長くつけさせてもらった背番号でスタートしたいと思ったからです」という本人の希望を受けて、背番号は'''1'''に決まった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2013/news/p-bb-tp0-20131129-1224514.html |title=楽天松井は1番! 迷わず希望し即決 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-11-29 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131129-1224540.html |title=「マー君が目標」／楽天松井一問一答 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-11-29 |accessdate=2021-07-02}}</ref>。
+
+=== 楽天時代 ===
+[[ファイル:松井裕樹20140715.JPG|right|thumb|2014年7月15日 [[大阪ドーム|京セラドーム大阪]]]]
+{{by|2014年}}は同期入団の新人9選手からただ1人、春季キャンプを一軍でスタート。楽天の新人選手では、[[2007年]]の[[田中将大]]以来2人目であった<ref>{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/3819.html |title=【久米島キャンプ】参加選手に関して |publisher=東北楽天ゴールデンイーグルス公式サイト |date=2014-01-22 |accessdate=2021-07-02}}</ref><ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2014/02/05/2014_3/ |title=【プロ野球】2014年に懸ける崖っぷちの男たち |publisher=Web Sportiva |date=2014-02-05 |accessdate=2021-07-02}}</ref>。春季キャンプ後の[[オープン戦]]に帯同すると、13イニング連続無失点や、ストレートで最速150km/hを記録するなど好投を継続<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/03/19/kiji/K20140319007804970.html |title=松井裕、プロ入り最高の150キロマークも連続無失点は途切れる |website=Sponichi Annex |publisher=スポーツニッポン |date=2014-03-19 |accessdate=2021-07-02}}</ref>。一軍監督の[[星野仙一]]は、2007年の田中と同様に、一軍公式戦の開幕直後から松井を先発陣の一角に組み込むことを明言した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/03/13/kiji/K20140313007767200.html |title=松井裕、開幕ローテ入り決定!星野監督明言「入ってくるわな」 |website=Sponichi Annex |publisher=スポーツニッポン |date=2014-03-13 |accessdate=2021-07-02}}</ref>。一軍公式戦開幕直後の4月2日の対[[オリックス・バファローズ]]戦（[[宮城球場|楽天Koboスタジアム宮城]]）に先発投手として一軍デビュー。6回3失点という内容で黒星が付く<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20140402-1279316.html |title=松井裕3失点黒星デビュー「悔しいです」 |website=日刊スポーツ |date=2014-04-02 |accessdate=2021-07-02}}</ref>と、4月16日の対ホークス戦（[[福岡ドーム|福岡ヤフオクドーム]]）まで3連敗を喫した。[[日本プロ野球|NPB]]の一軍公式戦において、高卒の新人投手が初登板から3連敗を喫した事例は、[[プロ野球再編問題 (1949年)|2リーグ分立（1950年）]]以降では初めてであった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140417-1286418.html |title=松井裕また制球難　新人初開幕3戦3連敗 |website=日刊スポーツ |date=2014-04-16 |accessdate=2021-07-02}}</ref>。4月23日の対[[埼玉西武ライオンズ]]戦（コボスタ宮城）では、ストライク率が54.3%にとどまるなど制球難を露呈。5回表の途中に降板すると、翌24日に出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/04/24/kiji/K20140424008030560.html |title=楽天・松井裕　2軍降格　星野監督「もう一回ABCから勉強」 |publisher=スポニチ |date=2014-04-24 |accessdate=2014-04-24}}</ref>。抹消後には、イースタン・リーグ公式戦6試合の登板で防御率0.89を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/06/06/kiji/K20140606008310210.html |title=松井裕　6日に1軍昇格!当面は中継ぎでブルペン待機 |publisher=スポニチ |date=2014-04-24 |accessdate=2014-06-06}}</ref>ほか、星野の病気休養を機に監督代行へ就任した一軍投手コーチ・[[佐藤義則]]からも制球力の向上を認められた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140602-1311003.html |title=松井裕、中継ぎで昇格も　佐藤代行明かす |publisher=日刊スポーツ |date=2014-06-02 |accessdate=2014-06-06}}</ref>。6月6日に一軍へ復帰<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140605-1312467.html |title=楽天松井裕6日1軍緊急昇格、中継ぎ起用 |website=日刊スポーツ |date=2014-06-06 |accessdate=2021-07-02}}</ref>してからは、一時救援要員に転向<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20140607-1313904.html |title=楽天松井裕、リリーフ登板で2回無失点 |website=日刊スポーツ |date=2014-06-07 |accessdate=2021-07-02}}</ref>。星野の病気療養などで[[大久保博元]]が一軍監督代行に就任した7月2日の対オリックス戦（[[大阪ドーム|京セラドーム大阪]]）で、救援投手として公式戦初勝利を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20140702-1327637.html |title=楽天　松井裕が救援でプロ初勝利 |publisher=日刊スポーツ |date=2014-07-02 |accessdate=2021-07-22}}</ref>。7月17日の[[フレッシュオールスターゲーム]]（[[長崎県営野球場|長崎ビッグNスタジアム]]）では、イースタン・リーグ選抜の先発投手として登板。1イニング限定ながら、2被安打1与四球という内容で1失点に終わった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/07/17/kiji/K20140717008580930.html |title=全イ・松井裕　森友とドラ1バッテリーも1回1失点 |publisher=スポーツニッポン |date=2014-07-17 |accessdate=2021-07-22}}</ref>。8月13日の福岡での対ホークス戦では、一軍公式戦9試合目の先発登板で、シーズン2勝目を記録。先発投手としての一軍初勝利でもあった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/08/13/kiji/K20140813008738520.html |title=楽天・松井裕　先発でプロ初勝利！7回9Ｋ、9連勝ソフトB止めた |publisher=スポーツニッポン |date=2014-08-13 |accessdate=2021-07-22}}</ref>。また、一軍デビュー戦のオリックス戦初回から8月26日の対西武戦（コボスタ宮城）2回表二死まで、延べ70回2/3イニングにわたって被本塁打0を継続。[[プロ野球ドラフト会議|ドラフト制度]]の導入（{{by|1965年}}）後に[[堀内恒夫]]（{{by|1966年}}）が保持していた「[[日本野球機構|NPB]]球団の高卒新人投手による一軍公式戦の連続イニング無被本塁打」という記録を48年ぶりに更新した（後に記録を71回1/3まで継続）<ref name="sponichi20140826">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/08/26/kiji/K20140826008815680.html |title=楽天　松井裕が48年ぶりに被本塁打0の新記録　達成直後に一発浴びる |publisher=スポーツニッポン |date=2014-08-26 |accessdate=2021-07-22}}</ref>。一軍公式戦通算では4勝8敗と負け越したが、この年のNPBの新人投手では最も多い（[[パシフィック・リーグ]]5位タイ）126奪三振を記録した。
+
+{{by|2015年}}は公式戦の開幕前に「GLOBAL BASEBALL MATCH 2015 侍ジャパン 対 欧州代表」の日本代表に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20150216_1.html |title=欧州代表戦、侍ジャパン出場選手発表！6選手が小久保体制下で初招集 |publisher=侍ジャパン公式サイト |date=2015-02-16 |accessdate=2015-03-22}}</ref>。選出時点での年齢は19歳で、日本代表のトップチームに選出された選手としては歴代最年少であった。3月11日の第2戦（[[東京ドーム]]）では、4番手投手としてトップチームでの対外試合デビューを果たした<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/team/topteam/score/20150311_1/table.html |title=ひかりTV 4K GLOBAL BASEBALL MATCH 2015 侍ジャパン 対 欧州代表 第2戦 2015年3月11日（水） 東京ドーム　打席結果・投打成績 |publisher=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-03-11 |accessdate=2016-03-10}}</ref>。楽天では、この年から一軍監督へ昇格した大久保が[[セットアッパー]]への起用を決めていたが、[[リリーフ#抑え|抑え]]候補として[[広島東洋カープ]]から移籍した[[キャム・ミコライオ]]が[[オープン戦]]の終盤に[[椎間板ヘルニア]]を発症。全治に3か月を要することから、大久保は奪三振率の高い松井を急遽抑えへ抜擢させた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1445004.html |title=楽天松井裕守護神で開幕　ミコライオ負傷で抜てきへ |publisher=日刊スポーツ |date=2015-03-11 |accessdate=2016-09-09}}</ref>。レギュラーシーズンでは、公式戦の開幕を初めて一軍で迎えると、シーズン初登板から13登板試合（通算16イニング）にわたって無失点を続け、この間に7セーブを記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1477540.html |title=楽天松井裕　8セーブ目もついに今季初失点 |publisher=日刊スポーツ |date=2015-05-16 |accessdate=2016-09-09}}</ref>。救援の失敗を経験しないまま、5月25日の対西武戦（[[西武ドーム|西武プリンスドーム]]）で10セーブ目を挙げた。NPB一軍公式戦でのシーズン10セーブは、高卒2年目の左腕投手では初めての事例。登板17試合目での達成は、右腕投手を含めてもNPB史上最速であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1481945.html |title=楽天松井裕、最速10S　左腕初の高卒2年目2桁 |publisher=日刊スポーツ |date=2015-05-25 |accessdate=2016-09-09}}</ref>。31試合目の登板であった7月5日の対[[北海道日本ハムファイターズ]]戦（コボスタ宮城）でシーズン初黒星を喫した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1502083.html |title=楽天松井裕31試合目初黒星　チーム3年ぶり8連敗 |publisher=日刊スポーツ |date=2015-07-05 |accessdate=2016-09-09}}</ref>ものの、[[2015年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]のファン投票では、パ・リーグの抑え投手部門で1位を獲得<ref>{{Cite web ja |url=https://npb.jp/allstar/2015/roster.html |title=マツダオールスターゲーム2015出場者 |publisher=日本野球機構 |date= |accessdate=2016-09-09}}</ref>。7月17日の第1戦（東京ドーム）では、同リーグ選抜の7番手投手として初登板を果たし、打者2人と対戦した<ref>{{Cite web ja |url=https://npb.jp/bis/scores/allstargame/boxscore2015_1.html |title=2015年度マツダオールスターゲーム　試合結果（第1戦） |publisher=日本野球機構 |date= |accessdate=2016-09-09}}</ref>。8月4日の対西武戦でシーズン23セーブ（一軍公式戦シーズン最多セーブの球団記録）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1518082.html |title=楽天松井裕、球団新の23セーブ「今日は100点」 |publisher=日刊スポーツ |date=2015-08-05 |accessdate=2016-04-29}}</ref>、9月9日の対[[千葉ロッテマリーンズ]]戦（いずれもコボスタ宮城）で28セーブ（高卒2年目までの投手によるNPBシーズン最多記録）を達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1535811.html |title=楽天松井裕、高卒２年目最多28Ｓ　95年平井超え |publisher=日刊スポーツ |date=2015-09-10 |accessdate=2016-04-29}}</ref>。シーズンを通じて一軍の抑えへ定着し、3勝2敗33セーブ12ホールド、防御率0.87という好成績を残した。
+
+{{by|2016年}}は一軍監督へ就任した[[梨田昌孝]]の構想で、前年に続いて抑えに起用。レギュラーシーズンの開幕前には、「40セーブ、救援失敗なし、防御率0.75以下」を目標に掲げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/01/24/kiji/K20160124011912220.html |title=松井裕“救援失敗０”目指す！マー君から教え「道具にこだわれ」 |publisher=スポニチ Sponichi Annex |date=2016-01-24 |accessdate=2021-07-02}}</ref>。レギュラーシーズンの前半戦では、1点リードの展開で登板した5月5日の対ロッテ戦（コボスタ宮城）9回表に[[中村奨吾]]に3点本塁打を打たれるなど6失点。逆転負けを喫する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1642525.html |title=楽天火消し松井裕6失点炎上　同一カード3連勝消す |publisher=日刊スポーツ |date=2016-05-05 |accessdate=2016-09-09}}</ref>など、救援の失敗が相次いだ。しかし、11試合に登板した8月には、9セーブ2ホールド、防御率0.69を記録。パ・リーグ投手部門の[[月間MVP (日本プロ野球)|月間MVP]]を初めて受賞した。受賞時点の年齢は21歳で、パ・リーグの投手部門における左腕投手として史上最年少記録でもあった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1706860.html |title=小川、菊池、松井裕、浅村が月間MVP |publisher=日刊スポーツ |date=2016-09-08 |accessdate=2016-09-09}}</ref>。シーズン全体では、前述の目標の到達に至らなかったが、球団史上初の一軍公式戦2年連続30セーブを達成している<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1714469.html |title=「ほっと」球団初の2年連続30セーブ |publisher=日刊スポーツ |date=2016-09-23 |accessdate=2021-09-05}} 同日閲覧</ref>。
+
+{{by|2017年}}は[[2017 ワールド・ベースボール・クラシック日本代表|ワールド・ベースボール・クラシック(WBC)日本代表]]の準決勝敗退を受けてチームへ復帰すると、調整登板の機会を経ずに、3月31日にオリックスとの開幕戦（京セラドーム大阪）で同点の9回裏から登板。自身の志願で10回裏までの2イニングを投げて無安打無失点で凌ぎ、チームの勝利によってシーズン初白星を手にした<ref name="turningpoint">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1800770.html |title=楽天松井裕、回またぎ0封で勝ち投手　WBCで成長 |publisher=日刊スポーツ |date=2017-04-01 |accessdate=2016-09-09}}</ref>。以降の登板試合でも、4月29日の対日本ハム戦（札幌ドーム）9回裏にシーズン初の救援失敗でサヨナラ負けを喫するまで、13試合続けて無失点・無敗で凌ぐなど好調を維持<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1815435.html |title=楽天松井裕樹「点やったらおしまい」初失点で初黒星 |publisher=日刊スポーツ |date=2017-04-29 |accessdate=2017-05-01}}</ref>。4月25日の対ロッテ戦（[[東京ドーム]]）に2点リードの9回表から登板すると、対戦した3人の打者から3者連続の3球三振を奪い、リーグトップの9セーブ目を挙げた。NPBの一軍公式戦において、1人の投手が1イニングに[[三者連続三球三振を記録した日本プロ野球投手一覧|3者連続3球奪三振]]を記録した事例は史上17人目（延べ18例目）だが、楽天の投手では初めてであった<ref>{{Cite web ja |url=https://bbcrix.com/articles/60669/original |title=楽天松井裕樹が記録した3者連続3球三振を過去に達成しているのは？ |website=BBCrix |date=2017-05-06 |accessdate=2017-12-18}}</ref>。また、奪三振はいずれも空振りによるもので、相手打者を空振りさせた球数（9球中7球）もこの記録の達成者としては最も多かった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/04/26/kiji/20170426s00001173086000c.html |title=松井裕、3連続3球三振9球中7球空振り　最多記録更新 |publisher=スポーツニッポン |date=2017-04-14 |accessdate=2017-04-26}}</ref>。[[2017年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では、パ・リーグ抑え投手部門のファン投票1位で選出される<ref>{{Cite web ja |title=マイナビオールスターゲーム2017　ファン投票結果 |url=https://npb.jp/allstar/2017/ballotresult.html |publisher=日本野球機構 |date=2017-06-26 |accessdate=2017-06-26}}</ref>と、7月14日の第1戦（[[ナゴヤドーム]]）で最後に登板。リーグ戦の再開後は、セーブ数を29にまで伸ばしていた。しかし、左肩後方筋肉の部分損傷が判明したため、同月29日付で出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20170727-OHT1T50213.html |title=【楽天】松井裕は左肩後方筋肉の部分損傷　復帰まで４週間に梨田監督「疲れもあると思う」 |publisher=スポーツ報知 |date=2017-07-27 |accessdate=2017-07-31 |archiveurl=https://web.archive.org/web/20170730181905/https://www.hochi.co.jp/baseball/npb/20170727-OHT1T50213.html |archivedate=2017-07-30}}</ref>。8月19日から一軍に復帰すると、9月7日の対日本ハム戦（東京ドーム）でNPB史上7人目の一軍公式戦3年連続シーズン30セーブを達成した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2017/09/07/0010533438.shtml |title=楽天の松井裕が史上7人目の3年連続30セーブ |publisher=デイリースポーツ |date=2017-09-07 |accessdate=2017-09-08}}</ref>。結局、レギュラーシーズンの通算セーブ数は33、NPB一軍公式戦での通算セーブ数は96にまで到達。また、シーズン終了後に推定年俸1億4000万円（前年から5000万円増）という条件で契約を更改したことによって、1億円プレイヤーの仲間入りを果たした<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXLSSXK60397_Z01C17A2000000/ |title=楽天・松井裕、1億4000万円で更改　3年連続30S達成 |website=日本経済新聞社（共同通信配信） |date=2017-12-09 |accessdate=2019-03-01}}</ref>。
+
+{{by|2018年}}は一軍公式戦の開幕当初から、救援に失敗する試合が続いた<ref>{{Cite web ja |url=https://full-count.jp/2018/05/09/post127770/ |title=史上最年少100S目前も防御率6点台…楽天・松井裕樹が苦しんでいる理由 |publisher=Full-Count |date=2018-05-09 |accessdate=2018-05-18}}</ref>。5月中旬から[[セットアッパー]]として再起を期した<ref>{{Cite web ja |url=https://hochi.news/articles/20180511-OHT1T50308.html?page=1 |title=【楽天】不調松井をセットアッパー起用し今季２度目の２連勝 |publisher=スポーツ報知 |date=2018-05-11 |accessdate=2018-05-15}}</ref>ものの、開幕からセ・パ交流戦中までの成績が0勝5敗2セーブにとどまったことを背景に、6月7日から1か月にわたって二軍での調整を余儀なくされた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201806070000557.html |title=楽天松井が登録抹消、梨田監督「本来の球ではない」 |publisher=日刊スポーツ |date=2018-06-07 |accessdate=2018-06-08}}</ref>。一軍への復帰後は、本調子に程遠い状態が続きながらも、救援だけで4勝を記録。9月16日の対ロッテ戦（ZOZOマリン）では、NPB史上31人目の一軍公式戦通算100セーブを、史上最年少の22歳10か月で達成した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809100000751.html |title=楽天松井裕樹、史上最年少で100S到達　31人目 |publisher=日刊スポーツ |date=2018-09-16 |accessdate=2021-09-05}} 同日閲覧</ref>。シーズン終盤には、暫定措置ながら先発で2試合に登板。最初の登板であった9月27日の対ロッテ戦（ZOZO）で、2014年9月23日の対ホークス戦（福岡）以来1465日ぶりの先発勝利を挙げた<ref>{{Cite web ja |title=楽天・松井裕樹が1465日ぶり先発勝利　5回3安打7K無失点の好投で今季5勝目 |date=2018-09-27 |url=https://full-count.jp/2018/09/27/post214923/ |accessdate=2019-03-01 |website=Full-Count}}</ref>。先発2試合目の10月4日の日本ハム戦（楽天生命パーク）では、6回4失点という内容で黒星が付いたが、球団タイ記録の7者連続三振、プロ入り後初の1試合14奪三振および、先発全員奪三振を同時に記録した<ref>{{Cite web ja |title=【楽天】先発再転向の松井、球団タイ7者連続K　6回14Kの奪三振ショーもリード守れず |date=2018-10-04 |url=https://hochi.news/articles/20181004-OHT1T50122.html?page=1 |accessdate=2018-10-04 |website=スポーツ報知}}</ref>。シーズン通算では、一軍公式戦53試合の登板で、5勝8敗5セーブ、防御率3.65を記録。日本シリーズ終了後の11月に開催された[[2018日米野球|日米野球]]の日本代表に選出された<ref>{{Cite web ja |title=【楽天】侍ジャパン常連・松井、日米野球代表入りに「一流選手のプレーを肌で感じたい」 |date=2018-10-10 |url=https://hochi.news/articles/20181010-OHT1T50098.html?page=1 |accessdate=2018-11-07 |website=スポーツ報知}}</ref>。救援で3試合に登板すると、1勝1セーブを記録した。12月13日に、かねてから交際していた[[石橋杏奈]]との結婚を発表（[[#人物|詳細後述]]）{{R|anna}}。チームの選手で最後に臨んだ契約交渉では、球団から初めての減俸提示（3000万円減）を受けた末に、推定年俸1億1000万円という条件で契約を更改した<ref>{{Cite web ja |title=楽天松井裕樹　3000万減1・1億　来季も救援で |date=2018-12-22 |url=https://www.nikkansports.com/baseball/news/201812220000344.html |accessdate=2019-03-01 |website=日刊スポーツ}}</ref>。
+
+{{by|2019年}}はレギュラーシーズンの開幕から抑えに返り咲くと、前年から一転して好調を維持し、[[2019年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]にも、パ・リーグ抑え投手部門のファン投票1位で2年ぶりに出場した<ref>{{Cite web ja |title=マイナビオールスターゲーム2019　ファン投票結果 |url=https://npb.jp/allstar/2019/ballotresult.html |publisher=日本野球機構 |date=2019-06-24 |accessdate=2019-10-16}}</ref>。シーズン通算では2勝8敗と負け越したが、チームトップ（パ・リーグ2位）の68試合に登板。防御率を1.94にまで改善させるとともに、チーム2年ぶりの[[2019年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]進出に貢献した。また、パ・リーグの歴代左腕投手で最も多い<ref>{{Cite web ja |title=楽天松井裕樹が江夏超え！パ左腕最多35セーブ |url=https://www.nikkansports.com/baseball/news/201909110001200.html |publisher=日刊スポーツ |date=2019-09-11 |accessdate=2019-10-16}}</ref>シーズン38セーブを達成したことによって、リーグ[[最多セーブ投手 (日本プロ野球)|最多セーブ]]のタイトルを初めて手にした。楽天で（[[最優秀中継ぎ投手]]も含めて）救援関連のタイトルを獲得した投手は、松井が初めてである。なお、[[2019年の日本シリーズ|日本シリーズ]]の終了後に開催された[[2019 WBSCプレミア12|第2回WSBCプレミア12]]の[[2019 WBSCプレミア12 日本代表|日本代表]]に選出され2大会連続2度目の選出を果たした。しかし、左肘に違和感が生じたため、大会前に代表を辞退した<ref>{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/00002538.html |title=松井選手、森原選手　野球日本代表試合・出場辞退について |publisher=東北楽天ゴールデンイーグルス |date=2019-10-21 |accessdate=2021-07-22}}</ref>。12月17日に推定年俸2億5000万円（前年から1億4000万円増）という条件で4年契約を締結。契約更改後の記者会見で、翌{{by|2020年}}から先発へ再び転向することを明言した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201912170000478.html |title=楽天松井年俸2.5億円の4年契約　先発転向を明言 |publisher=日刊スポーツ |date=2019-12-17 |accessdate=2021-07-22}}</ref>。
+
+{{by|2020年}}は春季一軍キャンプから先発要員として調整していたが、オープン戦では調子が上がらず、巨人二軍との練習試合（3月27日）でも6失点を喫して1回で降板<ref>{{Cite web ja |url=https://baseballking.jp/ns/223272/ |title=楽天・松井裕樹がファーム練習試合で大炎上…先発調整も6失点で1回降板 |publisher=BASEBALL KING |date=2020-03-27 |accessdate=2021-09-05}}</ref>。レギュラーシーズン開幕直前の練習試合で復調し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202006140000762.html |title=楽天松井裕樹に開幕ローテ当確ランプ「使う」コーチ |publisher=日刊スポーツ |date=2020-06-24 |accessdate=2021-09-05}}</ref>、6月20日にオリックスとの開幕カード第2戦（京セラドーム）で一軍公式戦625日ぶりの先発登板を果たした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202006190000741.html |title=楽天松井625日ぶり先発「高ぶりない」開幕2戦目 |publisher=日刊スポーツ |date=2020-06-19 |accessdate=2021-09-05}}</ref>。しかし、この試合から2試合の先発登板で5回を持たず降板し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202006270000440.html |title=楽天松井裕樹5回途中4失点、先発再転向初勝利逃す |publisher=日刊スポーツ |date=2020-06-27 |accessdate=2021-09-05}}</ref>、6月下旬から<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/06/29/kiji/20200629s00001173313000c.html |title=楽天・松井が二軍降格、ここまで2試合先発挑戦もスタミナ不足課題 |publisher=スポーツニッポン |date=2020-06-29 |accessdate=2021-09-05}}</ref>およそ1か月にわたって二軍で再調整<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/202011 |title=楽天・松井が約1か月ぶり先発　前日快投・涌井のエールも5回3失点で初黒星 |publisher=東京スポーツ |date=2020-08-06 |accessdate=2021-09-05}}</ref>。8月27日の対ロッテ戦で一軍公式戦シーズン6試合目の先発登板に臨むと、7回を無失点、1被安打、毎回の11奪三振という好投で、先発登板では2年ぶり、本拠地での先発では入団1年目以来6年ぶりの勝利を挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/08/27/kiji/20200827s00001173480000c.html |title=楽天・松井、7回1安打11K零封で2年ぶり先発勝利「勝ち星を挙げられてホッとしています」 |publisher=スポーツニッポン |date=2020-08-27 |accessdate=2021-09-05}}</ref>。以降も先発で2勝を記録。3勝目を挙げた9月24日の同カード（いずれも楽天生命パーク）では、5回表の終了後に交代するまで114球を投げながらも、15アウト中12アウトを三振で奪っていた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009240001278.html |title=楽天松井12Kで3勝「まじか」カーブで窮地脱する |publisher=日刊スポーツ |date=2020-09-24 |accessdate=2021-09-05}}</ref>。しかし、この年に二軍監督から一軍監督へ昇格した[[三木肇]]の判断で、レギュラーシーズン終盤の10月から救援陣へ復帰<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009300001348.html |title=楽天松井裕樹がリリーフ復帰「さまざまな理由」監督 |publisher=日刊スポーツ |date=2020-09-30 |accessdate=2021-09-05}}</ref>。先発では10試合の登板で4勝3敗にとどまったが、復帰後は15試合の救援登板で、1勝2敗ながら2セーブと8ホールドを記録した。この年が4年契約の1年目で、シーズン終了後の11月27日に、現状維持という条件で2年目の契約を更改。[[ゼネラルマネジャー]]の[[石井一久]]は、三木の二軍監督復帰と自身の一軍監督兼務を決めたうえで、一軍の指揮官として翌{{by|2021年}}から松井を抑えへ再び固定させることを明言した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/11/27/kiji/20201127s00001173219000c.html |title=楽天・松井が現状維持でサイン　来季は石井監督から守護神に指名され「任せてもらえて嬉しい」 |publisher=スポーツニッポン |date=2020-11-27 |accessdate=2021-09-05}}</ref>。
+
+{{by|2021年}}はレギュラーシーズンの開幕から抑えへ返り咲くと、5月9日の対日本ハム戦（札幌ドーム）でシーズン9個目のセーブを記録し、一軍公式戦通算150セーブを歴代最年少の25歳6か月で達成した{{R|sponichi20210509}}。その後もセーブ数を順調に積み重ねていったものの、8月25日の練習中に右太ももを痛め翌日に出場登録を抹消された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108260000799.html |title=楽天ショック！松井裕樹は長期離脱へ「チームが背負った試練」石井監督 |publisher=日刊スポーツ |date=2021-08-26 |accessdate=2021-09-05}}</ref>。
+
+{{by|2022年}}は32セーブを達成し、2度目の最多セーブ投手のタイトルを獲得するとともに、パ・リーグ史上初の5回目のシーズン30セーブを記録する。
+
+{{by|2023年}}は4月5日の楽天モバイルパークで行われた対西武戦で史上9人目となる通算200セーブを達成。前年に[[山﨑康晃]]が記録した29歳10か月を抜き、史上最年少となる27歳5か月で達成した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304050000653.html |title=【楽天】松井裕樹が通算200セーブ達成　史上最年少27歳５カ月で到達、史上９人目 |publisher=日刊スポーツ |date=2023-04-05 |accessdate=2023-04-05}}</ref>。シーズンオフの10月25日に同年取得した海外[[フリーエージェント (日本プロ野球)|FA]]権を行使して[[メジャーリーグベースボール|MLB]]移籍を目指すことが発表され<ref>{{Cite web ja |title=【楽天】松井裕樹が海外FA権行使し米挑戦　森井社長「めちゃくちゃ痛い」すでに複数回残留交渉 |url=https://www.nikkansports.com/baseball/news/202310250000915.html |website=日刊スポーツ |date=2023-10-25 |accessdate=2023-12-24}}</ref>、11月8日には海外FA権を行使したことを正式に表明した<ref>{{Cite web ja |title=【楽天】松井裕樹が海外FA権行使を正式表明、カージナルスやカブスなどが獲得に動くとみられる |url=https://www.nikkansports.com/baseball/news/202311080001137.html |website=日刊スポーツ |date=2023-11-09 |accessdate=2023-12-24}}</ref>。
+
+=== パドレス時代 ===
+2023年12月24日、[[サンディエゴ・パドレス]]と契約したことが正式に発表された<ref>{{Cite web ja |title=「松井裕樹投手、ようこそサンディエゴへ！」パドレスが松井裕樹との契約を正式発表 |url=https://www.nikkansports.com/baseball/mlb/news/202312240000113.html |website=日刊スポーツ |date=2023-12-24 |accessdate=2023-12-24}}</ref>。契約金額は5年総額2800万ドル（約40億円）<ref>{{Cite web ja |url=https://hochi.news/articles/20231224-OHT1T51015.html?page=1 |title=松井裕樹がパドレスと5年契約正式発表、総額40億円で契約 ダルビッシュ有との侍ジャパンタッグ結成へ |website=スポーツ報知 |date=2023-12-24 |accessdate=2024-02-12}}</ref>。背番号は楽天時代と同じく'''1'''を使用する<ref>{{Cite web ja |url=https://full-count.jp/2024/01/10/post1499048/ |title=松井裕樹がパドレス入団会見 ダルビッシュが"決め手"に、大谷は「世界最高の左打者」 |website=Full-Count |date=2024-01-10 |accessdate=2024-02-12}}</ref>。
+
+{{by|2024年}}3月20日に開幕ロースター入りした<ref>{{Cite web ja |url=https://www.mlb.com/padres/news/press-release-padres-announce-2024-opening-day-roster |title=Padres announce 2024 Opening Day roster |website=MLB.com |language=en |date=2024-03-20 |accessdate=2024-03-21}}</ref>。3月20日の[[ロサンゼルス・ドジャース]]戦（開幕戦）で、6回一死から4番手として登板し、2/3回を無安打無失点（1四球）に抑えた{{R|sponichi20240320}}。
+
+== 代表経歴 ==
+2015年11月に開かれた[[2015 WBSCプレミア12|第1回WBSCプレミア12]]の[[2015 WBSCプレミア12 日本代表|日本代表]]に選出された<ref name="選手発表">{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20151009_1.html |title=「WBSC プレミア12」侍ジャパントップチーム最終ロースター28名発表！！ |publisher=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-10-09 |accessdate=2015-10-09}}</ref>。代表では[[内川聖一]]が所属先・ホークスと同じ背番号「1」を着用した関係で、プロ入り後初めて背番号'''10'''を付けた<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/profile/201501007.html |title=全世代侍ジャパン選手リスト：松井裕樹投手 |publisher=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-10-07 |accessdate=2016-09-09}}</ref>。大会では抑えとして起用された。
+
+2017年はシーズン開幕前の3月に開催された[[2017 ワールド・ベースボール・クラシック|第4回ワールド・ベースボール・クラシック]](WBC)に、野手を含めた[[2017 ワールド・ベースボール・クラシック日本代表|日本代表]]の最年少選手として選出された。2次ラウンドまでの3試合に救援で登板すると、通算で2回2/3を投げて無失点に抑えた<ref>{{Cite web ja |url=https://www.kahoku.co.jp/tohokunews/201703/20170326_14019.html |title=＜楽天＞則本、松井裕　WBC終えチームに合流 |publisher=河北新報 |date=2017-03-26 |accessdate=2017-04-26 |archiveurl=https://web.archive.org/web/20170427100040/https://www.kahoku.co.jp/tohokunews/201703/20170326_14019.html |archivedate=2017-04-27}}</ref>。
+
+2023年はシーズン開幕前の3月に開催された[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に2大会連続2度目の選出を果たした<ref>{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/202300270804.html |title=「2023 WORLD BASEBALL CLASSIC™」日本代表「侍ジャパン」に松井裕樹選手が選出! |publisher=東北楽天ゴールデンイーグルス |date=2023-01-26 |accessdate=2023-01-26}}</ref>。松井の登板は[[2023 ワールド・ベースボール・クラシック B組|1次ラウンド]]の[[2023 ワールド・ベースボール・クラシック韓国代表|韓国]]戦の1試合1イニングのみにとどまったが無安打無失点に抑えた。
+
+== 選手としての特徴 ==
+[[オーバースロー]]<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/149021/2 |title=楽天・松井 「縦角度は野茂」「下半身は上原」のいいとこ取り |publisher=日刊ゲンダイ |date=2014-03-28 |accessdate=2021-07-22}}</ref>から最速154km/h<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=001-20230327-20 |title=＜選手、コーチ、スタッフが語る＞わがチームの速球王 {{!}} 野球コラム |website=週刊ベースボールONLINE |date=2023-03-20 |accessdate=2024-02-12}}</ref>の[[速球|ストレート]]と2種類の[[スライダー (球種)|スライダー]]{{R|nikkansports20120810}}、[[チェンジアップ]]{{R|nikkansports20120810}}、[[カーブ (球種)|カーブ]]{{R|nikkansports20120810}}を持ち球とし、「消える」とも称される曲がりの大きな縦スライダーで高校時代は空振りを量産した{{R|nikkansports20120810}}。ストレートの回転数が多く、最高2,600[[Rpm (単位)|rpm]]超を記録した<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20190610-05 |title=楽天・松井裕樹 驚異の回転数／わがチームの速球王 {{!}} 野球コラム |website=週刊ベースボールONLINE |date=2019-06-02 |accessdate=2024-02-12}}</ref>。2015年シーズン途中から[[カット・ファスト・ボール|カットボール]]も投げ始めた{{Efn2|高校に入学するまではストレートとカーブのみを投げていたためよく打たれていた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1533461.html |title=松井裕、新球「カット」えぐった27Ｓ平井に並ぶ |publisher=日刊スポーツ |date=2015-09-05 |accessdate=2016-04-30}}</ref>。}}。2021年以降は[[フォークボール]]を決め球としており、[[伏見寅威]]が「とても速いし落ちる。すごいスピン量の速い真っすぐを打とうとしたらフォークに手が出てしまう。逆にフォークをケアしていると真っすぐは絶対に打てない。途中まで軌道は一緒なので、最強のコンビネーションです」とコメントするほど評価が高く、週刊ベースボールの企画『12球団選手&首脳陣に聞く！　2023NPB現役投手最高の変化球は？』で松井のフォークが10位タイに選出されている<ref>{{Cite web ja |title=防御率0.50…FA権取得の楽天左腕に「国内外で争奪戦間違いない」の評価が {{!}} 野球コラム |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20230812-10 |website=週刊ベースボールONLINE |date=2023-08-12 |access-date=2023-08-12}}</ref>。
+
+スライダーは高校1年時に「カウントを取る速い変化球が欲しい」と独学で握りを研究して習得し{{R|nikkansports20120810}}、手首に当たるとボールの縫い目の痕がつくほどのキレを誇る{{R|nikkansports20120810}}。[[工藤公康]]は松井の奪三振数が多い理由として、「右肩が開き始めてからも左腕がなかなか出て来ず、ボールの出所が見づらい」、「直球とスライダーの軌道が同じなので見分けが難しく、直球だと思ってバットを振ってしまう」、「ボールの回転数が多いため、打者の手元で急に曲がるように見える」の三点を挙げている<ref>{{Cite journal |和書 |title=ドラフト超目玉左腕・松井を工藤公康が徹底解剖 |journal=[[週刊ベースボール]] |issue=2013年5月27日号 |publisher=ベースボール・マガジン社 |pages=8-11 |id=雑誌20445-5/27}}</ref>。[[嶋基宏]]は、松井の投球を[[田中将大]]と比較した上で、「スライダーについても一級品です。田中の得意球は鋭く大きく曲がるスライダーでした。一方、松井のスライダーは、打者の手元にきてスピードが増し、縦に鋭く落ちます。二人のスライダーは全く別ものです。特に松井のスライダーはあまり受けたことのないボール。楽天でこんなボールを投げる投手はいません」<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2014/02/16/post_356/ |title=楽天・嶋基宏が語った「松井裕樹と田中将大のスライダーの違い」 |publisher=web Sportiva |date=2014-02-16 |accessdate=2021-07-22 |author=[[山村宏樹]]}}</ref>と語っている。
+
+高校時代には驚異的な奪三振率を記録したが、本人は「三振にはこだわっていない。自分は勝てるピッチャーになりたい。球数が多くなると、どうしても勝ちには近づきにくい」と語っている<ref name="yt2">{{Cite journal |和書 |title=松井裕樹の3つの武器と3つの不安 |journal=野球太郎 |issue=No.7 |publisher=廣済堂出版 |pages=44-49 |id=雑誌69411-42}}</ref>。
+
+左投手としては[[クイックモーション]]が上手く、器用な一面を合わせ持つ。楽天への入団1年目（2014年）のレギュラーシーズン序盤に制球難から二軍での再調整を余儀なくされた時期に、当時二軍監督だった大久保から「（当時楽天に在籍していた左投手で、大久保が『[[牽制球]]の投げ方が抜群に上手い』と評価していた）[[トラビス・ブラックリー]]の投げ方を真似しろ」との指示を受けたところ、大久保の想定を上回るほど簡単に身に付けたという<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=093-20160627-01 |title=松井裕樹は200勝できる逸材。ただ、扱い方に注意が必要です! |publisher=週刊ベースボール「デーブ大久保の『さあ、話しましょう!』」 |date=2016-06-27 |accessdate=2021-05-21}}</ref>。
+
+== 人物 ==
+名前の裕樹は、「松」の「樹」に豊か（「裕」）に葉っぱがつくようにという由来による<ref name="nikkansports20120817">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20120817-1001754.html |title=桐光松井2戦41Ｋ板東伝説抜いた／甲子園 |website=日刊スポーツ |date=2012-08-17 |accessdate=2012-08-18}}</ref>。
+
+楽天入団後の主な愛称は「'''まっちゃん'''」。入団1年目の2014年に、当時在籍していた[[松井稼頭央]]が「（松井裕樹のことを）『松井』と呼ぶと、間違えて俺が振り向いてしまいそうになるので、（松井裕樹の）愛称を考えてほしい」と要望したことがきっかけで決まった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/02/02/kiji/K20140202007501380.html |title=松井稼しょうがない…松井裕の愛称「まっちゃん」に決定 |website=Sponichi Annex |date=2014-02-02 |accessdate=2014-05-27}}</ref>。その他にも親交深い[[高梨雄平]]らから「'''マツ'''」と呼ばれている<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASP5S4FZFP5NUTQP01Y.html |title=離れても支え合う2人　交流戦で再び同じグラウンドへ |website=朝日新聞デジタル |date=2021-05-25 |accessdate=2024-02-12}}</ref><ref>{{Cite web ja |title=19歳の天才ストッパー 楽天・松井裕樹の「青春と才能」必見!美しすぎる「空振り三振」 |url=https://gendai.media/articles/-/43735 |website=現代ビジネス |date=2015-06-21 |accessdate=2022-02-06}}</ref>。
+
+中学生時代に在籍していた青葉緑東シニアのチームメイトは、当時の松井について、「声が大きくて、ワイワイやるのが大好きでしたけど、みんなの中心にいるというタイプじゃない。輪の外側で、みんなを盛り上げることが多かった」という<ref>{{Cite web ja |title=中３で全国制覇の松井裕樹 スカウトに「なんでオレだけ。ホント、嫌だ」 |website=日刊ゲンダイDIGITAL |date=2013-09-13 |url=https://www.nikkan-gendai.com/articles/view/sports/144529 |accessdate=2015-12-01}}</ref>。
+
+[[楠本泰史]]とは小学6年生の時に楠本が同じ小学校に転校してきたことが出会いで、松井が楠本に一緒に野球をやろうと誘い、元石川サンダーボルト、横浜ベイスターズジュニア、青葉緑東シニアと小学校から中学まで一緒にプレーしていた<ref>{{Cite web ja |title=DeNA・楠本泰史　あこがれのユニフォームをまとって「覚悟を決めてバットを振ってダメだったらそれはそれでしょうがない」 |website=週刊ベースボールONLINE |date=2021-09-13 |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=070-20210920-01 |accessdate=2022-08-23}}</ref>。楠本は[[花咲徳栄高等学校|花咲徳栄高校]]に進学したため高校からは別々となったが、松井は3年春の関東大会初戦の花咲徳栄戦での楠本との対決が「高校の中で一番楽しかった。キャリアの中で楽しいと感じた試合は、これが一番」と2017年の『[[スポッち!]]』で放送された対談で語っている<ref name="fullcount20171222">{{Cite web ja |title=「また一緒にやれたら…」楽天松井とDeNAドラ8楠本、小中同級生をつなぐ縁 |website=Full-Count |date=2017-12-22 |url=https://full-count.jp/2017/12/22/post99375/ |accessdate=2022-08-23}}</ref>。
+
+先発登板時は[[験を担ぐ|験担ぎ]]としてブルペンでの投球練習を18球と決めている{{R|nikkansports20130902}}。
+
+目標とする投手は[[杉内俊哉]]<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20120809-997883.html |title=1試合22K桐光学園・松井／プロフィル |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-09 |accessdate=2021-07-02}}</ref>。桐光学園高校時代には、プロ入り後に対戦したい打者に[[内川聖一]]の名を挙げていた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/28/kiji/K20130928006701730.html |title=桐光　松井に聞く　対戦したい打者は？「ソフトバンクの内川さん」 |publisher=スポーツニッポン |date=2013-09-28 |accessdate=2021-07-02}}</ref>。
+
+2017年のワールド・ベースボール・クラシックの2次ラウンド・[[2017 ワールド・ベースボール・クラシック オランダ代表|オランダ代表]]戦（東京ドーム）を「今までの野球人生で最も緊張した」試合に挙げている{{R|turningpoint}}。
+
+2017年4月14日には、日本ハムとのナイトゲームに向けて[[宮城球場|Koboパーク宮城]]まで自家用車を運転中に、仙台市内で信号待ち中の軽自動車に追突。追突された自動車の運転手が軽度のむち打ち症と診断され、松井からの報告を受けた球団では、松井に対して厳重注意と当面の運転自粛処分を科した。ただし、松井自身は大事に至らず、当日の試合にも登板している<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/04/14/kiji/20170414s00001173429000c.html |title=楽天　松井裕が交通事故　けがなく試合に登板　球団から厳重注意 |publisher=スポーツニッポン |date=2017-04-14 |accessdate=2017-04-26}}</ref>。
+
+好きなアーティストは、[[あいみょん]]や[[ケツメイシ]]{{R|nikkansports20120810}}や[[コブクロ]]など。女優の石橋と結婚する前は、好きな芸能人に[[有村架純]]、[[武井咲]]{{R|nikkansports20120810}}、[[秋元真夏]]（[[乃木坂46]]）<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20170602-OHT1T50253.html |title=【楽天】守護神・松井裕樹のリラックス法は「乃木坂」秋元真夏推し |publisher=スポーツ報知 |date=2017-06-03 |accessdate=2017-06-03 |archiveurl=https://web.archive.org/web/20170606054059/https://www.hochi.co.jp/baseball/npb/20170602-OHT1T50253.html |archivedate=2017-06-06}}</ref>を挙げていた。
+
+高校時代の同級生に[[バスケットボール]]選手の[[齋藤拓実]]がいる。
+
+== 家族 ==
+実弟の和輝は右投右打の[[野球選手]]で、[[習志野市立習志野高等学校]]で[[外野手]]<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/1500674.html |title=楽天松井裕の弟和輝はバットで活躍／千葉 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2015-07-02 |accessdate=2020-10-08}}</ref>、[[明治学院大学硬式野球部|明治学院大学]]で[[内野手]]としてプレー。大学では[[首都大学野球連盟|首都大学野球]]のリーグ戦で4打席しか立てなかったが、卒業後の2020年以降も、内野手として[[ハナマウイ野球部|ハナマウイ]]（[[千葉県]][[富里市]]を拠点に活動する[[クラブチーム (社会人野球)|クラブチーム]]）でプレーを続けた。同年には、NPB数球団（阪急・オリックス、日本ハムなど）で外野守備の名手として活躍した[[本西厚博]]監督の下で、[[第91回都市対抗野球大会]]の本大会に進出<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/10/08/kiji/20201008s00001003122000c.html |title=ハナマウイ　楽天松井の弟・和輝は2安打　兄からの激励動画で奮起 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2020-10-08 |accessdate=2020-10-08}}</ref>。2023年現在は退団している。
+
+妻の石橋とは、知人の開いた食事会が縁で、2017年のシーズン終了後から交際。2018年の8月上旬には、同年シーズン終了後の12月に[[ハワイ]]で挙式を予定していること<ref name="sponichi20180806">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/08/07/kiji/20180807s00001173070000c.html |title=楽天・松井裕樹、石橋杏奈と結婚!12月にハワイ挙式　鷹党女優と愛育んだ |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2018-08-07 |accessdate=2018-08-07}}</ref>や、石橋の所属事務所・[[ホリプロ]]が松井との交際の事実を認めていることが相次いで報じられた<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/2117070/full/ |title=結婚報道 石橋杏奈の所属事務所「交際は事実」 今後のことは「見守って」 |website=ORICON NEWS |publisher=オリコン |date=2018-08-07 |accessdate=2018-08-07}}</ref>。松井自身も、上記の報道を受けて、石橋と真剣に交際していることを明言<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201808070000611.html |title=楽天松井「してます」石橋杏奈との真剣交際認める |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2018-08-07 |accessdate=2018-08-09}}</ref>。12月には、ハワイでの挙式を経て、13日に婚姻届を提出した。石橋は結婚後も女優としての活動を続けていた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201812130000315.html |title=松井裕樹、石橋杏奈が結婚　ディズニーで交際&告白 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2018-12-13 |accessdate=2018-12-13}}</ref>が、2020年5月5日に第一子（女児）<ref>{{Cite web ja |title=石橋杏奈が第１子女児を出産、楽天・松井がパパに |url=https://www.daily.co.jp/gossip/2020/05/05/0013320753.shtml |website=デイリースポーツ |date=2020-05-05 |accessdate=2020-05-05}}</ref>、2022年10月14日に第二子（男児）<ref>{{Cite web ja |title=石橋杏奈、第2子男児出産 2人の子どもを「楽しく見守っていこうと思います」 |url=https://www.oricon.co.jp/news/2253032/full/ |website=オリコン online |date=2022-10-14 |accessdate=2022-10-14}}</ref>をそれぞれ出産した。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{by2|2014}}
+|rowspan="10" style="text-align:center;white-space:nowrap;"|[[東北楽天ゴールデンイーグルス|楽天]]
+|27||17||1||0||0||4||8||0||3||.333||504||116.0||91||2||67||0||8||126||6||2||52||49||3.80||1.36
+|-
+|style="text-align:center;"|{{by2|2015}}
+|63||0||0||0||0||3||2||33||12||.600||284||72.1||37||3||28||0||2||103||3||0||7||7||0.87||0.90
+|-
+|style="text-align:center;"|{{by2|2016}}
+|58||0||0||0||0||1||4||30||10||.200||272||62.1||47||4||40||0||1||75||1||1||23||23||3.32||1.40
+|-
+|style="text-align:center;"|{{by2|2017}}
+|52||0||0||0||0||3||3||33||5||.500||214||52.2||31||0||26||0||1||62||0||0||8||7||1.20||1.08
+|-
+|style="text-align:center;"|{{by2|2018}}
+|53||2||0||0||0||5||8||5||11||.385||281||66.2||53||4||29||2||3||91||5||0||28||27||3.65||1.23
+|-
+|style="text-align:center;"|{{by2|2019}}
+|68||0||0||0||0||2||8||'''38'''||12||.200||271||69.2||40||5||24||2||1||107||2||0||17||15||1.94||0.92
+|-
+|style="text-align:center;"|{{by2|2020}}
+|25||10||0||0||0||4||5||2||8||.444||286||68.0||56||5||28||0||3||82||4||0||25||24||3.18||1.24
+|-
+|style="text-align:center;"|{{by2|2021}}
+|43||0||0||0||0||0||2||24||0||.000||172||43.0||22||1||21||1||1||59||1||0||3||3||0.63||1.00
+|-
+|style="text-align:center;"|{{by2|2022}}
+|53||0||0||0||0||1||3||'''32'''||7||.250||194||51.2||21||4||19||1||0||83||1||0||11||11||1.92||0.77
+|-
+|style="text-align:center;"|{{by2|2023}}
+|59||0||0||0||0||2||3||'''39'''||8||.400||222||57.1||38||3||13||2||0||72||2||0||14||10||1.57||0.89
+|-
+|style="text-align:center;"|{{mlby|2024}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[サンディエゴ・パドレス|SD]]
+|64||0||0||0||0||4||2||0||9||.667||257||62.2||46||8||27||4||0||69||8||0||27||26||3.73||1.16
+|-
+|style="text-align: center;"|{{mlby|2025}}
+|61||0||0||0||0||3||1||1||3||.750||272||63.1||53||10||33||2||1||61||5||0||29||28||3.98||1.35
+|-
+!colspan="2"|[[日本プロ野球|NPB]]：10年
+|501||29||1||0||0||25||46||236||76||.352||2700||659.2||436||31||295||8||20||860||25||3||188||176||2.40||1.11
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：2年
+|125||0||0||0||0||7||3||1||12||.700||529||126.0||99||18||60||6||1||130||13||0||56||54||3.86||1.26
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== MLBポストシーズン投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align: center;"
+!年<br /><br />度!!球<br /><br />団!![[ポストシーズン|シ<br />リ<br />丨<br />ズ]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />丨<br />ブ!!ホ<br />丨<br />ル<br />ド!!勝<br /><br />率!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />丨<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率!!W<br />H<br />I<br />P
+|-
+|style="text-align: center;"|[[2024年のサンディエゴ・パドレス|2024]]
+|rowspan="1" style="text-align: center; white-space:nowrap;"|[[サンディエゴ・パドレス|SD]]
+|style="text-align:center;"|[[2024年のナショナルリーグディビジョンシリーズ|NLDS]]
+|1||0||0||0||0||0||.---||4||1.0||1||0||0||0||0||1||0||0||0||0||0.00||1.00
+|-
+!colspan="3"|出場：1回
+|1||0||0||0||0||0||.---||4||1.0||1||0||0||0||0||1||0||0||0||0||0.00||1.00
+|}
+* 2025年度シーズン終了時
+
+=== WBSCプレミア12での投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2015 WBSCプレミア12|2015]]
+|style="text-align:center;white-space:nowrap;"|[[野球日本代表|日本]]
+|4||0||1||0||1||12||3.0||7||0||2||0||0||2||0||0||2||2||6.00
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2017 ワールド・ベースボール・クラシック|2017]]
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||0||0||0||0||9||2.2||0||0||1||0||0||5||0||0||0||0||0.00
+|-
+|style="text-align:center;"|[[2023 ワールド・ベースボール・クラシック|2023]]
+|1||0||0||0||0||3||1.0||0||0||0||0||0||1||0||0||0||0||0.00
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2014
+|rowspan="10" style="text-align:center;"|楽天
+|27||2||21||0||1||1.000
+|-
+|style="text-align:center;"|2015
+|63||3||7||1||0||.909
+|-
+|style="text-align:center;"|2016
+|58||1||10||0||0||1.000
+|-
+|style="text-align:center;"|2017
+|52||2||7||0||0||1.000
+|-
+|style="text-align:center;"|2018
+|53||1||8||0||0||1.000
+|-
+|style="text-align:center;"|2019
+|68||0||9||1||0||.900
+|-
+|style="text-align:center;"|2020
+|25||0||7||1||1||.875
+|-
+|style="text-align:center;"|2021
+|43||3||9||0||0||1.000
+|-
+|style="text-align:center;"|2022
+|53||2||7||0||0||1.000
+|-
+|style="text-align:center;"|2023
+|59||4||6||0||0||1.000
+|-
+|style="text-align:center;"|2024
+|rowspan="2" style="text-align:center;"|SD
+|64||1||4||1||0||.833
+|-
+|style="text-align:center;"|2025
+|61||4||2||0||0||1.000
+|-
+!colspan="2"|NPB
+|501||18||91||3||2||.973
+|-
+!colspan="2"|MLB
+|125||5||6||1||0||.917
+|}
+* 2025年度シーズン終了時
+
+=== タイトル ===
+* [[最多セーブ投手 (日本プロ野球)|最多セーブ投手]]：3回（2019年、2022年、2023年）{{Efn2|左投手の3回獲得は[[江夏豊]]に次ぐパ・リーグ歴代2位}}
+
+=== 表彰 ===
+* [[月間MVP (日本プロ野球)|月間MVP]]：1回（投手部門：2016年8月）
+* [[「ジョージア魂」賞]]：1回（2014年度第7回）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初登板・初先発登板：2014年4月2日、対[[オリックス・バファローズ]]2回戦（[[宮城球場|楽天Koboスタジアム宮城]]）、6回5安打3失点で敗戦投手
+* 初奪三振：同上、1回表に[[糸井嘉男]]から見逃し三振
+* 初勝利：2014年7月2日、対オリックス・バファローズ10回戦（[[大阪ドーム|京セラドーム大阪]]）、5回裏2死で2番手で救援登板、2回1/3を2安打無失点<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/score/2014/pl2014070205.html |title=スコア速報　オリックス対楽天 |publisher=日刊スポーツ |date=2014-07-02 |accessdate=2014-07-10}}</ref>
+* 初ホールド：2014年7月4日、対[[福岡ソフトバンクホークス]]9回戦（[[福岡ドーム|福岡 ヤフオク!ドーム]]）、6回裏二死で3番手で救援登板、1回1/3を無失点
+* 初先発勝利：2014年8月13日、対福岡ソフトバンクホークス16回戦（福岡ヤフオク!ドーム）、7回2失点
+* 初完投：2014年10月5日、対[[北海道日本ハムファイターズ]]24回戦（[[札幌ドーム]]）、8回1失点6奪三振で敗戦投手
+* 初セーブ：2015年3月28日、対北海道日本ハムファイターズ2回戦（札幌ドーム）、9回裏に5番手で救援登板・完了、1回無失点
+; 節目の記録
+* 100セーブ：2018年9月16日、対[[千葉ロッテマリーンズ]]19回戦（[[千葉マリンスタジアム|ZOZOマリンスタジアム]]）、9回裏に3番手で救援登板・完了、1回無失点 ※史上31人目、22歳10か月での達成は史上最年少<ref name="sponichi20210509">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/05/09/kiji/20210509s00001173561000c.html |title=楽天・松井が史上最年少で通算150セーブを達成「母の日」に石橋杏奈夫人に捧げる |website=スポーツニッポン |date=2021-05-09 |accessdate=2021-05-09}}</ref>
+* 150セーブ：2021年5月9日、対北海道日本ハムファイターズ9回戦（札幌ドーム）、9回裏に5番手で救援登板・完了、1回無失点 ※史上16人目、25歳6か月での達成は史上最年少{{R|sponichi20210509}}
+* 200セーブ：2023年4月5日、対[[埼玉西武ライオンズ]]2回戦（楽天モバイルパーク宮城）、9回表に4番手で救援登板・完了、1回無失点 ※史上9人目、27歳5か月での達成は史上最年少<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/05/kiji/20230405s00001173459000c.html |title=楽天・松井裕樹が最年少200セーブ達成！　27歳5カ月でDeNAの山崎康晃超え |website=スポーツニッポン |date=2023-04-05 |accessdate=2023-04-05}}</ref>
+* 500試合登板：2023年10月8日、対福岡ソフトバンクホークス25回戦（楽天モバイルパーク宮城）、9回表に6番手で救援登板、1回無失点 ※史上107人目、27歳11か月での達成は史上4番目の年少記録<ref>{{Cite web ja |title=【楽天】松井裕樹が通算500試合登板「通過点」プロ野球史上４位の若さ27歳11カ月での達成 |url=https://www.nikkansports.com/baseball/news/202310070001860.html |website=日刊スポーツ |date=2023-10-07 |accessdate=2023-10-08}}</ref>
+; その他の記録
+* 71回1/3連続無被本塁打 ※ドラフト制導入後の高卒新人では史上最長{{R|sponichi20140826}}
+* [[三者連続三球三振を記録した日本プロ野球投手一覧|1イニング三者連続三球三振]]：2017年4月25日、対千葉ロッテマリーンズ3回戦（[[東京ドーム]]）、9回表に[[細谷圭]]を空振り三振、[[マット・ダフィー (1989年生の内野手)|マット・ダフィー]]を空振り三振、[[鈴木大地 (野球)|鈴木大地]]を空振り三振で達成、内訳は見逃し1、空振り7、ファウル1、史上17人目18度目
+* 1イニング4奪三振：2018年5月4日、対埼玉西武ライオンズ7回戦（楽天生命パーク宮城）、9回表に[[炭谷銀仁朗]]を空振り三振・[[秋山翔吾]]を空振り三振・[[源田壮亮]]を空振り三振（[[振り逃げ]]）・[[山川穂高]]を空振り三振、史上21人目<ref>{{Cite web ja |url=https://www.sankei.com/sports/news/180505/spo1805050003-n1.html |title=楽天の松井、１回４三振でも黒星 |publisher=産経ニュース |date=2018-05-05 |accessdate=2018-05-08 |archiveurl=https://web.archive.org/web/20180509012550/https://www.sankei.com/sports/news/180505/spo1805050003-n1.html |archivedate=2018-05-09}}</ref>
+* シーズン30セーブ：6回 ※史上2人目、パ・リーグ史上初<ref>{{Cite web ja |url=https://hochi.news/articles/20230902-OHT1T51300.html?page=1 |title=【楽天】松井裕樹が２年連続６度目の３０セーブを達成　元中日・岩瀬仁紀氏に次いで２位 |website=スポーツ報知 |date=2023-09-02 |accessdate=2023-09-20}}</ref>
+* 同一球場通算100セーブ：2023年9月19日、対福岡ソフトバンクホークス21回戦（楽天モバイルパーク宮城）、9回表に3番手で救援登板・完了、1回無失点 ※史上6人目<ref>{{Cite web ja |url=https://hochi.news/articles/20230919-OHT1T51243.html?page=1 |title=【楽天】松井裕樹がパ・リーグ史上２人目の同一球場１００セーブ「毎日いろんな人に助けてもらっている」 |website=スポーツ報知 |date=2023-09-20 |accessdate=2023-09-20}}</ref>
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2015年|2017年|2019年|2021年|2022年}}）
+
+==== MLB ====
+; 初記録
+* 初登板・初ホールド：2024年3月20日、対[[ロサンゼルス・ドジャース]]1回戦（[[高尺スカイドーム]]）、6回表一死に4番手で救援登板、0回2/3を無失点<ref name="sponichi20240320">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/03/20/kiji/20240320s00001007629000c.html |title=パドレス松井裕樹　6回からメジャー初登板　2/3を無安打無失点、1四球　初三振も記録しダルも拍手 |website=スポーツニッポン |date=2024-03-20 |accessdate=2024-03-20}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202403200001953.html |title=【データ】パドレス松井裕樹、日本人初のデビュー戦ホールド　１点リードの場面で登板 |website=日刊スポーツ |date=2024-03-20 |accessdate=2024-03-21}}</ref>
+* 初奪三振：同上、6回表に[[エンリケ・ヘルナンデス]]から空振り三振{{R|sponichi20240320}}
+* 初勝利：2024年3月28日、対[[サンフランシスコ・ジャイアンツ]]1回戦（[[ペトコ・パーク]]）、7回表一死に4番手で救援登板、1回2/3を無失点
+* 初セーブ：2025年6月20日、対ロサンゼルス・ドジャース7回戦（[[ドジャー・スタジアム|ドジャースタジアム]]）、9回裏二死に7番手で救援登板・完了、0回1/3を無失点<ref>{{Cite web |title=松井裕樹、大谷翔平への危険球退場のスアレスに代わって“緊急登板”でメジャー初セーブ |url=https://hochi.news/articles/20250620-OHT1T51135.html |website=スポーツ報知 |date=2025-06-20 |access-date=2025-06-20 |language=ja}}</ref>
+==== NPB/MLB通算 ====
+* 600試合登板：2025年7月2日、対[[フィラデルフィア・フィリーズ]]3回戦（[[シチズンズ・バンク・パーク]]）、7回裏に2番手で救援登板、0回2/3を無失点（NPB：501、MLB：99）
+* 1000奪三振：2026年5月17日、対[[シアトル・マリナーズ]]6回戦（[[T-モバイル・パーク]]）、7回裏に[[ミッチ・ガーバー]]から空振り三振（NPB：860、MLB：140）
+
+=== 背番号 ===
+* '''1'''（2014年 - ）
+* '''47'''（2015年欧州代表選）
+* '''10'''（[[2015 WBSCプレミア12 日本代表|2015年WBSCプレミア12]]、2017 侍ジャパン壮行試合、[[2017 ワールド・ベースボール・クラシック日本代表|2017年WBC]]）
+* '''24'''（[[2018日米野球]]）
+* '''13'''（[[2023 ワールド・ベースボール・クラシック日本代表|2023年WBC]]）
+
+=== 登場曲 ===
+* 「[[今、咲き誇る花たちよ]]」[[コブクロ]]（2014年）
+* 「ひとりじゃない」[[DUFF]]（2015年 - ）
+* 「Centuries」[[Fall Out Boy]]（2015年 - ）
+* 「[[SUMMER TIME (TUBEの曲)|SUMMER TIME]]」[[TUBE]]（2016年）
+* 「[[ガールズルール|世界で一番孤独なLover]]」[[乃木坂46]]（2017年 - ）
+* 「[[シンクロニシティ (乃木坂46の曲)|Against]]」乃木坂46（2018年）
+* 「[[マリーゴールド (あいみょんの曲)|マリーゴールド]]」[[あいみょん]]（2019年）
+* 「ジェニファー」あいみょん（2019年 - ）
+<ref>{{Cite web ja |title=選手登場曲 |url=https://www.rakuteneagles.jp/team/music.html |website=東北楽天ゴールデンイーグルス オフィシャルサイト |date= |accessdate=2020-09-29}}</ref>
+
+=== 代表歴 ===
+* [[第26回AAA世界野球選手権大会日本代表|2013年AAA世界野球選手権大会日本代表]]
+* [[2015 WBSCプレミア12 日本代表]]
+* [[2017 ワールド・ベースボール・クラシック日本代表]]
+* [[2023 ワールド・ベースボール・クラシック日本代表]]
+
+== 関連情報 ==
+=== CM ===
+* [[佐藤製薬]]「[[ユンケル黄帝液|ユンケル]]」シリーズ（2024年3月29日 - ）<ref>{{Cite press release |和書 |url=https://prtimes.jp/main/html/rd/p/000000005.000050251.html |title=山本由伸選手・ヌートバー選手・吉田正尚選手など、MLB注目選手が出演佐藤製薬 ユンケル 新TVCM「世界でユンケル！」篇公開 |publisher=佐藤製薬株式会社 |date=2024-03-29 |accessdate=2024-03-29}}</ref>
+
+== 脚注 ==
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[神奈川県出身の人物一覧]]
+* [[横浜市出身の人物一覧]]
+* [[東北楽天ゴールデンイーグルスの選手一覧]]
+
+== 外部リンク ==
+{{MLBstats|mlb=673513 |espn=4142414 |br=m/matsuyu01 |fangraphs=33826 |brm=matsui000yuk  |brjpn=matsui000yuk |cube=Yuki-Matsui}}
+{{NPB|81285139}}
+* [https://sp.baseball.findfriends.jp/player/19950014/ 選手情報] - 週刊ベースボールONLINE
+* {{Instagram|yuki.matsu1}}
+* {{Threads|yuki.matsu1}}
+
+{{サンディエゴ・パドレス}}
+{{パシフィック・リーグ最多セーブ投手}}
+{{Navboxes
+|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#003;color:#fff;
+|list1=
+{{2013 18U野球ワールドカップ 日本代表}}
+{{2015 WBSCプレミア12日本代表}}
+{{2017 ワールド・ベースボール・クラシック 日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{東北楽天ゴールデンイーグルス2013年ドラフト指名選手}}
+
+{{デフォルトソート:まつい ゆうき}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:東北楽天ゴールデンイーグルスの選手]]
+[[Category:サンディエゴ・パドレスの選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:最多セーブ投手及び最優秀救援投手 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2015 WBSCプレミア12選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:2017 ワールド・ベースボール・クラシック選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:桐光学園高等学校出身の野球選手]]
+[[Category:神奈川県出身のスポーツ選手]]
+[[Category:横浜市出身の人物]]
+[[Category:1995年生]]
+[[Category:存命人物]]

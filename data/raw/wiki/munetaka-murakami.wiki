@@ -1,0 +1,639 @@
+{{Infobox baseball player
+| 選手名 = 村上 宗隆
+| 所属球団 = シカゴ・ホワイトソックス
+| 背番号 = 5
+| 画像 = MunetakaMurakami(260715-A-BN614-5826) (cropped).jpg
+| 画像サイズ = 250
+| 画像説明 = [[シカゴ・ホワイトソックス]]時代<br />（[[2026年のMLBオールスターゲーム]]にて）
+| 国籍 = {{JPN}}
+| 出身地 = [[熊本県]][[熊本市]][[東区 (熊本市)|東区]]{{R|廣済堂2021}}
+| 生年月日 = {{生年月日と年齢|2000|2|2}}
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|6|2}}
+| 体重 = {{ポンドとkg (体重用変換)|213}}
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[三塁手]]、[[一塁手]]、[[指名打者]]
+| プロ入り年度 = {{NPBドラフト|2017}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = NPB / 2018年9月16日<br />MLB / 2026年3月26日
+| 最終出場 = 
+| 年俸 = $16,500,000（2026年）<ref>{{Cite web |url=https://www.spotrac.com/mlb/player/_/id/82036 |title=Munetaka Murakami &#124; MLB Contracts & Salaries |publisher=Spotrac |language=en |accessdate=2026-04-19}}</ref>
+| 経歴 = 
+* [[九州学院中学校・高等学校|九州学院高等学校]]
+* [[東京ヤクルトスワローズ]] (2018 - 2025)
+* [[シカゴ・ホワイトソックス]] (2026 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2020年東京オリンピックの野球競技|2021年]]
+| WBC = [[2023 ワールド・ベースボール・クラシック|2023年]]、[[2026 ワールド・ベースボール・クラシック|2026年]]
+| プレミア12 = 
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalCompetition|[[オリンピックの野球競技|オリンピック]]}}
+{{MedalGold|[[2020年東京オリンピックの野球競技|2020]]|野球}}
+{{MedalBottom}}
+'''村上 宗隆'''（むらかみ むねたか、[[2000年]][[2月2日]] - ）は、[[熊本県]][[熊本市]][[東区 (熊本市)|東区]]出身の[[プロ野球選手]]（[[内野手]]）<ref name="廣済堂2021">{{Cite book ja |title=プロ野球セ・パ両リーグ 12球団全選手カラー百科名鑑 完全保存版 2021 |publisher=廣済堂出版（発行人：伊藤岳人） |date=2021-02-20 |page=221 |series=廣済堂ベストムック |isbn=978-4331804520 |NCID=BC05815087 |issue=446 |id={{国立国会図書館書誌ID|031281568}}・{{全国書誌番号|23566200}}}} - 『[[ホームラン (雑誌)|ホームラン]]』特別編集。</ref>。右投左打。[[メジャーリーグベースボール|MLB]]の[[シカゴ・ホワイトソックス]]所属。
+
+{{By|2018年}}から{{By|2025年}}まで[[日本野球機構|NPB]]の[[東京ヤクルトスワローズ]]でプレーし、8年間で通算246[[本塁打]]、647[[打点]]を記録、[[セントラル・リーグ]][[首位打者 (日本プロ野球)|首位打者]]1回、[[最多本塁打 (日本プロ野球)|本塁打王]]3回、[[最多打点 (日本プロ野球)|打点王]]2回を獲得した。{{By|2021年}}・{{By|2022年}}には2年連続でヤクルトのセ・リーグ優勝に貢献しリーグ[[最優秀選手 (日本プロ野球)|MVP]]を受賞、2021年には[[2021年の日本シリーズ|日本シリーズ]]優勝にも貢献した。また2022年には'''日本人およびアジア人打者のシーズン最多本塁打記録となる56本塁打'''を記録（[[ウラディミール・バレンティン]]に次ぐNPB史上2位）、NPB史上最年少の22歳で[[三冠 (野球)|三冠王]]を達成した。通算100本塁打、シーズン100打点のNPB史上最年少記録（21歳7か月）、セ・リーグMVP受賞最年少記録（21歳）、シーズン40本塁打（22歳6か月）<ref>{{Cite web ja |website=サンケイスポーツ |date=2022-08-11 |url=https://www.sanspo.com/article/20220811-6GN4KVRZGZBBPESACDA7CH6JFI/ |title=ヤクルト・村上宗隆が最年少４０号到達 |publisher=産経デジタル |accessdate=2022-08-11}}</ref>および50本塁打の最年少記録（22歳7か月）、通算200本塁打のNPB史上最年少記録（24歳3か月）<ref>{{Cite web ja |website=サンケイスポーツ |date=2024-05-15 |url=https://www.sanspo.com/article/20240515-RTOFVJOPN5J75PIB3JIOQLDWL4/ |title=ヤクルト・村上宗隆が通算２００本塁打　２４歳３カ月での達成は史上最年少記録 |publisher=産経デジタル |accessdate=2024-05-15}}</ref>、NPB史上初となる5打席連続本塁打記録（[[#5打席連続本塁打|後述]]）を保持する{{R|daily20220802}}。
+
+[[愛称]]は'''ムネ'''{{R|ムネ}}、'''村神様'''{{R|村神様}}、'''ムーニー'''（Mooney）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202512230000163.html |title=村上宗隆、新天地での愛称は「Mooney（ムーニー）」ゲッツGMは「プラスしかない」と興奮 |website=日刊スポーツ |date=2025-12-23 |accessdate=2026-04-05}}</ref>。'''村神様'''は2022年の[[新語・流行語大賞]]年間大賞に選出されている（[[#2022年シーズンの活躍を受けた日本社会の動向|後述]]）<ref>{{Cite news|和書 |title=「村神様」が流行語大賞に　トップテンに「キーウ」「宗教2世」も |newspaper=朝日新聞デジタル |date=2022-12-01 |url=https://www.asahi.com/articles/ASQD14248QCZUCVL01X.html |access-date=2026-03-19 |publisher=朝日新聞東京本社 |language=ja |archive-url=https://web.archive.org/web/20230321060607/https://www.asahi.com/articles/ASQD14248QCZUCVL01X.html |archive-date=2023-03-21}}</ref>。
+
+== 略歴 ==
+兄の影響で4歳ごろからキャッチボールを始める。
+
+小学校に入学してから本格的に野球を始めた{{R|気になるくまもと}}。中学に進学後、2年の時に九州選抜チームに入り台湾に遠征していた{{R|postseven20211019}}。高校では、初打席で満塁本塁打を放つなど、4番打者として活躍した<ref name="nikkansports20241006">{{Cite web |title=【セ・リーグ】タイトル一覧 ヤクルト村上宗隆が本塁打王＆打点王の２冠、巨人菅野智之が最多勝 |url=https://www.nikkansports.com/baseball/news/202410060000568.html |website=日刊スポーツ |access-date=2026-02-16 |language=ja |last=古川真弥}}</ref>。
+
+2017年10月26日に行われた[[プロ野球ドラフト会議|ドラフト会議]]において、[[東京ヤクルトスワローズ]]が1位指名<ref>{{Cite web|title=2017ドラフト指名選手一覧|url=https://www.nikkei.com/article/DGXZZO22741140W7A021C1000000/|website=日本経済新聞|date=2017-10-26|access-date=2026-05-10|language=ja|first=Nikkei|last=Inc}}</ref>。
+
+2018年、9月16日に一軍昇格し、プロ初打席で本塁打を記録{{R|daily20180916}}。
+
+2019年には、全143試合に出場し、36本塁打、96打点の成績を残し、高卒2年目以内のシーズン本塁打記録に並んだ。また、新人王を受賞<ref>{{Cite web |title=躍り出た「令和の怪童」村上宗隆 |url=https://www.jiji.com/jc/v4?id=mmurakami20010001 |website=時事ドットコム |access-date=2026-02-10 |language=ja}}</ref>。高卒2年目以内の選手のさまざまな記録を塗り替えた。
+
+2020年は、2シーズン連続で全試合出場（全て4番打者として出場）し、出塁率.427で最高出塁率のタイトルを獲得<ref>{{Cite web |title=＜2020ベストヒット！＞史上最年少！ヤクルト・村上宗隆が最高出塁率とOPSで大記録達成。球界最強打者に名乗りへ |url=https://thedigestweb.com/baseball/detail/id=31818 |website=THE DIGEST |access-date=2026-02-10}}</ref>。また、2シーズン連続で20本塁打を記録。
+
+2021年、このシーズンも全試合4番打者として出場し、39本塁打で岡本和真と並んで、自身初の本塁打王を獲得<ref>{{Cite web |title=MVPは村上宗隆と山本由伸、注目の新人王は栗林良吏と宮城大弥が受賞。NPB AWARDS 2021 |url=https://news.jsports.co.jp/baseball/article/20190310221887/ |website=news.jsports.co.jp |access-date=2026-02-10 |language=ja-jp}}</ref>。3シーズン連続での20本塁打。
+
+2022年、開幕からハイペースで本塁打を量産。プロ野球史上初の5打席連続本塁打を達成。また、最終戦最終打席で56号を放ち、王貞治のシーズン55本塁打を抜き、日本出身選手最多となるシーズン56本塁打を記録した。最終的にシーズン打率.318、56本塁打、134打点を記録し、令和初、史上最年少の3冠王達成<ref>{{Cite web |title=【2022セ・リーグ回顧】ヤクルトが村上宗隆の大活躍でリーグ連覇、DeNAが前年の最下位から2位に躍進 |url=https://npb.jp/news/detail/20221208_01.html |website=NPB.jp 日本野球機構 |access-date=2026-02-10 |language=ja}}</ref>。自身初の2シーズン連続30本塁打。また、4シーズン連続で20本塁打。
+
+2023年はWBC日本代表に選出され、準決勝でサヨナラ適時打を放つなど、WBC優勝に貢献。公式戦では、打撃不振に陥る。このシーズンは、前年から大きく成績がダウンし、無冠に終わった。だが、31本塁打で、3年連続で30本塁打を達成した<ref>{{Cite web |title=【データで見る】昨年３冠王のヤクルト村上宗隆が今季無冠に…打てなかった右投手＆ビジター |url=https://www.nikkansports.com/baseball/news/202312180000092.html |website=日刊スポーツ |access-date=2026-02-16 |language=ja |last=伊藤友一}}</ref>。
+
+2024年、33本塁打86打点で本塁打王と打点王の二冠を達成。4年連続となる30本塁打を達成した{{R|nikkansports20241006}}。シーズンオフ、メジャーリーグ挑戦を明言した{{R|sponichi20241202}}。
+
+2025年、日本最後のシーズンは56試合で22本塁打となり、7年連続20本塁打で、[[アレックス・ラミレス]]と並んで球団タイ記録となった。また、日本人では最多である{{R|chunichi20250927}}。シーズンオフにポスティングシステムを利用し{{R|mlb20251221}}、期限1日前の12月21日、シカゴ・ホワイトソックスに入団<ref>{{Cite web |title=【一問一答】村上、ホワイトソックス入団「人生のスタートのような気持ち」 |url=https://www.mlb.com/ja/news/munetaka-murakami-discusses-sigh-with-white-sox |website=MLB.com |access-date=2026-04-05 |language=ja}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+クラブチームで野球をしていた兄の影響で、4歳ごろから[[キャッチボール]]をするようになる<ref name="気になるくまもと">{{Cite web ja |url=https://www.pref.kumamoto.jp/site/kini-kuma/128509.html |title=「気になる！くまもと」Vol.1009 |website=熊本県 |date=2022-03-24 |access-date=2022-08-20 |archive-url=https://web.archive.org/web/20220820155428/https://www.pref.kumamoto.jp/site/kini-kuma/128509.html |archive-date=2022-08-20}}</ref>。父親によれば、村上は幼稚園年中の時に、兄と一緒に野球を習い、すぐに「プロ野球選手になりたい」と言い出したという<ref name="熊本日日新聞2017-10-27">『[[熊本日日新聞]]』2017年10月27日朝刊スポーツ面11頁「プロ野球 ドラフト会議 村上（九学）感激 1位競合 3球団指名ヤが交渉権 「いつか日の丸を」」（野方信助）「「憧れの選手に」 両親からエール」（熊本日日新聞社）</ref>。[[熊本市立託麻南小学校]]（熊本市東区）{{R|九学}}に入学すると、自身も兄と同じクラブチームに入団し、本格的に野球を始める{{R|気になるくまもと}}。
+
+小学3年の時に、[[井手らっきょ]]が校長を務め、元プロの[[今井譲二]]や[[御船英之]]が指導していた「[[プロフェッショナル・ベースボール・アカデミー|PBA]]野球塾」に入る<ref>{{Cite video |title=【熊本県】【三冠王】令和の三冠王村上宗隆選手も来ていた野球塾 |publisher=Cheeky's channel〜チーキーズチャンネル〜 |url=https://www.youtube.com/watch?v=XaSod5BrNZM&t=175s |date=2022-11-08 |access-date=2023-01-14}}</ref>。野球塾のコーチとして呼ばれていた元プロの[[松永浩美]]からは、インコースの打ち方などを教わった<ref>{{Cite web ja |author=浜田哲男 |url=https://wpb.shueisha.co.jp/news/sports/20220824-117101/ |title=ヤクルト・村上宗隆を少年時代に指導した、松永浩美が語る打撃の進化 |website=週プレNEWS |publisher=集英社 |date=2022-08-24 |accessdate=2023-01-14}}</ref>。小学4年で「託麻南小野球クラブ」{{Efn2|「託麻南小野球部」とも。軟式野球チームで、宗隆の5学年下の弟・慶太もこのチームに所属していた<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/945477/?page=2 |title=兄・ヤクルト村上宗隆よ「いつか見ていろ」　兄より長身の弟・慶太内野手が最後の夏 （2ページ目） |author=山崎清文 |website=西日本スポーツ |publisher=西日本新聞社 |date=2022-06-24 |access-date=2022-08-20 |page=2 |archive-url=https://web.archive.org/web/20220820161450/https://www.nishinippon.co.jp/nsp/item/n/945477/?page=2 |archive-date=2022-08-20}}</ref>。}}に入団し<ref name="九学">{{Cite web ja |url=https://kyugaku.ed.jp/hs/news/2017/10/post-1137.html |title=《速報》プロ野球ドラフト会議 村上宗隆選手東京ヤクルトから１位指名！ |website=九州学院高等学校 |date=2017-10-26 |access-date=2022-08-20 |archive-url=https://web.archive.org/web/20220820155445/https://kyugaku.ed.jp/hs/news/2017/10/post-1137.html |archive-date=2022-08-20}}</ref>、6年で元プロの[[吉本亮 (内野手)|吉本亮]]の父が指導している硬式野球チーム「[[リトルシニア|熊本東リトルシニア]]」に入る<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/954960/?page=2 |title=ヤクルト村上宗隆「桁違い」の伝説　松坂世代ドラ1大砲とその父が明かす |website=西日本スポーツ |publisher=西日本新聞社 |date=2022-07-13 |access-date=2022-08-20 |page=2 |archive-url=https://web.archive.org/web/20220820155702/https://www.nishinippon.co.jp/nsp/item/n/954960/?page=2 |archive-date=2022-08-20}}</ref>。2012年3月に託麻南小を卒業し<ref>{{Cite web ja |url=https://www.kumamoto-kmm.ed.jp/sch/e/takumaminamies/files/56551/1884044303.pdf |title=熊本市立託麻南小学校便り かがやけ南っ子 第四号 令和3年7月号 |access-date=2024-05-03 |publisher=熊本市教育委員会 |date=2021-07-01 |format=PDF |website=熊本市立託麻南小学校 |archive-url=https://web.archive.org/web/20240503151549/https://www.kumamoto-kmm.ed.jp/sch/e/takumaminamies/files/56551/1884044303.pdf |archive-date=2024-05-03}}</ref>、同年には[[熊本市立長嶺中学校]]へ進学した{{R|九学}}<ref name="サンスポ2022-04-18">{{Cite web ja |url=https://www.sanspo.com/article/20220418-HZNGX7L3YFIRPBKII7BL5FW3HY/ |title=ヤクルト・村上宗隆「食らいついて」熊本地震から６年…故郷への思いを乗せた同点打 |author=森祥太郎 |website=サンケイスポーツ |publisher=産経デジタル |date=2022-04-18 |access-date=2022-08-21 |page=1 |archive-url=https://web.archive.org/web/20220820160732/https://www.sanspo.com/article/20220418-HZNGX7L3YFIRPBKII7BL5FW3HY/ |archive-date=2022-08-20}}</ref>。2年冬には[[増田珠]]、[[西浦颯大]]らと共に九州選抜チームに入り、台湾に遠征した<ref name="postseven20211019">{{Cite web ja |url=https://www.news-postseven.com/archives/20211019_1699562.html?DETAIL |title=ヤクルト・村上宗隆　「清宮の外れ1位」が覚醒するまで |website=週刊ポスト |date=2021-10-19 |accessdate=2021-11-05}}</ref><ref>{{Cite web ja |url=https://sp.baseball.findfriends.jp/player/20000004/ |title=村上宗隆 プロフィール |website=週刊ベースボールONLINE |date= |accessdate=2021-11-05}}</ref>。
+
+[[九州学院中学校・高等学校|九州学院高等学校]]に入学した当時の野球部の監督は[[坂井宏安]]<ref name="毎日新聞20230315">{{Cite web ja |url=https://mainichi.jp/articles/20230315/k00/00m/050/050000c |title=彦根総合、新校長に「村神様」恩師の坂井宏安氏　野球部監督と旧知 |website=毎日新聞 |author=飯塚りりん |publisher=毎日新聞大阪本社 |date=2023-03-15 |access-date=2023-11-06 |archive-url=https://web.archive.org/web/20231106145744/https://mainichi.jp/articles/20230315/k00/00m/050/050000c |archive-date=2023-11-06}}</ref>。同高校では1年から一塁手のレギュラーに定着し、同年（{{By|2015年}}）の[[全国高等学校野球選手権熊本大会|夏の熊本大会]]で優勝。同大会ではいきなり4番打者として起用され、初打席で[[満塁本塁打]]を放つというデビューを果たした{{R|熊本日日新聞2017-10-27}}。[[第97回全国高等学校野球選手権大会|同年夏の甲子園大会]]には4番打者として出場するも、[[石川県]]の[[遊学館高等学校]]の投手[[小孫竜二]]相手に無安打に終わり初戦で敗退した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/sensyuken/2015/score/2015081202.html |title=九州学院 対 遊学館 - スコア速報 - 第97回高校野球選手権（2015） |website=日刊スポーツ |date= |accessdate=2021-10-25}}</ref>。1年秋より[[捕手]]を務め、2年夏と3年夏ともに熊本大会決勝まで進むも、ともに[[田浦文丸]]などを擁する[[秀岳館高等学校|秀岳館]]に敗れ甲子園に出場したのは1年夏の1回だけであった。通算52[[本塁打]]<ref name="sanspo_20171222">{{Cite web ja |url=https://www.sanspo.com/article/20171223-I67YYUCJXZP7RBBIKTP7YPN62I/ |title=ヤクルトＤ１・村上、バレ＆山田に弟子入り志願「打撃論聞きたい」 |website=サンケイスポーツ |author=赤尾裕希 |date=2017-12-22 |accessdate=2018-05-08}}</ref>。その並外れた長打力から、一部からは「'''[[肥後国|肥後]]の[[ベーブ・ルース]]'''」と言われていた<ref name="sanspo_20171027">{{Cite web ja |url=https://www.sanspo.com/article/20171027-LMZRXP7WFFNVHPVSWFZ3Y35KCU/2/ |title=燕１位に「肥後のベーブ・ルース」九州学院高・村上／ドラフト |website=サンケイスポーツ |author=須藤佳裕 |date=2017-10-27 |accessdate=2020-05-23}}</ref>。2学年上には[[伊勢大夢]]<ref name="nikkansports20200523">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201911020000303.html |title=ＤｅＮＡ３位伊勢、ヤクルト村上に「敬語使わせる」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2019-11-02 |access-date=2022-09-29 |archive-url=https://web.archive.org/web/20220929135504/https://www.nikkansports.com/baseball/news/201911020000303.html |archive-date=2022-09-29}}</ref>、1学年上には[[吉野光樹]]がおり、吉野とはバッテリーも組んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210200000831.html |title=【ドラフト】トヨタ自動車・吉野光樹がDeNAから２位指名、１年後輩の村上宗隆との対戦熱望 |website=日刊スポーツ |date=2022-10-20 |accessdate=2023-01-04}}</ref>。
+
+=== ドラフト会議 ===
+{{By|2017年}}10月26日に開催された[[2017年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]を控え、一部からは[[早稲田大学系属早稲田実業学校初等部・中等部・高等部|早稲田実業]]の[[清宮幸太郎]]とともに「東の清宮、西の村上」と注目を受けていた{{R|熊本日日新聞2017-10-27}}。そしてドラフト会議当日、7球団が清宮を1位で指名し、抽選で交渉権を外したヤクルト・巨人・楽天の3球団がいずれも村上を外れ1位として指名し、抽選の末にヤクルトが村上の交渉権を獲得した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201710260000596.html |title=ヤクルトは外れ１位で九州学院・村上　３球団競合 |website=日刊スポーツ |date=2017-10-26 |accessdate=2018-09-02}}</ref>。熊本県関係選手のドラフト1位指名は、[[2013年度新人選手選択会議 (日本プロ野球)|2013年のドラフト会議]]で[[阪神タイガース]]から1位指名された[[岩貞祐太]]（[[横浜商科大学硬式野球部|横浜商科大学]]）以来であり、高校生としては[[2007年度新人選手選択会議 (日本プロ野球)|2007年]]に巨人から指名された[[藤村大介 (野球)|藤村大介]]（[[熊本県立熊本工業高等学校|県立熊本工業高校]]）以来だった<ref>『熊本日日新聞』2017年10月27日朝刊第3版一面1頁「ドラフト 村上（九学） ヤクルト1位 清宮は日ハム交渉権」（熊本日日新聞社）</ref>。ヤクルトからの指名を受け、目標を問われると「ホームランだけでなく、犠牲フライや進塁打など状況に応じたバッティングで、チームに貢献できる選手になりたい。そして、いつかは日の丸を背負いたい」とコメントしている{{R|熊本日日新聞2017-10-27}}。11月12日に[[契約金]]8000万[[円 (通貨)|円]]、[[年俸]]720万円（金額は推定）で仮契約を結び、12月6日に本契約を結んだ<ref>『熊本日日新聞』2017年11月13日朝刊2S「ヤクルト1位指名の村上（九学）仮契約「打撃で期待に応えたい」 プロ野球 ドラフト会議」（熊本日日新聞社 中村美弥子）</ref>。[[背番号]]は'''55'''<ref name="nikkansports20171112">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201711120000453.html |title=ヤクルト１位村上は55番！目指すは燕のゴジラだ |website=日刊スポーツ |date=2017-11-12 |accessdate=2018-09-02}}</ref>。高校時代の守備位置は捕手と[[一塁手]]であったが、プロ入り後は三塁手にコンバートされ、[[内野手]][[支配下選手登録|登録]]で入団した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201712200000392.html |title=ドラ１村上宗隆、三塁手転向で輝く／ヤクルト一押し |website=日刊スポーツ |author=島根純 |date=2017-12-23 |accessdate=2018-05-08}}</ref>。入団会見では「プロではスタートラインは同じ。強い意識で"[[清宮・村上世代|村上世代]]"と言わせられるような選手になれるように」と目標を掲げた<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/105272 |title=ヤクルト・村上が有言実行！ 日本ハム・清宮から「世代の顔」強奪…最年少100号でダメ押し |website=東スポWEB |publisher=東京スポーツ新聞社 |date=2021-09-21 |accessdate=2023-03-31}}</ref>。12月22日には[[山田哲人]]と[[ウラディミール・バレンティン]]に、弟子入りを志願することを明かしていた{{R|sanspo_20171222}}。担当スカウトは[[松田慎司]]<ref name="hochi20191127">{{Cite web ja |url=https://hochi.news/articles/20191127-OHT1T50037.html?page=1 |title=【ヤクルト】松田スカウトが新人王・村上を祝福「ムネ、新人王おめでとう」 |website=スポーツ報知 |date=2019-11-27 |accessdate=2024-05-18}}</ref>。
+
+なお、[[中日ドラゴンズ]]のスカウト部長を務めていた[[中田宗男]]は[[若狭敬一]]（[[CBCテレビ]]アナウンサー）に対し、村上が九州学院高校へ入学する際に自身の後輩である同校野球部の監督{{Efn2|中田と坂井はともに[[日本体育大学硬式野球部|日本体育大学]]出身である{{R|CBCラジオ20221011|毎日新聞20230315}}。}}から高校入学前から村上の評判を聞いていたため注目していたが、ドラフト会議の時点ではチームの補強ポイントは捕手であった一方、自身は捕手選びに際して肩の強さを重視しており、村上は肩の強さに懸念があったため、同じく捕手である[[中村奨成]]（[[広陵高等学校 (広島県)|広陵高校]]）{{Efn2|中日は中村を1位指名したが、抽選によって重複指名となった広島に敗れて交渉権獲得に失敗したため、投手の[[鈴木博志]]を1位指名した{{R|CBCラジオ20221011}}。}}を1位指名せざるを得なかったと語った上で、この出来事がきっかけで自身のスカウト能力に限界を感じたと述べている{{R|CBCラジオ20221011}}。また中田は、村上の入団したヤクルトが2021年・2022年とセ・リーグ連覇できた理由については、守備位置に関係なく打者としての素質のある選手を積極的に獲得していたためだと評している<ref name="CBCラジオ20221011">{{Cite web ja |url=https://radichubu.jp/spoooooon/contents/id=44785 |title=松井稼頭央から村上宗隆まで。逃した魚はデカかった。元スカウトのボヤキ |website=RadiChubu-ラジチューブ- |publisher=CBCラジオ |date=2022-10-11 |access-date=2023-11-06 |archive-url=https://web.archive.org/web/20231106143549/https://radichubu.jp/spoooooon/contents/id=44785 |archive-date=2023-11-06}}</ref>。
+
+=== ヤクルト時代 ===
+==== 2018年 ====
+'''{{By|2018年}}'''は4月終了時点で、[[東京ヤクルトスワローズ (ファーム)|二軍]]（[[イースタン・リーグ]]）では28試合で「4番・三塁手」として先発出場し、打率.311、3本塁打、20打点という成績であった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20180502-2YKCYVE73JM5VLJDSJTEZ4L3QM/ |title=【球界ここだけの話（１２５８）】ヤクルトＤ１・村上宗隆、イースタンで不動のレギュラー　三木２軍チーフコーチが魅力を語る |website=サンケイスポーツ |author=横山尚杜 |date=2018-05-02 |accessdate=2018-05-08}}</ref>。6月には打率.315、6本塁打、14打点、7盗塁で[[月間MVP (日本プロ野球)|ファーム月間MVP]]を受賞した。ヤクルトの高卒新人が月間MVPを受賞するのは、{{By|2011年}}の山田哲人以来であった<ref>{{Cite web ja |url=https://hochi.news/articles/20180711-OHT1T50122.html?page=1 |title=【ヤクルト】ドラ１村上がファーム月間ＭＶＰ |website=スポーツ報知 |date=2018-07-11 |accessdate=2018-09-02}}</ref>。7月12日の[[フレッシュオールスターゲーム]]（[[弘前市運動公園野球場|はるか夢球場]]）に「4番・一塁手」で先発出場を果たし、1安打1盗塁を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201807120001028.html |title=ヤクルト村上「僕の持ち味」積極策で１安打１盗塁 |website=日刊スポーツ |date=2018-07-12 |accessdate=2018-09-02}}</ref>。9月16日に[[出場選手登録|一軍昇格]]、同日の[[広島東洋カープ]]戦（[[明治神宮野球場|神宮球場]]）に「6番・三塁手」で先発出場し、2回に[[岡田明丈]]から[[初打席本塁打|初打席初本塁打]]を記録した<ref name="daily20180916">{{Cite web ja |url=https://www.daily.co.jp/baseball/2018/09/16/0011646408.shtml |title=ヤクルト・ドラ１村上が衝撃デビュー　高卒新人史上７人目の初打席初本塁打 |website=デイリースポーツ |date=2018-09-16 |accessdate=2018-09-17}}</ref>{{Efn2|初打席本塁打は同年8月19日の[[山本祐大]]以来64人目で、ヤクルトでは{{By|2016年}}9月29日の[[廣岡大志]]以来、2年ぶり8人目となった。高卒新人の初打席本塁打は2017年の[[細川成也]]以来7人目で、チームでは廣岡に次いで2人目となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809160001211.html |title=ヤクルト村上、高卒新人ではチームで2人目の快挙 |website=日刊スポーツ |date=2018-09-16 |accessdate=2018-09-21}}</ref>。}}。これが2000年代生まれの選手が一軍公式戦で記録した日本プロ野球史上初の本塁打となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809160000884.html |title=ヤクルト１位村上、初打席初本塁打！清宮と同期 |website=日刊スポーツ |date=2018-09-16 |accessdate=2022-01-23}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2018/09/17/0011647394.shtml |title=ヤクルト・ドラ1村上、2000年代生まれ1号 高卒新人球団2人目初打席初本塁打 |website=デイリースポーツ online |date=2018-09-17 |accessdate=2021-09-08}}</ref>。村上はこの日の試合に関して、「初回のエラーを取り返そうと思って打席に入りました。プロ初打席がホームランになってよかったです」とコメントした<ref>ベースボール・マガジン社『週刊ベースボール』2018年10月1日号 p.91.</ref>。初打席以降は13打席で無安打2四球となり、同年は一軍での安打はこの本塁打のみに留まったが、二軍での成績は打率.288、17本塁打、70打点、16盗塁と高卒新人としては抜きん出た好成績を残した。10月の[[みやざきフェニックス・リーグ]]では、シーズン歴代最多となる10本塁打を記録した<ref>{{Cite web ja |author=島村誠也 |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2019/01/11/___split_4/?page=2 |title=ヤクルト村上宗隆は１年目で風格。首脳陣も「４番しか考えられない」 |website=web Sportiva |publisher=集英社 |date=2019-01-11 |accessdate=2023-01-14}}</ref>。11月27日、イースタン・リーグにて優秀選手賞、新人賞、努力賞に選出された<ref>{{Cite web ja |url=https://npb.jp/award/2018/el.html |title=イースタン・リーグ表彰 {{!}} 2018年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2019-10-07}}</ref>。12月に閉幕した[[2018年のアジアウインターベースボールリーグ|アジアウインターベースボールリーグ]]では、4本塁打で[[塩見泰隆]]と同数1位、15打点で単独1位であった<ref>{{Cite web ja |author=広尾晃 |url=https://full-count.jp/2018/12/17/post267363/ |title=NPBイースタン連覇の台湾WL　個人成績上位は塩見＆村上らヤクルト勢ズラリ |website=Full-Count |publisher=Creative2 |date=2018-12-17 |accessdate=2023-01-14}}</ref>。オフに、80万円増の推定年俸800万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811210000685.html |title=ヤクルト村上80万増 「本塁打1本ではまだまだ」 |website=日刊スポーツ |date=2018-11-21 |accessdate=2021-05-02}}</ref>。二軍にいた当時から持ち前の長打力を活かすため、打撃フォームに手を加えることはなかった<ref name="sponichi20220812">{{Cite web |url=https://www.sponichi.co.jp/baseball/news/2022/08/12/kiji/20220812s00001173075000c.html |title=ヤクルト村上　“3冠王”に1厘差！DeNA佐野捉えた．320　本塁打は9差、打点は19差の超独走 |website=Sponichi Annex |publisher=スポーツニッポン |date=2022-08-12 |access-date=2025-10-03}}</ref>。
+
+==== 2019年 ====
+'''{{By|2019年}}'''はオープン戦から結果を残し、「6番・三塁手」で自身初の開幕戦先発出場。19歳1か月での開幕戦先発出場は、1959年の[[西岡清吉]]（21歳10か月）の球団記録を塗り替えた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20190329-D5T373SQRFLJRGZQY3YFOJRYXI/2/ |title=ヤクルトＶ奪回新打線！「６番」村上、球団三塁最年少１９歳１カ月開幕スタメンへ |website=SANSPO.COM |date=2019-03-29 |accessdate=2020-11-06}}</ref>。5月11日の巨人戦で2リーグ制後では史上18人目となる高卒2年目以内での2桁本塁打となる10号本塁打を打ち、チーム38試合目での到達は高卒2年目以内では最速となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905110000934.html |title=ヤクルト村上が高卒２年目10号　中西抜き最速大台 |website=日刊スポーツ |date=2019-05-12 |accessdate=2021-06-13}}</ref>。5月12日の巨人戦でプロ入り初の4番に座った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905120000342.html |title=ヤクルト青木、山田哲人スタメン外れ４番に村上宗隆 |website=日刊スポーツ |date=2019-05-12 |accessdate=2021-06-13}}</ref>。6月以降は、守備難や[[坂口智隆]]の離脱のためほぼ一塁手として出場した。[[2019年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]には三塁手部門でファン投票1位で選出され、ホームランダービーにも出場した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201906240000609.html |title=ヤクルト村上逆転で球宴切符「自分のスイング」貫く |website=日刊スポーツ |date=2019-06-24 |accessdate=2019-09-29}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201907120000972.html |title=ヤクルト村上「緊張」も本塁打競争で看板直撃弾 |website=日刊スポーツ |date=2019-07-12 |accessdate=2019-09-29}}</ref>。8月12日の[[横浜DeNAベイスターズ]]戦では[[山﨑康晃]]から25号逆転サヨナラ2点本塁打を打ち<ref>{{Cite web ja |url=https://baseballking.jp/ns/199222/ |title=ヤクルト・村上宗隆が史上最年少のサヨナラ弾「勝つことが一番みんなで喜べる」 |website=BASEBALL KING |date=2019-08-13 |accessdate=2022-01-23}}</ref>、サヨナラ本塁打の最年少記録を更新<ref>{{Cite web ja |url=https://www.sanspo.com/article/20190813-5AC6BW7KDZNCJGKWH2MF3SXXA4/ |title=ヤクルト・村上、史上最年少サヨナラ弾！山崎砕いた逆転２５号２ラン |website=SANSPO.COM（サンスポ） |date=2019-08-13 |accessdate=2019-09-29}}</ref>。8月22日、高卒2年目の選手としてはセ・リーグ史上初となるシーズン30号本塁打を打った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201908220001229.html |title=村上が高卒２年目セ初30号、10代初の月間10発 |website=日刊スポーツ |date=2019-08-22 |accessdate=2019-09-29}}</ref>。9月4日の広島戦での適時打で87打点に到達し、[[中西太]]が持つ高卒2年目以内のシーズン最多打点日本記録を更新した<ref>{{Cite web ja |url=https://full-count.jp/2019/09/04/post526136/ |title=ヤクルト村上が高卒2年目以内の歴代最多打点に 87打点で中西太を超える |website=Full-Count |date=2019-09-04 |accessdate=2019-10-06}}</ref>。また9月21日に36号本塁打を打ち、中西が持つ高卒2年目以内におけるシーズン最多本塁打日本記録に並んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201909170001090.html |title=ヤクルト村上36号、中西と並ぶ高卒２年目以内最多 |website=日刊スポーツ |date=2019-09-17 |accessdate=2019-09-29}}</ref>。上述の通り、村上は本塁打や打点に関する数々の高卒2年目以内、未成年での記録を塗り替え、最終的にチーム唯一となる全143試合に出場し、36本塁打、96打点（どちらもリーグ3位）を記録した一方、打率は規定打席到達者としてリーグ最低となる.231、三振数に至っては2004年に[[岩村明憲]]が記録した173を上回る184を記録し、セ・リーグ記録および日本人選手最多記録を更新した{{Efn2|日本プロ野球史上4位。1〜3位は全て[[ラルフ・ブライアント]]。}}<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201909140000656.html |title=ヤクルト村上174Ｋセ界記録更新「また明日から」 |website=日刊スポーツ |date=2019-09-14 |accessdate=2021-06-13}}</ref>。オフの契約更改では、年俸4500万円（前年から3700万円増）という条件で契約を更改した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20191216-KYXOCGKBIBNQBKEOQHV6GPY534/ |title=ヤクルト・村上が４５００万円で更改　新人王で５倍に |website=SANSPO.COM |date=2019-12-16 |accessdate=2021-05-02}}</ref>。村上も前述の実績が認められ、[[最多盗塁 (日本プロ野球)|盗塁王]]を獲得した[[阪神タイガース]]の[[近本光司]]に接戦ながら39票差をつけ、[[最優秀新人 (日本プロ野球)|最優秀新人]]（新人王）を受賞した<ref>{{Cite web ja |url=https://www.sankei.com/article/20191126-ZD464TZKORIMTJF6BT5ZEE34TA/ |title=新人王はセがヤクルトの村上、パがソフトバンクの高橋礼 |website=産経新聞 |date=2019-11-26 |accessdate=2019-12-12}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2019/11/26/post616695/ |title=【NPBアワード】新人王投票の内訳は…村上は近本と39票差の接戦を制す、高橋礼は"圧勝" |website=Full-Count |date=2019-11-26 |accessdate=2021-09-10}}</ref>。
+
+==== 2020年 ====
+'''{{By|2020年}}'''は、3年目にして開幕戦から「4番・三塁手」での起用となった。6月・7月は打率.339、6本塁打、37打点と開幕から好成績を残し、球団最年少の20歳での[[月間MVP (日本プロ野球)|月間MVP]]に選ばれた<ref name="hochi20200812">{{Cite web ja |url=https://hochi.news/articles/20200812-OHT1T50053.html?page=1 |title=【ヤクルト】村上宗隆が月間ＭＶＰを初受賞　２０歳シーズンは球団最年少 |website=スポーツ報知 |date=2020-08-12 |accessdate=2020-08-14}}</ref>。また、7月2日の広島戦（神宮球場）ではサヨナラ満塁本塁打を放つなど<ref>{{Cite web ja |url=https://hochi.news/articles/20200703-OHT1T50008.html?page=1 |title=【ヤクルト】村上宗隆、サヨナラ満塁弾！ ２０歳５か月は王貞治に次いで年少２位 |website=スポーツ報知 |date=2020-07-03 |accessdate=2022-01-23}}</ref><ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/82368 |title=燕の若き主砲が劇的サヨナラ満塁弾 ヤクルト・村上宗隆が乱打戦にケリ「勝ったなと」 |website=中日スポーツ・東京中日スポーツ |date=2020-07-03 |accessdate=2022-01-23}}</ref><ref>{{Cite web ja |url=https://www.iza.ne.jp/article/20200703-IX326HTQ65I5LMDPOAHAOIUOVQ/ |title=ヤクルトの若き主砲・村上サヨナラ満塁弾に燕党歓喜！ 「確信歩き」トレンド入りで「鳥肌止まらなかった」「全角度から見たい」 |website=イザ！ |date=2020-07-03 |accessdate=2022-01-23}}</ref>、31打点を挙げ、1991年6月に[[広沢克実]]が記録した球団の日本人月間打点記録（29打点）を更新した。11月5日の阪神戦2回に安打で出塁すると二盗・三盗・本盗と1イニング3盗塁に成功した{{Efn2|1イニング3盗塁成功は、セ・リーグでは1953年の[[土屋伍郎]]以来67年ぶり3人目、NPB全体でも1979年の[[島田誠]]以来41年ぶり17人目の記録となった<ref name="nikkan20201115">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202011050000778.html |title=ヤクルト村上67年ぶり１イニング二盗、三盗、本盗 |website=日刊スポーツ |date=2020-11-05 |accessdate=2020-11-05}}</ref>。}}。最終的に全120試合に出場し、打率.307（リーグ5位）、28本塁打（同2位タイ）、86打点（同2位）、130安打（同5位）、30二塁打（同2位タイ）を記録した<ref name="npb20201223">{{Cite web ja |url=https://npb.jp/bis/2020/stats/bat_c.html |title=2020年度 セントラル・リーグ 個人打撃成績（規定打席以上） |website=NPB.jp 日本野球機構 |date= |accessdate=2020-12-23}}</ref><ref name="sanspo20201207">{{Cite web ja |url=https://www.sanspo.com/article/20201207-NYSQ3KD5FJKIZKAQPVIKTFBIDQ/ |title=ヤクルト・村上が球団最速で１億円！ダルビッシュやマー君に並ぶ高卒４年目で到達 |website=SANSPO.COM |date=2020-12-07 |accessdate=2020-12-23}}</ref>。また出塁率.427、長打率.585、得点圏打率.352、[[OPS (野球)|OPS]]1.012、87四球はいずれもリーグトップであり{{R|npb20201223}}、自身初の打撃タイトルとなる[[最高出塁率 (日本プロ野球)|最高出塁率]]を獲得した{{R|sanspo20201207}}。20歳シーズンでの最高出塁率獲得と全試合4番出場は共に史上最年少記録となり<ref name="sanspo20201115">{{Cite web ja |url=https://www.sanspo.com/article/20201115-4NKCKMSAURI6XJ7PW6O2KA5IPA/ |title=ヤクルト・村上、イチロー超え最年少２０歳での最高出塁率！全試合４番出場も記録更新 |website=SANSPO.COM |date=2020-11-05 |accessdate=2021-05-01}}</ref>、2年連続の全試合出場も記録した{{R|sanspo20201115}}。一方で、三振数はリーグトップの115、失策数はリーグ2位の14を記録した。オフの契約交渉では、年俸1億円（前年から5500万円増）という条件で契約を更改した{{R|sanspo20201207}}。4年目での年俸1億円到達は[[古田敦也]]、[[青木宣親]]、[[小川泰弘]]に並ぶ球団最速タイ記録であり、球団最年少記録{{R|sanspo20201207}}。なお高卒4年目での1億円到達は[[田中将大]]、[[ダルビッシュ有]]に並ぶ史上最速タイ記録となった{{R|sanspo20201207}}。
+
+==== 2021年 ====
+'''{{By|2021年}}'''、前年に続き全試合4番打者を務め、前半戦は26本塁打（リーグ2位）、61打点（リーグ3位）を記録<ref>{{Cite web ja |url=https://full-count.jp/2021/08/11/post1119469/ |title=下馬評覆して前半戦躍進のヤクルト OB飯田哲也氏が挙げる優勝へのキーマンは？ |website=Full-Count |date=2021-08-11 |accessdate=2021-09-10}}</ref>。後半戦は.250台だった打率を大きく上げながら、ハイペースで打点を量産しチームを首位に押し上げる原動力になる。9月19日には、史上最年少となる21歳7か月で通算100本塁打に到達し、1989年に[[清原和博]]が記録した21歳9か月での達成記録を32年ぶりに塗り替えた{{R|fullcount20210919}}。10月に調子を落とした影響で本塁打は40号の大台に届かず、[[岡本和真]]に1打点及ばず打点王のタイトルを逃した。それでも自身初となる[[本塁打王]]のタイトルを岡本と共に獲得した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202111010001052.html |title=広島鈴木誠也２度目首位打者、ヤクルト村上宗隆最年少本塁打王／セタイトル |website=日刊スポーツ |date=2021-11-01 |accessdate=2021-11-02}}</ref>。四球数は2年連続リーグトップとなる106を記録し出塁率も前年に引き続き4割をクリア<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/12/14/kiji/20211214s00001173018000c.html |title=ヤクルト・村上 王超え最年少 本塁打＆四球の“2冠” |website=スポニチ Sponichi Annex |date=2021-12-14 |accessdate=2021-12-15}}</ref>し、OPSはリーグ2位の.974を記録<ref>{{Cite web ja |url=https://baseballking.jp/ns/307738/ |title=プロ野球・年間MVPはヤクルト村上とオリックス山本 セパともにV原動力がキャリア初受賞 |website=BASEBALL KING |date=2021-12-15 |accessdate=2021-12-15}}</ref>するなど、自身初のリーグ優勝に大きく貢献した<ref>{{Cite web ja |url=https://hochi.news/articles/20211226-OHT1T51184.html?page=1 |title=【ヤクルト】村上宗隆、史上３人目の全試合４番出場Ｖ…打点＆四球で３ケタ記録は落合博満、松井秀喜に次いで３人目 |website=スポーツ報知 |date=2022-01-01 |accessdate=2022-01-23}}</ref>。課題とされていた守備力も向上を見せ、三塁手としてはリーグ最多の13失策を記録したもののシーズン途中で一塁手がメインでの起用となった2020年までと異なり[[ホセ・オスナ]]が当初三塁での起用が見込まれていたため一時的に一塁での先発が主となった時期を除き、シーズンを通し三塁を守った。[[オリックス・バファローズ]]との[[2021年の日本シリーズ|日本シリーズ]]も全6試合4番でフルイニング出場。第1戦と第5戦で本塁打<ref>{{Cite web ja |url=https://hochi.news/articles/20211120-OHT1T51196.html?page=1 |title=【日本Ｓ】ヤクルト・村上宗隆が８回に勝ち越し２ラン！ ７回まで１失点の奥川恭伸の好投に応える |website=スポーツ報知 |date=2021-11-20 |accessdate=2021-12-15}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20211125-OHT1T51297.html?page=1 |title=【日本Ｓ】ヤクルト・村上宗隆、シリーズ２号は「チャンスメイクしようという気持ちで」 |website=スポーツ報知 |date=2021-11-26 |accessdate=2021-12-15}}</ref>を放った。チームは4勝2敗でシリーズを制し、リーグ優勝に加えて日本一も同時に経験した<ref>{{Cite web ja |url=https://full-count.jp/2021/11/28/post1161053/ |title=燕の主砲・村上宗隆が大号泣 日本一に涙止まらずファン「感動した」「こっちも泣く」 |website=Full-Count |date=2021-11-28 |accessdate=2021-12-15}}</ref>。シーズン終了後のNPB表彰では、セ・リーグの[[最優秀選手 (日本プロ野球)|MVP]]を受賞した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20211215-RE76TVIVGNMXPLU2USCS55UB4Q/ |title=ＭＶＰはヤクルト・村上宗隆、オリックス・山本由伸がともに初受賞 |website=サンスポ |date=2021-12-15 |accessdate=2021-12-15}}</ref>。21歳でのセ・リーグMVPは、1996年の[[松井秀喜]]（巨人、当時22歳）を抜いて史上最年少での受賞となった<ref name="nikkansports20211215">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112150000442.html |title=セリーグ最年少！ヤクルト村上宗隆ＭＶＰ 21歳以下で受賞は史上６人目 |website=日刊スポーツ |date=2021-12-15 |accessdate=2021-12-15}}</ref>。12月20日、1億2000万円増の年俸2億2000万円+出来高払いで契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112200000703.html |title=ヤクルト村上宗隆1・2億円増2・2億円、高卒5年目野手で史上最高額 |website=日刊スポーツ |date=2021-12-20 |accessdate=2021-12-21}}</ref>。シーズンオフに2度目のコロナウイルスに感染する<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/01/27/0015015661.shtml |title=ヤクルト村上が２度目コロナ感染広島長野、巨人大勢らも |website=デイリースポーツ online |date=2022-01-27 |accessdate=2022-01-27}}</ref>。
+
+==== 2022年 ====
+'''{{By|2022年}}'''、4月2日のDeNA戦でサヨナラ打を放つ<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220402-NGI3XO5M3FBMNKOLCYKRST7LEM/ |title=【ヒーロートーク】サヨナラ打のヤクルト・村上宗隆「入ると思ったんですけど…頑張ってごはん食べます」 |website=サンスポ |date=2022-04-02 |access-date=2022-06-29}}</ref>。5月6日、7日の巨人戦（いずれも[[東京ドーム]]）で2試合連続[[満塁本塁打]]を放ち、NPBでは{{By|2018年}}の[[杉本裕太郎]]以来史上9人目、セ・リーグでは{{By|2006年}}の[[タイロン・ウッズ]]以来史上3人目の快挙を達成した<ref>{{Cite web ja |url=https://www.yakult-swallows.co.jp/game/result/2021005633 |title=高橋投手が6回2失点の好投で3勝目！村上選手が2試合連発となる9号満塁ホームラン！6対2で勝利！ |website=東京ヤクルトスワローズ |date=2022-05-07 |accessdate=2022-05-07}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20220507-OHT1T51099.html?page=1 |title=【ヤクルト】村上宗隆が球団史上初の2試合連続満塁本塁打の快挙　NPB史上9人目、セ3人目 |website=スポーツ報知 |date=2022-05-07 |accessdate=2022-05-07}}</ref>。交流戦に入ると、5月24日の[[北海道日本ハムファイターズ]]戦（神宮球場）では[[北山亘基]]からサヨナラ本塁打<ref>{{Cite web ja |url=https://hochi.news/articles/20220524-OHT1T51262.html?page=1 |title=【ヤクルト】４番が決めた！村上宗隆の１４号２ランで今季３度目のサヨナラ勝ち |website=スポーツ報知 |date=2022-05-24 |access-date=2022-06-29}}</ref>、6月12日の[[福岡ソフトバンクホークス]]戦では[[嘉弥真新也]]から決勝点となる逆転満塁本塁打を放つなど<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220612-MEECXUFVWFLO7LN3UIMBSKIM54/ |title=ヤクルト・村上宗隆、逆転満塁１９号が交流戦Ｖ弾！ セ界初の完全優勝＆球団新９カード勝ち越し |website=サンスポ |date=2022-06-12 |access-date=2022-06-29 |author=森祥太郎}}</ref>、全18試合で打率.351、6本塁打、13打点の活躍により、交流戦MVPに輝いた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220614-CP3LC5VABVJPTBIIPZHDV6RTRU/ |title=ヤクルト・村上宗隆、球団初の交流戦ＭＶＰ「本当に光栄」 打率．３５１、６本塁打、１３打点 |website=サンスポ |date=2022-06-14 |access-date=2022-06-29 |author=森祥太郎}}</ref>。また、6月は打率.410、14本塁打、35打点{{Efn2|月間35打点は[[ウラディミール・バレンティン]]と並んで球団最多タイ記録となった{{R|sponichi20220812}}。}}の成績で、月間MVPに選ばれた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/09/kiji/20220709s00001173130000c.html |title=6月度「大樹生命月間MVP賞」にヤクルト・ライアン&村上　18年6月度以来の投打同時受賞 |website=スポニチ Sponichi Annex |publisher=株式会社スポーツニッポン新聞社 |date=2022-07-09 |access-date=2022-07-20 |archive-url=https://web.archive.org/web/20220711143706/https://www.sponichi.co.jp/baseball/news/2022/07/09/kiji/20220709s00001173130000c.html |archive-date=2022-07-11}}</ref>。7月13日の中日戦（[[ナゴヤドーム|バンテリンドーム ナゴヤ]]）で両リーグ最速で30号本塁打を記録した<ref name="sponichi20220714">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/14/kiji/20220713s00001173802000c.html |title=ヤクルト・村上、2年連続セパ最速30号　コロナ禍のチームに勇気与えた先制弾 |website=スポニチ Sponichi Annex |publisher=株式会社スポーツニッポン新聞社 |date=2022-07-14 |access-date=2022-07-20 |archive-url=https://web.archive.org/web/20220716075709/https://www.sponichi.co.jp/baseball/news/2022/07/14/kiji/20220713s00001173802000c.html |archive-date=2022-07-16}}</ref>{{Efn2|この本塁打で、2年連続で30号本塁打を両リーグ最速で記録することになった{{R|sponichi20220714}}。これは日本人左打者では1997年と1998年に[[松井秀喜]]（巨人）が達成して以来{{R|sponichi20220714}}24年ぶりとなる。}}。前半戦を打率.312（リーグ5位）<ref>{{Cite web |url=https://npb.jp/bis/2022/stats/bat_c.html |title=2022年度 セントラル・リーグ 個人打撃成績（規定打席以上） |website=NPB.jp 日本野球機構 |access-date=2025-10-03}}</ref>、33本塁打、89打点{{Efn2|7月17日のDeNA戦（横浜スタジアム）で84打点目を記録し、2003年の[[アレックス・ラミレス]]（83打点）が保持していた前半戦での打点の球団記録を更新<ref>{{Cite web |url=https://www.sanspo.com/article/20220717-JNDAHO33LVIZ7P5ZQUNIRZ45JE/ |title=ヤクルト・村上宗隆が今季84打点で前半戦の球団新記録　一回に先制適時二塁打 |website=サンスポ |publisher=産業経済新聞社 |date=2022-07-17 |access-date=2025-10-03}}</ref>。最終的に89まで記録を伸ばした。}}（本塁打、打点はリーグトップ）<ref>{{Cite web ja |url=https://npb.jp/bis/2022/stats/llb_c.html |title=2022年度 セントラル・リーグ リーダーズ（打撃部門） |website=NPB.jp 日本野球機構 |date= |access-date=2022-08-03 |archive-url=https://web.archive.org/web/20220729113800/https://npb.jp/bis/2022/stats/llb_c.html |archive-date=2022-07-29}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2022/07/25/post1256189/ |title=燕・村上は52本＆140打点ペース、開幕出遅れの虎右腕が投手2冠　セのタイトル争い |website=Full-Count |date=2022-07-25 |access-date=2022-08-03 |archive-url=https://web.archive.org/web/20220803080020/https://full-count.jp/2022/07/25/post1256189/ |archive-date=2022-08-03}}</ref>の成績で終えた。7月31日の対阪神戦（[[阪神甲子園球場]]）から8月2日の対中日戦（神宮球場）にかけて、'''NPB史上初の5打席連続本塁打'''を記録（[[#5打席連続本塁打|後述]]）<ref name="daily20220802">{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/08/02/0015522036.shtml |title=ヤクルト村上が５打席連続本塁打プロ野球初、王貞治ら超える |website=デイリースポーツ online |date=2022-08-02 |accessdate=2022-08-02}}</ref>。7月は8本塁打、17打点、長打率.742、出塁率.471の成績で2か月連続月間MVPに選ばれた{{Efn2|ヤクルトでの2か月連続月間MVPは{{By|2001年}}4月・5月の[[ロベルト・ペタジーニ]]以来2人目。}}<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl7.html |title=2022年7月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2022-08-12}}</ref>。その後も好調は続き、8月5日の対巨人戦（神宮球場）を終えた時点で39本塁打、98打点はともにリーグ1位、打率.320はリーグ3位だった。しかし同6日、倦怠感を訴え「特例2022」により登録抹消。PCR検査で陰性判定を受け翌7日には再登録されたものの、これにより2020年6月19日から継続していた球団最多記録の連続4番出場が360試合で<ref>日本プロ野球歴代7位</ref>、併せて2019年5月26日から継続していた連続先発出場が454試合で、同年開幕戦から続いていた連続試合出場が503試合でいずれも止まった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/08/06/kiji/20220806s00001173637000c.html |title=ヤクルト村上宗隆、PCR検査は陰性　「特例2022」で抹消も　今後は高津監督「明日の状態を見て」 |website=スポニチ |date=2022-08-06 |accessdate=2022-08-07}}</ref><ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXZQOKC062LK0W2A800C2000000/ |title=ヤクルト村上、コロナ特例で抹消　連続出場は503試合に |website=日本経済新聞 |date=2022-08-06 |accessdate=2022-08-07}}</ref>。8月11日の対広島戦（[[MAZDA Zoom-Zoom スタジアム広島|マツダスタジアム]]）で自身初かつ両リーグ最速の40号本塁打を記録し、22歳のシーズンでの40号到達はNPB史上初の記録となった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/08/11/0015547688.shtml |title=村上が史上最年少４０号本塁打　王、秋山を抜く２２歳 |website=デイリースポーツ online |date=2022-08-11 |accessdate=2022-08-14}}</ref>。8月20日の対中日17回戦（バンテリンドーム ナゴヤ）では3回表にバックスクリーンへの43号ソロ本塁打を打ったのに続き、7回表には右翼席中段への44号2点本塁打（この本塁打については[[#打撃|後述]]）を打ち、球団の日本選手最多本塁打記録（{{By|2004年}}に[[岩村明憲]]が記録）に並んだ<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220820-HKU6G6O66BCUZDVIQGHEXT25AY/ |title=【ヒーロートーク】ヤクルト・村上宗隆、球団日本選手最多タイ４４本塁打　「光栄ですけど、６０本打った外国人選手がいますし…」 |website=サンスポ |publisher=産業経済新聞社 |date=2022-08-20 |access-date=2023-06-08 |archive-url=https://web.archive.org/web/20230608133923/https://www.sanspo.com/article/20220820-HKU6G6O66BCUZDVIQGHEXT25AY/ |archive-date=2023-06-08}}</ref>。同月23日の対広島19回戦（神宮球場）では、2点ビハインドで迎えた6回に岩村の球団記録を塗り替える45号本塁打を打ち、逆転勝利に貢献した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220824-KJQ4Z6SFSRN5RG3C5SCUSK2Y7Q/ |title=ヤクルト・村上宗隆、最年少１５０号王手！逆転Ｖ弾　岩村超え球団日本選手最多、三冠もキープ |website=サンスポ |publisher=産業経済新聞社 |date=2022-08-24 |access-date=2023-06-08 |archive-url=https://web.archive.org/web/20230608134607/https://www.sanspo.com/article/20220824-KJQ4Z6SFSRN5RG3C5SCUSK2Y7Q/ |archive-date=2023-06-08}}</ref>。同月26日の対DeNA 17回戦（[[横浜スタジアム]]）では6回表に46号本塁打を放ち、{{By|1986年}}に清原和博（[[埼玉西武ライオンズ|西武ライオンズ]]）が記録した最年少記録（22歳11か月）を更新する22歳6か月で通算150本塁打を達成<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220826-UH3ONGJHS5ITXF327VNASXRH7I/ |title=ヤクルト・村上宗隆が史上最年少で通算１５０本塁打　４６号３ランで清原和博の記録を抜く |website=サンスポ |publisher=産業経済新聞社 |date=2022-08-26 |access-date=2023-06-08 |archive-url=https://web.archive.org/web/20230608135139/https://www.sanspo.com/article/20220826-UH3ONGJHS5ITXF327VNASXRH7I/ |archive-date=2023-06-08}}</ref>。
+
+9月2日の対中日戦（神宮球場）で3回裏に[[大野雄大]]から本塁打を打ち、2013年のバレンティン以来9年ぶり10人目（15度目）、日本国籍の選手としては2002年の[[松井秀喜]]（巨人）以来20年ぶり6人目となるシーズン50号に到達。22歳での50本塁打は1964年の[[王貞治]]（当時24歳）を下回り史上最年少での達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202209020000689.html |title=【ヤクルト】村上宗隆50号！　02年松井秀喜以来の日本選手大台到達　22歳は王貞治超え最年少 |website=日刊スポーツ |date=2022-09-02 |accessdate=2022-09-10}}</ref>となり、平成生まれとしては初の50号ともなった。9月9日の対広島戦（神宮球場）で[[大瀬良大地]]から53号を打ち、1963年の[[野村克也]]と1985年の[[落合博満]]（52本）を抜き日本国籍選手の最多本塁打記録を更新<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/09/09/0015627092.shtml |title=ヤクルト・村上、５３号ホームラン記念球はノムさんへプレゼント「いつの日かご報告に」約束果たす一発 |website=デイリースポーツ online |date=2022-09-09 |accessdate=2022-10-20}}</ref>{{Efn2|王貞治は日本で生まれ育ったことにより日本人登録扱いであるが、父が[[中華民国 (1912年-1949年)|旧中華民国]][[浙江省 (中華民国)|浙江省]]出身の在日[[華僑]]であったため、日本国籍を有していない（[[中華民国]]国籍）。}}。9月13日の対巨人戦（神宮球場）で3回裏に[[菅野智之]]から1985年の[[ランディ・バース]]に並ぶ54号を放った。そして9回裏に[[大勢]]からこの日2本目となる3点本塁打を左翼席へ叩き込み、王貞治が持つ日本人登録選手のプロ野球シーズン最多タイ記録（55号）に58年ぶりに並んだ。シーズン55号本塁打は2013年のバレンティン以来9年ぶり5人目である<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/09/13/0015637624.shtml |title=村上が王に並ぶ55号日本選手最多、最年少達成 |website=デイリースポーツ |date=2022-09-13 |accessdate=2022-09-14}}</ref>。9月24日、対DeNA戦でシーズン24個目の申告敬遠を受ける。このシーズン24個目の故意四球は1995年の[[トーマス・オマリー]]を超え球団新記録となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/09/24/kiji/20220922s00001173372000c.html |title=ヤクルト村上　球団新24個目の敬遠もスタンドはため息　95年オマリーの球団記録抜く |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2022-09-24 |access-date=2022-10-04 |archive-url=https://web.archive.org/web/20221004132117/https://www.sponichi.co.jp/baseball/news/2022/09/24/kiji/20220922s00001173372000c.html |archive-date=2022-10-04}}</ref>。
+[[File:Monument installed to commemorate Munetaka Murakami's 56th homerun of the 2022 season, in Meiji Jingu Baseball Stadium.jpg|thumb|2022年シーズン56号本塁打を記念して明治神宮野球場右翼スタンド（Fブロック）階段付近に設置されたモニュメント<ref>{{Cite web ja |url=https://www.yakult-swallows.co.jp/news/detail/28589 |title=神宮球場にプロ野球ホームラン記録 記念モニュメント設置 |website=東京ヤクルトスワローズ公式サイト |date=2023-06-15 |access-date=2024-09-16 |archive-url=https://web.archive.org/web/20240916145326/https://www.yakult-swallows.co.jp/news/detail/28589 |archive-date=2024-09-16 |url-status=live |publisher=東京ヤクルトスワローズ}}</ref>。打球はこのモニュメントの設置地点付近に落下した<ref>{{Cite web ja |url=https://www.sankei.com/article/20230615-EGHESEIO4ZMANKQGKNCGM7CQKU/ |title=村上５６号の記念プレート　神宮・右翼スタンドに |website=産経ニュース |publisher=産業経済新聞社 |date=2023-06-15 |access-date=2024-09-16 |archive-url=https://web.archive.org/web/20240916150149/https://www.sankei.com/article/20230615-EGHESEIO4ZMANKQGKNCGM7CQKU/ |archive-date=2024-09-16}}</ref>。]]
+55号を放った後は13試合で5安打・20三振と不振に陥り<ref>『[[東京中日スポーツ]]』2022年10月4日付紙面一面1頁「YS村上56号 三冠王 令和初！！史上最年少22歳」（[[中日新聞東京本社]]）</ref>、[[首位打者 (日本プロ野球)|首位打者]]争いを繰り広げていた[[大島洋平]]（中日）に一時毛単位の僅差まで詰め寄られたものの<ref>{{Cite web |title=し烈な首位打者争い　ヤクルト・村上宗隆を追う中日・大島洋平 試合前は“8毛差”も2打席連続凡退で.318に下がる |website=読売テレビニュース |date=2022-09-28 |accessdate=2025-10-03 |url=https://www.ytv.co.jp/press/sports/168571.html |publisher=讀賣テレビ放送 |archive-url=https://web.archive.org/web/20220929211042/https://www.ytv.co.jp/press/sports/168571.html |archive-date=2022-09-29}}</ref>、村上が打率を.317として迎えていた同年10月2日、大島はシーズン最終戦となった対広島25回戦（マツダスタジアム）で村上の打率を上回ることができず（.3142）、仮に村上が翌3日のシーズン最終戦を3打数無安打で終えた場合でも打率は.3148となるため、この時点で村上の首位打者は決定的となった<ref>{{Cite web ja |url=https://www.iza.ne.jp/article/20221002-3SUVU7GV5NKO7B5QJIXWVFUTOI/ |title=中日・大島洋平の逆転首位打者は絶望的　ヤクルト・村上を上回ることなく全日程終了 |website=サンスポ |publisher=産経デジタル |date=2022-10-02 |access-date=2022-10-04 |archive-url=https://web.archive.org/web/20221004133012/https://www.iza.ne.jp/article/20221002-3SUVU7GV5NKO7B5QJIXWVFUTOI/ |archive-date=2022-10-04}}</ref>。村上は翌3日に神宮球場で開かれたシーズン最終戦となる対DeNA&nbsp;25回戦で、第1打席では凡退したものの第2打席で適時打を打ち、仮にこの後最大5打席すべてで凡退しても大島の打率を上回ることになったため、この段階で村上の三冠王が確定した{{R|スポーツ報知2022-10-04}}<ref>{{Cite web ja |url=https://hochi.news/articles/20221003-OHT1T51215.html?page=1 |title=【ヤクルト】村上宗隆、第２打席はタイムリー ５６号王手から５９打席アーチなしも３冠王決定的 |website=スポーツ報知 |date=2022-10-03 |accessdate=2024-03-26}}</ref>。そして7回裏、シーズン公式戦最終打席となったこの試合の第4打席（シーズン612打席目）を迎え、[[入江大生]]の初球（[[速球|直球]]、球速151&nbsp;km/h）を右翼席中段に運び、'''日本人登録選手および左打者によるシーズン最多新記録の56号本塁打'''{{Efn2|シーズン56本塁打は、2003年に[[李承燁 (野球)|李承燁]]（[[KBOリーグ]]：[[サムスン・ライオンズ]]）が樹立したアジア人最多本塁打記録に並ぶものでもある<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/09/18/kiji/20220918s00001173083000c.html |title=李スンヨプさん　ヤクルト・村上称賛「いずれ60本塁打を打つ」03年にアジア記録56本塁打 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2022-09-18 |access-date=2022-10-04}}</ref>。}}を達成した<ref name="スポーツ報知2022-10-04">『[[スポーツ報知]]』2022年10月4日付紙面1頁「最終143戦目 最終612打席目 最後の最後で 村神様 56号 王超えた22歳 最年少3冠王の底力 日本選手最多」（[[報知新聞社]]）</ref>。先述の55号から14試合・61打席ぶりの本塁打であった<ref name="サンスポ2022-10-04">『サンケイスポーツ』2022年10月4日付紙面第7版22頁「最年少22歳！！令和初三冠王」（産業経済新聞社）</ref>。打撃三部門の最終成績は、いずれもリーグトップの打率.318（首位打者）、56本塁打（本塁打王）、134打点（打点王）で、{{By|1982年}}の落合博満（当時28歳）を抜き'''NPB史上最年少となる22歳で[[令和]]初の[[三冠 (野球)|三冠王]]を達成'''した<ref>{{Cite web ja |url=https://www3.nhk.or.jp/news/html/20221003/k10013846671000.html |title=【詳しく】村上宗隆 史上最年少で三冠王 56号HR 王貞治さん上回る |website=NHK NEWS WEB |publisher=NHK |date=2022-10-04 |access-date=2025-10-03 |archive-url=https://web.archive.org/web/20230615111225/https://www3.nhk.or.jp/news/html/20221003/k10013846671000.html |archive-date=2023-06-15}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/10/03/kiji/20221003s00001173593000c.html |title=ヤクルト村上、今季最終打席で王超え56号＆令和初3冠王のダブル偉業　打点はバースに並んだ |website=Sponichi Annex |publisher=スポーツニッポン |date=2022-10-03 |access-date=2025-10-03}}</ref>{{R|サンスポ2022-10-04}}。NPBにおける三冠王は{{By|2004年}}の[[松中信彦]]（当時[[福岡ソフトバンクホークス|福岡ダイエーホークス]]）以来18年ぶり8人目（通算12度目）で{{R|サンスポ2022-10-04}}、セ・リーグでは{{By|1986年}}の[[ランディ・バース]]（当時阪神タイガース）以来36年ぶりの達成である<ref>{{Cite web ja |url=https://npb.jp/history/alltime/triplecrown.html |title=三冠王 {{!}} 各種記録達成者一覧 {{!}} 達成記録 |website=NPB.jp 日本野球機構 |date= |access-date=2022-10-05 |archive-url=https://web.archive.org/web/20221005152919/https://npb.jp/history/alltime/triplecrown.html |archive-date=2022-10-05}}</ref>。終盤は前述の通り不振に喘いだものの、シーズンを通しては3度の月間MVPを獲得し、球団史上29年ぶり2度目のセ・リーグ連覇に大きく貢献した。ヤクルト球団のスポンサーである[[オープンハウスグループ]]は56号本塁打と三冠王を記念し、当初予定していた1億円から3億円に大増額する形で家を贈ることを決定した<ref>『サンケイスポーツ』2022年10月4日付紙面第7版2頁「オープンハウス3億円の家贈呈 「三冠王」にちなみ」（産業経済新聞社）</ref>。11月25日、NPB表彰にて2年連続となるセ・リーグのMVPを受賞した。NPB歴代7人目（9度目）、セ・リーグでは1977年の[[王貞治]]以来となる1位票満票での受賞となった<ref>{{Cite web ja |url=https://hochi.news/articles/20221125-OHT1T51258.html?page=1 |title=【ヤクルト】村上宗隆が史上７人目＆王貞治以来セ４５年ぶり満票ＭＶＰ「いろんな方の支えがあったから」 |website=スポーツ報知 |publisher=報知新聞社 |date=2022-11-26 |accessdate=2022-12-13}}</ref>。12月9日には、3年18億円で契約延長に合意した<ref name="baseballking20221209">{{Cite web ja |url=https://baseballking.jp/ns/349051/ |title=ヤクルト・村上宗隆が3年18億円で契約更改　最短2年後にメジャー移籍の可能性も |website=BASEBALL KING |date=2022-12-09 |accessdate=2022-12-09}}</ref>。また、3年契約の終了する2025年シーズン終了後に[[ポスティングシステム]]を利用しての[[メジャーリーグベースボール|MLB]]挑戦を認められた（25歳ルールの期間が変更された場合は、2024年シーズン終了後のMLB挑戦も認められた）<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/12/09/0015877935.shtml |title=村上、６年目球界最高の６億円２５年シーズン後に米挑戦 |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2022-12-09 |accessdate=2022-12-09}}</ref>{{R|baseballking20221209}}。
+
+==== 2023年 ====
+'''{{By|2023年}}'''、WBC（後述）で[[大谷翔平]]など、[[メジャーリーグ]]トップレベルの打撃を目の当たりにしたことにより、追いつきたい焦りからトレーニング方法や打撃フォーム、バットの変更などを試していく内に何が正解か分からなくなってしまう<ref name="digest20230804">{{Cite web ja |author=生島淳 |url=https://thedigestweb.com/baseball/detail/id=70855?open=on |title=村上宗隆が“不振”に陥った原因はWBCだった？「村神様」の降臨がヤクルト浮上の鍵を握る！ |website=THE DIGEST |publisher=日本スポーツ企画出版社 |date=2023-08-04 |accessdate=2023-10-29}}</ref>。3月31日の広島との開幕戦（神宮球場）では1回二死二塁の打席で[[大瀬良大地]]から自身初の開幕戦初打席本塁打となる2点本塁打を放つ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202303310001278.html |title=【ヤクルト】開幕戦いきなり“村神様”降臨「さあ行こうか！」村上宗隆が今季初打席で先制１号 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2023-03-31 |accessdate=2023-11-14}}</ref>。4月の月間は打率.152、1本塁打、38三振（月間ワースト）と絶不調に喘いだが、トレーニング方法を元に戻したことにより5月中旬から絶不調を脱した<ref>{{Cite web ja |author=酒井翔平 |url=https://www.tokyo-np.co.jp/article/285314 |title=ヤクルト・村上宗隆　不振に陥った理由は、新たなトレーニングを取り入れた時期に　苦しんだ1年を自己分析 |website=東京新聞 |publisher=中日新聞社 |date=2023-10-23 |accessdate=2023-10-29}}</ref>{{R|digest20230804}}。6月30日の対広島戦で4回の守備で邪飛を追う際にフェンスに左膝を強打し、翌7月1日の対広島戦（神宮球場）では先発出場から外される<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/07/01/kiji/20230701s00001173451000c.html |title=ヤクルト　村上が今季初めてスタメン外れる　前日守備で左膝強打　山田が4年ぶり4番 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2023-07-01 |accessdate=2023-11-14}}</ref>。この日は8回一死の場面で代打として出場し、右翼線へ二塁打を放つが、これがプロ入り初の代打安打となった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230702-5DMCFIBMY5IM3CEWILPBQQDW44/ |title=ヤクルト・村上、今季初スタメン外れるも声と代打でヤク動　２日出場に高津監督「あれだけ走っていれば大丈夫でしょう」 |website=サンケイスポーツ |publisher=産経新聞社 |date=2023-07-02 |accessdate=2023-11-14}}</ref>。7月の月間は打率.312、7本塁打（月間トップ）、17打点（月間トップ）と好調<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230730-ZX567R2QYNJCDLG3VHCJAZKK3M/ |title=ヤクルト・村上宗隆、７月リーグトップ７本塁打＆１７打点、打率３割超えと本領発揮「まだまだこれから」 |website=サンスポ |publisher=産経新聞社 |date=2023-07-30 |accessdate=2023-10-29}}</ref>。8月は、8日の対広島戦（神宮球場）で3回無死無走者の打席で[[九里亜蓮]]から本塁打を放ち、ヤクルトの左打者で初の5年連続20本塁打を達成した{{Efn2|ヤクルトで5年連続20本塁打を放った選手は1988 - 1993年の[[池山隆寛]]（6年）、1990 - 1994年の[[広沢克己]]（5年）、2001 - 2007年の[[アレックス・ラミレス]]（7年）、2014 - 2019年の山田哲人（6年）に次いで5人目だが、左打者では村上が初めて<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230809-7HD2QSOS75IERNIWD67MKK4O4A/2/ |title=ヤクルト・村上宗隆、球団左打者初！５年連続２０号「いいホームラン」　チーム連勝に貢献 |website=サンケイスポーツ |publisher=産経新聞社 |date=2023-08-09 |accessdate=2023-11-14}}</ref>。}}<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230809-7HD2QSOS75IERNIWD67MKK4O4A/ |title=ヤクルト・村上宗隆、球団左打者初！５年連続２０号「いいホームラン」　チーム連勝に貢献 |website=サンケイスポーツ |publisher=産経新聞社 |date=2023-08-09 |accessdate=2023-11-14}}</ref>。16日の対DeNA戦（神宮球場）では2回に[[今永昇太]]から史上7球団目となる球団通算8500本塁打を放った<ref>{{Cite web ja |url=https://hochi.news/articles/20230816-OHT1T51290.html?page=1 |title=【ヤクルト】村上宗隆、史上７球団目となる通算８５００号「たくさんの先輩方が築き上げてきたもの」 |website=スポーツ報知 |publisher=報知新聞社 |date=2023-08-17 |accessdate=2023-11-14}}</ref>が、18日に体調不良のため、特例2023で出場選手登録を抹消<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202308180000535.html |title=【ヤクルト】村上宗隆が登録抹消、体調不良により「特例2023」対象　前日には24号２ラン |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2023-08-18 |accessdate=2023-11-14}}</ref>。22日に出場選手登録される<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/08/22/kiji/20230822s00001173271000c.html |title=ヤクルト・村上宗隆を出場選手登録　特例2023で抹消からわずか4日、主砲が帰ってきた！ |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2023-08-22 |accessdate=2023-11-14}}</ref>と、9月16日の対DeNA戦（神宮球場）では4回に[[石田健大]]から本塁打を放ち、3年連続4度目のシーズン30本塁打を記録した{{Efn2|プロ入り6年目までにシーズン30本塁打を4度記録した選手は[[原辰徳]]（1982、1983、1985、1986年）、清原和博（1986、1988 - 1990年）に次いで3人目で、左打者では村上が最多となった。}}<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230917-WGMJNBL54ZLVJJSWSCXNKJQMYU/ |title=ヤクルト・村上宗隆、３年連続３０号！　原辰徳、清原和博以来３人目、６年目までに４度記録 |website=サンケイスポーツ |publisher=産経新聞社 |date=2023-09-17 |accessdate=2023-11-14}}</ref>。無冠ではあるが、31本塁打（リーグ2位）、84打点（リーグ4位）と4番打者らしい成績を残すも、最多三振168と<ref>{{Cite web ja |author=小林良二 |url=https://www.chunichi.co.jp/article/786175 |title=「生きづらい」23歳の村上宗隆、プレッシャーと戦い続けた1年…“スターの宿命”始球式の三浦友和が贈ったエール |website=中日スポーツ |publisher=中日新聞社 |date=2023-10-11 |accessdate=2023-10-29}}</ref>最多失策22という課題も残してシーズンを終えた<ref>{{Cite web ja |url=https://hochi.news/articles/20231219-OHT1T51184.html?page=1 |title=【ヤクルト】村上宗隆に「３冠王の呪い」　３冠王１２人中８人が翌年成績ダウン…記録２０２３ |website=スポーツ報知 |publisher=報知新聞社 |date=2023-12-20 |accessdate=2023-12-24}}</ref>。3年契約の1年目を終え、現状維持となる推定年俸6億円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/12/12/0017123348.shtml |title=ヤクルト　村上が現状維持の６億円でサイン「全然ダメ。全て僕の責任です」チーム低迷の責任を背負う　来季は「三冠王」 |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2023-12-12 |accessdate=2023-12-12}}</ref>。
+
+==== 2024年 ====
+'''{{By|2024年}}'''、開幕から不振が続き、4月12日に自己ワーストを更新する開幕49打席本塁打0本で、打点も0。しかし、四球は13で両リーグトップ<ref>{{Cite web ja |url=https://hochi.news/articles/20240412-OHT1T51293.html?page=1 |title=【ヤクルト】村上宗隆は開幕から４９打席ノーアーチ 「打てる時も打てない時も原因がある」 |website=スポーツ報知 |date=2024-04-12 |access-date=2024-10-06}}</ref>。4月13日、プロ初となる2番で先発出場し、2019年9月28日の巨人戦以来4番を外れるが同年初打点を記録すると<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASS4F4FZNS4FUTQP03CM.html |title=2番村上、今季初打点 「人生初」の打順を決断した首脳陣の狙いは |website=朝日新聞デジタル |date=2024-04-13 |access-date=2024-10-06}}</ref>、4月14日には同じく2番で出場し、開幕から13試合、54打席目で同年1号本塁打を放つ<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240414-D2SVRB7MORCJHILW4YPKRPCYCU/ |title=ヤクルト・村上宗隆が待望の今季１号 開幕から５４打席目「良い角度であがってくれた」 |website=サンスポ |date=2024-04-14 |access-date=2024-10-06}}</ref>。4月17日に4番に戻り、5月3日には史上7人目となる本拠地神宮球場での通算100本塁打を24歳3か月で達成し、2019年に山田哲人が樹立した史上最年少記録26歳10か月を更新した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2024/05/03/0017610798.shtml |title=ヤクルト・村上が史上最年少となる神宮１００号に笑顔 またしても球団史に記録を残し、清原超えとなる史上最年少２００号へはＭ２ |website=デイリースポーツ online |date=2024-10-06 |access-date=2024-10-06}}</ref>。また同一球場での通算100本塁打も1965年に王貞治が後楽園球場で記録した24歳10か月を更新した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202405030001199.html |title=【データ】王を抜いて史上最年少！ヤクルト村上宗隆が24歳３カ月で同一球場100号 |website=日刊スポーツ |date=2024-05-03 |access-date=2024-10-06}}</ref>。5月15日、24歳3か月でNPB通算200号本塁打を達成し、1992年に清原和博が記録した最年少記録24歳10か月を更新、730試合での到達は日本人選手では[[山川穂高]]の697試合、[[田淵幸一]]と[[秋山幸二]]の714試合に次ぐ4番目のスピード記録となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/15/articles/20240515s00001173373000c.html |title=ヤクルト・村上宗隆　清原超え最年少200号!「まだまだ通過点」日本人歴代4位スピード達成 |website=スポニチアネックス |date=2024-05-15 |access-date=2026-05-22}}</ref>。[[2024年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では、第1戦（[[エスコンフィールドHOKKAIDO]]）で2回二死一塁の打席で[[山﨑福也]]から球宴初本塁打となる2点本塁打を放つ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202407230001140.html |title=【オールスター】村上宗隆、有言実行の球宴１号「どでかい１発を打ちたい」宣言通りの２ラン |website=日刊スポーツ |date=2024-07-23 |accessdate=2025-04-20}}</ref>など、4打数3安打2打点の成績で敢闘選手賞、マイナビドリーム賞に選出された<ref name="sponichi20240724">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/07/24/kiji/20240724s00001173302000c.html |title=【球宴】ヤクルト・村上宗隆が2戦連発の同点ソロ　球団17年ぶり　大激戦に神宮ファン大興奮 |website=スポーツニッポン |date=2024-07-24 |accessdate=2025-04-20}}</ref>。第2戦（神宮球場）では5回一死無走者の打席で[[アンドレス・マチャド]]から本塁打を放ち、球団では{{By|2007年}}の[[アレックス・ラミレス]]以来17年ぶりの球宴2試合連続本塁打を記録した{{R|sponichi20240724}}。シーズン後半戦に入ると、8月は6日の対阪神戦（神宮球場）で4-4の同点で迎えた9回二死一・二塁の打席で[[岩崎優]]から<ref>{{Cite web ja |url=https://hochi.news/articles/20240806-OHT1T51325.html?page=1 |title=【ヤクルト】村上宗隆がサヨナラ打　お立ち台で「皆さん、お久しぶりです。村上です」 |website=スポーツ報知 |date=2024-08-06 |accessdate=2025-04-20}}</ref>、14日の対中日戦（神宮球場）で6-6の同点で迎えた延長11回二死満塁の打席で[[齋藤綱記]]からそれぞれサヨナラ適時打を放った<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240815-H7WME6HASVKLTFA24LI3BFMRKI/ |title=ヤクルト・村上宗隆サヨナラ打、岩田プロ１号同点弾からの |website=サンケイスポーツ |date=2024-08-15 |accessdate=2025-04-20 |archive-url=https://web.archive.org/web/20240819032131/https://www.sanspo.com/article/20240815-H7WME6HASVKLTFA24LI3BFMRKI/ |archive-date=2024-08-19}}</ref>。9月は体の開きを修正するため意識して左手で打つ練習を積み、14日の対巨人戦（東京ドーム）で[[船迫大雅]]から今季最長となる推定飛距離150から155メートルの特大本塁打を放つ<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/4137f80900854e51a76862bd9c0a28c0 |title=村上宗隆「本当は看板に当てたかった」　日米最長の超特大HRの裏に“独特な練習”　完璧な一発に少し後悔？ |website=日テレNEWS |date=2024-11-18 |accessdate=2026-05-18}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20240915-BZ3ZWWF7NFIBBMFN2KSTYWMNI4/?outputType=theme_swallows |title=ヤクルト・村上宗隆、照明付近直撃弾　衝撃！推定155メートル「もう完璧でした。100万円欲しかったっす」 |website=サンスポ |date=2024-09-15 |accessdate=2026-05-18}}</ref>。20日の対中日戦（神宮球場）で6回・8回に2打席連続で2点本塁打を放ち、球団史上4人目となる4年連続シーズン30本塁打に到達<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/21/kiji/20240921s00001173001000c.html |title=ヤクルト・村上　4年連続30発　24歳シーズンでは史上初 |website=スポーツニッポン |date=2024-09-21 |accessdate=2025-04-20}}</ref>。26日の対広島戦（マツダスタジアム）で1回二死一塁の打席で[[床田寛樹]]から2点本塁打を放ち、通算224本塁打はヤクルトの左打者で球団タイとなる[[杉浦享]]と並んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/26/kiji/20240926s00001173291000c.html |title=ヤクルト・村上　圧巻15戦10発！2年ぶりキングへ独走33号2ラン　杉浦に並ぶ球団左打者最多224号 |website=スポーツニッポン |date=2024-09-26 |accessdate=2025-04-20}}</ref>。10月5日、最終戦となった広島戦で自打球を当てて6回の守備からベンチに退き、広島市内の病院で検査を受け、全治に2 - 3か月を要する右母趾末節骨骨折が判明<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/10/06/kiji/20241006s00001173199000c.html |title=ヤクルト村上の骨折が判明…前夜に自打球を当てて負傷交代 |website=スポニチ Sponichi Annex |date=2024-10-06 |access-date=2024-10-06}}</ref>。同年は33本塁打・86打点で本塁打王（2年ぶり3度目）・打点王（2年ぶり2度目）の二冠王となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/10/06/kiji/20241005s00001173061000c.html |title=【セ打者タイトル一覧】ヤクルト・村上宗隆が本塁打と打点の2冠 DeNA・オースティン逆転首位打者 |website=スポニチ Sponichi Annex |date=2024-10-06 |access-date=2024-10-06}}</ref>。3年契約の2年目を終え、現状維持となる推定年俸6億円＋出来高払いで契約を更改し、改めて「（2025年が）日本でやる最後のシーズンになると思う」とMLB挑戦を明言した<ref name="sponichi20241202">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/12/02/kiji/20241202s00001173116000c.html |title=ヤクルト村上が年俸6億円で更改 来季終了後に米挑戦 来季は「日本でやる最後のシーズンになると思う」 |website=スポーツニッポン |date=2024-12-02 |accessdate=2025-01-21}}</ref>。12月5日、右肘関節鏡視下クリーニング手術を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412050000237.html |title=【ヤクルト】来オフメジャー挑戦の村上宗隆が右肘手術 復帰まで2～3カ月「準備をして調整」 |website=日刊スポーツ |date=2024-12-05 |accessdate=2025-01-21}}</ref>。
+
+==== 2025年 ====
+'''{{By|2025年}}'''は[[右翼手]]の練習を新たに開始した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/02/15/kiji/20250214s00001173385000c.html?page=1 |title=ヤクルト・村上　外野挑戦！日本ラストイヤーVへ高津監督練習要請　プロ初右翼あるぞ！ |website=スポニチアネックス |date=2025-02-15 |access-date=2025-10-17 |author=秋村 誠人}}</ref>。3月14日に上半身のコンディション不良で離脱し、翌15日からリハビリを開始<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/03/15/kiji/20250315s00001173226000c.html?page=1 |title=ヤクルト・高津監督　戦線離脱した村上宗隆の開幕は「正直分からない…」戸田の球団施設でリハビリ開始 |website=スポニチアネックス |date=2025-03-15 |access-date=2025-10-17}}</ref>。結局開幕戦には出場しないことが決まった<ref>{{Cite web ja |url=https://hochi.news/articles/20250319-OHT1T51306.html?page=1 |title=ヤクルト・村上宗隆　巨人との開幕戦欠場へ　高津監督「再発怖い」 |website=スポーツ報知 |date=2025-03-20 |access-date=2025-10-17 |author=長井 毅}}</ref>。二軍戦で5試合出場を挟み、4月17日に一軍登録されると、同日の阪神戦に「4番・右翼手」で即先発出場した<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/df800bffcb7f40ac9cff50187e500da9 |title=【ヤクルト】1軍復帰の村上宗隆が4番“ライト”でプロ初スタメン　サードは6番茂木栄五郎 |website=日テレNEWS NNN |date=2025-04-17 |access-date=2025-10-17}}</ref>。しかし同日の試合の4打席目で2球目を空振りした際にコンディション不良が再発。その場で途中交代となり、翌18日に登録抹消となった<ref name="nikkansports20250418">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202504180000561.html |title=【ヤクルト】村上宗隆わずか１日で登録抹消　１軍復帰戦で上半身のコンディション不良が再発 |website=日刊スポーツ |date=2025-04-18 |access-date=2025-10-17}}</ref>。以降はリハビリが続き、実戦復帰は7月8日までずれ込んだ。同日の[[東北楽天ゴールデンイーグルス (ファーム)|東北楽天ゴールデンイーグルス]]戦では2打数無安打で、さらに失策も喫したものの、「試合に出られたことが一番の収穫」と振り返った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202507080000998.html |title=【ヤクルト】村上宗隆「試合に出られたことが一番の収穫」２軍戦で82日ぶり実戦復帰 |website=日刊スポーツ |date=2025-07-08 |access-date=2025-10-17 |author=上田 悠太}}</ref>。同26日に実戦復帰後初めてフル出場すると、翌27日には先制本塁打を放つなど状態を上げ、同29日のDeNA戦で一軍復帰。即「4番・三塁手」で先発出場すると<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/07/29/kiji/20250729s00001173190000c.html?page=1 |title=ヤクルト・村上宗隆　「4番・三塁」で約3カ月ぶり1軍復帰へ、DeNA戦のスタメン発表 |website=スポニチアネックス |date=2025-07-29 |access-date=2025-10-17}}</ref>、1打席目で本塁打を放ち、最終的にマルチ安打を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/07/29/kiji/20250729s00001173311000c.html?page=1 |title=ヤクルト・村上宗隆　復帰初戦でいきなりマルチ！　第1打席即1号、第4打席でも右前打　代走送られ交代 |website=スポニチアネックス |date=2025-07-29 |access-date=2025-10-17}}</ref>。8月になると量産体制に突入し、同月だけで12本塁打を記録。特に初球で結果を残すケースが目立った<ref>{{Cite web ja |url=https://www.sanspo.com/article/20250909-IOYMMQBUJRMBVCGD5TJBUFCZ5A/ |title=【Record＆Data】ヤクルト・村上宗隆は37戦18発の圧巻ペース　ファーストストライクから積極スイングで |website=サンスポ |date=2025-09-09 |access-date=2025-10-17 |author=小川 真幸}}</ref>。同30日の広島戦では1試合に[[バックスクリーン]]に本塁打を3本放つ活躍を見せた<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/941770 |title=「14/29」の衝撃…「あの頃の村上が戻ってきた」1試合3バックスクリーン弾に驚嘆の声「ひとり1985阪神かよ」「格が違いすぎる」〝大台到達〟の可能性も |website=西スポ OTTO! |date=2025-08-31 |access-date=2025-10-17}}</ref>。8月は打率.291、12本塁打、22打点の活躍で、自身5度目の月間MVPを受賞した<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/557e4983a84e47cbb092fd2b1234451e |title=8月セ・リーグ打者MVPは村上宗隆　12本塁打と量産のワケは毎打席“振り返り”→“新たな気持ちで集中”　序盤ケガで欠場の悔しさも言及 |website=日テレNEWS NNN |date=2025-09-10 |access-date=2025-10-17}}</ref>。しかし9月に入ると20打席連続無安打を記録するなど不振に陥った。9月20日の中日戦ではプロ入り後初めて1番打者として先発出場した<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/1136029 |title=ヤクルト・村上宗隆、プロ8年目で初めて1番でスタメン出場、14日の広島戦から20打席連続無安打 |website=中日スポーツ・東京中日スポーツ |date=2025-09-20 |access-date=2025-10-17}}</ref>{{Efn2|なお、この日は[[岡田俊哉]]の引退試合であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202509200001858.html |title=【中日】岡田俊哉と祖父江大輔、引退試合で最後の雄姿　チームも連敗を４でストップ |website=日刊スポーツ |date=2025-09-20 |access-date=2025-10-17 |author=石橋 隆雄}}</ref>。}}ものの、相手先発の[[岡田俊哉]]の前に一度もバットを振ることなく見逃し三振を喫し、そのまま交代した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202509200000784.html |title=【ヤクルト】村上宗隆、一度もバット振らず１打席のみで退く　引退の中日岡田俊哉と対戦 |website=日刊スポーツ |date=2025-09-20 |access-date=2025-10-17}}</ref>。その後の試合でも先発から外れた<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/87d44abff8c045f398031c7d9c25667e |title=【ヤクルト】村上宗隆がスタメン外　前日「1番・サード」も1打席のみで途中交代 |website=日テレNEWS NNN |date=2025-09-21 |access-date=2025-10-17}}</ref>。先発から外れていた理由は状態不良とのことであったが、同27日の広島戦で5試合ぶりに先発出場すると、第一打席で相手先発の[[森翔平]]から20号本塁打を記録した。この本塁打で7年連続20本塁打となり、球団では2001年から2007年にかけて[[アレックス・ラミレス]]が記録して以来の快挙であった<ref name="chunichi20250927">{{Cite web ja |url=https://www.chunichi.co.jp/article/1139738 |title=ヤクルト・村上宗隆、スタメン復帰の第1打席で20号2ラン　ラミレスに並ぶ球団記録の7年連続20、日本選手では山田哲人を超え最多記録 |website=中日スポーツ・東京中日スポーツ |date=2025-09-27 |access-date=2025-10-17}}</ref>{{Efn2|球団日本人選手に限れば史上初{{R|chunichi20250927}}。}}。9月30日のベイスターズ戦では[[篠木健太郎]]から弾丸ライナーで打球速度188km/hの本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202509300002009.html |title=【ヤクルト】村上宗隆が打球速度188キロの超高速21号「パワーあるんで、それぐらいは出るかな」 |website=日刊スポーツ |date=2025-09-30 |access-date=2026-05-23 }}</ref>。このシーズンは56試合に出場し22本という驚異的なペースで本塁打を記録した<ref>{{Cite web ja |url=https://hochi.news/articles/20251221-OHT1T51219.html |title=【ヤクルト】村上宗隆、驚異の本塁打ペースは１４３試合換算５６発…１０・２打席に１本 |website=スポーツ報知 |date=2026-01-01 |access-date=2026-05-23 }}</ref>。シーズン終了後の11月7日にポスティングが開始された{{R|mlb20251221}}。12月22日が期限となった{{R|mlb20251221}}。
+
+=== ホワイトソックス時代 ===
+2025年12月21日、[[シカゴ・ホワイトソックス]]と2年総額3400万ドルで契約した<ref name="mlb20251221">{{Cite web |url=https://www.mlb.com/whitesox/news/munetaka-murakami-white-sox-contract |title=Japanese slugger Murakami agrees to 2-year, $34 million deal with White Sox |website=Chicago White Sox |date=2025-12-21 |accessdate=2025-12-22 |language=en}}</ref><ref>{{cite web |url=https://www.yakult-swallows.co.jp/news/detail/31829 |title=村上宗隆選手について |work=東京ヤクルトスワローズ公式サイト Tokyo Yakult Swallows |date=2025-12-22 |accessdate=2025-12-22}}</ref>。背番号は'''5'''に決まった{{R|mlb20251221}}。ヤクルトに支払われる譲渡金は657万5000ドル（約10億3000万円）で、出来高などの付帯条件によってさらに上昇する<ref>{{Cite web |url=https://www.daily.co.jp/mlb/2025/12/22/0019840087.shtml |title=ホワイトソックス、ヤクルト村上宗隆と２年５３・４億円合意　背番号「５」　正式発表　ヤクルトへの譲渡金10億円超　本人はＳＮＳで報告「死に物狂いで頑張ります」 |website=デイリースポーツ |publisher=神戸新聞 |date=2025-12-22 |accessdate=2025-12-22}}</ref>。
+
+2026年3月26日、ミルウォーキーでの[[ミルウォーキー・ブルワーズ]]との開幕戦で「6番・一塁手」でメジャーデビュー。9回表に迎えた第4打席で[[ジェイク・ウッドフォード]]から右翼席へメジャー移籍1号を放つ。日米でデビュー戦本塁打は日本人初<ref>{{Cite web ja |title=村上宗隆、日本人初の日米デビュー戦本塁打「これからだなと」大敗もルーキーらしからぬ存在感 |url=https://www.nikkansports.com/baseball/mlb/news/202603270000937.html |website=日刊スポーツ |date=2026-03-27 |author=四竈衛 |access-date=2026-03-29}}</ref>。2日後の試合も「4番・一塁手」で出場し、4回に[[チャド・パトリック]]からバックスクリーン横へ2号本塁打。1年目に開幕から2試合連続で本塁打を打ったのは球団史上初、日本人メジャーリーガーでは[[城島健司]]以来史上2人目<ref>{{Cite web ja |title=村上宗隆が球団史上初のデビュー戦から2戦連続本塁打、日本人メジャーとしては2人目の快挙 |url=https://www.nikkansports.com/baseball/mlb/news/202603290000396.html |website=日刊スポーツ |date=2026-03-29 |access-date=2026-03-29}}</ref>。さらに29日の試合も「2番・一塁手」で出場すると、2回に[[ブランドン・スプロート]]から右翼方向へ放った打球が右翼手[[サル・フレリック]]のグラブに当たってスタンドイン。デビューから3戦連続本塁打は、2016年の[[トレバー・ストーリー]]（[[コロラド・ロッキーズ]]）、2019年の[[カイル・ルイス]]（[[シアトル・マリナーズ]]）、村上の前日に[[チェイス・デローター]]（[[クリーブランド・ガーディアンズ]]）が達成して以来MLB史上4人目、日本人では史上初の記録となった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20260330-F2OELWJMUZJX3JVNYQY7RRVE3U/ |title=【MLB】ホワイトソックス・村上宗隆、日本選手初のデビューから3戦連発！　右翼手のグラブに当たるも柵越え　右手突き上げる |website=サンケイスポーツ |date=2026-03-30 |access-date=2026-03-30}}</ref><ref>{{Cite web ja |url= https://hochi.news/articles/20260330-OHT1T51007.html?page=1 |title= また打った！　村上宗隆が衝撃のデビューから３試合連続本塁打　日本人＆球団史上初の快挙でガッツポーズ…メジャー史上４人目 |website=スポーツ報知 |date=2026-03-30 |accessdate=2026-03-30}}</ref>。4月4日、[[トロント・ブルージェイズ]]戦で六回に4号2ランを放ち、NPBでの通算246本塁打を合わせて日米通算250本塁打となった<ref>{{Cite web |title=村上宗隆が４号アーチ 日米通算２５０号達成 本拠初弾はバックスクリーンへ 逆転２ランでファン熱狂…岡本和真と対決 |url=https://hochi.news/articles/20260405-OHT1T51005.html?page=1 |website=スポーツ報知 |date=2026-04-05 |access-date=2026-04-05 |language=ja}}</ref>。日米通算ということで参考記録ではあるが、26歳2か月と3日での通算250号は1966年に達成した王貞治の26歳2か月と29日を抜く最年少記録となった<ref>{{Cite web |title=【データBOX】村上宗隆が日米通算250号 26歳2カ月と3日での到達は王貞治を抜く最年少記録 |url=https://www.sanspo.com/article/20260405-CE3JIEPDWNL7HBC4MOZ7STPKII/ |website=サンスポ |date=2026-04-05 |access-date=2026-04-05 |language=ja |last=小川真幸}}</ref>。また、日本生まれの選手がMLBデビューから8試合で4本目の本塁打を記録したのも史上初であった<ref>{{Cite tweet |date=2026-04-05 |author=MLB|user=mlb|number=2040810768661127218 |title= Munetaka Murakami's four homers are the most by a Japanese-born player in his first eight career MLB games 💪 |accessdate=2026-04-06}}</ref>。4月18日の[[アスレチックス (MLB)|アスレチックス]]戦で7号本塁打を記録。この日がデビューから21試合目だったが、MLBデビューから21試合で7本の本塁打を放ったのは、MLB史上大谷翔平の5本を上回り日本出身選手として最多となった<ref>{{Cite tweet |date=2026-04-19 |author=MLB|user=mlb|number=2045881715952906263 |title= Munetaka Murakami's 7 home runs are the most of any Japanese-born player in his first 21 Major League games 🔥 |accessdate=2026-04-20}}</ref>。翌19日にも8号本塁打を放ち、シーズン2度目となる3試合連続本塁打を記録<ref>{{Cite tweet |date=2026-04-19 |author=MLB|user=mlb|number=2045977413570470303 |title= Munetaka Murakami has hit 8 home runs this season. This is the SECOND time he's homered in 3 straight games! |accessdate=2026-04-20}}</ref>。MLBデビュー年に開幕から22試合で3試合以上の連続本塁打を2度記録したのは、1900年以降としては2017年の[[リース・ホスキンス]]に次ぎ史上2人目の快挙となった<ref>{{Cite tweet |date=2026-04-19 |author=Sarah Langs|user=SlangOnSports|number=2045984096589939106 |title= Munetaka Murakami is the second player since at least 1900 with two home run streaks of 3+ games within his first 22 career MLB games, joining 2017 Rhys Hoskins |accessdate=2026-04-20}}</ref>。4月21日の[[アリゾナ・ダイヤモンドバックス]]戦で連続試合本塁打を5試合に伸ばし、2012年に[[A.J.ピアジンスキー]]が達成して以来MLB史上14年ぶり7人（8度）目となる'''新人選手による連続試合本塁打最長記録'''を達成<ref>{{Cite tweet |date=2026-04-22 |author=Chicago White Sox |user=whitesox|number=2047187825003512022 |title=He is exactly who we thought he was 😮‍💨 |accessdate=2026-04-22}}</ref>。27日の[[ロサンゼルス・エンゼルス]]戦では、[[ドリュー・ポメランツ]]から12号本塁打を放ち逆転3ランを決める。この打球角度48度の本塁打は、MLBで2015年に計測開始されてから約3152本に１本の確率で出現する珍しいもので、日本人では史上一番大きい角度であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202604280002015.html |title=村上宗隆の12号は打球角度48度の高軌道　角度48度以上は3152本に１本の超レア弾 |website=日刊スポーツ |date=2026-04-29 |access-date=2026-04-29}}</ref><ref name=sponichi20260429>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/04/29/articles/20260429s00001007036000c.html |title=ホワイトソックス村上宗隆　全米単独トップ12号　日本選手最高の打球角度48度　滞空時間6・1秒 |website=スポニチアネックス |date=2026-04-29 |access-date=2026-04-29}}</ref>。5月1日、対[[サンディエゴ・パドレス]]戦（[[ペトコ・パーク]]）では第13号本塁打を放ち、これがMLB日本人選手通算1000号本塁打となった<ref name="nikkansports20260502">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202605020000925.html |title=すし振る舞いメジャー首位13号！村上宗隆「僕が払いました」前夜食事会　日本人通算1000号 |website=日刊スポーツ |date=2026-05-02 |accessdate=2026-05-03}}</ref>。また同試合で2四球を記録しシーズン通算27個目、チームが32試合を消化した時点で本塁打13本以上と四球27以上を同時に記録したのは、2006年の[[アルバート・プホルス]]と[[ジム・トーミ]]以来20年ぶり、MLB史上5人（6度）目となった<ref>{{Cite tweet |date=2026-05-02 |author=OptaSTATS |user= OptaSTATS |number= 2050446026239095194 |title= 13+ HR & 27+ BB in team's first 32 games of season, MLB history: |accessdate=2026-05-03}}</ref>。5月8日、対[[シアトル・マリナーズ]]戦で15号本塁打を放ち、これが1987年に[[エディ・マレー]]が達成したMLB記録を超え新記録となる8カード連続初戦本塁打となった<ref>{{Cite tweet |date=2026-05-08 |author=Sarah Langs|user=SlangOnSports|number= 2052871517445210169 |title= Munetaka Murakami has homered in the first game in each of the last seven series  Murakami and Eddie Murray (1987) are the only players to accomplish the feat in MLB history  No one has done so in eight straight series. Yet  h/t @MLBNetwork research squad |accessdate=2026-05-09}}</ref><ref name="mlbstats20260508">{{Cite tweet |date=2026-05-08 |author=MLB Stats |user= MLBStats |number= 2052900430389063817 |title= Munetaka Murakami is the first player in Major League history to homer in the first game of eight consecutive series! |accessdate=2026-05-09}}</ref>。27日、対[[ミネソタ・ツインズ]]戦で20号本塁打を放ち、1987年の[[マーク・マグワイア]]と2019年の[[ピート・アロンソ]]の記録を抜いて、5月末までのMLB新人の史上最多本塁打記録を樹立した<ref name="fullcount20260528">{{Cite web ja |url=https://full-count.jp/2026/05/28/post1967963/ |title=村上宗隆、塗り替えたMLB120年史　583HR男を“過去”に…20号で到達した最高記録 |website=Full-Count |date=2026-05-28 |accessdate=2026-05-30}}</ref>。これまで圧倒的なペースで本塁打を打ってきたが、29日、一塁を走り抜けた際に右太もも裏(ハムストリング)を負傷し、30日に[[負傷者リスト]](10日間IL)に入ってしまった<ref>{{Cite web ja |url=https://hochi.news/articles/20260530-OHT1T51378.html |title=村上宗隆が無念のＩＬ入り、球団発表　新人史上最速ペースで本塁打リーグトップタイも…右太もも裏負傷 |website=スポーツ報知 |date=2026-05-31 |accessdate=2026-05-31}}</ref>。6月3日、アメリカン・リーグの5月の[[ルーキー・オブ・ザ・マンス]]に選出された。チームでは2021年4月以来約5年ぶり、日本人選手としては2024年3・4月に選出された[[今永昇太]]以来約2年ぶり9人目の受賞となった<ref>{{Cite tweet ja|date=2026-06-04|author=MLB Japan|user=MLBJapan|number= 2062326270411911678 |title= 🎉 #村上宗隆 が月間最優秀新人を獲得！　おめでとうございます！　5月に8本塁打 18打点 OPS.938をマーク　#ホワイトソックス を牽引する活躍を見せ　球団では'21年4月以来、5年ぶりの同賞受賞です🎖️ 👉日本勢では'24年 3・4月の今永以来　2年ぶり9人目の受賞となります🇯🇵 #日本人選手情報 |accessdate=2026-06-04}}</ref>。7月3日にはブルージェイズの[[岡本和真]]が6月のルーキー・オブ・ザ・マンスに選出され、史上初めて同一シーズンに複数の日本人選手が受賞する事になった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202607040000049.html |title=岡本和真、ア・リーグの6月月間最優秀新人に選出 5月村上宗隆と日本人同年選出は初 |website=日刊スポーツ |date=2026-07-04 |accessdate=2026-07-04}}</ref>。8月19日のカブス戦から16試合本塁打は0本、打率.085と不調であったが、9月5日のツインズ戦で75打席ぶりの本塁打を記録。日本選手では4人目となる年間30号到達で、日本選手のMLB1年目では初の快挙となった<ref>{{Cite web|title=ホワイトソックス・村上 17戦ぶり待望30号！日本選手初MLB1年目での大台 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/09/07/articles/20260906s00001007416000c.html|website=スポニチ Sponichi Annex|access-date=2026-09-14|language=ja}}</ref>。9月25日の[[コロラド・ロッキーズ]]戦で[[菅野智之]]から1回、7回に本塁打を放った<ref>{{Cite web|title=村上宗隆、地元ファンの前での勝利に「アメージング！」菅野智之との初対決で34号＆35号ソロ|url=https://www.nikkansports.com/baseball/mlb/news/202609260000331.html|website=日刊スポーツ|access-date=2026-09-14|language=ja}}</ref>。
+
+== 代表経歴 ==
+=== 2020東京オリンピック ===
+2021年6月16日、[[2020年東京オリンピックの野球競技|東京オリンピック]]の[[2020年東京オリンピックの野球競技・日本代表|野球日本代表]]に選出された<ref>{{Cite web ja |url=https://baseballking.jp/ns/282881/ |title=東京五輪に挑む侍ジャパンメンバー発表！「プロ野球ニュース」解説陣が期待する選手は？ |website=BASEBALL KING |date=2021-06-17 |accessdate=2021-09-09}}</ref>。同大会では全5試合に「8番・三塁手」として先発出場し<ref>{{Cite web ja |url=https://www.tokyo-np.co.jp/article/122776 |title=大舞台で解き放たれたパワー 最年少21歳・村上宗隆の一発が悲願の「金」呼ぶ＜野球＞ |website=東京新聞 |date=2021-08-07 |accessdate=2021-09-10}}</ref>、チームは金メダルを獲得した<ref name="nikkansports20210807">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108070001230.html |title=侍ジャパン悲願の金メダル獲得！21歳村上宗隆の最年少弾で逃げ切る |website=日刊スポーツ |date=2021-08-07 |accessdate=2021-09-10}}</ref>。個人としては決勝の[[2020年東京オリンピックの野球競技・アメリカ合衆国代表|アメリカ合衆国]]戦で[[ニック・マルティネス]]から先制ソロ本塁打を打つなど{{R|nikkansports20210807}}、打率.333（15打数5安打）・1本塁打・3打点を記録した<ref>{{Cite web ja |url=https://www.baseballchannel.jp/japan/103369/4/ |title=東京五輪、大会ベストナインを選出！ 侍ジャパンを苦しめた各国の強打者たちも【東京オリンピック】 |website=ベースボールチャンネル |date=2021-08-08 |accessdate=2021-09-10}}</ref>。
+
+2022年オフの11月には強化試合「侍ジャパンシリーズ」（11月5日の対[[北海道日本ハムファイターズ]]と6日の対読売ジャイアンツ、9日～10日の対[[野球オーストラリア代表|オーストラリア]]戦（10日は出場なし））に「4番・三塁手」として出場し<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/match2022/#overview |title=侍ジャパン強化試合2022 |website=侍ジャパン公式サイト |date= |accessdate=2022-11-11}}</ref><ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/jpnaus2022/ |title=侍ジャパンシリーズ2022 「日本 対 オーストラリア」 |website=侍ジャパン公式サイト |date= |accessdate=2022-11-11}}</ref>、出場した3試合全ての試合で本塁打を放った。
+
+[[File:Munetaka Murakami in 2023 WBC - batter.jpg|thumb|right|200px|[[2023 ワールド・ベースボール・クラシック|WBC]][[2023 ワールド・ベースボール・クラシック日本代表|日本代表]] (2023年3月16日 [[東京ドーム]])]]
+=== 2023年WBC ===
+2023年1月26日、[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出。本戦前の壮行試合・強化試合は「4番・三塁手」として先発出場していたが状態は上がらず、本戦前最後の強化試合となる3月7日のオリックスとの強化試合では6番に打順を下げられている。この試合で3つの空振り三振を喫しながらも、第1打席では本塁打を放っており復調の兆しを見せた<ref>{{Cite web ja |url=https://baseballking.jp/ns/358587/ |title=村上宗隆に待望の一発…「正直悔しい」6番降格も「結果を出すことが一番」 |website=BASEBALL KING |date=2023-03-08 |accessdate=2023-03-24}}</ref>。
+9日からの本戦[[2023 ワールド・ベースボール・クラシック B組|1次ラウンド]]4連戦で、「4番・三塁手」として先発出場するが、打率.167（12打数2安打）・0本塁打・1打点と結局調子は上向かないままだった。
+16日の[[2023 ワールド・ベースボール・クラシック 決勝トーナメント|準々決勝]]・[[2023 ワールド・ベースボール・クラシック・イタリア代表|イタリア]]戦からは「5番・三塁手」で先発出場、この試合は二塁打2本を放ち3打数2安打1打点と結果を残している。
+21日の準決勝・[[2023 ワールド・ベースボール・クラシック・メキシコ代表|メキシコ]]戦では3打席連続三振を含む4打数無安打だったが、4-5と1点を追う9回裏無死一・二塁で第5打席が回ると[[ジオバニー・ガジェゴス]]から中越え2点二塁打を放って逆転サヨナラ勝ちを収め、チームの決勝進出に貢献した。
+22日の決勝・[[2023 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ合衆国]]戦では、1点先制された直後の第1打席で[[メリル・ケリー]]から同点に追いつく右越えソロ本塁打を放っている。今大会通算では打率.231（26打数6安打）・1本塁打・6打点を記録した。なお、チームは14年ぶり3度目の優勝を収めている。
+不振を極めた1次ラウンド終了時には周囲からの心配のされ方について「（周りから気を遣われて）すごく嫌でしたね。」「逆に打てよ、とかそういう言葉をかけられた方が僕自身、楽になる部分もあったと思うんですけど」と振り返っており<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/856917 |title=村上宗隆23歳は“世界のオオタニ”をどう見たか？ 言葉を失ったレベル差に…“複雑な表情”を現地記者は見た「若手で唯一、憧れを捨てていた」 |website=文春オンライン |date=2023-03-25 |access-date=2023-04-02}}</ref>、そうした悩みの最中に、負傷で代表を辞退していた[[鈴木誠也]]から村上へのいじりを含んだ激励動画が送られたことには「すごく元気出ました」と反応してその動画を自身のInstagramに投稿し、話題を呼んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/03/12/kiji/20230313s00001004211000c.html |title=侍・村上　鈴木誠也から「顔を上げて頑張れ！」愛ある激励動画に感謝「すごく元気出ました」 |website=Sponichi Annex |date=2023-03-13 |accessdate=2023-03-24}}</ref>。優勝のメダル授与の際には鈴木のユニフォームを手にしながら金メダルを受け取ると、そのメダルを鈴木のユニフォームにかけて記念撮影に臨み、激励に応えていた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/03/22/kiji/20230322s00001004389000c.html |title=侍ジャパン　村上は鈴木誠也とともに金メダル　表彰式で誠也の「51」ユニホーム手に… |website=Sponichi Annex |date=2023-03-22 |accessdate=2023-03-24}}</ref>。
+
+=== 2026年WBC ===
+1月26日、2026年のWBC日本代表に選出されたことを発表<ref>{{Cite web |title=【侍ジャパン】村上宗隆「世界一へ全力を尽くす」WBC選出「送り出してくれたチームに感謝」 |url=https://sportsbull.jp/p/2263728/ |website=スポーツブル (スポブル) |access-date=2026-02-09 |language=ja}}</ref>。2大会連続2度目の出場となり背番号はヤクルト時代、前回のWBCと同じ'''55'''。[[メジャーリーグベースボール|メジャーリーグ]]に所属しているため、3月1日の壮行試合から試合に参加した<ref>壮行試合は2月27,28日にも実施されたが、NPB主催だったためMLBの保険が適用されない。そのリスクを回避するために球団は出場を許容できない。</ref>。ほとんどの試合で「6番・一塁手」として出場した。[[チェコ]]戦で、[[ライアン・ジョンソン (左投手)]]から8回裏に満塁弾を放ったが、打率.211、5三振と本調子ではなかった。チームは本戦に出場したものの、準々決勝で[[ベネズエラ]]に8-5で敗戦した。
+
+== 選手としての特徴 ==
+[[File:Gk ryoIMG 5603.jpg|200px|thumb|right|打席での村上（2018年7月12日、[[弘前市運動公園野球場|はるか夢球場]]にて）]]
+=== 打撃 ===
+スイングスピードの速さと、桁外れの飛距離が特徴<ref>{{Cite web ja |url=https://www.fukuishimbun.co.jp/articles/-/853993 |title=期待の若き大型スラッガーヤクルトの４番・村上宗隆 |website=福井新聞 |date=2019-05-15 |accessdate=2019-09-16}}</ref>。[[中日ドラゴンズ|中日]]の[[柳裕也]]は、村上の2019年の成長ぶりを、「インコースに落としておけばよかったのに、シーズン途中から肘を畳んで内角を打てるようになった」と村上を評価している<ref>{{Cite web |url=https://www.chunichi.co.jp/article/49294 |title=3要素重なり珍現象…ツバメを“カモ”と呼べぬ中日・柳『ヤクルト戦9先発』の怪 「最初は良かったけど…」 |website=中日スポーツ |date=2019-12-12 |accessdate=2025-10-03 |archive-url=https://web.archive.org/web/20240517230832/https://www.chunichi.co.jp/article/49294 |archive-date=2024-05-17}}</ref>。桁外れの飛距離を誇り、さらに逆方向への高い長打力も備え<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201909180000011.html |title=ヤクルト村上引っ張ったフォーム磨け／和田一浩分析 |website=日刊スポーツ |date=2019-09-18 |accessdate=2019-10-06}}</ref>、プロ入り2年目以降の全ての年で左方向の本塁打が2桁を超えている。村上が三冠王を獲得した2022年シーズンに、[[松井裕樹]]は、「マジでヤバイですよね。左バッターの左中間（への本塁打）で打った瞬間、外野手が誰も動かないのは記憶に無い」と、その逆方向への打球を評価している。
+
+高卒2年目での36本塁打は[[中西太]]と並ぶ歴代1位タイであり、同時期の[[松井秀喜]]の本塁打ペースを上回る<ref>{{Cite web ja |url=https://www.daily.co.jp/opinion-d/2022/06/20/0015402275.shtml |title=【野球】ヤクルトの若きホームラン王・村上　あのゴジラ松井を凌駕できるのか |website=デイリースポーツ online |date=2022-06-20 |accessdate=2022-06-25}}</ref>。
+
+[[張本勲]]からは「[[クラッチヒッター]]になれるかもしれない」という趣旨の評価をされている<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2019/12/01/0012922320.shtml |title=張本勲氏　新人王・村上に辛口エール「打率はもう話にならん。粗い」が「逸材」 |website=デイリースポーツ online |date=2019-12-01 |accessdate=2022-07-29}}</ref>。
+
+NPB最長の5打席連続本塁打や、同最多12度の1試合複数本塁打を記録するなど、固め打ちの傾向も強いと言われている<ref>{{Cite web ja |url=https://www.daily.co.jp/opinion-d/2022/09/20/0015654651.shtml |title=【野球】ヤクルト・村上　夏場も好不調なく本塁打量産　驚異のペースで６０本射程 |website=デイリースポーツ |date=2022-09-20 |accessdate=2022-09-21}}</ref>。2022年には実際には達成されなかったが連続出塁記録の達成も期待されたこともあった<ref>{{Cite web ja |url=https://www.daily.co.jp/opinion-d/2022/08/29/0015593856.shtml |title=【野球】ボールが止まってみえる？ヤクルト・村神様は、打撃の神様・川上氏の領域に達したのか |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2022-08-29 |accessdate=2023-03-19}}</ref>。
+
+流し打ちも上手い広角打法も出来ると認められており、それでいて本塁打を打つことで開口一番に評され、王貞治からもお墨付きをもらっている<ref>{{Cite web ja |url=https://web.archive.org/web/20230412123823/https://www3.nhk.or.jp/news/html/20220913/k10013816831000.html |title=村上宗隆 55号HR 王貞治さん「60本も夢ではない」【一問一答】 |website=NHK |date=2022-09-13 |accessdate=2023-04-12}}</ref>。前述のようにプロ2年目の2019年シーズンには両リーグワーストとなる184三振を喫するなど以降は4年連続100三振以上を喫しているが、四球数も年々増やしており、強打者として警戒されると同時に高い選球眼も評価されている<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2021/10/27/0014794414.shtml |title=高校から基本できていたヤクルト・村上　松田スカウトが明かす獲得秘話 |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2021-10-27 |accessdate=2022-12-17}}</ref>。
+
+三冠王を獲得した2022年シーズンは特に中日戦に強く、中日戦では25試合で32安打、打率.364（リーグトップ）、13本塁打（広島戦と並び、12球団を通じて1位）を記録していた{{R|東京新聞2022-12-27}}。また同球団の本拠地であるバンテリンドーム ナゴヤ（フィールドが広大で外野フェンスも高く、投手有利な球場とされている）でもシーズン7本塁打を記録しているが<ref name="東京新聞2022-12-27">{{Cite web ja |url=https://www.tokyo-np.co.jp/article/221877 |title=＜スポーツ2022年末回顧⑤＞球界を席巻した村上宗隆、王超え56号＆最年少三冠王は中日のおかげ？ |author=対比地貴浩 |website=東京新聞 |publisher=中日新聞東京本社 |date=2022-12-27 |access-date=2023-06-08 |archive-url=https://web.archive.org/web/20230608132514/https://www.tokyo-np.co.jp/article/221877 |archive-date=2023-06-08}}</ref>、これは最後の7本目を打った8月20日時点でリーグ最多{{Efn2|同日時点で中日の選手のバンテリンドームにおける最多本塁打は、[[ダヤン・ビシエド]]、[[阿部寿樹]]、[[鵜飼航丞]]の各3本{{R|hochi20220820}}。最終的にはビシエドと阿部が各4本となっている<ref>{{Cite web ja |url=https://web.archive.org/web/20221129235204/https://baseball.sports.smt.docomo.ne.jp/team/member/1600021/stats_05.html |title=（球場別成績）プロ野球・中日ドラゴンズ・ビシエド 選手情報 |publisher=NTTドコモ |date= |access-date=2023-06-25 |year=2022 |website=スポーツ情報はdメニュースポーツ}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20221120050119/https://baseball.yahoo.co.jp/npb/player/1500078/top |title=阿部 寿樹 - 中日ドラゴンズ - プロ野球 |publisher=スポーツナビ株式会社 |date= |access-date=2023-06-25 |year=2022 |website=スポーツナビ}}</ref>。}}であった<ref name="hochi20220820">{{Cite web ja |url=https://hochi.news/articles/20220820-OHT1T51153.html?page=1 |title=【中日】小笠原慎之介、村上宗隆に２被弾でＫＯ…ビシエドより４本も多いバンテリンドーム今季最多“７号” |website=スポーツ報知 |publisher=報知新聞社 |date=2022-08-20 |access-date=2023-06-08 |archive-url=https://web.archive.org/web/20230608132920/https://hochi.news/articles/20220820-OHT1T51153.html?page=1 |archive-date=2023-06-08}}</ref>。またバンテリンドームでのシーズン7本塁打は史上3人目である<ref>『証言 村上宗隆 若き天才スラッガーの真実』宝島社、2022年11月4日第1刷発行、92頁「4番・三塁 44号 得意のバンテリンDで球団タイ新記録」</ref>。
+
+==== 5打席連続本塁打 ====
+2022年7月31日の[[阪神タイガース]]戦（[[阪神甲子園球場|甲子園球場]]）では、7回表、9回表、延長11回表と3打席連続本塁打を打ち、0-2の劣勢から4-2の逆転勝利に導いた<ref>{{Cite web ja |url=https://www.yakult-swallows.co.jp/game/result/2021006018 |title=村上選手が3打席連続となるホームラン！延長の末に4対2で勝利！ |website=東京ヤクルトスワローズ |date=2022-07-31 |accessdate=2022-08-03 |archive-url=https://web.archive.org/web/20220803090857/https://www.yakult-swallows.co.jp/game/result/2021006018 |archive-date=2022-08-03}}</ref>。その翌々日（8月2日）の[[中日ドラゴンズ]]戦（[[明治神宮野球場|神宮球場]]）では1回裏の第1打席で右越に38号ソロ本塁打を打ち、NPB史上タイ記録となる4打席連続本塁打を記録<ref>{{Cite web ja |url=https://full-count.jp/2022/08/02/post1260286/ |title=村上宗隆がプロ野球タイの4打席連続本塁打　史上14人目、25年ぶりの大記録 |website=Full-Count |date=2022-08-02 |access-date=2022-08-03 |archive-url=https://web.archive.org/web/20220803091523/https://full-count.jp/2022/08/02/post1260286/ |archive-date=2022-08-03}}</ref>。さらに、3回裏の第2打席では左中間に2打席連続となる39号2点本塁打を放ち、NPB史上初、MLBでも公式記録のない'''5打席連続本塁打'''を達成した<ref>{{Cite web ja |url=https://news.tv-asahi.co.jp/news_sports/articles/000263733.html |title=プロ野球新記録　ヤクルト村上5打席連続本塁打 |access-date=2022-08-03 |publisher=株式会社テレビ朝日 |date=2022-08-03 |archive-url=https://web.archive.org/web/20220803091121/https://news.tv-asahi.co.jp/news_sports/articles/000263733.html |archive-date=2022-08-03 |website=テレ朝news (tv-asahi.co.jp)}}</ref>。6回裏の第3打席の結果は左翼線二塁打だった<ref name="NPB投打成績20220802（ヤクルト対中日）">{{Cite web |url=https://npb.jp/scores/2022/0802/s-d-14/box.html |title=2022年8月2日（火） 神宮 【JERA セ・リーグ公式戦】　東京ヤクルトスワローズ vs 中日ドラゴンズ 14回戦　投打成績 |website=NPB.jp 日本野球機構 |access-date=2025-10-03}}</ref>。
+{| class="wikitable" style="text-align:center"
+|+5打席連続本塁打の内訳
+!
+!日付
+!対戦相手
+!球場
+!回
+!打席
+!対戦投手
+!カウント
+!打席結果
+!打点
+!出典
+|-
+|1
+| rowspan="3" |7月31日
+| rowspan="3" |阪神
+| rowspan="3" |甲子園球場
+|7
+|3
+|[[渡邉雄大]]
+|1-2
+|左越本塁打
+|1
+| rowspan="3" |<ref>{{Cite web |url=https://npb.jp/scores/2022/0731/t-s-16/box.html |title=2022年7月31日（日） 甲子園 【JERA セ・リーグ公式戦】　阪神タイガース vs 東京ヤクルトスワローズ 16回戦　投打成績 |website=NPB.jp 日本野球機構 |access-date=2025-10-03}}</ref><ref>{{Cite web ja |url=https://npb.jp/bis/2022/games/s2022073100337.html |title=2022年7月31日 【公式戦】 試合結果 （阪神vs東京ヤクルト） |website=NPB.jp 日本野球機構 |date= |access-date=2022-08-03 |archive-url=https://web.archive.org/web/20220803090433/https://npb.jp/bis/2022/games/s2022073100337.html |archive-date=2022-08-03}}</ref><ref>{{Cite web |url=https://npb.jp/scores/2022/0731/t-s-16/playbyplay.html |title=2022年7月31日（日） 甲子園 【JERA セ・リーグ公式戦】　阪神タイガース vs 東京ヤクルトスワローズ 16回戦　試合経過 |website=NPB.jp 日本野球機構 |access-date=2025-10-03}}</ref>
+|-
+|2
+|9
+|4
+|[[岩崎優]]
+|0-0
+|右越本塁打
+|1
+|-
+|3
+|11
+|5
+|[[石井大智]]
+|2-0
+|左越本塁打
+|2
+|-
+|4
+| rowspan="2" |8月2日
+| rowspan="2" |中日
+| rowspan="2" |神宮球場
+|1
+|1
+| rowspan="2" |[[柳裕也]]
+|2-1
+|右越本塁打
+|1
+| rowspan="2" |{{R|NPB投打成績20220802（ヤクルト対中日）}}<ref>{{Cite web |url=https://npb.jp/bis/2022/games/s2022080200393.html |title=2022年8月2日 【公式戦】 試合結果 （東京ヤクルトvs中日） |website=NPB.jp 日本野球機構 |date= |access-date=2022-08-03 |archive-url=https://web.archive.org/web/20220803092132/https://npb.jp/bis/2022/games/s2022080200393.html |archive-date=2022-08-03}}</ref><ref>{{Cite web |url=https://npb.jp/scores/2022/0802/s-d-14/playbyplay.html |title=2022年8月2日（火） 神宮 【JERA セ・リーグ公式戦】　東京ヤクルトスワローズ vs 中日ドラゴンズ 14回戦　試合経過 |website=NPB.jp 日本野球機構 |access-date=2025-10-03}}</ref>
+|-
+|5
+|3
+|2
+|3-2
+|左中間越本塁打
+|2
+|}
+
+=== 守備・走塁 ===
+高校時代には50メートル走6秒1であり、2020年11月5日の阪神戦では、1イニング3盗塁(二盗、三盗、本盗)を決めた。[[捕手]]での二塁送球タイムは最速1秒84<ref>{{Cite web ja |url=https://wpb.shueisha.co.jp/news/sports/20171109-94487/ |title=捕手でもとにかく走りたがる？ ドラフト“外れ１位”で３球団が欲しがった肥後のベーブ・ルース、村上宗隆のスゴさ - スポーツ - ニュース |website=週プレNEWS |date=2017-11-09 |accessdate=2019-10-06}}</ref>。内野手として守備力が課題となっている<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/255605 |title=打点トップも失策ワースト…燕・村上を支える意外な人物は |website=日刊ゲンダイ |date=2019-06-07 |accessdate=2019-06-21}}</ref>。守備位置は一塁と三塁が主だが、2021年からは三塁手に徹していて<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/08/02/0016655486.shtml |title=ヤクルト・村上宗隆が２０２１年以来のファースト守備　２連続で危なげなくこなす |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2023-08-02 |accessdate=2023-08-02}}</ref>、2025年にはFAで[[東北楽天ゴールデンイーグルス]]から移籍した[[茂木栄五郎]]が三塁手として出場する影響で、初めて右翼手としても出場した<ref>{{Cite web |title=ヤクルト・村上宗隆、自分で用意した外野手用のグラブでライトの守備練習「僕はサード1本」と強調も「やれる準備はしたい」：中日スポーツ・東京中日スポーツ |url=https://www.chunichi.co.jp/article/1025349 |website=中日スポーツ・東京中日スポーツ |access-date=2026-02-09 |language=ja}}</ref>。
+
+=== 身体能力 ===
+[[デッドリフト]]200kg、[[ベンチプレス]]110kg、右手[[握力]]72kg、左手握力71kgという身体能力の持ち主（2017年11月・高校3年時）<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171113-3GDSN6OFKBLIHPTWRUKOWEEKZY/ |title=燕のゴジラだ！Ｄ１の九州学院・村上、仮契約に合意 背番号は「５５」 |website=SANSPO.COM |date=2017-11-13 |accessdate=2019-10-06}}</ref>。
+
+== 人物・エピソード ==
+[[吉本興業]]とマネジメント契約を結んでいる<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/2188091/full/ |title=吉本興業、東京ヤクルト・村上宗隆選手とマネジメント契約締結を発表 |website=ORICON NEWS |publisher=オリコン |date=2021-03-23 |accessdate=2023-01-30}}</ref>。
+
+高校2年生へ進級した直後の2016年4月に[[熊本地震 (2016年)|熊本地震]]で被災した経験があり、渡米後の2026年7月に[[熊本地震 (2026年)|熊本で発生した大規模地震]]の際には「自分自身も経験していますし、本当にすごい怖い経験だったので、それがまた同じようなことがあるってことは、自分自身すごく心配でした。10年前で、まだ徐々に復旧してきていたばかりだったので、すごく残念というか…。自然災害なので、どうすることもできないんですけど、すごく心配でした」「僕自身応援してもらって力をもらってますし、こういったときこそ少しでも力になれるよう頑張りたいなと思っています」とコメントを発表している<ref>{{Cite web|title=【MLB】村上宗隆、故郷・熊本での地震発生に「すごく心配。少しでも力になれるように」　自身も2016年に被災「すごく怖い経験だった」　|url=https://www.sanspo.com/article/20260729-XXWYHF26YNMB7FVFPVG2RPO2DQ/?outputType=theme_mlb|website=サンスポ|date=2026-07-29|access-date=2026-08-04}}</ref>。
+
+練習では、非常にストイックな姿勢である。また、試合で打てなかった翌日には、必ず打撃練習を繰り返しており、失敗を放っておけない性格である。また、明るく、ムードメーカー的な存在でもある<ref>{{Cite web |title=🐧村上宗隆の性格に迫る！明るさと責任感の裏側 |url=https://213813.com/murakami-munetaka-no-seikaku-ni-semaru/ |website=トレンドSAN |date=2025-03-22 |access-date=2026-02-09 |language=ja}}</ref>。
+
+[[愛称]]は'''ムネ'''（家族、同僚などから）<ref name="ムネ">{{Cite web ja |url=https://www.sanspo.com/article/20210808-455JPIB2CJMQ7JR4WGVSQD3ACY/ |title=【独占手記】侍ジャパン・村上の父、公弥さん「ムネ、おめでとう。日の丸を背負って世界と戦う息子は、本当に誇りです」 |website=サンスポ |date=2021-08-08 |accessdate=2021-08-24}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/10/27/kiji/20211027s00001173111000c.html |title=ヤクルト・山田「ムネは凄い」＆村上「テツさんはスーパースター」お姫様抱っこコンビ“持ち上げ”対談 |website=スポニチ Sponichi Annex |date=2021-10-27 |access-date=2022-08-26}}</ref>、'''村神様'''{{R|村神様}}。後者はヤクルト入団後に神懸かり的な活躍を見せる村上に対し、ネット上でささやかれるようになった言葉。オリジナルグッズが販売されるなど、球団公認の愛称となっている<ref name="村神様">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206290001297.html |title=【ヤクルト】“村神様”村上宗隆「３冠」目前も冷静「また明日同じように打って勝てるよう」 |website=日刊スポーツ |date=2022-06-29 |access-date=2022-08-02}}</ref>。
+
+少年時代は書道を習っていた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20180109-MFMCWWUD6VOSHHHQSH6472F5RM/ |title=【絆トーク】ヤクルトＤ１・村上のサインに感心　筆跡同様力強い野球人生を描いて |author=長崎右 |website=サンケイスポーツ |publisher=産経デジタル |date=2018-01-09 |access-date=2022-08-21}}</ref>。ヤクルトからドラフト指名を受けた後の2017年12月8日には、第39回読売学生書展で入賞（特選）したことが発表されている<ref>『[[読売新聞]]』2017年12月9日西部朝刊熊本版第二面32頁「第39回読売学生書展入賞者＝熊本」（[[読売新聞西部本社]]） - 特選以上の入賞者を掲載。九州学院高3年の特選入賞者の中に、「村上宗隆」の名前がある。</ref>。
+
+2021年には、『[[文藝春秋 (雑誌)|文藝春秋]]』の企画で[[競泳]]選手の[[池江璃花子]]と対談した。村上も、池江の[[白血病]]から完全復活を目指して戦う姿について、「自分も負けていられないですね。どの世界においても気持ちが強くないとダメなんだと感じました」と感銘を受けたという<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210310-FG3WHHHSERI5LBSUF5KL5TV4EQ/ |title=ヤクルト・村上、競泳・池江璃花子から刺激 完全復活を目指す姿に「負けていられない」 |website=サンスポ |date=2021-03-10 |accessdate=2021-08-24}}</ref>。
+
+ヤクルトの先輩である[[山田哲人]]と非常に仲が良く、2021年の東京オリンピックでは決勝で[[2020年東京オリンピックの野球競技・アメリカ合衆国代表|アメリカ代表]]を破り[[金メダル]]に輝くと、マウンド付近で山田を[[お姫様だっこ]]しながら喜ぶ姿が話題になった。これは事前に山田と「優勝したら思い出に何かしよう」と約束しており、村上も「哲人さんに『お姫さま抱っこしてよ』と言われたのでやりました」と語っている<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108100000564.html |title=ヤクルト村上宗隆「『してよ』と言われたので」話題のお姫様抱っこの裏側は |website=日刊スポーツ |date=2021-08-10 |accessdate=2021-08-24}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20210810-PPEFPROJ6ZIMBE6L2BH3HSTVZM/ |title=ヤクルト・村上がリーグ制覇でのお姫様抱っこ約束⁉ 「してと言われたらします」 |website=サンスポ |date=2021-08-10 |accessdate=2021-08-24}}</ref>。
+
+元[[オリックス・バファローズ]]の[[西浦颯大]]とは、小学校時代からの親友でライバル関係にあり、小・中学校では何度も対戦していた<ref name="sanspo20211027">{{Cite web ja |url=https://www.sanspo.com/article/20211027-EHGXGV7Q6NMOFMSF63QJMBICSU/?=page2 |title=【優勝特別手記】ヤクルト・村上、有言実行『チームを勝たせる４番』になった page2 |website=サンスポ |date=2021-10-27 |accessdate=2021-10-27}}</ref>。当時から『一緒にプロにいこう』と話していたという{{R|sanspo20211027}}。プロ入り後の2021年シーズン中に両側[[特発性大腿骨頭壊死症]]の影響で現役引退を決意した西浦から報告があり、『絶対、優勝しろよ』とメッセージを受けた{{R|sanspo20211027}}。その後、村上擁するヤクルトは見事リーグ優勝を収めている。村上は「目頭が熱くなりました。颯大が一番つらいはずなので、応援してくれる。野球を続けたくても出来ない人がいる。颯大の思いも背負って、プレーしようと強く思った瞬間でした。颯大の分まで長く現役を続けたいし、野球と全力で向き合っていきたい。颯大は限界まで挑戦した。自分も後悔の無いようにやっていきたいと胸に刻みました」と『[[サンケイスポーツ]]』宛の手記に綴っている{{R|sanspo20211027}}。
+
+兄と弟がいる3人兄弟で、全員が野球経験者である<ref name="number20220406">{{Cite web ja |url=https://number.bunshun.jp/articles/-/852702 |title=「本当に似ている」ヤクルト村上宗隆の弟（兄より大きい190cm）が見せた3つの非凡な能力とは？ 同じ九州学院、熊本制覇に貢献 |author=西尾典文 |website=Number Web |publisher=文藝春秋 |date=2022-04-06 |accessdate=2022-08-30}}</ref>。兄・[[村上友幸|友幸]]は[[テイ・エス テック]]の硬式野球部に投手として所属していた[[社会人野球]]選手で<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210111-GXWI5LBS2NI4NOU3AKYONB2TIA/ |title=ヤクルト・村上の兄と友利氏ジュニアが社会人野球デビューへ　新規登録のテイ・エステック始動 |website=サンスポ |date=2021-01-11 |accessdate=2021-12-13}}</ref>、[[東海大学]]時代には[[明治神宮野球大会]]での登板経験もある<ref>{{Cite web ja |url=https://www.hb-nippon.com/2019/11/20191122no96/ |title=ヤクルト・村上兄が激白　「野球は大学4年春でやめるつもりでした」。友幸を思い留まらせた安藤監督の一言 |website=高校野球ドットコム |author=河嶋宗一 |date=2019-11-22 |accessdate=2021-12-13 |page=2}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20210112-SBB2BTZCUFO6LJ6G454EF2QXWA/ |title=ヤクルト・村上の兄・友幸、社会人野球テイ・エステックで今春デビュー！ |website=サンスポ |date=2021-01-12 |accessdate=2021-12-13}}</ref>。宗隆がプロ入りした2017年末時点では東海大学2年生で、最高[[球速]]148&nbsp;[[キロメートル毎時|km/h]]を記録する身長193&nbsp;cmの大型右腕として注目され<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171230-XF5S7JELFJKJDJZLCRDALLEV3U/ |title=ヤクルト、Ｄ１村上の兄・友幸に注目！小川監督「楽しみ」 |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2017-12-30 |access-date=2024-05-03 |page=2 |archive-url=https://web.archive.org/web/20240503144612/https://www.sanspo.com/article/20171230-XF5S7JELFJKJDJZLCRDALLEV3U/ |archive-date=2024-05-03}}</ref>、宗隆と同じくヤクルトが[[2019年度新人選手選択会議 (日本プロ野球)|2019年]]以降のドラフト指名候補として注目しているという報道がされていたが<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171230-XF5S7JELFJKJDJZLCRDALLEV3U/2/ |title=ヤクルト、Ｄ１村上の兄・友幸に注目！小川監督「楽しみ」 |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2017-12-30 |access-date=2024-05-03 |page=1 |archive-url=https://web.archive.org/web/20240503144618/https://www.sanspo.com/article/20171230-XF5S7JELFJKJDJZLCRDALLEV3U/2/ |archive-date=2024-05-03}}</ref>、ドラフト指名されることはなく2020年からテイ・エス テックでプレーし、故障の影響などを理由に2022年限りで現役を引退している<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210310001498.html |title=ヤクルト村上宗隆の兄・友幸投手が引退「周りの人達に本当にお世話になった野球人生でした」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2022-10-31 |access-date=2024-05-03 |archive-url=https://web.archive.org/web/20240503144626/https://www.nikkansports.com/baseball/news/202210310001498.html |archive-date=2024-05-03}}</ref>。弟・[[村上慶太|慶太]]は宗隆と同じく九州学院高校で「4番・一塁手」としてプレーし<ref>{{Cite web ja |url=https://web.archive.org/web/20210701211725/https://www.nishinippon.co.jp/nsp/item/n/764102/ |title=九州学院の村上慶太、武器は長打力　兄は侍ジャパン　高校野球熊本大会10日開幕 |website=西日本スポーツ |date=2021-07-02 |accessdate=2021-12-13}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/202207130000295.html |title=ヤクルト村上の弟、４番村上慶太が３打数２安打で貢献　九州学院20点奪いコールド発進／熊本 |website=日刊スポーツ |date=2022-07-13 |accessdate=2022-07-13}}</ref>、3年生だった{{By|2022年}}に[[第104回全国高等学校野球選手権大会|夏の甲子園]]へ出場し8強入りした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/202208130000185.html |title=【甲子園】村上宗隆の弟、九州学院・慶太が聖地デビューで２長打　右手で三塁打、フェン直二塁打 |website=日刊スポーツ |date=2022-08-13 |accessdate=2022-08-15}}</ref>。同年にはプロ志望届を出したが[[2022年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]では指名漏れし<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210200001066.html |title=【ドラフト】ヤクルト村上宗隆の弟、慶太が支配下指名漏れ　大学や社会人野球への進路選ぶ意向 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2022-10-20 |access-date=2024-05-03 |archive-url=https://web.archive.org/web/20240503144841/https://www.nikkansports.com/baseball/news/202210200001066.html |archive-date=2024-05-03}}</ref>、[[2026年度新人選手選択会議 (日本プロ野球)|2026年のドラフト会議]]でのプロ入りを目指して2023年春には[[日本大学]]へ進学、[[日本大学硬式野球部|同大学野球部]]へ入部した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230206-QHCOV6LRZBK2BFCLPM6JRDXYVU/ |title=村上慶太、九州学院から日大へ　兄のヤクルト・村上宗隆から〝三冠バット〟「４年後に絶対プロへ」／東都 |author=山口泰弘 |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2023-02-06 |access-date=2024-05-03 |page=1 |archive-url=https://web.archive.org/web/20240503145954/https://www.sanspo.com/article/20230206-QHCOV6LRZBK2BFCLPM6JRDXYVU/ |archive-date=2024-05-03}}</ref>。その後、2026年の10月にはプロ志望届を出さなかったことが公表された。なお、3兄弟の中で身長は宗隆が一番低い{{R|number20220406}}。
+
+[[九州学院中学校・高等学校|九州学院高等学校]]時代、野球部内の先輩後輩に上下関係が無くのびのびした環境で過ごしたため<ref name="sponichi20220113">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/01/13/kiji/20220113s00001173250000c.html |title=ヤクルト村上「可愛がられキャラ」のルーツは高校時代？　上下関係なく「先輩にはタメ口」でノビノビ |website=スポニチアネックス |date=2023-01-13 |accessdate=2023-01-04}}</ref>、高校の2学年先輩である[[伊勢大夢]]とは普段からタメ口で会話をしている{{R|nikkansports20200523}}。その影響か、プロ入りしてからも、大先輩の選手たちに囲まれた日本代表チームでも臆せず自分からコミュニケーションを取り、可愛がられるムードメーカー的存在である{{R|sponichi20220113}}<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/850987?page=3 |title=ヤクルト関係者「村上は“タメ口”のタイミングが絶妙なんです」高校恩師も語った村上宗隆（21歳）、“上下関係なし”野球部での原点 |website=Number Web |date=2021-12-13 |accessdate=2023-01-04}}</ref>。
+
+2021年シーズン後半、入団1年目当時二軍打撃コーチであった[[松元ユウイチ]]は、これから試合というタイミングで米や麺類などの炭水化物を大量に摂取する点を懸念していた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202109170000604.html |title=のびのび育ちヤクルト村上最年少100号、心配は試合直前のドカ食いだけ？ |website=日刊スポーツ |date=2021-09-19 |accessdate=2024-05-18}}</ref>。
+
+朝に弱く<ref>{{Cite web ja |url=https://www.sanspo.com/article/20211228-EHMRJ7ZOSZPDPCBRCW4JQ3LPOM/ |title=ヤクルト・高津臣吾監督＆村上宗隆がラジオ番組出演 村上が苦手なのは… |website=サンスポ |date=2021-12-28 |accessdate=2022-01-23}}</ref>、自身のTwitterでも早起きのコツを聞いていた<ref>{{Cite web ja |url=https://twitter.com/munetaka55ys/status/1482160618337488896 |title=@munetaka55ysのツイート |website=Twitter |date= |accessdate=2022-01-23}}</ref>。
+
+当時巨人の[[二岡智宏]]が日本プロ野球史上初めて2打席連続満塁本塁打を放った2006年4月30日の巨人対中日戦（東京ドーム）を現地で観戦したことが、プロ野球選手を目指すようになったきっかけ<ref>『中日新聞』2022年5月8日中日新聞朝刊スポーツ面25頁「村上 2戦連続満塁弾 ツバメ首位に導く感謝の放物線」（中日新聞社）</ref>。
+
+[[2020年東京オリンピックの野球競技|東京オリンピック 野球]][[2020年東京オリンピックの野球競技・日本代表|日本代表]]（[[野球日本代表|侍ジャパン]]）として金メダルを獲得した栄誉をたたえ、2022年1月7日、熊本市中央区の母校・九州学院高等学校東門近くの九学通り沿いに記念のゴールドポスト（第45号）が設置された（[[ゴールドポストプロジェクト]]<ref>{{Cite web ja |url=https://www.cas.go.jp/jp/seisakukaigi/tokyo2020_suishin_honbu/gold_post_project/index.html|title=ゴールドポストプロジェクト |website=内閣官房 オリンピック・パラリンピックレガシー推進室 |date= |accessdate=2022-06-09}}</ref>）。
+
+=== 2022年シーズンの活躍を受けた日本社会の動向 ===
+2022年10月3日、特別ホームラン賞を企画していた住宅メーカーの[[オープンハウスグループ|オープンハウス]]が、シーズン本塁打56号と最年少3冠王の達成を受けて、当初予定していた1億円の家から3冠王にあやかり、東京で上限価格3億円（税込み）の家を贈呈すると発表した<ref name="hochi20221004">{{Cite web ja |url=https://hochi.news/articles/20221003-OHT1T51272.html?page=1 |title=ヤクルト村上宗隆に３億円の家！オープンハウスが３冠王にあやかって３倍増額 |website=スポーツ報知 |date=2022-10-04 |accessdate=2022-11-11}}</ref>。特別ホームラン賞は9月4日に公表され、当初は「神宮で対象ゾーンに入った56号以降の本塁打」を対象としていたが<ref>『サンケイスポーツ』2022年9月4日配信「[https://www.sanspo.com/article/20220904-CGVB3WTNA5M5VACFFPYMQLPMHY/ ヤクルト・村上が５６号以降で１億円の家プレゼント⁉　オープンハウスの特別ホームラン賞で神宮スタンドほぼ全域が対象]」（産経デジタル）</ref>、プレッシャーも考慮して条件を緩和して敵地での本塁打も対象にするとしていた<ref>『スポーツ報知』2022年9月16日「[https://hochi.news/articles/20220915-OHT1T51178.html?page=1 【ヤクルト】村上宗隆、敵地でも５６号打てば１億円の家！神宮だけから超太っ腹な条件緩和]」（報知新聞社）</ref>。オープンハウスの担当者によると「56号ホームランを見た代表が胸を打たれ金額アップを決定した」と代表取締役社長・[[荒井正昭]]の一声で、記念ボードの書き換えは急遽[[フェルトペン|マーカー]]で上から書き加えられたものとなった。賞品は東京で上限価格が税込み3億円の家となった。
+
+村上のシーズン本塁打数日本選手記録更新が迫った2022年9月には、ヤクルトが大量ビハインドを許しており、かつ試合時間が長時間におよんだ場合や雨天時といった状況でも、村上のその試合の最終打席まで見届けた上で球場から帰るファンが多数いることが報じられた<ref>『スポーツニッポン』2022年9月10日「[https://www.sponichi.co.jp/baseball/news/2022/09/10/kiji/20220910s00001173683000c.html?page=1 ヤクルト“村神様”見たさに夜10時過ぎまで…ネットも注目「影響力の凄さ実感」「お客さんは正直」]」（スポーツニッポン新聞社）</ref><ref>『スポーツニッポン』2022年9月23日「[https://www.sponichi.co.jp/baseball/news/2022/09/23/kiji/20220923s00001173756000c.html?page=1 ヤクルト村上　7点差で迎えた最終打席が四球　雨の中最後まで見守ったファンに「かわいそう」の声]」（スポーツニッポン新聞社）</ref>。
+
+同年11月4日に発表された2022[[ユーキャン]][[新語・流行語大賞]]では同年を代表する現象だったとして、「村神様」が[[ノミネート]]となった<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/7135b9de48b548f6be7d526c61b75e1e |title=「BIGBOSS」「村神様」などプロ野球関連4語が新語・流行語大賞にノミネート！ |website=日テレNEWS NNN |date=2022-11-04 |access-date=2022-12-01 |archive-url=https://web.archive.org/web/20221104050250/https://news.ntv.co.jp/category/sports/7135b9de48b548f6be7d526c61b75e1e |archive-date=2022-11-04}}</ref>。同年12月1日の授賞式では年間大賞に選出された<ref>{{Cite web ja |url=https://nordot.app/970915367084703744 |title=「村神様」が今年の流行語大賞に 「知らんけど」、銃撃関連上位 |website=共同通信 |date=2022-12-01 |access-date=2022-12-01|archiveurl=https://web.archive.org/web/20221201073648/https://nordot.app/970915367084703744|archivedate=2022-12-01}}</ref>。
+
+同年11月11日にはプロ野球選手では初めてとなる「スーツ・オブ・ザ・イヤー2022」をスポーツ部門で受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202211110000307.html |title=【ヤクルト】村上宗隆また栄冠、プロ野球選手初の「スーツ・オブ・ザ・イヤー2022」受賞 |website=日刊スポーツ |date=2022-11-11 |accessdate=2022-11-11}}</ref><ref name="suits2022">{{Cite web ja |url=https://web.archive.org/web/20231209191915/https://ps.nikkei.com/soy/ |title=SUITS OF THE YEAR（電子版） |website=日本経済新聞 |date= |accessdate=2022-11-11}}</ref>。この賞は[[日本経済新聞社]]とBeginの共催によるもので、芸術・スポーツ・ビジネスなどで情熱を持って挑戦し、時代を変えていく才能や志を持つ人を選出するものである。同月17日に授賞式にて表彰された。また、ヤクルトのライバル球団である巨人の兄弟会社である[[読売新聞東京本社]]が発行する『[[読売新聞]]』の「2022年日本の10大ニュース」を決める読者投票では「ヤクルト村上が56号本塁打、三冠王」が、全有効投票26,606通のうち14,085票（得票率52.9％）を獲得し、総合5位に選出されている<ref>{{Cite web ja |url=https://www.yomiuri.co.jp/feature/top10news/20221223-OYT8T50087/ |title=発表！　２０２２年日本の１０大ニュース |website=読売新聞オンライン |publisher=読売新聞東京本社 |date=2022-12-23 |access-date=2023-01-24 |quote=５位　ヤクルト村上が５６号本塁打、三冠王　１４，０８５（５２．９％） |archive-url=https://web.archive.org/web/20230124130938/https://www.yomiuri.co.jp/feature/top10news/20221223-OYT8T50087/ |archive-date=2023-01-24}}</ref>。
+
+[[File:Murakami Munetaka's Kumamoto Prefectural Honor Award recipient handprint, at Kumamoto Prefectural Office.jpg|thumb|熊本県庁舎本館ロビーに展示されている村上の県民栄誉賞受賞者手形。]]
+村上の地元である熊本県の県紙『[[熊本日日新聞]]』（熊本日日新聞社）は、同新聞社や共同通信社などとともに選んだ「2022 スポーツ十大ニュース」および、編集局を中心とした約70人による投票で選んだ同年の「県内十大ニュース」の双方で、村上の活躍を1位に選出した<ref>『熊本日日新聞』2022年12月29日朝刊14頁「2022 スポーツ十大ニュース 県内 1 村上56号 最年少三冠王」（熊本日日新聞社）</ref><ref>『熊本日日新聞』2022年12月30日朝刊13頁「2022十大ニュース 県内 1 村上フィーバー 県民栄誉賞も」（熊本日日新聞社）</ref>。また共同通信社が加盟新聞社の編集者等による投票で選んだ（国内）十大ニュースでも、村上の活躍が第8位に選出されている<ref>『熊本日日新聞』2022年12月30日朝刊12頁「2022十大ニュース 国内 8 村上選出 56本塁打と最年少三冠王」（熊本日日新聞社）</ref>。熊本県は同年11月24日、村上に史上11人目となる県民栄誉賞を贈呈することを決め<ref>{{Cite press release |title=祝　三冠王！！日本人選手最多ホームラン！！村上宗隆さんへの県民栄誉賞贈呈決定について |publisher=熊本県 |date=2022-11-24 |url=https://www.pref.kumamoto.jp/uploaded/attachment/201701.pdf |format=PDF |access-date=2024-09-16 |archive-url=https://web.archive.org/web/20240916143939/https://www.pref.kumamoto.jp/uploaded/attachment/201701.pdf |archive-date=2024-09-16}}</ref>、同年12月28日に[[熊本県知事一覧|県知事]]の[[蒲島郁夫]]が[[熊本県庁舎|県庁]]で贈呈式を行った<ref>{{Cite press release |title=村上　宗隆氏への県民栄誉賞贈呈式(熊本県庁) |publisher=熊本県 |url=https://www.pref.kumamoto.jp/soshiki/2/158892.html |date=2022-12-28 |access-date=2024-09-16 |archive-url=https://web.archive.org/web/20240916143930/https://www.pref.kumamoto.jp/soshiki/2/158892.html |archive-date=2024-09-16}}</ref>。2024年3月12日には、村上を含めた歴代受賞者11人の手形・レリーフが熊本県庁舎本館1階ロビーに設置されている<ref>{{Cite web ja |url=https://www3.nhk.or.jp/lnews/kumamoto/20240312/5000021490.html |title=熊本 県民栄誉賞 歴代受賞者の手形が完成 除幕式で披露 |website=熊本 NEWS WEB |publisher=NHK熊本放送局 |date=2024-03-12 |access-date=2024-09-16 |archive-url=https://web.archive.org/web/20240916144552/https://www3.nhk.or.jp/lnews/kumamoto/20240312/5000021490.html |archive-date=2024-09-16}}</ref>。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{| {{年度別打撃成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{By2|2018}}
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[東京ヤクルトスワローズ|ヤクルト]]
+|6||14||12||1||1||0||0||1||4||2||0||0||0||0||2||0||0||5||0||.083||.214||.333||.548
+|-
+|style="text-align:center;"|{{By2|2019}}
+|'''143'''||593||511||76||118||20||0||36||246||96||5||4||0||3||74||5||5||'''184'''||9||.231||.332||.481||.814
+|-
+|style="text-align:center;"|{{By2|2020}}
+|'''120'''||515||424||70||130||30||2||28||'''248'''||86||11||5||0||1||'''87'''||'''12'''||3||'''115'''||8||.307||'''.427'''||'''.585'''||'''1.012'''
+|-
+|style="text-align:center;"|{{By2|2021}}
+|'''143'''||'''615'''||500||82||139||27||0||'''39'''||'''283'''||112||12||7||0||3||'''106'''||6||6||133||12||.278||.408||.566||.974
+|-
+|style="text-align:center;"|{{By2|2022}}
+|141||'''612'''||487||'''114'''||155||21||1||'''56'''||'''346'''||'''134'''||12||7||0||0||'''118'''||'''25'''||7||128||7||'''.318'''||'''.458'''||'''.710'''||'''1.168'''
+|-
+|style="text-align:center;"|{{By2|2023}}
+|140||597||496||76||127||28||0||31||248||84||5||3||0||4||90||4||7||'''168'''||6||.256||.375||.500||.875
+|-
+|style="text-align:center;"|{{By2|2024}}
+|'''143'''||610||500||82||122||13||1||'''33'''||236||'''86'''||10||5||0||1||'''105'''||9||4||'''180'''||6||.244||.379||.472||.851
+|-
+|style="text-align:center;"|{{By2|2025}}
+|56||224||187||34||51||7||0||22||124||47||4||2||0||3||32||3||2||64||1||.273||.379||.663||1.043
+|-
+|style="text-align:center;"|{{By2|2026}}
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[シカゴ・ホワイトソックス|CWS]]
+|127||553||454||82||94||16||1||35||217||77||1||3||0||1||92||0||6||196||3||.207||.347||.478||.825
+|-
+!colspan="2"|[[日本野球機構|NPB]]：8年
+|892||3780||3117||535||843||146||4||246||1735||647||59||33||0||15||614||64||34||977||49||.270||.394||.557||.951
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：1年
+|127||553||454||82||94||16||1||35||217||77||1||3||0||1||92||0||6||196||3||.207||.347||.478||.825
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+! 年<br /><br />度 !! [[年齢|年<br /><br />齢]] !! リ<br />｜<br />グ !! 打<br /><br />率 !! 安<br /><br />打 !! 本<br />塁<br />打 !! 打<br /><br />点 !! 盗<br /><br />塁 !! 出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|2018|| 18 || rowspan="8" | [[セントラル・リーグ|セ・リーグ]]
+| - || - || - || - || - || - || - || - 
+|-
+|'''2019'''|| 19 || - || - || style="background:#cc9966;" | 3位 ||style="background:#cc9966;" | 3位 || - || - || 10位 || - 
+|-
+|'''2020'''|| 20 || 5位 || 5位 || style="background:silver;" | 2位 || style="background:silver;" | 2位 || 8位 || style="background:gold;" | 1位 || style="background:gold;" | 1位 || style="background:gold;" | 1位
+|-
+|style="background:gold;"|'''2021'''|| 21 || - || 8位 || style="background:gold;" | 1位 || style="background:silver;" | 2位 || 7位 || style="background:silver;" | 2位 || style="background:silver;" | 2位 || style="background:silver;" | 2位
+|-
+|style="background:gold;"|'''2022'''||'''22'''|| style="background:gold;" | 1位 || 4位 || style="background:gold;" | 1位 || style="background:gold;" | 1位 || 8位 || style="background:gold;" | 1位 || style="background:gold;" | 1位 || style="background:gold;" | 1位
+|-
+|'''2023'''|| 23 || - || - || style="background:silver;" | 2位 || 4位 || - || 4位 || 5位 || 4位
+|-
+|'''2024'''|| 24 || - || - || style="background:gold;" | 1位 || style="background:gold;" | 1位 || - || style="background:#cc9966;" | 3位 || 6位 || 4位
+|-
+|2025|| 25 || - || - || style="background:#cc9966;" | 3位 || - || - || - || - || -
+|-
+|'''2026'''
+|26
+|[[アメリカン・リーグ|ア・リーグ]]
+| -
+| -
+|5位
+| -
+| -
+| -
+|9位
+|10位
+|}
+* '''太字年度'''は規定打席到達年度、背景色金色は[[最優秀選手 (日本プロ野球)|最優秀選手賞（MVP）]]受賞年度、'''太字年齢'''は[[三冠 (野球)#NPB|三冠王]]達成年齢
+* - は10位未満（打率、出塁率は規定打席未到達の場合も-と表記）
+* NPBにおける打撃タイトルは、首位打者、最多本塁打、最多打点、最多盗塁、最多安打、最高出塁率
+
+=== ポストシーズン打撃成績 ===
+{| <onlyinclude>class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align: center;"
+!年<br /><br />度!!style="width:6%"|球<br /><br />団!![[メジャーリーグベースボールのポストシーズン|シ<br />リ<br />｜<br />ズ]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S</onlyinclude>
+|-
+|rowspan="2" style="text-align: center;"|[[2026年のシカゴ・ホワイトソックス|2026]]
+|rowspan="2" style="text-align: center; white-space:nowrap;"|CWS
+|style="text-align:center;"|[[2026年のアメリカンリーグワイルドカードシリーズ|ALWC]]
+|2||10||8||2||1||0||0||0||1||1||0||0||0||1||1||0||0||5||0||.125||.200||.125||.325
+|-
+|style="text-align:center;"|[[2026年のアメリカンリーグディビジョンシリーズ|ALDS]]
+|5||21||19||1||4||0||0||1||7||4||1||0||0||0||2||0||0||11||0||.211||.286||.368||.654
+|-
+!colspan="3"|出場：1回
+|7||31||27||3||5||0||0||1||8||5||1||0||0||1||3||0||0||16||0||.185||.258||.296||.554
+|}
+* 2026年度シーズン終了時
+
+=== オリンピックでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em"
+!年<br /><br />度!!style="width:6%"|代<br /><br />表!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|style="text-align:center;"|[[2020年東京オリンピックの野球競技|2021]]
+|rowspan="1" style="text-align:center"|[[野球日本代表|日本]]
+|5||19||15||6||5||0||0||1||8||3||0||1||0||0||4||2||0||6||0||.333||.474||.533||1.007
+|}
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em"
+!年<br /><br />度!!style="width:6%"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|style="text-align:center;"|[[2023 ワールド・ベースボール・クラシック|2023]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan/2023?position=3B |title=2023 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-18 |language=en}}</ref>
+|rowspan="2" style="text-align:center;"|[[野球日本代表|日本]]
+|'''7'''||33||26||6||6||3||0||1||12||6||0||0||0||1||6||1||0||'''13'''||1||.231||.364||.462||.825
+|-
+|style="text-align:center;"|[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan?position=1B |title=2026 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-18 |language=en}}</ref>
+|5||22||19||4||4||0||0||1||7||5||1||0||0||0||2||0||0||5||0||.211||.286||.368||.654
+|}
+* '''太字'''は大会最高
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[一塁手|一塁]]!!colspan="6"|[[三塁手|三塁]]!!colspan="6"|[[外野手|外野]]
+|-style="line-height:1.25em; text-align:center;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2018
+|rowspan="8" style="text-align:center; white-space:nowrap;"|ヤクルト
+|colspan="6" {{Sdash}} ||3||0||7||1||2||.875||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2019
+|124||949||60||5||92||.995||28||18||42||10||3||.857||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2020
+|94||640||51||6||49||.991||54||30||84||8||7||.934||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2021
+|19||75||8||0||7||1.000||137||'''96'''||196||'''13'''||17||.957||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2022
+|colspan="6" {{Sdash}} ||'''141'''||'''93'''||232||'''15'''||19||.956||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2023
+|3||4||1||0||0||1.000||'''139'''||'''115'''||'''213'''||'''22'''||'''22'''||.937||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2024
+|15||24||1||0||4||1.000||'''141'''||'''83'''||'''212'''||15||'''20'''||.952||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2025
+|8||22||0||0||0||1.000||53||38||61||5||4||.952||1||4||0||0||0||1.000
+|-
+|style="text-align:center;"|2026
+|rowspan="1" style="text-align: center; white-space:nowrap;"|CWS
+|119||865||62||3||77||.997||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2"|NPB
+|263||1714||121||11||152||.994||696||473||1047||89||94||.945||1||4||0||0||0||1.000
+|-
+!colspan="2"|MLB
+|119||865||62||3||77||.997||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''は同一ポジションでのリーグ最多
+
+=== タイトル ===
+* [[首位打者 (日本プロ野球)|首位打者]]：1回（2022年）
+** 22歳シーズンでの獲得はセ・リーグ史上最年少（2022年）<ref name="sanspo20221003">{{Cite web ja |url=https://www.sanspo.com/article/20221003-4YYUMZL7ZBKEJMSIOIUBS2HNHY/ |title=【データＢＯＸ】三冠王のヤクルト・村上宗隆　本塁打は２位に２６本差、打点は２位に４７点差 |website=サンケイスポーツ |date=2022-10-03 |accessdate=2022-10-15}}</ref>
+* [[最多本塁打 (日本プロ野球)|本塁打王]]：3回（2021年、2022年、2024年）
+** 21歳シーズンでの獲得はセ・リーグ史上最年少タイ（2021年）<ref name="nikkansports20211225">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112250000025.html |title=【データ】ヤクルト村上宗隆がつくった「100」の最年少記録３個とは… |website=日刊スポーツ |date=2021-12-25 |accessdate=2022-05-07}}</ref>
+** 2位と26本差は史上最多（2022年）{{R|sanspo20221003}}
+* [[最多打点 (日本プロ野球)|打点王]]：2回（2022年、2024年）
+** 22歳シーズンでの獲得はセ・リーグ史上最年少タイ（2022年）{{Efn2|{{By|1958年}}の[[長嶋茂雄]]、{{By|1962年}}の[[王貞治]]と並び史上最年少タイ{{R|sanspo20221003}}。}}
+** 2位と47打点差は史上最多（2022年）{{R|sanspo20221003}}
+* [[最高出塁率 (日本プロ野球)|最高出塁率]]：2回（2020年、2022年）
+
+=== 表彰 ===
+; NPB
+
+*[[最優秀選手 (日本プロ野球)|最優秀選手]]：2回（2021年、2022年）
+** 21歳シーズンでの受賞はセ・リーグ最年少（2021年）{{R|nikkansports20211215}}
+** 満票受賞は史上7人目9度目、22歳シーズンでの満票受賞は、{{By|1959年}}の[[杉浦忠]]を抜いて史上最年少（2022年）<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221125-XE44GPMHHZIO3ICN6AATVH6MHI/ |title=【ＭＶＰデータＢＯＸ】ヤクルト・村上宗隆が史上７人目の満票　２２歳シーズンの満票は最年少 |website=サンケイスポーツ |date=2022-11-25 |accessdate=2024-03-25}}</ref>
+* [[最優秀新人 (日本プロ野球)|新人王]]（2019年）
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：4回（一塁手部門：2020年、三塁手部門：2021年、2022年、2024年）
+* [[正力松太郎賞]]：1回（特別賞：2022年）
+* コミッショナー特別表彰：1回（特別賞：2022年{{Efn2|三冠王の獲得、5打席連続本塁打、歴代2位となるシーズン56本塁打を讃えて。}}）
+* [[月間MVP (日本プロ野球)|月間MVP]]：5回（打者部門：2020年6・7月{{R|hochi20200812}}<ref>{{Cite web ja |url=https://npb.jp/award/2020/month/win_cl7.html |title=2020年6、7月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-26}}</ref>、2022年6月<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl6.html |title=2022年6月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-26}}</ref>、7月<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl7.html |title=2022年7月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-26}}</ref>、8月<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl8.html |title=2022年8月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-26}}</ref>、2025年8月<ref>{{Cite web ja |url=https://npb.jp/award/2025/month/win_cl8.html |title=2025年8月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 2025年 表彰選手 |website=NPB.jp 日本野球機構 |date=2025-09-10 |accessdate=2025-09-10}}</ref>）
+* [[セ・パ交流戦]] 最優秀選手賞（MVP）：1回（2022年）
+* [[日本選手権シリーズ|日本シリーズ]] SMBCみんなの声援賞：1回（[[2022年の日本シリーズ|2022年]]）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]] 敢闘選手賞：2回（{{NPBオールスター|2022年}}第2戦、{{NPBオールスター|2024年}}第1戦{{R|sponichi20240724}}）
+* オールスターゲーム [[マイナビ]]ドリーム賞：2回（2022年第2戦{{Efn2|このときの賞名は「マイナビ賞」。}}、2024年第1戦{{R|sponichi20240724}}）
+* [[本塁打競争#ホームランダービー（NPBオールスター）|ホームランダービー]] [[日産・リーフ|日産リーフ]]賞：1回（{{NPBオールスター|2021年}}）
+* [[日本プロスポーツ大賞]] 殊勲賞（2022年）<ref>{{Cite web ja |url=https://baseballking.jp/ns/357560/ |title=侍ジャパンの大谷と村上が『日本プロスポーツ大賞』殊勲賞を受賞 |website=ショウアップナイター |date=2023-03-02 |accessdate=2023-04-05}}</ref>
+* [[報知プロスポーツ大賞]] フレッシュ賞（2019年）
+* [[東鉄工業]] presents 燕の下の力持ち賞（2021年3-5月度）<ref>{{Cite tweet |user=ennoshita_YS |number=1399289658006130695 |title=【東鉄工業presents燕の下の力持ち賞 第1回3〜5月度 受賞者発表!】第1回3〜5月度は #村上宗隆 選手に決定!村上選手へお祝いコメントを送ってグッズを当てよう |date=2021-05-31 |accessdate=2021-10-27}}</ref>
+* [[オープンハウスグループ|オープンハウス]] 特別本塁打賞（2022年）<ref>{{Cite web ja |url=https://hochi.news/articles/20221003-OHT1T51226.html?page=1 |title=５６号達成のヤクルト村上宗隆にオープンハウスが１億円の家贈呈！ |website=スポーツ報知 |date=2022-10-03 |accessdate=2022-10-03}}</ref>{{R|hochi20221004}}
+* [[スカパー! ドラマティック・サヨナラ賞|スカパー! サヨナラ賞]]：1回（2025年8月<ref>{{Cite web ja |url=https://npb.jp/award/2025/sayonara/win_8.html#cl |title=2025年8月度「スカパー！サヨナラ賞」受賞選手 {{!}} 2025年 表彰選手 |website=NPB.jp 日本野球機構 |date=2025-09-12 |accessdate=2015-09-12}}</ref>）
+
+; MLB
+
+* [[ルーキー・オブ・ザ・マンス]]：1回（2026年5月）
+
+;
+;
+; その他
+* くまもと夢づくり賞（2021年）<ref>{{Cite web ja |author=伊藤秀樹 |url=https://www.asahi.com/articles/ASP8T5HGZP8TTLVB002.html |title=五輪野球「金」、村上宗隆選手に「くまもと夢づくり賞」 |website=朝日新聞デジタル |publisher=朝日新聞社 |date=2021-08-25 |accessdate=2023-03-22}}</ref>
+* スーツ・オブ・ザ・イヤー2022（スポーツ部門）※プロ野球選手初{{R|suits2022}}
+* 熊本県民栄誉賞（2022年）<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221125-5FPES57HBNPGHF4PEFDP5MFSL4/ |title=ヤクルト・村上宗隆、２年連続のベストナイン　「熊本県民栄誉賞」と合わせ１８冠に |website=サンスポ |date=2022-11-25 |accessdate=2022-11-26}}</ref>
+* [[新語・流行語大賞]] 年間大賞『'''村神様'''』（2022年）
+* 第35回[[DIME (雑誌)#DIMEトレンド大賞|小学館DIMEトレンド大賞]] 話題の人物賞（2022年）<ref>{{Cite press release |和書 |title=「2022 第35回小学館DIMEトレンド大賞」話題の人物賞は「村上宗隆選手」＆「ニューヨーク」、ベストキャラクター賞は「BE:FIRST」＆「壱百満天原サロメ」、トレンド大賞に選ばれたのは？ |publisher=株式会社小学館 |url=https://prtimes.jp/main/html/rd/p/000002001.000013640.html |date=2022-12-14 |accessdate=2022-12-18}}</ref>
+* 熊本市市民栄誉賞（2023年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初出場・初先発出場：2018年9月16日、対[[広島東洋カープ]]22回戦（[[明治神宮野球場]]）、「6番・三塁手」で先発出場
+* 初打席・初安打・初本塁打・初打点：同上、2回裏に[[岡田明丈]]から右越2ラン
+* 初盗塁：2019年5月8日、対[[阪神タイガース]]9回戦（明治神宮野球場）、12回裏に二盗（投手：[[島本浩也]]、捕手：[[梅野隆太郎]]）
+; 節目の記録
+* 100本塁打：2021年9月19日、対広島東洋カープ18回戦（明治神宮野球場）、1回裏に[[高橋昂也]]から右越ソロ ※史上303人目、21歳7か月での達成は史上最年少<ref name="fullcount20210919">{{Cite web ja |url=https://full-count.jp/2021/09/19/post1135087/ |title=「バケモンやろ」「異次元」　ヤクルト村上の史上最年少100号にファン驚愕＆祝福 |website=Full-Count |date=2021-09-19 |accessdate=2021-09-19}}</ref>
+* 150本塁打：2022年8月26日、対[[横浜DeNAベイスターズ]]17回戦（[[横浜スタジアム]]）、6回表に[[大貫晋一]]から右越ソロ ※史上179人目、22歳6か月での達成は史上最年少、プロ5年目での達成は[[清原和博]]以来史上2人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208260001513.html |title=【データ】ヤクルト村上宗隆150号に続き連発　シーズン複数本塁打11度はプロ野球タイ記録 |website=日刊スポーツ |date=2022-08-26 |accessdate=2022-08-26}}</ref>
+* 200本塁打：2024年5月15日、対広島東洋カープ6回戦（[[松山中央公園野球場|坊っちゃんスタジアム]]）、8回裏に[[矢崎拓也]]から右中間越ソロ ※史上115人目、24歳3か月での達成は史上最年少<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/15/kiji/20240515s00001173373000c.html |title=ヤクルト・村上宗隆　清原超え最年少200号!　日本人歴代4位のスピード達成　王手から35打席目 |website=スポーツニッポン |date=2024-05-15 |accessdate=2024-05-15}}</ref>
+; その他の記録
+* [[三冠 (野球)#NPB|三冠王]]：1回（2022年）※{{By|2004年}}の[[松中信彦]]以来18年ぶり、史上8人目12度目
+** 令和初、平成生まれ初
+** 22歳シーズンでの達成は史上最年少<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221003-4YYUMZL7ZBKEJMSIOIUBS2HNHY/ |title=【データＢＯＸ】三冠王のヤクルト・村上宗隆　本塁打は２位に２６本差、打点は２位に４７点差 |website=サンケイスポーツ |date=2022-10-03 |accessdate=2024-03-25}}</ref>
+** 56本塁打は三冠王最多記録
+** 2桁盗塁は三冠王史上初<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210030001352.html |title=【データ】ヤクルト村上宗隆、記録ずくめの史上最年少３冠王　２桁盗塁、本塁打最大差、犠飛ゼロ |website=日刊スポーツ |date=2022-10-03 |accessdate=2022-11-02}}</ref>
+* [[初打席本塁打]]：2018年9月16日、対広島東洋カープ22回戦（明治神宮野球場）、2回裏に[[岡田明丈]]から ※史上64人目
+* 19歳6か月でのサヨナラ本塁打：2019年8月12日、対横浜DeNAベイスターズ19回戦（明治神宮野球場）、9回裏に[[山﨑康晃]]から中越逆転サヨナラ2ラン ※史上最年少<ref>{{Cite web ja |url=https://hochi.news/articles/20190812-OHT1T50186.html?page=1 |title=【ヤクルト】１９歳６か月村上が史上最年少サヨナラアーチ「不思議な感じですね」 |website=スポーツ報知 |date=2019-08-12 |accessdate=2022-01-23}}</ref>
+* 高卒2年目以内シーズン36本塁打：2019年 ※[[中西太]]と並び史上最多タイ
+* 高卒2年目以内シーズン96打点：同上 ※史上最多
+* シーズン184三振：同上 ※セ・リーグ最多および日本人最多
+* 1イニング3盗塁（サイクルスチール）：2020年11月5日、対阪神タイガース24回戦（[[阪神甲子園球場]]）、2回表に記録（投手：[[西勇輝]]、捕手：梅野隆太郎）※史上17人目{{R|nikkan20201115}}
+* 2度目の初回4番打者の満塁本塁打：2022年6月23日、対[[中日ドラゴンズ]]11回戦（[[ナゴヤドーム|バンテリンドーム ナゴヤ]]）、1回表に[[岡野祐一郎]]から ※初回4番打者の満塁本塁打としてはセ・リーグ史上13度目、複数回の達成はセ・リーグ史上2人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/23/kiji/20220623s00001173528000c.html |title=ヤクルト村上「外野フライでも」が今季4本目の満塁弾　「4番の初回満塁弾」複数回達成はセ2人目 |website=スポニチアネックス |date=2022-06-23 |accessdate=2023-02-24}}</ref>
+* 21歳シーズンでの100打点：同上 ※史上最年少{{R|nikkansports20211225}}
+* 21歳シーズンでの100四球：同上 ※史上最年少{{R|nikkansports20211225}}
+* 5年連続左方向へ2桁本塁打：2019年 - 2023年 ※左打者史上初{{R|nikkansports20211225}}
+* 2試合連続[[満塁本塁打]]：2022年5月6日 - 7日、対[[読売ジャイアンツ]]7回戦、3回表に[[堀田賢慎]]から。対読売ジャイアンツ8回戦、3回表に[[マット・シューメーカー]]から（[[東京ドーム]]）※史上9人目<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/466174 |title=【ヤクルト】村上宗隆が2試合連続の満塁弾 プロ野球史上９人目 セでは藤村富美男、タイロン・ウッズに次ぐ3人目 |website=中日スポーツ |date=2022-05-07 |accessdate=2022-05-07}}</ref>
+* 月間9度の[[勝利打点]]：2022年6月 ※2リーグ制以降最多<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206280001180.html |title=【データ】ヤクルト村上宗隆が月間12本塁打の自身新記録、月間９度Ｖ打点は巨人小笠原抜き最多 |website=日刊スポーツ |date=2022-06-28 |accessdate=2022-06-28}}</ref>
+* 月間5度の1試合複数本塁打：同上 ※※史上3人目、歴代2位タイ、球団記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206290001019.html |title=【ヤクルト】破竹の13カード連続勝ち越し！山田哲人15号先制弾、村上宗隆３戦連発28＆29号 |website=日刊スポーツ |date=2022-06-29 |accessdate=2022-06-29}}</ref>
+* 5打席連続本塁打：2022年7月31日 - 8月2日、対阪神タイガース16回戦（阪神甲子園球場）、7回表に[[渡邉雄大]]、9回表に[[岩崎優]]、11回表に[[石井大智]]から、対中日ドラゴンズ14回戦（明治神宮野球場）、1回裏と3回裏に[[柳裕也]]から ※史上最多{{R|daily20220802}}
+* 14打席連続出塁：2022年8月26日 - 28日 ※史上5人目、歴代2位タイ、球団記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208290000151.html |title=【データ】ヤクルト村上宗隆、“赤鬼”マニエル超え14打席連続出塁　連続安打記録も視野 |website=日刊スポーツ |date=2022-08-29 |accessdate=2022-10-15}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208300000524.html |title=【ヤクルト】村上宗隆、連続打席出塁記録が「14」でストップ　日本記録に惜しくも届かず |website=日刊スポーツ |date=2022-08-30 |accessdate=2022-10-15}}</ref>
+* シーズン50本塁打：2022年 ※史上10人目15度目、日本人選手では2002年の[[松井秀喜]]以来史上6人目、119試合目での到達は史上3番目の早さ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202209020000689.html |title=【ヤクルト】村上宗隆50号！　02年松井秀喜以来の日本選手大台到達　22歳は王貞治超え最年少 |website=日刊スポーツ |date=2022-09-02 |accessdate=2022-09-02}}</ref>
+** シーズン56本塁打：同上 ※歴代2位、日本人最多<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221003-VUI3C25B3NOQ5FYJUNMJM3TFQU/ |title=ヤクルト・村上宗隆が５６号！　日本選手のシーズン本塁打記録を更新　出場１４試合６１打席ぶりの一発 |website=サンケイスポーツ |date=2022-10-03 |accessdate=2022-10-15}}</ref>
+* シーズン134打点：同上 ※歴代11位タイ、NPB左打者最多タイ{{Efn2|{{By|1985年}}の[[ランディ・バース]]に並ぶ。日本人左打者では{{By|1949年}}の[[川上哲治]]の129打点を更新。}}<ref>{{Cite web ja |url=https://npb.jp/bis/history/ssb_rbi.html |title=歴代最高記録 打点 【シーズン記録】 |website=NPB.jp 日本野球機構 |date= |accessdate=2025-01-21}}</ref>
+* シーズン1試合複数本塁打 12回：同上 ※史上最多<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/09/13/kiji/20220913s00001173544000c.html |title=ヤクルト村上　記録ずくめの55号3ラン！王貞治の日本選手最多記録に並んだ　歴代最多12回目マルチ弾 |website=スポーツニッポン |date=2022-09-13 |accessdate=2022-10-15}}</ref><ref>『2023年 セントラル・リーグ グリーンブック』2023年3月24日発行監修：日本野球機構、発行：株式会社アドサービス、編集協力：ベースボール・マガジン社、55頁「現役打者・投手の初項目・各種記録」</ref>
+* シーズン満塁本塁打 4本：同上 ※史上8人目9度目、歴代2位タイ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/23/kiji/20220623s00001173572000c.html |title=ヤクルト・村上「満塁ホームラン」がトレンド入り　ネット絶賛「さすが日本の4番」「6月で4本目って…」 |website=スポーツニッポン |date=2022-06-23 |accessdate=2022-10-15}}</ref>
+* 3か月連続月間MVP（打者）：同上 ※[[アレックス・ラミレス]]、[[山田哲人]]に並び史上最多タイ<ref>{{Cite web ja |url=https://full-count.jp/2022/09/07/post1277486/ |title=ヤクルト村上、史上3人目の3か月連続月間MVP　8月驚異の打率.440＆12HRで7年ぶり快挙 |website=Full-Count |date=2022-09-07 |accessdate=2022-10-22}}</ref>
+* 3年連続最多四球：2020年 - 2022年 ※[[王貞治]]、[[落合博満]]に次ぐセ・リーグ歴代3位タイ
+* シーズン180三振以上を複数回記録：2019年、2024年 ※[[ラルフ・ブライアント]]以来2人目、日本人史上初
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：4回（{{NPBオールスター|2019年|2021年|2022年|2024年}}）
+* 神宮での100本塁打：2024年5月3日 ※史上7人目、史上最年少（24歳3か月）
+* 同一球場での史上最年少100本塁打：同上 ※24歳3か月
+
+==== MLB ====
+; 初記録
+* 初出場・初先発出場：2026年3月26日、対[[ミルウォーキー・ブルワーズ]]1回戦（[[アメリカンファミリー・フィールド]]）、「6番・一塁手」で先発出場<ref>{{Cite web |title=村上宗隆 開幕戦に「6番・一塁」で先発デビューへ ブルワーズと対戦 |url=https://www.sponichi.co.jp/baseball/news/2026/03/27/kiji/20260327s00001007026000c.html |website=スポニチ Sponichi Annex |access-date=2026-03-26 |language=ja}}</ref>
+* 初打席：同上、2回表に[[ジェイコブ・ミジオロウスキー]]から四球<ref>{{Cite web |title=村上宗隆 メジャー初打席は四球 ブルワーズ剛腕ミジオロウスキーの160キロ前後の直球に豪快空振りも |url=https://www.sponichi.co.jp/baseball/news/2026/03/27/kiji/20260327s00001007028000c.html |website=スポニチ Sponichi Annex |access-date=2026-03-26 |language=ja}}</ref>
+* 初安打・初本塁打・初打点：同上、9回表に[[ジェイク・ウッドフォード]]から右越ソロ ※初出場試合での初本塁打は日本人史上6人目、この記録の日米での達成は史上初<ref>{{Cite web |title=【MLB】ホワイトソックス・村上宗隆、日米デビュー戦での初本塁打は史上初の快挙！ ヤクルト時代は1年目に初打席初安打初本塁打 |url=https://www.sanspo.com/article/20260327-BOQXNVM4RZK7ZDAW7DUSWOQJOU/ |website=サンスポ |date=2026-03-27 |access-date=2026-03-27 |language=ja}}</ref>
+* 初盗塁：2026年5月27日、対[[ミネソタ・ツインズ]]3回戦（[[レート・フィールド]]）、6回裏に二盗（投手：[[エリック・オージー]]、捕手：[[アレックス・ジャクソン (野球)|アレックス・ジャクソン]]）<ref>{{Cite web|title=村上宗隆、３戦連続20号にメジャー初盗塁「日本とスチールの仕方が違う」／一問一答 - ＭＬＢ|url=https://www.nikkansports.com/baseball/mlb/news/202605280000397.html|website=日刊スポーツ|access-date=2026-05-28|language=ja|last=}}</ref>
+
+; その他の記録
+* 初出場試合から3試合連続本塁打：2026年3月29日 ※日本人史上初<ref>{{Cite web |title=【MLB】ホワイトソックス・村上宗隆、日本選手初のデビュー3戦連発も「全く気にしていない」「課題が明確に出ているほうがすごくいい」／一問一答 |url=https://www.sanspo.com/article/20260330-WM5OFFPJBVM6LC6PWZK3R5F5YY/ |website=サンスポ |date=2026-03-30 |access-date=2026-03-30 |language=ja}}</ref>
+* 打球角度48度の高軌道本塁打：2026年4月27日、対[[ロサンゼルス・エンゼルス]]1回戦（レート・フィールド）、7回裏に[[ドリュー・ポメランツ]]から右中間越3ラン ※日本人史上初{{R|sponichi20260429}}
+* 日本人選手通算1000号本塁打：2026年5月1日、対[[サンディエゴ・パドレス]]1回戦（[[ペトコ・パーク]]）、2回表に[[ヘルマン・マルケス]]から右中間越2ラン{{R|nikkansports20260502}}
+* 初出場から最初の14本の長打がすべて本塁打：2026年5月4日（15本目は二塁打だった） ※史上最多<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=113977 |title=村上宗隆の“異例すぎる記録”にピリオド…「1900年以降で最長」米記者が注目「彼にボールを渡してくれ」 |website=THE DIGEST |publisher=日本スポーツ企画出版社 |date=2026-05-05 |access-date=2026-05-05}}</ref>
+* 8カード連続、初戦本塁打：2026年5月8日（2026年5月13日、ロイヤルズとの3連戦の初戦で本塁打を打てなかったので、記録は途絶えた）。※史上最多{{R|mlbstats20260508}}
+* 5月末までの20号本塁打：2026年5月27日、対ミネソタ・ツインズ3回戦（レート・フィールド）、7回裏に{{仮リンク|トラビス・アダムズ|en|Travis Adams}}から左中間越ソロ ※新人史上最多{{R|fullcount20260528}}
+* MLBオールスターゲーム選出:1回　(2026年) ※[[バイロン・バクストン]]の負傷による代替選出<ref>{{Cite web ja |url=https://www.mlb.com/ja/news/murakami-returns-to-white-sox-selected-for-all-star-and-derby |title=村上宗隆、42日ぶり復帰　球宴＆本塁打競争のダブル選出 |website=MLB.com |publisher=MLB |date=2026-07-11 |access-date=2026-10-07}}</ref>
+* MLBホームランダービー出場:1回　(2026年) <ref>{{Cite web ja |url=https://www.mlb.com/ja/news/murakami-returns-to-white-sox-selected-for-all-star-and-derby |title=村上宗隆、42日ぶり復帰　球宴＆本塁打競争のダブル選出 |website=MLB.com |publisher=MLB |date=2026-07-11 |access-date=2026-10-07}}</ref>
+
+==== NPB/MLB通算 ====
+* 250本塁打：2026年4月4日、[[トロント・ブルージェイズ]]1回戦（レート・フィールド）、6回裏に[[ブレンドン・リトル]]から中越2ラン（NPB：246、MLB：4）<ref>{{Cite web |title=村上宗隆が日米通算250号! 先制犠飛に続き逆転4号2ランにほえた 岡本和真との「日本人4番対決」 |url=https://www.sponichi.co.jp/baseball/news/2026/04/05/kiji/20260405s00001007054000c.html |website=スポニチ Sponichi Annex |date=2026-04-05 |access-date=2026-04-06 |language=ja}}</ref>
+* 1000試合出場：2026年9月6日、対ミネソタ・ツインズ13回戦（レート・フィールド）、「3番・一塁手」で先発出場（NPB：892、MLB：108）
+
+=== 背番号 ===
+* '''55'''（2018年{{R|nikkansports20171112}} - 2025年）
+* '''5'''（2026年{{R|mlb20251221}} - ）
+
+=== 代表歴 ===
+* [[2020年東京オリンピックの野球競技・日本代表|2020年オリンピック野球日本代表]]
+* [[2023 ワールド・ベースボール・クラシック 日本代表]]
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+== 出演 ==
+=== CM ===
+* [[富士フイルム]]「お正月を写そう♪2023 チェキ・村神様と初詣」編（2022年12月29日 - 2023年）- [[広瀬すず]]、[[横浜流星]]と共演<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221226-AUXJARCMSRPNLO3RGPDYVHFZTI/ |title=ヤクルト・村上宗隆がCMデビュー　初対面の広瀬すずは「顔が小っちゃくてかわいいな」　富士フイルム「お正月を写そう♪」で共演 |website=サンスポ |publisher=株式会社産経デジタル |date=2022-12-26 |accessdate=2022-12-26}}</ref>
+* [[ByteDance]] ビジネスツール最終進化形 Lark「かっ飛ばせ、あたらしい時代へ」篇（2023年1月25日 - 2月7日）<ref>{{Cite web ja |author=ByteDance株式会社 Larkチーム |url=https://prtimes.jp/main/html/rd/p/000000021.000054814.html |title=新時代のビジネスツール最終進化形「Lark」。未来を切り開く ヤクルト村上宗隆選手出演の新CMを1月25日(水)より放映 |website=PR TIMES |date=2023-01-25 |accessdate=2023-01-30}}</ref>
+* [[ユニクロ]] 『感動ジャケット/パンツ×侍ジャパン 「世界に、感動を。」』（2023年2月16日 - ）- [[伊藤大海 (野球)|伊藤大海]]、[[今永昇太]]、[[甲斐拓也]]、[[源田壮亮]]、[[山田哲人]]と共演<ref>{{Cite web ja |author=F.M.J.magazine編集部 |url=https://fashionmarketingjournal.com/2023/02/uniqlo-samuraijapancm.html |title=ユニクロ、野球日本代表「侍ジャパン」が出演するウェブCMを公開。カスタムオーダーで体型にフィットしたセットアップ姿を披露 |website=FMJ |date=2023-02-16 |accessdate=2023-11-25}}</ref>
+* [[ヤクルト本社|ヤクルト]]「[[ヤクルト|Yakult1000]]」（2023年3月23日 - ）<ref>{{Cite web ja |url=https://www.yakult.co.jp/news/article.php?num=1580 |title=東京ヤクルトスワローズ 村上宗隆選手が出演！「Yakult（ヤクルト）1000」の新テレビCMがスタート！！ |website=ヤクルト本社 |date=2023-03-22 |accessdate=2024-05-18}}</ref>
+* [[オープンハウスグループ]]「その日々を最高の通過点に。スウィング篇」（2024年4月1日 - ）<ref>{{Cite web ja |url=https://www.yakult-swallows.co.jp/news/detail/29484 |title=4月1日（月）よりオープンハウスグループ企業CMに村上選手が出演！〜OPEN HOUSE GROUP「O-EN HOUSE PROJECT」のアンバサダーにも就任〜 |website=東京ヤクルトスワローズ |date=2024-03-28 |accessdate=2024-07-27}}</ref>
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|4}}
+
+== 関連項目 ==
+* [[熊本県出身の人物一覧]]
+* [[東京ヤクルトスワローズの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 M]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Munetaka Murakami}}
+* {{Sports links}}
+{{BASEBALLstats |brjpn=muraka000mun |cube=217952}}
+{{NPB|41845136}}
+* [https://sp.baseball.findfriends.jp/player/20000004/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|munetaka55ys}}
+* {{Instagram|ys_munetaka55}}
+* {{TikTok|munetakamurakami|munemurakami}}
+
+{{シカゴ・ホワイトソックス}}
+{{Navboxes|title=業績|list1=
+{{日本プロ野球打撃三冠達成者}}
+{{正力松太郎賞}}
+{{セントラル・リーグMVP}}
+{{セントラル・リーグ新人王}}
+{{セントラル・リーグ首位打者}}
+{{セントラル・リーグ最高出塁率}}
+{{セントラル・リーグ本塁打王}}
+{{セントラル・リーグ打点王}}
+{{セントラル・リーグ ベストナイン|ポジ1=一塁手|ポジ2=三塁手|2020|2021|2022|2024}}
+{{日本プロ野球交流戦MVP}}
+{{報知プロスポーツ大賞受賞者-フレッシュ賞}}
+{{歴代の新語・流行語大賞の受賞者 (年間大賞選定以後・2011-2030)}}
+}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表
+|titlestyle =background:#003; color:#fff
+|list1=
+{{2020年東京オリンピック野球日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{東京ヤクルトスワローズ2017年ドラフト指名選手}}
+{{NHK紅白歌合戦審査員}}
+{{Normdaten}}
+{{リダイレクトの所属カテゴリ
+|header=この記事は以下のカテゴリでも参照できます
+|redirect1= 肥後のベーブ・ルース
+|1-1= 人物の愛称
+|1-2= 野球の愛称
+|redirect2= 村神様
+|2-1= 人物の愛称
+|2-2= 野球の愛称
+|2-3= 流行語
+}}
+
+{{デフォルトソート:むらかみ むねたか}}
+[[Category:村上宗隆|*]]
+[[Category:日本の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:九州学院高等学校出身の野球選手]]
+[[Category:東京ヤクルトスワローズ及びその前身球団の選手]]
+[[Category:シカゴ・ホワイトソックスの選手]]
+[[Category:最優秀選手 (NPB)]]
+[[Category:セントラル・リーグ最優秀新人 (NPB)]]
+[[Category:首位打者 (NPB)]]
+[[Category:本塁打王 (NPB)]]
+[[Category:打点王 (NPB)]]
+[[Category:最高出塁率 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:日本のオリンピック金メダリスト]]
+[[Category:野球のオリンピックメダリスト]]
+[[Category:2020年東京オリンピックのメダリスト]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:NHK紅白歌合戦審査員]]
+[[Category:熊本県出身のスポーツ選手]]
+[[Category:熊本市出身の人物]]
+[[Category:2000年生]]
+[[Category:存命人物]]

@@ -1,0 +1,501 @@
+{{Infobox baseball player
+| 選手名 = 秋山 翔吾
+| 所属球団 = 広島東洋カープ
+| 背番号 = 9
+| 画像 = Shogo AKIYAMA CARP 9 20220713.jpg
+| 画像説明 = 2022年7月13日 [[MAZDA Zoom-Zoom スタジアム広島|マツダスタジアム]]
+| 画僧サイズ = 280
+| 国籍 = {{JPN}}
+| 出身地 = [[神奈川県]][[横須賀市]]
+| 生年月日 = {{生年月日と年齢|1988|4|16}}
+| 没年月日 = 
+| 身長 = 186
+| 体重 = 86
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[外野手]]
+| プロ入り年度 = {{NPBドラフト|2010}}
+| ドラフト順位 = ドラフト3位
+| 初出場 = NPB / 2011年4月12日<br />MLB / 2020年7月24日
+| 最終出場 = MLB / 2021年9月16日
+| 年俸 = 1億3000万円（2026年）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/team/koukai-carp.html |title=広島 - 契約更改 - プロ野球 |website=日刊スポーツ |date= |accessdate=2026-02-15}}</ref>
+| 経歴 = 
+* [[横浜創学館高等学校]]
+* [[八戸学院大学硬式野球部|八戸大学]]
+* [[埼玉西武ライオンズ]] (2011 - 2019)
+* [[シンシナティ・レッズ]] (2020 - 2021)
+* [[広島東洋カープ]] (2022 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = 
+| WBC = [[2017 ワールド・ベースボール・クラシック|2017年]]
+| プレミア12 = [[2015 WBSCプレミア12|2015年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}<!--
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalBronze|[[2017 ワールド・ベースボール・クラシック|2017]]}}　WBCに3位はないです -->
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalBronze|[[2015 WBSCプレミア12|2015]]}}
+{{MedalBottom}}
+'''秋山 翔吾'''（あきやま しょうご、[[1988年]][[4月16日]] - ）は、[[神奈川県]][[横須賀市]]出身<ref>{{Cite web ja |url=http://m.mlb.com/player/673451/shogo-akiyama |title=Shogo Akiyama Stats, Fantasy & News |website=MLB.com |date= |accessdate=2018-09-12}}</ref>の[[プロ野球選手]]（[[外野手]]）。右投左打。[[広島東洋カープ]]所属。
+
+[[日本野球機構|日本プロ野球]]におけるシーズン最多安打記録（216本・{{By|2015年}}）保持者{{R|nikkansports20151001}}。
+
+== 経歴 ==
+=== プロ入り前 ===
+2歳で[[野球]]を始め、1995年の卒園文集には「やきゅうせんしゅになりたいです。[[イチロー|いちろう（イチロー）]]みたいにひっとうちたいです。」と書いていた<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/garticle.html?id=20151001-OHT1I50012 |title=野球個別 : フォトニュース |website=スポーツ報知 |date=2015-10-01 |accessdate=2015-10-03 |archiveurl=https://web.archive.org/web/20151002175748/https://www.hochi.co.jp/baseball/garticle.html?id=20151001-OHT1I50012 |archivedate=2015-10-02}}</ref><ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20151001-OHT1T50008.html |title=【西武】秋山５安打で日本最多「２１４」イチ超えマートン並んだ |website=スポーツ報知 |date=2015-10-01 |accessdate=2015-10-03 |archiveurl=https://web.archive.org/web/20151002195553/https://www.hochi.co.jp/baseball/npb/20151001-OHT1T50008.html |archivedate=2015-10-02}}</ref>。[[横須賀市立大津小学校]]に入学した小学1年からソフトボールチームの「大津スネークス」に入部。コンマ1秒でも早く一塁へ到達するよう右投げ左打ちに変更。左打ちのフォームは父親から指導された。父親の指導は厳しく、小学生時点で大津中学校の陸上部に入部し中学生と一緒に陸上の練習をしていた。「湘南武山フェニックス」では[[投手]]、[[捕手]]、[[内野手]]、[[外野手]]として活躍し2000年に卒団。小学校卒業文集のタイトルは「プロ野球選手を目指して」。[[横須賀市立大津中学校]]時代は横浜金沢シニアに所属していた。更に陸上部にも所属し、脚力を磨いた。
+
+[[横浜創学館高等学校]]では1年時からレギュラーとなるも、3年夏は県ベスト8で敗退し甲子園出場は無かった。秋山は全国的には無名であったもののドラフト候補にもその名前が挙げられていた。同高の同期に[[北野洸貴]]がおり、秋山の2学年先輩には後にプロでもチームメイトとなる[[坂田遼]]がいた。
+
+高校卒業後は[[八戸学院大学|八戸大学]]（現八戸学院大学）へ進学し、[[北東北大学野球連盟]]に加盟している[[八戸学院大学硬式野球部|硬式野球部]]へ入部する。大学では1年時の春からレギュラーとなり春秋連続でベストナインを受賞。4年時の春は4番打者を務め勝負強い打撃で打率.486、14打点を記録。優秀選手賞、首位打者、最多打点、ベストナインの4冠に輝いた。大学の同期には[[塩見貴洋]]、1学年後輩には[[田代将太郎]]がいた。
+
+{{By|2010年}}10月28日に行われた[[2010年度新人選手選択会議 (日本プロ野球)|プロ野球ドラフト会議]]にて[[埼玉西武ライオンズ]]から3巡目で指名を受け入団<ref>{{Cite web ja |url=https://www.seibulions.jp/news/detail/3616.html |title=2010年 ドラフト会議開催！ |website=埼玉西武ライオンズ |date=2010-10-28 |accessdate=2025-07-05}}</ref>。背番号は'''55'''。
+
+=== 西武時代 ===
+[[ファイル:Syogo akiyama.jpg|サムネイル|2011年7月5日]]
+'''{{By|2011年}}'''は、球団の新人外野手としては[[岡村隆則]]以来30年ぶりとなる開幕スタメンを迎え「9番・[[右翼手]]」で出場、翌日の2戦目にはプロ初安打初打点を記録し、3安打を打った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/04/13/kiji/K20110413000622950.html |title=ドラ３秋山　プロ初安打初打点「みなさんのおかげ」 |website=スポーツニッポン |date=2011-04-13 |accessdate=2024-07-13}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/110413/bsg1104132105003-n1.htm |title=西武のルーキー・秋山、プロ初打点＆猛打賞 |website=サンケイスポーツ |date=2011-04-13 |accessdate=2011-04-17 |archiveurl=https://web.archive.org/web/20110416220720/https://www.sanspo.com/baseball/news/110413/bsg1104132105003-n1.htm |archivedate=2011-04-16}}</ref>。同年の新人選手の中で、公式戦で最初に安打を打った。しかし、開幕直後こそ調子がよかったもののその後不振に陥り二軍落ちを経験してしまう。7月中盤に再昇格後は当初は右翼手として、[[栗山巧]]が怪我の影響で左翼手にコンバートされた後は中堅手のレギュラーとして固定され、広い守備範囲と強肩を活かした守備面での活躍が目立った。打撃では主に9番あるいは7番を打ち.232と低打率だったが、9月の月間MVP候補にノミネートされるなど8月以降は好調であった。
+
+'''{{By|2012年}}'''は、開幕レギュラーが期待されたが、右大腿部の故障で開幕を二軍で迎えた。その後も2回出場選手登録を抹消されたが、その間に前年の課題だった打撃面が向上し、一軍にいる間はチーム事情から1〜3番と5番を経験、栗山が離脱してからは2番に固定された。9月5日の[[福岡ソフトバンクホークス]]戦ではプロ入り初のサヨナラ本塁打を打った。また[[規定打席]]にも初めて到達、打率はリーグ6位の好成績を残した。オフの11月6日に「[[侍ジャパンマッチ2012「日本代表 VS キューバ代表」]]」の日本代表に選出された<ref>[https://npb.jp/japan/2012fal/roster_japan.html 侍ジャパンマッチ2012 日本代表メンバー] NPB公式サイト (2012年11月6日) 2015年4月14日閲覧</ref>。第一戦は[[守備固め]]として出場、第二戦は七番中堅手で先発出場し2打数0安打2四球であった。
+
+'''{{By|2013年}}'''は、中堅手として全試合に先発出場して終盤に代打と交代した1試合を除いてフルイニング出場を果たし、[[ゴールデングラブ賞]]のタイトルを初めて受賞した。打撃では6月と8月の月間打率が2割を下回った。打順は5月までは主に2番、6月は主に1番、7月は主に5番で起用された。オフの11月には、台湾で行われた「2013 BASEBALL CHALLENGE 日本 VS チャイニーズ・タイペイ」の日本代表に選出された<ref>[https://www.japan-baseball.jp/jp/team/topteam/2013/baseballchallenge/20131028.html 2013 BASEBALL CHALLENGE 日本 VS チャイニーズ・タイペイ トップチーム] 野球日本代表 侍ジャパンオフィシャルサイト 2015年3月30日閲覧</ref>。同チームから[[浅村栄斗]]、[[炭谷銀仁朗]]も選出された。また、この年には高校3年時から交際していた女性と結婚した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/12/02/kiji/K20131202007119220.html |title=高3から交際　西武・秋山が遠距離恋愛乗り越えゴールイン |website=スポニチ Sponichi Annex |date=2013-12-02 |accessdate=2014-05-13}}</ref>。契約更改交渉に臨み、3000万円増の推定年俸6500万円でサインした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20131203-1226512.html |title=【西武】新婚秋山、3000万増で更改 |website=日刊スポーツ |date=2013-12-03 |accessdate=2022-12-17}}</ref>。
+
+'''{{By|2014年}}'''は、開幕から3番として起用されたが打率1割台と打撃不振に陥り、4月24日に主砲の[[中村剛也]]と入れ替わりで登録を抹消された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/04/25/kiji/K20140425008037630.html |title=借金９の西武　おかわりが「５番・一塁」で先発へ　投打にテコ入れ |website=スポニチ Sponichi Annex |date=2014-04-25 |accessdate=2015-03-01}}</ref>。一軍復帰後は1番で起用され、5月と6月は月間打率が3割を超えるなど調子を上げていったが夏場は打率を伸ばせず下位打線に回り、最終的に本塁打も前年の13本から4本に減った。10月に中村と共に右肘のクリーニング手術を受けた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/10/21/kiji/K20141021009143330.html |title=西武　中村、秋山が右肘遊離軟骨の除去手術 |website=スポニチ Sponichi Annex |date=2014-10-21 |accessdate=2015-03-01}}</ref>。
+
+'''{{By|2015年}}'''は、[[森友哉]]のフォームを参考にしたというバットを寝かせて構えた打撃フォームに変え、開幕から好成績を残す<ref>{{Cite web ja |url=https://www.sanspo.com/article/20150504-CIAJMYKEF5PW7PPLFPPJLO3XPY/ |title=西武・秋山、もう46安打！打率.380のイチ超えハイペース |website=サンケイスポーツ |date=2015-05-04 |accessdate=2021-06-17}}</ref>。6月14日、63試合目で100安打を打ち、100安打到達では1994年の[[イチロー]]（60試合）、1964年の[[広瀬叔功]]（61試合）に次いで史上3番目の記録になった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1492031.html |title=西武秋山、史上３位63戦スピード100安打 |website=日刊スポーツ |date=2015-06-14 |accessdate=2024-07-13}}</ref>。交流戦最後となったこの試合で、同年の交流戦打率が.432となり、2013年に[[長谷川勇也]]（ソフトバンク）が記録した.418を超え交流戦新最高打率記録を樹立（2024に日本ハム[[水谷瞬]]が打率.438を記録し更新するまでNPB記録だった）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202406180001352.html |title=【日本ハム】水谷瞬が岡田、新庄両監督の“アシスト“受けて交流戦最高打率更新！８回に代走で交代 |website=日刊スポーツ |publisher=日刊スポーツNEWS |date=2024-06-18 |accessdate=2024-06-18}}</ref>。 6月27日、イチロー（1994年5・6月）以来史上2人目となる2か月連続での月間40安打を達成した。6月3日の[[中日ドラゴンズ]]戦から7月14日の[[東北楽天ゴールデンイーグルス]]戦に途切れるまで打った連続試合安打31試合は、1979年の[[高橋慶彦]]による日本最長記録33試合に及ばずも歴代3位タイにランクインした（左打者としては歴代1位）。記録が途切れることとなった延長10回裏の第5打席では四球を選び、結果的に[[中村剛也]]のサヨナラ3点本塁打を呼び込みチームの連敗を止めるチームプレーとなった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/07/15/kiji/K20150715010738790.html |title=おかわり　７年ぶりサヨナラ本塁打！秋山の四球に感謝と敬意 |website=スポーツニッポン |date=2015-07-15 |accessdate=2024-07-13}}</ref>。9月13日の対[[千葉ロッテマリーンズ]]戦で先発の元チームメイト・[[涌井秀章]]から左前に適時打を打ち、史上7人目となるシーズン200安打を達成した。9月30日の対[[オリックス・バファローズ]]戦では1試合5安打を記録し、[[マット・マートン]]の保持するシーズン歴代最多安打記録（214本）に並んだ。日本人打者としては歴代単独1位に立ち、翌日10月1日のシーズン最終戦となる対オリックス戦では第3打席に[[ブライアン・バリントン]]から三塁内野安打を打ち、'''NPB新記録となる215安打'''を達成し、さらに第4打席に三塁打を打ち、最終的に'''216安打'''とした<ref name="nikkansports20151001">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1546720.html |title=西武秋山日本新215、216安打　内野安打三塁打 |website=日刊スポーツ |date=2015-10-01 |accessdate=2024-07-13}}</ref>。秋山はこの年にチームで唯一のフルイニング出場を果たした<ref>[http://www.ssksports.com/baseball/akiyama_report/ 西武秋山翔吾選手がシーズン最多安打記録を更新！]</ref>。12月8日に[[埼玉県]]の[[彩の国功労賞|彩の国スポーツ功労賞]]を受賞した<ref name="sainokuni">{{Cite web ja |url=http://www.seibulions.jp/news/detail/10977.html |title=秋山翔吾選手「彩の国スポーツ功労賞」受賞！贈呈式に出席!! |website=埼玉西武ライオンズ |date=2015-12-18 |accessdate=2016-11-13}}</ref>。この年打率.359を記録したが、同リーグの[[柳田悠岐]]が.363を記録したため[[首位打者]]のタイトルは逃した。2リーグ制の導入以降この年の秋山より高い打率を記録しながら首位打者を逃したのは1986年の[[ウォーレン・クロマティ]]のみである。また、2023年シーズン終了時点において、21世紀のNPBでこの年の秋山より高い打率を記録したのは首位打者を含めても同年の柳田、2003年の[[小笠原道大]]、2008年の[[内川聖一]]の3名のみである<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/d3414887b21b3127e5c313fddc5f237e376a30d8 |title=打率３割５分以上で「首位打者」を逃した選手たち。違う年に獲得した選手もいるが… |website=Yahoo!ニュース |date=2020-05-17 |accessdate=2024-09-18}}</ref>。
+
+{{ external media
+| align = 
+| video1 = [https://tv.pacificleague.jp/vod/pc/vods/10558 【6回表】「歴史的瞬間」ライオンズ・秋山がプロ野球新記録のシーズン215安打達成!! 2015/10/1 Bs-L] プロ野球速報・ライブ中継 パ・リーグTV
+}}
+
+'''{{By|2016年}}'''は、2月15日に「侍ジャパン強化試合 日本 vs チャイニーズタイペイ」の日本代表26名に選出された<ref>[https://www.japan-baseball.jp/jp/news/press/20160215_2.html 3月開催の侍ジャパン強化試合、出場26選手発表！] 野球日本代表 侍ジャパンオフィシャルサイト (2016年2月15日) 2016年2月17日閲覧</ref>。レギュラーシーズンでは全試合に出場したが、終始打率が3割前後を行き来した。7月18日の[[千葉ロッテマリーンズ]]戦でプロ初の2打席連続本塁打を記録した<ref>[https://www.nikkansports.com/baseball/news/1680492.html 西武秋山プロ初２打席連発も「ボールだ」中村が苦言]日刊スポーツ (2016年7月18日)</ref>。10月18日に「侍ジャパン 野球オランダ代表 野球メキシコ代表 強化試合」の日本代表に選出された<ref>[https://www.japan-baseball.jp/jp/news/press/20161018_1.html 11月に東京ドームで開催する侍ジャパン強化試合に出場する選手28名が決定] 野球日本代表 侍ジャパン オフィシャルサイト (2016年10月18日) 2016年10月18日閲覧</ref>。12月1日契約更改交渉を行い、5000万円増の年俸2億円（推定）プラス出来高払いの3年契約を結んだ<ref>{{Cite web ja |url=https://www.sanspo.com/article/20161202-37G65UFFWFPDHBT55RBOIVTVLU/ |title=西武・秋山、年俸２億円で３年契約！来季国内ＦＡ権取得で流出阻止へ |website=サンケイスポーツ |date=2016-12-02 |accessdate=2022-12-17}}</ref>。
+
+'''{{By|2017年}}'''は、全試合フルイニング出場を果たし、初めて[[首位打者 (日本プロ野球)|首位打者]]のタイトルを獲得した<ref>{{Cite web ja |url=https://web.archive.org/web/20220123084221/https://www.nishinippon.co.jp/nsp/item/n/386390/ |title=西武・秋山　王会長、イチロー、ゴジラ超える　初の２年連続フルイニング＆首位打者 |website=西日本スポーツ |date=2018-01-14 |accessdate=2022-01-23}}</ref>。この年、パ・リーグ規定打席到達者で打率が3割を超えた選手は秋山と首位打者のタイトルを競った[[柳田悠岐]]の2人のみだった。また、本塁打が初めて20本を超えた。7月14日の[[2018年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]第1戦ではオールセントラル先発の中日[[ラウル・バルデス|バルデス]]から2球目の直球を左翼席へ放つオールスター史上9人目となる先頭打者本塁打を打った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2017/07/14/0010370874.shtml |title=全パ秋山が先頭打者アーチ 球宴では５年ぶりの快挙 |website=デイリースポーツ online |date=2024-07-24 |access-date=2024-07-24}}</ref>。
+
+[[ファイル:Akiyama55.jpg|thumb|2018年2月9日]]
+'''{{By|2018年}}'''は、5月5日の楽天戦で球団タイ記録（3人目）となる8試合連続[[マルチヒット]]を記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/05/05/kiji/20180505s00001173247000c.html |title=西武・秋山　球団タイ８試合連続マルチ安打　背番「５５」が５・５に躍動― |website=スポーツニッポン |date=2018-05-05 |accessdate=2018-07-29}}</ref>、翌6日の試合で3打数1安打3四球で連続記録は途切れた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/05/07/kiji/20180506s00001173392000c.html |title=西武・秋山　嫌な流れ一掃のワン弾　９戦連続マルチはならず |website=スポーツニッポン |date=2018-05-06 |accessdate=2018-07-29}}</ref>。7月13日の[[2018年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]第1戦ではオールセントラル先発の[[松坂大輔]]から先頭打者本塁打を打ち、プロ野球史上初のオールスターゲームで2年連続先頭打者本塁打を記録したが、2度の先頭打者本塁打を記録したのもプロ野球史上初であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201807130000990.html |title=西武秋山の史上初２年連続先頭弾で48年ぶり猛攻 |website=日刊スポーツ |date=2018-07-14 |accessdate=2019-01-14}}</ref>。9月25日の楽天戦では自身初の逆転満塁本塁打を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809250001031.html |title=西武秋山「最後まで気を抜かず」９回逆転満弾でＭ５ |website=日刊スポーツ |date=2018-09-25 |accessdate=2019-01-14}}</ref>。最終的に2年連続で最多安打のタイトルを獲得した。また3割20本塁打も2年連続でクリアする等[[山賊打線]]の切り込み隊長として活躍、西武の10年ぶりの優勝に貢献した。シーズン中の8月には[[日米野球]]の代表に選出され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201808200000655.html |title=西武秋山、日米野球侍ジャパン入り「とても楽しみ」 |website=日刊スポーツ |date=2018-08-20 |accessdate=2019-01-14}}</ref>、11月14日の第4戦ではこれまた自身初となるランニング本塁打を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811140000021.html |title=侍秋山「いい思い出」スタンディングランニング弾 |website=日刊スポーツ |date=2018-11-14 |accessdate=2019-01-14}}</ref>。1490万円アップの推定年俸2億3490万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201812040000027.html |title=西武秋山は複数年結ばず　来オフメジャー挑戦も |website=日刊スポーツ |date=2018-12-04 |accessdate=2019-12-17}}</ref>。
+
+'''{{By|2019年}}'''は、楽天へ[[フリーエージェント (日本プロ野球)|FA]]移籍した浅村の後任としてキャプテンに指名された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201901070000836.html |title=西武秋山が新主将「まずは連覇を」浅村に代わり指名 |website=日刊スポーツ |date=2019-01-07 |accessdate=2019-01-14}}</ref>。5月には自身4回目の月間MVPに選出された<ref>[https://archive.fo/KWIUk プロ野球5月の月間MVPはDeNA・今永、中日・高橋、ソフトバンク・千賀、西武・秋山] 毎日新聞 2019年6月11日</ref>。9月26日の楽天との最終戦にフル出場し、自身初となる5年連続のフルイニング出場を達した。2014年から継続中のフルイニング出場を「739」に更新し、パ・リーグ記録、NPB歴代単独2位を記録した<ref>{{Cite web ja |url=https://baseballking.jp/ns/204158 |title=西武・秋山が5年連続フルイニング出場 歴代単独2位の記録を739試合に更新 |website=BASEBALL KING |date=2019-09-26 |accessdate=2020-01-09}}</ref>。10月29日に海外FA権を行使し、メジャー挑戦が発表された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201910290000567.html |title=海外ＦＡ行使の西武秋山「同級生の姿刺激」一問一答 |website=日刊スポーツ |date=2019-10-29 |accessdate=2019-10-30}}</ref>。
+
+=== レッズ時代 ===
+[[ファイル:Shogo_Akiyama_from_Nationals_vs._Reds_at_Nationals_Park,_May_27th,_2021_(All-Pro_Reels_Photography)(2)_(51222789660)_(cropped).jpg|thumb|200px|right|シンシナティ・レッズ時代<br />（2021年5月27日]]
+'''{{By|2020年}}'''1月6日に[[シンシナティ・レッズ]]と3年総額2100万ドルで契約を結んだことが発表された<ref>{{Cite web ja |url=https://www.mlb.com/news/shogo-akiyama-reds-update |title=Reds, Akiyama agree to 3-year, $21M deal |website=MLB.com |date=2020-01-07 |accessdate=2020-01-07 |language=en}}</ref>。オプションとして表彰等の出来高が含まれ、背番号は'''4'''<ref name="mlb20200109">{{Cite web ja |url=https://www.mlb.com/news/shogo-akiyama-first-japanese-player-for-reds |title=Akiyama elated to be Reds' 1st Japanese player |website=MLB.com |date=2020-01-09 |accessdate=2020-01-09 |language=en}}</ref>。メジャー30球団の中で唯一日本人選手が所属したことがなかったレッズにとって初めての日本人選手となった{{R|mlb20200109}}。
+
+7月24日の[[デトロイト・タイガース]]との開幕戦の6回裏に代打でメジャー初出場。[[ホセ・シスネロ]]から中前適時打を打ち、メジャー初打席初安打初打点を記録した<ref>{{Cite web ja |url=https://full-count.jp/2020/07/25/post839961/ |title=レッズ秋山翔吾、代打で鮮やか中前タイムリー メジャー初打席初安打初打点 |website=Full-Count |date=2020-07-25 |accessdate=2020-07-25}}</ref>。8月まで打率.196、出塁率.282と苦しみ、6〜8番の下位になることも多くなったが、9月に入ってからはチーム最高の月間打率.317、出塁率.459を記録するなど1番打者として躍動。チームの7年ぶりとなる[[ポストシーズン]]進出に貢献した<ref>{{Cite web ja |url=https://full-count.jp/2020/09/26/post912861/ |title=秋山翔吾はレッズPO進出の立役者 MLB公式も称賛「9月はチーム最高の打率と出塁率」 |website=Full-Count |date=2020-09-26 |accessdate=2020-09-28}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20200928-OHT1T50079.html?page=1 |title=レッズ・秋山翔吾 １年目のレギュラーシーズンが終了 ２割４分５厘も調子右肩上がりでＰＳにも弾み |website=スポーツ報知 |date=2020-09-28 |accessdate=2020-09-28}}</ref>ものの、シーズンでは最終的に54試合に出場し、打率.245、0本塁打、9打点、7盗塁、OPS.654の成績に終わった。
+
+'''{{By|2021年}}'''は、キャンプ中に夫人が倒木に挟まれる事故に遭い入院したため一時離脱<ref>{{Cite web ja |url=https://full-count.jp/2021/03/08/post1058348/ |title=秋山翔吾、倒木事故に遭った妻は「強い女性だなと」 OP戦初出場は中堅で2打席凡退 |website=Full-Count |date=2021-03-08 |accessdate=2021-10-06}}</ref>。直後に自身も左太もも裏の張り<ref>{{Cite web ja |url=https://full-count.jp/2021/03/14/post1060842/ |title=秋山翔吾、左太もも裏の張りで途中交代 15日に検査、監督も心配「早く治すように」 |website=Full-Count |date=2021-03-14 |accessdate=2021-10-07}}</ref>で[[故障者リスト]]入りし、そのままシーズン開幕を迎える。5月7日にメジャー昇格するが、[[ニック・カステヤノス]]、[[タイラー・ネイキン]]、[[ジェシー・ウィンカー]]らレッズ外野手陣が打撃好調だったこともあり、シーズン全体を通して途中出場とスタメン起用を繰り返されながら88試合に出場。9月16日の試合で右太もも裏の張りのため途中交代し、シーズン2度目の故障者リスト入りをすると、復帰することなくそのままシーズンを終えた<ref>{{Cite web ja |url=https://www.iza.ne.jp/article/20210929-BM4RETYQ7JJ2FGPQBVOPOAA4IQ/ |title=レッズ秋山の今季中復帰なくなる　右太もも張りでＩＬ入り |website=イザ！ |date=2021-09-29 |accessdate=2021-12-14}}</ref>。最終的に打率.204、12打点、本塁打0、2盗塁にとどまった。
+
+'''{{By|2022年}}'''は、オフシーズンに外野のレギュラーであったカステヤノスが[[フィラデルフィア・フィリーズ]]、ウィンカーが[[シアトル・マリナーズ]]にそれぞれ移籍し、外野の定位置争いに追い風が吹いていた。しかし、オープン戦で不振に喘ぎ、打率.182、OPS.364と低調な成績を記録。開幕を4日後に控えた4月3日に開幕ロースターから外れたと発表され<ref>{{Cite web ja |url=https://www.mlb.com/news/shogo-akiyama-aramis-garcia-reds-roster-decisions |title=Akiyama won't make Reds' roster; Garcia on team |website=MLB.com |date=2022-04-03 |accessdate=2022-04-03 |language=en}}</ref>、4月5日に[[フリーエージェント (プロスポーツ)#メジャーリーグベースボール|FA]]となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/06/kiji/20220406s00001007201000c.html |title=秋山がレッズを退団 自由契約に 今後は日米で移籍先を探す「またどこかでプレーする姿を」 |website=スポニチ Sponichi Annex |date=2022-04-06 |accessdate=2022-04-05}}</ref>。なお、メジャー時代には一度も本塁打を打てなかった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2022/07/16/0015474213.shtml |title=広島・秋山　待ってました鯉１号　日本で１０３６日ぶり　内角１４５キロ完ぺきに捉えた |website=デイリースポーツ online |date=2022-07-16 |accessdate=2022-07-24}}</ref>。
+
+=== パドレス傘下時代 ===
+2022年5月9日に[[サンディエゴ・パドレス]]とマイナー契約を結び、傘下のAAA級[[エルパソ・チワワズ]]へ送られた<ref>{{Cite web ja |url=https://www.mlb.com/padres/roster/transactions |title=Transactions |website=MLB.com |date= |access-date=2022-05-10 |language=en}}</ref>。契約期間は、5月1日から6月15日までの45日間であった<ref name="sponichi20220617">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/17/kiji/20220616s00001007681000c.html |title=秋山　パドレス傘下3A退団「もうひともがきしたい。まだ米国で戦いたい」 |website=スポーツニッポン |date=2022-06-17 |accessdate=2022-06-22}}</ref>。エルパソでは、6月7日に新型コロナウイルスに感染し、1週間離脱した期間があったものの<ref name="sanspo20220616">{{Cite web ja |url=https://www.sanspo.com/article/20220616-4HB7GPQAQ5BUZNEOW2W4TIYMZM/ |title=秋山翔吾、パドレス３Ａを退団へ、今後は米球界のオファーを待つ |website=サンケイスポーツ |date=2022-06-16 |accessdate=2022-06-22}}</ref>、10試合連続安打を放つなど<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202206160000156.html |title=3Aエルパソ秋山翔吾がパドレス退団しFAに　米国の他球団オファー待ちつつ日本球界復帰も視野 |website=日刊スポーツ |date=2022-06-16 |accessdate=2022-06-22}}</ref>、出場16試合のうち15試合で安打を放ち、打率.343、3本塁打、21打点、2盗塁を記録したが{{R|sanspo20220616}}、パドレスの「若い選手を使っていきたい」という方針もあり、同15日までのメジャー昇格は叶わず、同日にFAとなった{{R|sponichi20220617}}。その後数日間メジャー球団からのオファーを待ったが実現せず、同19日に日本球界へ復帰することを表明した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202206190001317.html |title=秋山翔吾が日本復帰へ「帰国して次の決断を」　古巣の西武、ソフトバンクが獲得を目指す方針示す |website=日刊スポーツ |date=2022-06-20 |accessdate=2022-06-22}}</ref>。
+
+=== 広島時代 ===
+[[File:Shogo AKIYAMA CARP 9 20220701.jpg|thumb|250px|2022年7月1日]]
+'''{{By|2022年}}'''、日本球界復帰にあたって、古巣の[[埼玉西武ライオンズ]]に加えて[[福岡ソフトバンクホークス]]、[[広島東洋カープ]]が獲得に名乗りを挙げ、交渉の末、6月27日に広島と3年総額5億円規模で契約することが発表された<ref name="nikkansports20220626">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206260001565.html |title=秋山翔吾が広島入り決断、３年総額５億円規模　新たな環境求めセを選択「応援して頂ける選手に」 |website=日刊スポーツ |date=2022-06-27 |accessdate=2022-06-27}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20220627020359/https://www.carp.co.jp/news22/n-174.html |title=秋山翔吾選手　契約締結のお知らせ |website=広島東洋カープ公式サイト |date=2022-06-27 |accessdate=2022-06-27}}</ref>。背番号は[[緒方孝市]]や[[丸佳浩]]が使用していた'''9'''<ref name="nikkansports20220630">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202206300000253.html |title=【広島】秋山翔吾、新背番号「９」に決定　過去には緒方孝市、丸佳浩らが背負う |website=日刊スポーツ |date=2022-06-30 |accessdate=2022-06-30}}</ref>。古巣の西武は2年契約の提示であったのに対し、広島やソフトバンクは3年契約であり、また、メジャーでプレーしたことによって新しい環境でプレーしたいという気持ちから、セ・リーグの広島に決めたという{{R|nikkansports20220626}}。
+
+7月8日に一軍昇格し、同日の中日戦（[[ナゴヤドーム|バンテリンドーム ナゴヤ]]） に「3番・左翼手」として先発出場<ref name="sponichi20220708">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/08/kiji/20220708s00001173498000c.html |title=やっぱり秋山翔吾だ！　広島デビュー戦で駆けつけ適時打&マルチ安打「しっかり振ることだけを考えた」 |website=スポーツニッポン |date=2022-07-08 |access-date=2022-07-08 |archive-url=https://web.archive.org/web/20220708134015/https://www.sponichi.co.jp/baseball/news/2022/07/08/kiji/20220708s00001173498000c.html |archive-date=2022-07-08}}</ref>。この試合では3回表の第2打席で日本球界復帰後初安打となる中前適時打を放つ{{R|sponichi20220708}}など、4打数2安打1打点の成績を記録した<ref>{{Cite web ja |url=https://npb.jp/scores/2022/0708/d-c-12/box.html |title=2022年7月8日（金） バンテリンドーム 【JERA セ・リーグ公式戦】　中日ドラゴンズ vs 広島東洋カープ 12回戦 |website=NPB.jp 日本野球機構 |date= |access-date=2022-07-08 |archive-url=https://web.archive.org/web/20220708134317/https://npb.jp/scores/2022/0708/d-c-12/box.html |archive-date=2022-07-08}}</ref>。7月15日の巨人戦で移籍後初本塁打<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202207150001021.html |title=【広島】秋山翔吾がNPB1036日ぶり本塁打　巨人山崎伊織から右中間席に放り込む |website=日刊スポーツ |date=2022-07-15 |accessdate=2022-08-04}}</ref>、8月6日の[[阪神タイガース]]戦（[[MAZDA Zoom-Zoom スタジアム広島]]）では5-5の同点で迎えた9回一死二塁の打席で[[岩崎優]]から移籍後初のサヨナラ適時打を放ち<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/08/07/kiji/20220807s00001173052000c.html |title=広島・秋山　移籍後初サヨナラ打で連敗脱出　マツダで初のお立ち台「大変、長らくお待たせいたしました」 |website=スポーツニッポン |date=2022-08-07 |accessdate=2022-12-17}}</ref>、翌7日の阪神戦（マツダスタジアム）では、日米通算1500安打を達成した<ref name="nikkansports20220807">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208070001481.html |title=【広島】秋山翔吾が日米1500安打　同学年の会沢から記念ボード届けられファンから拍手 |website=日刊スポーツ |date=2022-08-07 |accessdate=2022-08-07}}</ref>。9月13日に8月度の「月間スカパーサヨナラ賞」に選出された<ref name="daily20220913">{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2022/09/13/0015636211.shtml |title=広島・秋山翔吾が８月スカパー！サヨナラ賞　８・６の一打「この日を忘れずやっていく」 |website=デイリースポーツ |date=2022-09-13 |accessdate=2023-11-06}}</ref>。12月2日、契約更改交渉に臨み、3年契約2年目となる翌年は現状維持の推定年俸1億5000万円で契約を更改した<ref>{{Cite web ja |url=https://hochi.news/articles/20221202-OHT1T51246.html?page=1 |title=【広島】秋山翔吾、現状維持１億５０００万円　来季は全試合出場に意欲「若い選手を跳ね返さなきゃ」 |website=スポーツ報知 |date=2022-12-02 |accessdate=2022-12-17}}</ref>。
+
+'''{{By|2023年}}'''、4月15日の対[[東京ヤクルトスワローズ]]戦（マツダスタジアム）では1点を追う9回二死一塁の打席で[[田口麗斗]]から逆転サヨナラ2点本塁打を放ち<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304150001496.html |title=【広島】秋山翔吾11年ぶりサヨナラ弾「年がいもなく喜び過ぎて」16日35歳誕生日自ら前祝い |website=日刊スポーツ |date=2023-04-15 |accessdate=2023-11-06}}</ref>、5月17日に3・4月度の「月間スカパーサヨナラ賞」に選出された<ref name="sponichi20230517">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/05/17/kiji/20230517s00001173430000c.html |title=「スカパー！サヨナラ賞」　3、4月は広島・秋山と日本ハム・清宮が受賞　賞金30万円 |website=スポーツニッポン |date=2023-05-17 |accessdate=2023-11-06}}</ref>。同月31日の対オリックス戦（京セラドーム大阪）では両者無得点で迎えた7回一死一・二塁の打席で[[黒木優太]]から決勝3点本塁打を放ち、チームの対オリックス戦での連敗を13で止めた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/06/01/0016419976.shtml |title=広島・秋山　決勝３ランでオリックス戦６年ぶり勝利　会心の一打に新井監督「本当に頼りになる」　５月勝ち越し |website=デイリースポーツ |date=2023-06-01 |accessdate=2023-11-06}}</ref>。[[2023年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]にはファン投票で4年ぶりに選出され、広島の一員としては初出場となった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/06/28/0016524724.shtml |title=広島・秋山がファン投票でオールスター選出　阪神勢史上最多選出の中、ただ１人の赤ユニに「ウォーリーを探せ状態かな」 |website=デイリースポーツ |date=2023-06-28 |accessdate=2023-11-06}}</ref>。7月19日の第1戦（バンテリンドーム ナゴヤ）では「2番・中堅手」で先発出場し、6回無死一塁の打席で[[山﨑颯一郎]]から2018年7月14日の第2戦（[[藤崎台県営野球場|リブワーク藤崎台]]）で9回に左前打を放って以来、5年ぶりの球宴安打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/07/20/0016604926.shtml |title=カープ秋山 ５年ぶり球宴安打　“８８世代”ギータ＆宮崎の活躍に「乗っかりたかった」　第２戦は本拠マツダ |website=デイリースポーツ |date=2023-07-20 |accessdate=2023-11-06}}</ref>。8月11日の対中日戦で右ふくらはぎを痛め、検査の結果、右下腿ヒラメ筋筋損傷と診断された。これにより12日に登録抹消される<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/08/12/0016691932.shtml |title=広島の秋山、筋損傷で登録抹消 右ふくらはぎ、11日に負傷 |website=デイリースポーツ |date=2023-08-12 |accessdate=2023-08-23}}</ref>。9月8日に出場選手登録される<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/09/08/0016789370.shtml |title=奇跡Ｖ目指す広島　秋山翔吾を出場選手登録　中村奨は２軍降格 |website=デイリースポーツ |date=2023-09-08 |accessdate=2023-11-06}}</ref>も同月20日に体調不良のため、特例2023で出場選手登録を抹消<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202309200000689.html |title=【広島】秋山翔吾「特例2023」で抹消　CS争いの終盤に主力野手５選手が戦線離脱の非常事態 |website=日刊スポーツ |date=2023-09-20 |accessdate=2023-11-06}}</ref>。同月22日に一軍復帰する<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/09/23/0016841377.shtml |title=菊池＆秋山＆上本１軍でカープ絶対２位死守へ　２３日復帰を藤井ヘッド明言　「監督と相談」で即出場も |website=デイリースポーツ |date=2023-09-23 |accessdate=2023-11-06}}</ref>と翌23日の対[[読売ジャイアンツ]]戦（東京ドーム）で7回二死二塁の打席で[[船迫大雅]]から115日ぶりの本塁打となる2点本塁打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/09/24/0016844593.shtml |title=広島・秋山　兆し見えた１１５日ぶり弾「いいところで出ました」　死球で九回交代「勘弁して」 |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-09-24 |accessdate=2023-11-06}}</ref>。シーズン通算では115試合に出場、打率.274、4本塁打、38打点の成績に終わった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/10/23/0016947686.shtml |title=広島・秋山　出場１１５試合が「悔しい」　２０日ＣＳでは八回代打送られ「若い子に負けないよう」悲壮決意を吐露 |website=デイリースポーツ |date=2023-10-23 |accessdate=2023-11-06}}</ref>。10月31日に右膝外側半月板部分切除の手術を受けた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/11/01/0016979467.shtml |title=広島・秋山　右膝手術　来春キャンプ中復帰へ　右肘手術の大瀬良とともに新井監督は完治最優先「絶対に焦らないでくれ」 |website=デイリースポーツ |date=2023-10-31 |accessdate=2023-11-06}}</ref>。オフの11月30日に3年契約3年目で現状維持となる推定年俸1億5000万円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/11/30/0017082273.shtml |title=広島・秋山翔吾が現状維持１億５０００万円で更改　来季が３年契約最終年「自分が納得できるものが出せるように」 |website=デイリースポーツ |date=2023-11-30 |accessdate=2026-02-15}}</ref>。
+
+'''{{By|2024年}}'''、6月5日の対日本ハム戦で先発[[伊藤大海 (野球)|伊藤大海]]の初球をバックスクリーン左へ運び、通算23本目の先頭打者本塁打は、[[山崎裕之]]（西武）を抜いて歴代単独9位となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202406050001714.html |title=【広島】秋山翔吾、歴代９位となる先頭打者本塁打「8割、1打席目が僕の仕事」負の流れ断ち切る |website=日刊スポーツ |date=2024-06-05 |access-date=2024-07-24 |author=前原淳}}</ref>。この年の[[2024年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]には監督推薦で出場、広島の選手としては2年連続、プロ通算で7回目の選出となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202407080000783.html |title=【球宴】ファン投票、選手間投票ゼロの広島が監督選抜で６選手出場「引率者の気持ち」と秋山翔吾 |website=日刊スポーツ |date=2024-07-08 |accessdate=2024-11-03}}</ref>。シーズン終盤にチームが失速する中でもコンスタントに出場し奮闘、9月29日の対中日戦（マツダ）でNPB通算1500試合出場を果たし<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240929-WUVHN4VTN5OOLKYJRNVE4LZM54/ |title=広島・秋山翔吾が通算1500試合出場　両軍ファンから拍手 |website=サンスポ |date=2024-09-29 |accessdate=2024-11-03}}</ref>、安打を重ね[[長岡秀樹]]（ヤクルト）、[[近本光司]]（阪神）とセ・リーグ最多安打のタイトルを争った<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/391fdd769d714a1dbaf7962a9397689f |title=【大混戦】セ・リーグ最多安打の行方は…4本差に3人　初打撃タイトル狙う長岡秀樹、それを追う2人の安打製造機 |website=日テレNEWS NNN |date=2024-10-03 |accessdate=2024-11-03}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20241007-GRCJ4NDTRZINVP7IVUX2J7E4JY/ |title=ヤクルト・長岡秀樹、初タイトルの最多安打「すごく上の方々と競えたことは本当に光栄」 |website=サンスポ |date=2024-10-07 |accessdate=2024-11-03}}</ref>。シーズンを通じ守備でも貢献し、135試合で失策ゼロ、リーグトップの[[刺殺]]305を記録し、西武時代の2016年以来2度目の[[守備率]]10割を達成した<ref>{{Cite web ja |url=https://www.chugoku-np.co.jp/articles/-/542508 |title=秋山翔吾、守備率10割　刺殺305はリーグトップ |website=中国新聞デジタル |date=2024-10-16 |accessdate=2024-11-03}}</ref>。シーズン通算成績は138試合、打率.289、158安打、4本塁打、30打点。シーズン終了後の11月12日、外野手最多の211票を集め、西武時代の2019年以来5年ぶり7度目、セ・リーグ移籍後では初となるゴールデングラブ賞を受賞。史上10人目の両リーグでの受賞者となった<ref>{{Cite web ja |url=https://hochi.news/articles/20241112-OHT1T51160.html?page=1 |title=【広島】秋山翔吾、史上１０人目の両リーグ受賞「自宅で飛び跳ねて喜んだ」ゴールデン・グラブ賞 |website=スポーツ報知 |date=2024-11-12 |accessdate=2024-11-12}}</ref>。オフの12月10日に3000万円増となる推定年俸1億8000万円プラス出来高払いで、球団と単年契約を結んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412100000630.html |title=【広島】秋山翔吾、１億8000万円で単年契約　西武ファン小倉智昭さん死去に「すごく残念」 |website=日刊スポーツ |date=2024-12-10 |accessdate=2026-02-15}}</ref>。
+
+'''{{By|2025年}}'''は3月30日の対阪神戦（マツダスタジアム）で4回裏の走塁中に右足首を痛め、5回表に途中交代<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/03/30/articles/20250330s00001173398000c.html |title=広島　秋山翔吾とモンテロが負傷交代　秋山は走塁で右足首、4番モンテロはスイングで左脇腹を痛める |website=スポーツニッポン |date=2025-03-30 |accessdate=2026-02-15}}</ref>。翌31日に広島市内の病院で「右足関節外側靱帯損傷」と診断され、翌4月1日に出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202504010000944.html |title=【広島】秋山翔吾が右足関節外側靱帯損傷で抹消　坂倉、モンテロに続き主力離脱相次ぐ |website=日刊スポーツ |date=2025-04-01 |accessdate=2026-02-15}}</ref>。5月13日に出場選手登録される<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/293fd69f36f14b11b684de0be57352ff |title=「秋山一軍きたぁぁ」広島の主力・秋山翔吾が1軍復帰　好調の中3月の試合で途中交代　新助っ人外国人のモンテロも再昇格 |website=日テレNEWS NNN |date=2025-05-13 |accessdate=2026-02-15}}</ref>と、同月16日の対阪神戦（[[阪神甲子園球場]]）で1回表に[[村上頌樹]]から初回先頭打者本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202505160001077.html |title=【広島】秋山翔吾が先頭打者アーチ　スタメン復帰した試合の第１打席で今季１号 |website=日刊スポーツ |date=2025-05-16 |accessdate=2026-02-15}}</ref>。同年は[[大盛穂]]、[[中村奨成]]といった若手の台頭もあって<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2025/06/26/0019151955.shtml |title=広島・３７歳秋山　世代交代の波にあらがう！大盛＆中村奨ら台頭で直近５戦は代打出場　「一打席でも、一試合でも」 |website=デイリースポーツ |date=2025-06-26 |accessdate=2026-02-15}}</ref>、代打や左翼手、右翼手での出場機会が増加した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/10/22/articles/20251022s00001173003000c.html |title=広島・秋山翔吾　守備力向上で復権期す「守れないと出られない」　今季出場試合数激減で危機感 |website=スポーツニッポン |date=2025-10-22 |accessdate=2026-02-15}}</ref>。9月20日にチームで2年連続Bクラスが決定された翌々日の22日に再び出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/09/22/articles/20250922s00001173225000c.html |title=広島・秋山、菊池ら6選手の登録抹消　残り6試合は若手中心の起用へ |website=スポーツニッポン |date=2025-09-22 |accessdate=2026-02-15}}</ref>。シーズン通算では64試合に出場、打率.262、1本塁打、5打点の成績に終わった<ref name="sanspo20251127">{{Cite web ja |url=https://www.sanspo.com/article/20251127-ZROJCG4JWZGNJNDGYQTG7FSIDM/ |title=広島・秋山翔吾、5000万円減の1億3000万円プラス出来高でサイン「立場は苦しくなっているというのは目に見えてわかっている」 |website=サンケイスポーツ |date=2025-11-27 |accessdate=2026-02-15 |archive-url=https://megalodon.jp/2026-0213-0026-29/https://www.sanspo.com:443/article/20251127-ZROJCG4JWZGNJNDGYQTG7FSIDM/ |archive-date=2026-02-13}}</ref>。オフの11月27日に5000万円減となる推定年俸1億3000万円プラス出来高払いで契約を更改した{{R|sanspo20251127}}。
+
+== 代表経歴 ==
+2015年10月9日には[[2015 WBSCプレミア12|第1回WBSCプレミア12]]の日本代表最終ロースター28名に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20151009_1.html |title=「WBSC プレミア12」侍ジャパントップチーム最終ロースター28名発表！！ |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-10-09 |accessdate=2015-10-09}}</ref>。日本は準決勝で3位に終わり決勝に進出できなかったが、メキシコ戦でコールド勝ちを決定づける本塁打を記録した<ref>{{Cite web ja |url=https://full-count.jp/2015/11/21/post22707/ |title=侍J秋山、「今季最後の打席」でサヨナラHR　216安打の歴史的1年締めくくる |website=Full-Count |date=2015-11-21 |accessdate=2024-07-12}}</ref>。8試合の出場で打率.257、9安打、1本塁打、3打点だった。
+
+2017年シーズン開幕前の3月に開催された[[2017 ワールド・ベースボール・クラシック|第4回ワールド・ベースボール・クラシック]]の[[2017 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された。3月3日の強化試合で右足の第5指を死球で骨折していたが出場していた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/wbc/2017/news/1797254.html |title=西武秋山、右足指骨折隠してＷＢＣ出場　４戦３割 |website=日刊スポーツ |date=2017-03-25 |accessdate=2024-07-12}}</ref>。4試合の出場で打率.300、2打点だった。
+
+2019年には[[2019 WBSCプレミア12|プレミア12]]にも選出されたが、10月31日の強化試合のカナダ戦で右足に死球を受け骨折。本大会を辞退した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20191102-YWSHFICXLBMXNAOXWJDHW3FFSI/ |title=秋山、骨折で侍離脱「けがを恐れて参加しない方が後悔した」 |website=サンケイスポーツ |date=2019-11-02 |accessdate=2019-11-11}}</ref>。
+
+== 選手としての特徴 ==
+{{Notice|この節を編集される方は、まず[[プロジェクト:スポーツ人物伝#選手の身体や技術の能力について]]をご覧ください。}}
+パ・リーグ歴代1位、NPB全体では歴代2位の連続フルイニング出場記録を持っている<ref name="baseballking20190926">{{Cite web ja |url=https://baseballking.jp/ns/204158/ |title=西武・秋山が5年連続フルイニング出場　歴代単独2位の記録を739試合に更新 |website=BASEBALL KING |date=2019-09-26 |accessdate=2021-06-19}}</ref>。
+
+=== 打撃 ===
+[[NHK BS1]]のテレビ番組『[[球辞苑]]』で放送した「[[流し打ち]]」の回を視聴したことがきっかけで、[[アベレージヒッター]]に徹する決意が生まれ、その結果として年間[[最多安打]]記録を更新した<ref>秋山翔吾「技術と心-至高の打撃・野球道&精神力探求バイブル-」（廣済堂出版）</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1537916.html |title=西武秋山200安打、131戦目史上２番スピード到達 |website=日刊スポーツ |date=2015-09-14 |access-date=2022-06-29}}</ref>。
+
+=== 守備・走塁 ===
+50メートル5秒9、一塁到達3.88秒<ref>{{Cite book ja |author=小関順二、西尾典文、石川哲也、場野守泰 |year=2012 |title=プロ野球スカウティングレポート2012 |publisher=廣済堂出版 |pages=123 |id=ISBN 978-4-331-51613-3}}</ref>の俊足と遠投110メートルの強肩を兼ね備える<ref>{{Cite book ja |year=2011 |title=2011プロ野球オール写真選手名鑑 |publisher=日本スポーツ企画出版社 |pages=30 |id=ISBN 978-4-930942-98-2}}</ref><ref>{{Cite book ja |author=小関順二、西尾典文、石川哲也、場野守泰 |year=2011 |title=プロ野球スカウティングレポート2011 |publisher=廣済堂出版 |pages=2 |id=ISBN 978-4-331-51519-8}}</ref>。特にスローイングにおいては短距離での精度には欠けるものの、バックホームなど長距離の送球で力強さを発揮しており<ref>俺たちを忘れるなっ！“下剋上”を狙うルーキーたち『週刊ベースボール』2011年9号、ベースボール・マガジン社、雑誌20441-2/28、30頁。</ref>、埼玉西武外野陣でも随一の強肩であるとの呼び声が高い<ref>{{Cite book ja |year=2011 |title=野球小僧 世界野球選手名鑑2011 |publisher=白夜書房 |pages=29 |id=ISBN 978-4-86191-710-3}}</ref>。
+
+2016年シーズンは671打席で併殺打がわずか2と規定打数に達した野手の中では3位の記録であった<ref>{{Cite web ja |url=https://baseballking.jp/ns/98437 |title=ダブルプレーが最も少なかった野手は!? |website=BASEBALL KING |date=2016-12-13 |accessdate=2019-09-30}}</ref>。
+
+== 人物 ==
+秋山は子供の頃に父親から野球を教わり、[[清水隆行]]のフォームを真似していたという<ref>[https://web.archive.org/web/20070124232401/http://www.asahi.com/koshien/88/chihou/kanagawa/news/TKY200607270347.html 亡き父の教え、貫いた夏　横浜創学館・秋山君]</ref><ref>[https://web.archive.org/web/20150915163922/http://www.hochi.co.jp/baseball/npb/20150913-OHT1T50260.html 【西武】秋山、史上６人目の２００安打達成！スピードは史上２位]</ref>。父親は秋山が小学6年の時に病死し、秋山もこのような経験から2015年シーズンから主催試合で[[一人親家庭]]を招待しており<ref>[https://web.archive.org/web/20150916013953/http://www.sponichi.co.jp/baseball/news/2015/09/14/kiji/K20150914011127790.html 父親は小６の時、死去…秋山母「監督さんらに父親の影を…」]</ref><ref>[https://withnews.jp/article/f0151001002qq000000000000000G0010501qq000012572A 秋山、亡き父に誓った約束　プロ入り後は、ひとり親家庭を試合に招待]</ref>、それが評価されて2019年度の[[ゴールデンスピリット賞]]を受賞した。
+
+[[ラジオ]]好きとしても知られ、移動中に[[radiko]]を使い、特に好きだと語る[[ニッポン放送]]『[[オードリーのオールナイトニッポン]]』、[[TBSラジオ]]『[[バナナマンのバナナムーンGOLD]]』を聴いている<ref>[https://www.news-postseven.com/archives/20181113_799126.html?DETAIL&PAGE=1#container 西武・秋山翔吾が好きなラジオは『バナナムーン』と『ANN』] - newsポストセブン 2018年11月13日配信 2018年11月14日閲覧。</ref>。また、西武時代には、ラジオ単営局である[[文化放送]]のスポーツアナウンサー・[[松島茂]]と親しく交流。しかし、レッズの外野手として[[オープン戦|プレシーズンゲーム]]でMLBにおける対外試合初安打を打った直後（2020年2月23日）に松島が47歳で死去したため、初安打のボールを松島の遺族へ急遽届けた<ref>{{Cite web ja |url=https://www.nikkansports.com/entertainment/news/202002280000369.html |title=松島茂さん葬儀　松沼博久氏「目力があった」と弔辞 |website=日刊スポーツ |date=2020-02-28 |accessdate=2024-05-26}}</ref>。
+
+主な愛称は「'''うなぎ'''」<ref name="週プレ150718">{{Cite web ja |url=https://wpb.shueisha.co.jp/news/sports/20150718-50892/ |title=西武･秋山はいい人すぎる“ウナギ顔”の庶民派。あまりに真面目！と評判の素顔とは |website=週プレNEWS |date=2015-07-18 |accessdate=2019-09-29}}</ref><ref name="埼玉西武120720">{{Cite web ja |url=https://www.seibulions.jp/news/detail/6519.html |title=Ｌマガジンで話題沸騰中！「ピースうなぎグッズ」いよいよ7/25発売！ |website=埼玉西武ライオンズ |date=2012-07-20 |accessdate=2019-09-29}}</ref>。これは元々、漫画『[[天才バカボン]]』の登場キャラクターである[[ウナギイヌ]]に顔が似ているということから、ファン間やチーム内で呼ばれていたものだが{{R|週プレ150718}}<ref>{{Cite web ja |url=https://baseballking.jp/ns/125520/ |title=“ウナギイヌ”が土用の丑の日に大暴れ！西武・秋山、柳田に2年越しリベンジなるか… |website=BASEBALL KING |date=2017-07-26 |accessdate=2019-09-29}}</ref>、「チームに活力を与える[[ウナギ]]のような存在になれ」という、先輩の[[栗山巧]]の発案などもあり、ライオンズ公式でうなぎグッズが発売されるなど{{R|埼玉西武120720}}半ば公式の愛称となっており、後輩からもこれをネタにいじられることがある<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2023/02/12/0016045236.shtml |title=「１番センター、ウナギイヌ先輩」広島　異色の“ウグイス嬢”にファン大爆笑「４番レフト、ルイ・ヴィトン先輩、西川」その正体は－ |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2022-02-12 |accessdate=2023-02-12}}</ref>。また、その他にも同学年の[[前田健太]]や先輩の[[青木宣親]]らに「'''アキ'''」と呼ばれている<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202108040000105.html |title=レッズ秋山翔吾がツインズ前田健太から左前安打 同学年がメジャー初対決 |website=日刊スポーツ |date=2021-08-04 |accessdate=2021-09-25}}</ref><ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=001-20190121-35 |title=ヤクルト・青木宣親×西武・秋山翔吾 スペシャルクロストーク 200を超えた男たちの絶対的「野球論」 |website=週刊ベースボールONLINE |date=2019-01-15 |accessdate=2021-09-25}}</ref>。
+
+[[浦和レッドダイヤモンズ]]の[[阿部勇樹]]と親交があり、2021年に阿部が引退会見を開いた際はサプライズで花束を贈呈した<ref>{{Cite web ja |url=https://www.football-zone.net/archives/350979 |title=浦和MF阿部勇樹の引退会見へ…MLB秋山翔吾“サプライズ登場”！ 「お疲れ様でした」 |website=フットボールゾーン |date=2021-11-14 |accessdate=2021-11-14}}</ref>。
+
+シーズンオフには毎年『[[ジョブチューン]]』で野球企画が年末に放送されているが、秋山は毎年欠かさず出演しており、2019年のオフは西武の優勝旅行中に収録があったが、現地ホテルから中継を繋いで出演したほか、レッズ移籍後も出演を続けていたが、2021年2月放送のプロ野球企画には出演がなかった。また、前述の経緯から、『球辞苑』にも度々ゲスト出演しており、同番組の出演者である[[ナイツ (お笑いコンビ)|ナイツ]]の[[塙宣之]]とも親交がある<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/2217093/full/ |title=『球辞苑』帰ってきた秋山翔吾 テーマは“ポジショニング” |website=ORICON NEWS |date=2021-12-10 |access-date=2022-06-29}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/gossip/2022/06/27/0015421835.shtml |title=ナイツ塙、仲良しの秋山翔吾は「完ぺきにソフトバンクと思っていた」理由明かす |website=デイリースポーツ |date=2022-06-27 |access-date=2022-06-29}}</ref>。
+
+2022年11月23日に行われた広島東洋カープの「[[ファン感謝デー]]」で「広島県人になりました」と話した<ref>{{Cite web ja |url=https://www.chugoku-np.co.jp/articles/-/241470 |title=カープ秋山翔吾「広島県人になりました」　ファン感謝デー初参加 |website=中国新聞社 |date=2022-11-23 |accessdate=2022-11-23 |archiveurl=https://web.archive.org/web/20221123064725/https://www.chugoku-np.co.jp/articles/-/241470 |archivedate=2022-11-23}}</ref>。
+
+2023年12月3日に行われた[[横浜スタジアム]]45周年記念イベント「YOKOHAMA STADIUM 45th DREAM MATCH」では、[[松坂大輔]]が率いる神奈川県の高校野球出身のレジェンドOB「Y45 LEGEND HEROES」に、唯一の[[横浜創学館高等学校]]出身OBかつ、横浜DeNAベイスターズ以外の球団からの現役選手として参戦した。しかし、プレー前の練習や調整には参加したものの、10月末の手術から間もないことからグラウンドでの実際のプレーは行わず監督補佐という役割に回った。イベントに寄せた「私とハマスタ」の思い出としては、横浜高校に本塁打を沢山打たれて涙も出ないほどのコールド負けを喫したとのことで、その文章を書き記したサインボールを残している<ref>{{Cite web ja |url=https://x.com/ydb_yokohama/status/1730165194016608395 |title=横浜創学館高校出身の秋山翔吾さんのハマスタでの思い出は「涙も出ないくらいの終わり方」 |website=横浜DeNAベイスターズ公式X |date=2023-11-30 |access-date=2024-10-14}}</ref>。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{| {{年度別打撃成績}}
+|-
+|style="text-align:center;"|{{By2|2011}}
+|rowspan="9" style="text-align:center; white-space:nowrap;"|[[埼玉西武ライオンズ|西武]]
+|110||313||284||35||66||9||6||1||90||21||8||5||8||0||15||0||6||63||1||.232||.285||.317||.602
+|-
+|style="text-align:center;"|{{By2|2012}}
+|107||450||403||50||118||17||'''8'''||4||163||37||10||5||15||1||28||0||3||70||7||.293||.343||.404||.747
+|-
+|style="text-align:center;"|{{By2|2013}}
+|'''144'''||634||564||89||152||25||7||13||230||58||13||6||12||2||49||1||7||89||8||.270||.334||.408||.742
+|-
+|style="text-align:center;"|{{By2|2014}}
+|131||561||475||64||123||24||6||4||171||47||3||3||11||2||70||2||3||98||4||.259||.356||.360||.716
+|-
+|style="text-align:center;"|{{By2|2015}}
+|'''143'''||'''675'''||'''602'''||108||{{Color|red|'''216'''}}||36||'''10'''||14||314||55||17||'''17'''||7||2||60||2||4||78||6||.359||.419||.522||.941
+|-
+|style="text-align:center;"|{{By2|2016}}
+|'''143'''||'''671'''||'''578'''||'''98'''||171||32||4||11||244||62||18||6||0||6||77||2||10||103||2||.296||.385||.422||.807
+|-
+|style="text-align:center;"|{{By2|2017}}
+|'''143'''||'''659'''||'''575'''||'''106'''||'''185'''||'''38'''||5||25||'''308'''||89||16||5||0||'''7'''||72||1||5||97||4||'''.322'''||.398||.536||.933
+|-
+|style="text-align:center;"|{{By2|2018}}
+|'''143'''||'''685'''||'''603'''||107||'''195'''||'''39'''||8||24||'''322'''||82||15||10||0||1||77||4||4||96||3||.323||.403||.534||.937
+|-
+|style="text-align:center;"|{{By2|2019}}
+|'''143'''||'''678'''||'''590'''||'''112'''||'''179'''||31||4||20||278||62||12||8||0||1||78||2||9||108||8||.303||.392||.471||.864
+|-
+|style="text-align:center;"|{{By2|2020}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[シンシナティ・レッズ|CIN]]
+|54||183||155||16||38||6||1||0||46||9||7||3||0||0||25||0||2||34||1||.245||.357||.297||.654
+|-
+|style="text-align:center;"|{{By2|2021}}
+|88||183||162||16||33||8||0||0||41||12||2||3||1||1||14||1||4||40||1||.204||.282||.253||.535
+|-
+|style="text-align:center;"|{{By2|2022}}
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[広島東洋カープ|広島]]
+|44||174||155||19||41||6||1||5||64||26||0||0||0||2||11||0||6||34||6||.265||.333||.413||.746
+|-
+|style="text-align:center;"|{{By2|2023}}
+|115||483||434||48||119||20||6||4||163||38||8||3||9||1||35||3||4||81||12||.274||.333||.376||.709
+|-
+|style="text-align:center;"|{{By2|2024}}
+|138||587||547||60||158||20||1||4||192||30||6||5||2||4||29||3||5||96||6||.289||.328||.351||.679
+|-
+|style="text-align: center;"|{{by2|2025}}
+|64||157||145||12||38||6||0||1||47||5||0||0||1||0||9||0||2||27||2||.262||.314||.324||.638
+|-
+|style="text-align: center;"|{{by2|2026}}
+|76||195||185||18||51||5||2||3||69||16||0||1||0||3||6||0||1||23||0||.276||.297||.373||.670
+|-
+!colspan="2" style="white-space:nowrap;"|[[日本野球機構|NPB]]：14年
+|1644||6922||6140||926||1812||308||68||133||2655||628||126||74||65||32||616||20||69||1063||69||.295||.364||.432||.797
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：2年
+|142||366||317||32||71||14||1||0||87||21||9||6||1||1||39||1||6||74||2||.224||.320||.274||.594
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高、{{color|red|'''赤太字'''}}はNPBにおける歴代最高
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!打<br /><br />率!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!打<br /><br />点!!盗<br /><br />塁!!出<br />塁<br />率
+|-
+|style="text-align:center;"|2011<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=47c050fc |title=2012 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||23
+|style="text-align:center; white-space:nowrap;" rowspan="9"|[[パシフィック・リーグ|パ・リーグ]]
+| - || - || - || - || - || - || - ||-
+|-
+|style="text-align:center;"|2012<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=6c2288cf |title=2012 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||24
+|10位|| - || - ||style="background:gold;"|1位|| - || - || - || -
+|-
+|style="text-align:center;"|2013<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=48d2effb |title=2013 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||25
+| - || - ||style="background:silver;"|2位|| - || - || - || - || -
+|-
+|style="text-align:center;"|2014<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=cbf62e9e |title=2014 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||26
+| - || - ||style="background:#c96;"|3位|| - || - || - || - || - 
+|-
+|style="text-align:center;"|2015<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=4bca2f06 |title=2015 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||27
+|style="background:silver;"|2位||style="background:gold;"|1位||style="background:silver;"|2位||style="background:gold;"|1位|| - || - ||6位||style="background:silver;"|2位
+|-
+|style="text-align:center;"|2016<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=1f220c7f |title=2016 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||28
+|9位||style="background:#c96;"|3位||style="background:silver;"|2位||7位|| - || - ||8位||9位
+|-
+|style="text-align:center;"|2017<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=f990ed8e |title=2017 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-07-30}}</ref>||29
+|style="background:gold;"|1位||style="background:gold;"|1位||style="background:gold;"|1位||6位||9位||5位||6位||6位
+|-
+|style="text-align:center;"|2018<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?id=ec775695&type=bat |title=2018 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2020-01-09 |language=en}}</ref>||30
+|style="background:silver;"|2位||style="background:gold;"|1位||style="background:gold;"|1位||style="background:#c96;"|3位|| - ||7位|| - ||4位
+|-
+|style="text-align:center;"|2019<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?id=75557fca&type=bat |title=2019 Japan Pacific League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2020-01-09 |language=en}}</ref>||31
+|5位||style="background:gold;"|1位||5位|| - || - || - || - ||6位
+|-
+|style="text-align:center;"|2020||32
+|style="text-align:center; white-space:nowrap;" rowspan="2"|[[ナショナルリーグ|ナ・リーグ]]
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2021||33
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2022<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=6ffa4c10 |title=2022 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2026-01-22 |language=en}}</ref>||34
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[セントラル・リーグ|セ・リーグ]]
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2023<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=e62e602d |title=2023 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2025-10-04 |language=en}}</ref>||35
+| - || - || - ||4位|| - || - || - || - 
+|-
+|style="text-align:center;"|2024<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=5e1f8b77 |title=2024 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2025-10-04 |language=en}}</ref>||36
+| 5位 ||style="background:#c96;"|3位|| - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2025<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=aa6efe96 |title=2025 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2026-01-22 |language=en}}</ref>||37
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2026<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=4f61709d |title=2026 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2026-10-14 |language=en}}</ref>||38
+| - || - || - || - || - || - || - || - 
+|}
+* -は10位未満（打率は規定打席未到達の場合も-と表記）
+
+=== WBSCプレミア12での打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2015 WBSCプレミア12|2015]]
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|8||40||'''35'''||5||9||0||0||1||12||3||1||1||1||0||3||0||1||2||0||.257||.333||.343
+|}
+* '''太字'''は大会最高
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2017 ワールド・ベースボール・クラシック|2017]]
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|4||13||10||1||3||0||0||0||3||2||1||1||0||1||2||0||0||0||0||.300||.385||.300
+|}
+
+=== MLBポストシーズン打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!style="width:6%;"|球<br /><br />団!![[ポストシーズン|シ<br />リ<br />｜<br />ズ]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|rowspan="1" style="text-align:center;"|[[2020年のシンシナティ・レッズ|2020]]
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[シンシナティ・レッズ|CIN]]
+|style="text-align:center;"|[[:en:2020 National League Wild Card Series|NLWC]]
+|2||5||5||0||0||0||0||0||0||0||0||0||0||0||0||0||0||2||0||.000||.000||.000||.000
+|-
+!colspan="3"|出場：1回
+|2||5||5||0||0||0||0||0||0||0||0||0||0||0||0||0||0||2||0||.000||.000||.000||.000
+|}
+* 2026年度シーズン終了時
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[外野手|外野]]!!colspan="6"|[[中堅手|中堅（CF）]]!!colspan="6"|[[左翼手|左翼（LF）]]!!colspan="6"|[[右翼手|右翼（RF）]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2011
+|rowspan="9" style="text-align:center; white-space:nowrap;"|西武
+|106||189||8||5||1||.975||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2012
+|106||284||9||4||1||.987||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2013'''
+|'''144'''||317||8||4||0||.988||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2014
+|130||'''290'''||7||3||2||.990||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2015'''
+|'''143'''||'''341'''||'''7'''||2||0||.994||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2016'''
+|'''143'''||'''301'''||'''10'''||0||'''2'''||'''1.000'''||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2017'''
+|'''143'''||279||7||3||2||.990||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2018'''
+|'''143'''||289||4||4||1||.987||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2019'''
+|'''143'''||283||8||5||3||.983||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2020
+|rowspan="2" style="text-align:center; white-space:nowrap;"|CIN
+|colspan="6" style="text-align:center;"|-||21||38||0||0||0||1.000||36||49||2||0||0||1.000||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2021
+|colspan="6" style="text-align:center;"|-||48||76||0||1||0||.987||9||8||0||1||0||.889||4||2||0||0||0||1.000
+|-
+|style="text-align:center;"|2022
+|rowspan="5" style="text-align:center; white-space:nowrap;"|広島
+|41||94||1||0||1||1.000||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2023
+|114||243||7||4||1||.984||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2024'''
+|135||'''305'''||3||0||1||'''1.000'''||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2025
+|30||59||1||3||0||.959||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2026
+|42||74||1||2||0||.974||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2" style="white-space:nowrap;"|NPB
+|1563||3348||81||39||15||.989||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2" style="white-space:nowrap;"|MLB
+|colspan="6" style="text-align:center;"|-||69||114||0||1||0||.991||45||57||2||1||0||.983||4||2||0||0||0||1.000
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* '''太字年'''は[[ゴールデングラブ賞]]受賞
+
+=== タイトル ===
+; NPB
+* [[首位打者 (日本プロ野球)|首位打者]]：1回（2017年）
+* [[最多安打 (日本プロ野球)|最多安打]]：4回（2015年、2017年 - 2019年）
+
+=== 表彰 ===
+; NPB
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：4回（外野手部門：2015年、2017年 - 2019年）
+* [[ゴールデングラブ賞]]：7回（外野手部門：2013年、2015年 - 2019年、2024年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：4回（打者部門：2015年3・4月<ref>{{Cite web ja |url=https://npb.jp/award/2015/month/win_pl4.html |title=2015年3、4月度「日本生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-13}}</ref>、2015年6月<ref>{{Cite web ja |url=https://npb.jp/award/2015/month/win_pl6.html |title=2015年6月度「日本生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-13}}</ref>、2017年7月<ref>{{Cite web ja |url=https://npb.jp/award/2017/month/win_pl7.html |title=2017年7月度「日本生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-13}}</ref>、2019年5月<ref>{{Cite web ja |url=https://npb.jp/award/2019/month/win_pl5.html |title=2019年5月度「大樹生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-13}}</ref>）
+* 月間[[スカパー! ドラマティック・サヨナラ賞|サヨナラ賞]]：2回（2022年8月{{R|daily20220913}}、2023年3・4月{{R|sponichi20230517}}）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞：2回（{{NPBオールスター|2017年}}第1戦・第2戦）
+* [[フレッシュオールスターゲーム]]優秀選手賞：1回（2011年）
+* コミッショナー特別表彰：1回（特別賞：2015年<ref name="2015anda">シーズン最多安打の日本新記録を讃えて。</ref>）
+* [[報知プロスポーツ大賞]] 特別賞：1回（2015年<ref>{{Cite web ja |url=https://web.archive.org/web/20151211083117/http://www.hochi.co.jp/baseball/npb/20151208-OHT1T50114.html |title=【報知プロスポーツ大賞】西武・秋山が特別賞「想像以上の年」 |website=スポーツ報知 |date=2015-12-09 |accessdate=2015-12-10}}</ref>）
+* [[彩の国功労賞|彩の国スポーツ功労賞]]：1回（2015年{{R|sainokuni|2015anda}}）
+* [[ゴールデンスピリット賞]]（2019年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初出場・初先発出場：2011年4月12日、対[[北海道日本ハムファイターズ]]1回戦（[[札幌ドーム]]）、「9番・右翼手」で先発出場
+* 初打席：同上、3回表に[[ダルビッシュ有]]から死球
+* 初安打・初打点：2011年4月13日、対北海道日本ハムファイターズ2回戦（札幌ドーム）、2回表に[[ブライアン・ウルフ]]から中前適時打
+* 初盗塁：2011年4月20日、対[[千葉ロッテマリーンズ]]2回戦（[[千葉マリンスタジアム|QVCマリンフィールド]]）、3回表に二盗（投手：[[唐川侑己]]、捕手：[[里崎智也]]）
+* 初本塁打：2011年9月8日、対千葉ロッテマリーンズ18回戦（[[西武ドーム]]）、4回裏に[[小林敦 (野球)|小林敦]]から右越2ラン
+; 節目の記録
+* 1000安打：2017年8月31日、対[[東北楽天ゴールデンイーグルス]]21回戦（[[宮城球場|Koboパーク宮城]]）、1回表に[[安樂智大]]から右前二塁打 ※史上289人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1880665.html |title=西武秋山が通算1000安打、楽天安楽から二塁打 |website=日刊スポーツ |date=2017-08-31 |accessdate=2024-05-26}}</ref>
+* 1000試合出場：2018年7月17日、対[[福岡ソフトバンクホークス]]10回戦（[[福岡ドーム|福岡 ヤフオク!ドーム]]）、「1番・中堅手」で先発出場 ※史上493人目<ref>{{Cite web ja |url=https://hochi.news/articles/20180716-OHT1T50178.html?page=1 |title=【西武】秋山が１０００試合出場達成 |website=スポーツ報知 |date=2018-07-16 |accessdate=2024-05-26}}</ref>
+* 100本塁打：2019年5月2日、対北海道日本ハムファイターズ5回戦（メットライフドーム）、7回裏に[[西村天裕]]から右越ソロ ※史上289人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905020000465.html |title=西武秋山が通算100号本塁打、２打席連発で達成 |website=日刊スポーツ |date=2019-05-02 |accessdate=2019-10-30}}</ref>
+* 100盗塁：2018年10月2日、対北海道日本ハムファイターズ24回戦（札幌ドーム）、7回表に二盗（投手：[[ニック・マルティネス]]、捕手：[[石川亮]]）
+* 1500安打：2023年5月16日、対[[横浜DeNAベイスターズ]]7回戦（[[横浜スタジアム]]）、4回表に[[上茶谷大河]]から二塁内野安打 ※史上133人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202305160001044.html |title=【広島】秋山翔吾が史上133人目の日本通算1500安打達成 歴代7位のスピード到達 |website=日刊スポーツ |date=2023-05-16 |accessdate=2023-05-16}}</ref>
+* 1000三振：2024年9月3日、対横浜DeNAベイスターズ20回戦（横浜スタジアム）、1回表に[[東克樹]]から空振り三振 ※史上77人目
+* 1500試合出場：2024年9月29日、対[[中日ドラゴンズ]]25回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、「1番・中堅手」で先発出場 ※史上210人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409290001151.html |title=【広島】秋山翔吾、1500試合出場達成節目のゲームで猛打賞の奮闘「準備怠らずやっていく」 |website=日刊スポーツ |date=2024-09-29 |accessdate=2024-09-29}}</ref>
+* 300二塁打：2025年7月3日、対[[東京ヤクルトスワローズ]]10回戦（MAZDA Zoom-Zoom スタジアム広島）、9回裏に[[松本健吾]]から左翼線二塁打 ※史上79人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202507030002370.html |title=【広島】秋山翔吾が300二塁打達成「もっといい場面で…」も「前に進むきっかけになれば」 |website=日刊スポーツ |date=2025-07-03 |access-date=2025-07-04}}</ref>
+; その他の記録
+* 31試合連続安打：2015年6月3日 - 7月14日 ※左打者歴代1位
+* シーズン200安打：2015年 ※史上6人目、シーズン131試合目での達成は[[イチロー]]に次ぐ歴代2位の早さ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/09/13/kiji/K20150913011124190.html |title=秋山史上6人目200安打達成 イチローに次ぐスピード到達 |website=スポーツニッポン |date=2015-09-13 |accessdate=2024-05-26}}</ref>
+* シーズン216安打：2015年 ※史上最多
+* シーズン猛打賞：27回（2015年） ※史上最多タイ記録（他は[[西岡剛 (内野手)|西岡剛]]）
+* 739試合連続フルイニング出場：2014年9月6日 - 2019年9月26日{{R|baseballking20190926}} ※パ・リーグ記録、NPB歴代2位
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：7回（{{NPBオールスター|2015年|2016年|2017年|2018年|2019年|2023年|2024年}}）
+* オールスターゲーム最多先頭打者本塁打：2本（2017年、2018年）
+
+==== MLB ====
+; 初記録
+* 初出場・初打席・初安打・初打点：2020年7月24日、対[[デトロイト・タイガース]]1回戦（[[グレート・アメリカン・ボール・パーク]]）、6回裏に[[フィリップ・アービン]]の代打で出場、[[ホセ・シスネロ]]から中前適時打<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202007250000201.html |title=秋山初打席初安打「メジャーに来たことを実感」 |website=日刊スポーツ |date=2020-07-25 |access-date=2025-07-04}}</ref>
+* 初先発出場：2020年7月25日、対デトロイト・タイガース2回戦（グレート・アメリカン・ボール・パーク）、「6番・左翼手」で先発出場
+* 初盗塁：2020年7月26日、対デトロイト・タイガース3回戦（グレート・アメリカン・ボール・パーク）、2回裏に二盗（投手：[[スペンサー・ターンブル]]、捕手：[[グレイソン・グレイナー]]）
+
+==== NPB/MLB通算 ====
+* 1500安打：2022年8月7日、対[[阪神タイガース]]18回戦（MAZDA Zoom-Zoom スタジアム広島）、7回裏に[[岩貞祐太]]から右中間越二塁打（NPB：1429、MLB：71）{{R|nikkansports20220807}}
+* 1500試合出場：2023年9月13日、対東京ヤクルトスワローズ23回戦（[[明治神宮野球場]]）、「1番・中堅手」で先発出場（NPB：1358、MLB：142）
+* 1000三振：2024年4月11日、対阪神タイガース3回戦（[[阪神甲子園球場]]）、6回表に[[西勇輝]]から空振り三振（NPB：926、MLB：74）
+* 300二塁打：2024年6月12日、対[[埼玉西武ライオンズ]]2回戦（ベルーナドーム）、3回表に[[隅田知一郎]]から左越二塁打（NPB：286、MLB：14）
+
+=== 背番号 ===
+* '''55'''（2011年 - 2019年）
+* '''4'''（2020年{{R|mlb20200109}} - 2021年）
+* '''9'''（2022年6月30日{{R|nikkansports20220630}} - ）※[[侍ジャパンマッチ2012「日本代表 VS キューバ代表」|2012年侍ジャパンマッチ]]でも着用
+
+=== 代表歴 ===
+* [[2015 WBSCプレミア12 日本代表]]
+* [[2017 ワールド・ベースボール・クラシック 日本代表]]
+
+== 関連情報 ==
+=== CM ===
+* [[マツダアンフィニ]]広島（2024年）
+** 「2024宣誓」篇（2024年） - アンフィニ広島整備士 ※[[石原慶幸]]（カープOB）・[[坂倉将吾]]捕手と出演
+** 「チームでサポート」篇（2024年） - アンフィニ広島整備士 ※坂倉将吾捕手と出演
+
+=== 著書 ===
+* 技術と心 至高の打撃・野球道＆精神力探求バイブル（2019年9月16日、[[廣済堂出版]]） ISBN 978-4331522370
+* 秋山翔吾のバッティングバイブル（2024年5月2日、[[ベースボール・マガジン社]]） ISBN 978-4583116723
+
+== 脚注 ==
+{{脚注ヘルプ}}
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[神奈川県出身の人物一覧]]
+* [[埼玉西武ライオンズの選手一覧]]
+* [[広島東洋カープの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 A]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[ハンカチ世代]]
+
+== 外部リンク ==
+{{Commonscat|Syogo Akiyama}}
+{{NPB|31135133}}
+{{MLBstats |mlb=673451 |espn=42390 |br=a/akiyash01 |fangraphs=27461 |cube=166928 |brm=akiyam000sho}}
+* [https://www.carp.co.jp/team/outfielders/9-akiyama-shogo 秋山翔吾｜チームデータ] - 広島東洋カープ公式サイト
+* [https://sp.baseball.findfriends.jp/player/19880026/ 選手情報] - 週刊ベースボールONLINE
+
+{{広島東洋カープの選手・スタッフ}}
+{{Navboxes|title=業績
+|list1=
+{{パシフィック・リーグ首位打者}}
+{{パシフィック・リーグ最多安打}}
+{{パシフィック・リーグ ベストナイン (外野手)}}
+{{パシフィック・リーグ ベストナイン|2015|2017|2018|2019}}
+{{パシフィック・リーグ ゴールデングラブ (外野手)}}
+{{パシフィック・リーグ ゴールデングラブ|2013|2015|2016|2017|2018|2019}}
+{{セントラル・リーグ ゴールデングラブ (外野手)}}
+{{セントラル・リーグ ゴールデングラブ|2024}}
+{{ゴールデンスピリット賞}}
+{{報知プロスポーツ大賞受賞者-特別賞}}
+}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表|titlestyle =background:#003; color:#fff
+|list1=
+{{2015 WBSCプレミア12日本代表}}
+{{2017 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{埼玉西武ライオンズ2010年ドラフト指名選手}}
+
+{{Normdaten}}
+
+{{デフォルトソート:あきやま しようこ}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:横浜創学館高等学校出身の野球選手]]
+[[Category:八戸学院大学硬式野球部及びその前身チームの選手]]
+[[Category:埼玉西武ライオンズ及びその前身球団の選手]]
+[[Category:シンシナティ・レッズの選手]]
+[[Category:広島東洋カープ及び広島カープの選手]]
+[[Category:首位打者 (NPB)]]
+[[Category:ゴールデンスピリット賞受賞者]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:野球日本代表選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2015 WBSCプレミア12選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2017 ワールド・ベースボール・クラシック選手]]
+[[Category:神奈川県出身のスポーツ選手]]
+[[Category:横須賀市出身の人物]]
+[[Category:1988年生]]
+[[Category:存命人物]]

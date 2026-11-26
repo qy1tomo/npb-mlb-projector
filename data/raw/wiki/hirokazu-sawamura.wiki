@@ -1,0 +1,437 @@
+{{別人|澤村拓|x1=YouTuberの}}
+{{Infobox baseball player
+| 選手名 = 澤村 拓一
+| 所属球団 = 
+| 背番号 = 
+| 画像 = Sawamura_lotte_54.jpg
+| 画像説明 = 2023年3月21日、[[千葉マリンスタジアム|ZOZOマリンスタジアム]]にて
+| 国籍 = {{JPN}}
+| 出身地 = [[栃木県]][[栃木市]]
+| 生年月日 = {{生年月日と年齢|1988|4|3}}
+| 没年月日 = 
+| 身長 = 184
+| 体重 = 105
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2010}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = [[日本野球機構|NPB]] / {{By|2011年}}4月15日<br />[[メジャーリーグベースボール|MLB]] / {{By|2021年}}4月2日
+| 最終出場 = MLB / 2022年8月28日<br />NPB / 2025年9月30日
+| 年俸 = 
+| 経歴 = 
+* [[佐野日本大学高等学校]]
+* [[中央大学硬式野球部|中央大学]]
+* [[読売ジャイアンツ]] (2011 - 2020)
+* [[千葉ロッテマリーンズ]] (2020)
+* [[ボストン・レッドソックス]] (2021 - 2022)
+* 千葉ロッテマリーンズ (2023 - 2025)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2013 ワールド・ベースボール・クラシック|2013年]]
+| プレミア12 = [[2015 WBSCプレミア12|2015年]]
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalBronze|[[2015 WBSCプレミア12|2015]]}}
+{{MedalBottom}}
+'''澤村 拓一'''（さわむら ひろかず、[[1988年]][[4月3日]]{{R|marines20230128}} - ）は、[[栃木県]][[栃木市]]出身の元[[プロ野球選手]]（[[投手]]）。右投右打。元[[ボストン・レッドソックス]]投手。[[野球解説者]]。
+
+== 概要 ==
+[[日本野球機構|NPB]]では、[[読売ジャイアンツ]]で4度の[[セントラル・リーグ|リーグ]]優勝、1度の[[日本シリーズ]]優勝に貢献し、個人タイトルは、[[最優秀新人 (日本プロ野球)|新人王]]、[[最多セーブ投手 (日本プロ野球)|最多セーブ投手]]などを獲得している<ref>[https://sp.baseball.findfriends.jp/player/19880042/ 澤村拓一（千葉ロッテマリーンズ） | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。
+
+メディアによっては新字体の'''沢村 拓一'''の表記も見られる<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/b45a9befd53482512106c0bda46755166d9b023f |title=もっと中継ぎ投手も取材して！沢村拓一の大活躍で考えたい「日本メディアは選手の報道が偏っていないか？」(上原浩治) |website=Yahoo!ニュース |date=2021-06-03 |accessdate=2021-06-08}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+小学2年時に野球を始め、6年から投手を務める。この頃から自己主張が強かったという<ref name="最強世代1988">{{Cite book ja |author=節丸裕一 |year=2011 |title=最強世代1988 田中将大、斎藤佑樹、坂本勇人、前田健太･･････11人の告白 |publisher=講談社 |pages= |id=ISBN 978-4-0629-5066-4}}</ref>。[[栃木市立東陽中学校]]でも野球部に所属して県大会に出場。[[佐野日本大学高等学校|佐野日大高校]]時代は3番手投手として夏を迎え、登板機会がないまま[[全国高等学校野球選手権栃木大会|栃木大会]]決勝で敗退<ref name="sponichi20101201">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/flash/KFullFlash20101201000.html |title=沢村　涙の理由は…巨人でなければ、ヤンキースだった（野球） |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-12-01 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20101204114319/https://www.sponichi.co.jp/baseball/flash/KFullFlash20101201000.html |archivedate=2010-12-04}}</ref>。高校の先輩で、[[中央大学]]OBでもある[[会田有志]]の勧めもあって<ref name="number">{{Cite web ja |url=https://number.bunshun.jp/articles/-/112778?page=3 |title=＜本格派誕生秘話＞ 澤村拓一 「不器用さが生んだ剛速球」(3/4) |website=Number Web |date=2011-04-15 |accessdate=2021-08-09}}</ref>[[中央大学硬式野球部]]を受験した。[[東海大学]]も受験して両校に合格したが、先に合格通知が届いた中央大学（[[商学部]]）<ref>{{Cite web ja |url=http://www.chuo-u.ac.jp/chuo-u/news/contents_j.html?suffix=k&mode=top&topics=12387 |title=硬式野球部の澤村 拓一さん（商学部４年）がプロ野球ドラフト会議において読売ジャイアンツから１位指名されました |website=中央大学 |date= |accessdate=2012-10-28 |archiveurl=https://web.archive.org/web/20101105005727/http://www.chuo-u.ac.jp/chuo-u/news/contents_j.html?suffix=k&mode=top&topics=12387 |archivedate=2010-11-05}}</ref>への進学を決めた{{R|最強世代1988}}。
+
+大学進学後、2年秋には[[東都大学野球連盟|東都大学1部リーグ]]初[[先発投手|先発]]・初[[勝利投手|勝利]]を[[完封]]で飾りエースへ成長。{{By|2009年}}の[[第37回日米大学野球選手権大会日本代表]]・[[第25回アジア野球選手権大会日本代表]]に選出された。3年秋のリーグ戦の[[青山学院大学硬式野球部|青山学院大学]]戦の初回に、神宮での大学生歴代最速となる最速156[[キロメートル毎時|km/h]]を記録した。11月22日の[[U-26 NPB選抜 対 大学日本代表]]に出場し、3回裏に1イニングを投げ、[[坂本勇人]]を直球で見逃し三振に仕留めるなど無失点に抑えた。4年春には[[東洋大学硬式野球部|東洋大学]]戦で大学生歴代トップ（当時）を更新する最速157km/h{{R|sponichi20101201}}を記録するなどの活躍で最優秀投手賞を受賞した。リーグ戦終了後には[[世界大学野球選手権大会]]の日本代表に選出されたが、故障のため出場は辞退した。東都大学1部リーグ通算41試合に登板し19勝14敗、防御率1.31、266奪三振。2部リーグで7勝2敗。2011年大学卒業<ref>{{Cite web ja |url=http://www.chuo-u.ac.jp/chuo-u/news/contents_j.html?suffix=k&topics=15520 |title=沢村拓一選手（読売巨人軍・2011年卒業）が新人賞（新人王）に選ばれました |website=中央大学 |date= |accessdate=2012-10-28}}</ref>。
+
+大学2年秋には球速が150km/hを超えるようになっていたが、中央大学野球部監督の[[高橋善正]]はコントロールと変化球を磨くよう繰り返し指導した。3年秋頃から成長の兆しが見られたといい<ref>{{Cite web ja |url=https://www.ninomiyasports.com/archives/4847 |title=野球 : 中大・高橋監督「巨人・沢村が2ケタ勝つ条件」 |website=SPORTS COMMUNICATIONS |date=2011-03-16 |accessdate=2021-08-09}}</ref>、完封した4年秋の[[亜細亜大学硬式野球部|亜細亜大学]]戦は高橋も「プロ級のピッチングと呼べる投球」と評価した{{R|number}}。澤村も同年春から変化球を磨き、ピッチングの幅が広がっていることを実感していた<ref name="navi">{{Cite web ja |url=http://archive.sportsnavi.yahoo.co.jp/baseball/npb/draft/10season/text/201010210002-spnavi.html |title=「1年目から最低10勝」――157キロ右腕・澤村の決意と覚悟 2010年プロ野球ドラフト注目選手 |website=スポーツナビ |date=2010-10-22 |accessdate=2019-12-05 |author=矢島彩 |archiveurl=https://web.archive.org/web/20140407132727/http://archive.sportsnavi.yahoo.co.jp/baseball/npb/draft/10season/text/201010210002-spnavi.html |archivedate=2014-04-07}}</ref>。
+
+{{By|2010年}}10月の[[2010年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]では、同じ中央大学出身の[[阿部慎之助]]・[[亀井善行|亀井義行]]の活躍を見て入団を希望し、相思相愛とも言われた<ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/101029/bsa1010290507001-n1.htm |title=巨人の沢村、相思相愛実った！／ドラフト |website=サンケイスポーツ |date=2010-10-29 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20101031195032/https://www.sanspo.com/baseball/news/101029/bsa1010290507001-n1.htm |archivedate=2010-10-31}}</ref>[[読売ジャイアンツ]]（巨人）から単独1位指名を受け、[[記者会見]]では喜びの涙を流した。指名直後の会見で[[背番号]]'''18'''を希望したが、10月30日に挨拶に訪れた球団代表の[[清武英利]]から「[[沢村栄治|沢村（栄治）]]さんを1つ超えるという意味で、15を背負ってほしい。18は力で勝ち取ってもらいたい」と話した<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/flash/KFullFlash20101030049.html |title=巨人 沢村にあいさつ 用意した背番号15の意味は? |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-10-30 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20101031172304/http://www.sponichi.co.jp/baseball/flash/KFullFlash20101030049.html |archivedate=2010-10-31}}</ref>が、結果的に{{By|2011年}}に[[フリーエージェント (日本プロ野球)|FA権]]を行使して移籍した[[杉内俊哉]]に18が与えられた。
+
+ドラフト直前には『[[中日スポーツ]]』<ref>{{Cite web ja |url=http://www.chunichi.co.jp/chuspo/article/dragons/news/201010/CK2010101702000018.html |title=中大・沢村、竜１５７キロ右腕獲り |website=中日スポーツ |publisher=中日新聞社 |date=2010-10-17 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20101019005205/http://www.chunichi.co.jp/chuspo/article/dragons/news/201010/CK2010101702000018.html |archivedate=2010-10-19}}</ref>・『[[スポーツ報知]]』<ref>{{Cite web ja |url=http://hochi.yomiuri.co.jp/baseball/npb/news/20101024-OHT1T00286.htm |title=指名最少２人も　豊作ドラフトも独自の方針…中日 |website=スポーツ報知 |publisher=報知新聞社 |date=2010-10-24 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20101028014232/http://hochi.yomiuri.co.jp/baseball/npb/news/20101024-OHT1T00286.htm |archivedate=2010-10-28}}</ref>・『[[スポーツニッポン]]』が、「[[中日ドラゴンズ]]も澤村を1位指名する方針である」と報道していた<ref>{{Cite web ja |url=http://www.sponichi.co.jp/osaka/ser3/201010/28/ser3223597.html |title=ドラ1は沢村を基本線…直前に指揮官の意向確認 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-10-28 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20140407143758/https://www.sponichi.co.jp/osaka/ser3/201010/28/ser3223597.html |archivedate=2014-04-07}}</ref>が、中日は最終的に澤村ではなく、[[大野雄大]]（[[佛教大学硬式野球部|佛教大学]]）を単独1位指名した。『[[日刊ゲンダイ]]』は2011年10月に「中日は入団拒否されるリスクを考え、当日のスカウト会議で澤村指名を見送り、大野の単独指名に切り替えた」と報道しており<ref>{{Cite web ja |url=http://gendai.net/articles/view/sports/133158 |title=沢村に花道を邪魔される落合監督の皮肉 |website=日刊ゲンダイ |publisher=講談社 |date=2011-10-15 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20111018145035/http://gendai.net/articles/view/sports/133158 |archivedate=2011-10-18}}</ref>、澤村自身も2010年12月に「ドラフトに際しては複数の[[メジャーリーグベースボール|メジャー]]球団からメジャー契約でのオファーもあり、巨人以外から指名された場合は[[アメリカ合衆国|アメリカ]]でのプロ入りを選択していた可能性もあった」と話していた{{R|sponichi20101201}}。
+
+=== 巨人時代 ===
+[[画像:Sawamura_hirokazu.jpg|thumb|right|2012年5月13日、[[こまちスタジアム]]にて]]
+{{by|2011年}}は開幕を[[一軍]]で迎えた4月15日の[[広島東洋カープ]]戦（[[MAZDA Zoom-Zoom スタジアム広島|マツダスタジアム]]）でプロ初登板・初先発し、7回途中まで2失点（自責点0）の投球。ここでは初勝利はならなかったものの、同月21日の[[阪神タイガース]]戦（[[阪神甲子園球場]]）を、7回1失点でプロ初勝利を挙げた<ref>{{Cite web ja |title=巨人・澤村拓一投手「高校時代の仲間の分まで……」／思い出の初○○ {{!}} 野球コラム |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=046-20180521-08 |website=週刊ベースボールONLINE |date=2018-05-14 |accessdate=2022-02-26}}</ref>。5月31日の[[埼玉西武ライオンズ]]戦（[[西武ドーム]]）ではプロ初の完投勝利を挙げると、6月19日の西武戦（[[東京ドーム]]）では7回無失点に抑えて本拠地初勝利を達成（しかし、初勝利のウイニングボールはこの日最後に登板した[[ジョナサン・アルバラデホ]]が客席に投げ入れてしまったため、澤村自身の手元には渡っていない）。序盤から中盤にかけては安定した投球をしても援護に恵まれず負けが先行した。9月以降は5勝1敗、防御率1.10、WHIP0.64と好投を続け、最終戦で防御率1点台は逃したが、セ・リーグの新人では[[江夏豊]]以来となる200イニング到達を果たした<ref>{{Cite web ja |title=セ・リーグ6球団 直近の新人王は？ {{!}} 野球コラム |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20181112-12 |website=週刊ベースボールONLINE |date=2018-11-12 |accessdate=2022-02-26}}</ref>。最終的に5完投を含む11勝11敗、防御率2.03、174奪三振、WHIP0.97と好成績を収め、[[最優秀新人 (日本プロ野球)|新人王]]に選ばれた。澤村の受賞により巨人からは{{By|2008年}}の[[山口鉄也]]以来4年連続で新人王を輩出したこととなった。同一球団から4年連続新人王受賞はプロ野球史上初。10月11日には偵察メンバーとして、「2番・一塁手」で先発出場した{{Efn2|これは、NPB最後の偵察メンバーとなっている。翌年からは全試合に予告先発が導入されたため偵察メンバーは不要となった。依然として日本シリーズでは可能性があるものの、2012年以降は偵察メンバーが入ったことはない。}}。
+
+[[日本テレビ放送網|日本テレビ]][[アナウンサー]]の[[森麻季 (アナウンサー)|森麻季]]とシーズン終了後に結婚することを10月17日に発表し、12月17日、[[挙式]]・[[結婚披露宴|披露宴]]を行った。
+
+{{By|2012年}}は2年連続で2桁勝利を達成。巨人で新人から2年連続で2桁勝利を記録したのは{{By|1966年}} - {{By|1967年}}の[[堀内恒夫]]（16勝、12勝）以来45年ぶりである<ref>{{Cite web ja |url=http://daily.co.jp/newsflash/baseball/2012/10/06/1p_0005431461.shtml |title=沢村入団後連続10勝 Gは堀内氏以来 |website=デイリースポーツ |date=2012-10-06 |accessdate=2012-10-08 |archiveurl=https://web.archive.org/web/20121007110156/https://www.daily.co.jp/newsflash/baseball/2012/10/06/1p_0005431461.shtml |archivedate=2012-10-07}}</ref>。このシーズンは「相手を制圧するピッチング」を目指し、前シーズンのオフから肉体改造に取り組んだ。シーズン当初は防御率1点台と安定していたものの[[セ・パ交流戦|交流戦]]を境に調子を崩し、以降は不安定な投球が目立つようになった。最終登板の[[横浜DeNAベイスターズ]]戦で5回1失点で勝利投手となりなんとか10勝に到達するも、巨人では{{By|1979年}} - {{By|1980年}}の[[江川卓 (野球)|江川卓]]（10敗、12敗）以来32年ぶりの新人から2年連続での2桁敗戦を記録、投球内容も前年より数字を落とした。
+
+[[2012年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズ・ファイナルステージ]]ではチームが3連敗し、後がなくなった4戦目に先発登板し自責点0（失点1）と好投し、勝利投手となる。この後チームがこの試合を含めて3連勝して進出した[[2012年の日本シリーズ|日本シリーズ]]では第2戦に先発登板し、8回無失点の好投で日本シリーズ初登板初先発初勝利を挙げた。この試合では、初回にピンチを背負い、[[牽制球|牽制]]のサインを見逃したため[[捕手]]の[[阿部慎之助]]にマウンド上で頭を叩かれるシーンもあった後に立ち直ったということも話題となった<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2012/10/29/kiji/K20121029004435350.html |title=巨人 沢村にあいさつ 用意した背番号15の意味は? |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2012-10-29 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20121031001743/http://www.sponichi.co.jp/baseball/news/2012/10/29/kiji/K20121029004435350.html |archivedate=2012-10-31}}</ref>。この日本シリーズでは第6戦にも登板するが、6回表に[[中田翔]]に3点本塁打を打たれ同点とされ、その裏に[[代打]]を送られて降板した。
+
+チームが上記の日本シリーズを制し、その後の11月6日に、「[[侍ジャパンマッチ2012「日本代表 VS キューバ代表」]]」の日本代表が発表され<ref>{{Cite web ja |url=https://npb.jp/japan/news/20121106.html |title=侍ジャパンマッチ2012 日本代表メンバー |website=NPB公式サイト |date=2012-11-06 |accessdate=2015-04-14}}</ref>代表入りした<ref>{{Cite web ja |url=https://npb.jp/japan/2012fal/roster_japan.html |title=日本代表メンバー |website=NPB公式サイト |date=2012-11-06 |accessdate=2015-04-14}}</ref>。また、12月4日に、[[2013 ワールド・ベースボール・クラシック|第3回WBC]]日本代表候補選手34人が発表され<ref>{{Cite web ja |url=https://npb.jp/japan/news/20121204.html |title=2013ＷＢＣ日本代表候補選手発表 |website=NPB.jp 日本野球機構 |date=2012-12-04 |accessdate=2015-04-03}}</ref>候補入りした<ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_c.html |title=2013 WORLD BASEBALL CLASSIC　日本代表候補選手 |website=NPB.jp 日本野球機構 |date=2012-12-04 |accessdate=2015-04-03}}</ref>。
+
+{{By|2013年}}は、2月20日に第3回WBC日本代表選手28人が発表され<ref>{{Cite web ja |url=https://npb.jp/japan/news/20130220.html |title=2013ＷＢＣ日本代表28選手の発表 |website=NPB.jp 日本野球機構 |date=2013-02-20 |accessdate=2015-04-02}}</ref>代表入りした<ref>{{Cite web ja |url=http://web.worldbaseballclassic.com/wbc/2013/rosters/index.jsp?team=usa&season=2013 |title=2013 Tournament Roster |website=WBC公式サイト |date= |accessdate=2015-04-02 |language=en}}</ref><ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_pix.html |title=2013 WORLD BASEBALL CLASSIC　日本代表メンバー |website=NPB.jp 日本野球機構 |date=2013-02-20 |accessdate=2015-04-02}}</ref><ref>{{Cite web ja |url=https://www.giants.jp/news/17627/ |title=WBC日本代表 最終メンバーにG戦士7選手 |website=読売巨人軍公式サイト |date=2013-02-20 |accessdate=2021-08-09}}</ref>。本戦では4試合に中継ぎ登板、3回1/3を1失点という成績だった。
+
+同年3月末に森麻季と離婚。結婚から1年5か月であった<ref>{{Cite web ja |url=https://hochi.yomiuri.co.jp/giants/news/20130413-OHT1T00033.htm |title=沢村が離婚 昨年から協議、先月末届け出 |website=スポーツ報知 |date=2013-04-13 |accessdate=2013-04-13 |archiveurl=https://web.archive.org/web/20130413062137/https://hochi.yomiuri.co.jp/giants/news/20130413-OHT1T00033.htm |archivedate=2013-04-13}}</ref>。
+
+この年は打線の援護に恵まれない中（この年の[[Run support|援護率]]は規定投球回到達者の中ではリーグワーストであった）で前半戦は4勝6敗・防御率2.46と一定の成績を残す。[[2013年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では監督推薦で出場選手に選出<ref>{{Cite web ja |url=https://www.giants.jp/news/17435/ |title=オールスターの監督推薦に、西村、澤村、菅野の３投手 |website=Yomiuri Giants Offitial Website |date=2013-07-01 |accessdate=2021-08-09}}</ref>され、第1戦で3イニングを投げてMVPを受賞。巨人の投手では[[1984年のオールスターゲーム (日本プロ野球)|1984年]]の江川以来、29年ぶりの受賞となった。しかし、後半戦では前半戦に引き続き勝てない試合が続く中でピッチング内容も徐々に悪化するようになる。9月12日のDeNA戦（東京ドーム）より[[リリーフ]]として起用された。リリーフでは12試合に登板し1勝1敗6ホールド・防御率0.63と好投したが、シーズンを通しては5勝しかできず、3年連続の2桁敗戦を記録するなど前年以上の不調に苦しんだ。広島との[[2013年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズ]]では1戦目に中継ぎ登板し無失点と好投。[[東北楽天ゴールデンイーグルス]]との[[2013年の日本シリーズ|日本シリーズ]]では4試合に中継ぎ登板した。
+
+{{By|2014年}}はキャンプ序盤の2月3日に発症した右肩の違和感で開幕は二軍スタートとなる<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20140623-09 |title=澤村拓一投手・日本シリーズ以来の一軍マウンドへ、明るい兆し |website=週刊ベースボールONLINE |date=2014-06-12 |accessdate=2021-08-09}}</ref>。7月に一軍昇格したものの同30日に登録抹消され、8月に再昇格<ref>{{Cite web ja |url=https://web.archive.org/web/20140819172720/http://www.hochi.co.jp/giants/20140818-OHT1T50057.html |title=沢村、18日1軍合流 21日・ヤクルト戦先発へ |website=スポーツ報知 |date=2014-08-18 |accessdate=2021-08-09}}</ref>し5勝3敗でレギュラーシーズンを終えた。10月16日に行われた阪神との[[2014年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズファイナルステージ]]では第2戦に登板したものの、[[上本博紀]]の頭部に死球を与え危険球退場となった<ref>{{Cite web ja |url=http://mainichi.jp/sports/news/20141017k0000m050065000c.html |title=プロ野球:巨人・沢村が危険球退場 CS第2戦 |website=毎日新聞 |date=2014-10-16 |accessdate=2021-08-09}}</ref>。結果的にこの危険球で阪神打線に火が付きチームは敗れた。その後4連敗でクライマックスシリーズ敗退となった。11月9日、[[原辰徳]]監督は不安定だった救援陣を強化するため澤村を中継ぎに配置転換すると明かした<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2014/11/10/kiji/K20141110009255380.html |title=沢村 中継ぎ決定！不安救援陣の起爆剤へ 守護神“ガチバトル” |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2014-11-10 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20141111055109/http://www.sponichi.co.jp/baseball/news/2014/11/10/kiji/K20141110009255380.html |archivedate=2014-11-11}}</ref>。
+
+{{By|2015年}}2月16日に「GLOBAL BASEBALL MATCH 2015 侍ジャパン 対 欧州代表」の日本代表に選出されたことが発表され、[[小久保裕紀]]が日本代表監督に就任してから初めて日本代表に選出されることとなった<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20150216_1.html |title=欧州代表戦、侍ジャパン出場選手発表！6選手が小久保体制下で初招集 |website=侍ジャパン公式サイト |date=2015-02-16 |accessdate=2015-03-22}}</ref>。しかし、登板することはなかった<ref>{{Cite web ja |url=https://baseballking.jp/ns/25290 |title=“守護神・沢村”お披露目はお預け…裏なしで終わり登板流れる |website=BASEBALL KING |date=2015-03-11 |accessdate=2015-03-22}}</ref>。
+
+リリーフに正式に転向してからは最初のシーズンとなったが、3月27日のDeNAとの開幕戦で、9回に登板し[[関根大気]]に本塁打を被弾するも自身初の[[セーブ]]を記録した<ref name="初セーブ">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/03/27/kiji/K20150327010062020.html |title=巨人　４安打３点　開幕３年連続白星発進　ＤｅＮＡ　倍打って負けた |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2015-03-27 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20210223133436/https://www.sponichi.co.jp/baseball/news/2015/03/27/kiji/K20150327010062020.html |archivedate=2021-02-23}}</ref>。その後もセーブを重ねて、7月10日の阪神戦でセーブを挙げ、前半戦での20セーブに到達した。7月16日に、[[2015 WBSCプレミア12|第1回WBSCプレミア12]]の日本代表第1次候補選手に選出されたことが発表された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20150716_1.html |title=トップチーム第一次候補選手発表！11月に行われる「WBSC世界野球プレミア12」へ向けて65名が名を連ねる |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-07-16 |accessdate=2015-08-04}}</ref>。9月10日に、第1回WBSCプレミア12の日本代表候補選手に選出されたことが発表された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20150910_1.html |title=「WBSC世界野球プレミア12」侍ジャパントップチーム候補選手45名を発表 |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-09-10 |accessdate=2015-09-20}}</ref>。後半戦も守護神の地位を確立し、最終的に36セーブを記録した。その一方、走者を出しながら抑える登板が多く、BB/9が2.77、WHIPが1.16（共に30セーブ以上挙げた投手では両リーグで最も高い数値）と安定感に欠く内容であった。
+
+10月9日に第1回WBSCプレミア12の日本代表最終ロースター28名に選出されたことが発表された<ref name="選手発表">{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20151009_1.html |title=「WBSC プレミア12」侍ジャパントップチーム最終ロースター28名発表！！ |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-10-09 |accessdate=2015-10-09}}</ref>。11月1日には[[契約更改]]に臨み、年俸1億円で更改した<ref>{{Cite web ja |url=https://www.sankei.com/article/20151201-6BIESGRV6JIH5CL6K2PPRASJZE/ |title=年俸1億円で更改 |website=産経ニュース |date=2015-12-01 |accessdate=2021-08-09}}</ref>。
+
+{{By|2016年}}は年間を通して抑えの座を務め続けて、37セーブを挙げて、自身初めての[[最多セーブ投手 (日本プロ野球)|セーブ王]]に輝いた。巨人でのセーブ王は2013年の[[西村健太朗]]以来3年ぶりである。その一方で、後半戦では被弾をしつつセーブを挙げるなどして大幅に数字を落としたり、チームのエースである[[菅野智之]]の登板試合のリリーフで打ち込まれる場面が散見される（菅野の勝利数を3つ消すこととなった）など、勝負どころでの脆さが目立ち、主としてファンの間では「澤村劇場」と称されることが少なからず起こるようになってしまった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/09/14/kiji/K20160914013358430.html |title=巨人　沢村が誤算　菅野の勝ち星消し「３回目なので、申し訳ない」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2016-09-14 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20190329025147/https://www.sponichi.co.jp/baseball/news/2016/09/14/kiji/K20160914013358430.html |archivedate=2019-03-29}}</ref><ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/149323 |title=巨人・由伸監督、村田真ヘッドが“澤村劇場”に苦言 |website=東京スポーツ |date=2016-07-06 |accessdate=2017-02-08}}</ref><ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/164185 |title=【セ・リーグCS】またブチ壊し…巨人・澤村守護神クビ決定的 |website=東京スポーツ |date=2016-10-09 |accessdate=2017-02-08|archiveurl=https://web.archive.org/web/20230408153605/https://www.tokyo-sports.co.jp/articles/-/164185|archivedate=2023-04-08}}</ref>。特に、9月4日の対[[中日ドラゴンズ]]戦では、9回表に[[高橋周平]]に対して投げた1球が三塁側ベンチまでに達する大暴投となってしまった。この大暴投は海外メディアでも報じられた<ref>{{Cite web ja |url=http://www.foxsports.com/buzzer/story/yomiuri-giants-wild-pitch-chunichi-dragons-npb-sawamura-090416 |title=Japanese pitcher throws wild pitch that hits the top of the dugout |website=FOXスポーツ |date= |accessdate=2017-03-04}}</ref>。澤村に刺激を与える意味合いをも含めて、この年のオフに球団は速球派の外国人投手である[[アルキメデス・カミネーロ]]を獲得した。
+
+{{By|2017年}}は[[沖縄県]]でキャンプ中の2月25日に右肩に張りを感じ、翌々日に球団のトレーナーによる[[鍼|鍼治療]]を受けた。しかしその後も状態が改善しなかったことから、複数の医師による診察を受けたところ、「[[長胸神経]]の麻痺」と診断された。麻痺は鍼治療によって起きた可能性が高く、更に一時的に麻痺が出た結果、[[前鋸筋]]の機能障害が起きた可能性が考えられている。9月9日、球団[[ゼネラルマネージャー]]の[[鹿取義隆]]と球団社長の石井一夫が、[[読売ジャイアンツ球場]]で澤村に直接謝罪し、澤村はこれを受け入れた。鹿取は澤村について「順調に回復し、かなり良くなってきているので、投げながら筋力を付けていくことになる」としている<ref>{{Cite web ja |url=http://www3.nhk.or.jp/news/html/20170910/k10011134161000.html?utm_int=all_side_ranking-social_004 |title=巨人 澤村投手 はり治療のミスで腕の神経にまひか |website=NHK NEWS WEB |publisher=日本放送協会 |date=2017-09-10 |accessdate=2017-09-10 |archiveurl=https://archive.is/ZhQVw |archivedate=2017-09-10}}</ref>。この肩の故障等もあり、イースタン・リーグでは数試合登板したものの、シーズンでの一軍登板はプロ入り初めて0に終わった。
+
+{{By|2018年}}は肩の怪我から復帰して勝ちパターンとしての登板<ref>{{Cite web ja |url=https://baseballking.jp/ns/153621/ |title=真中氏、巨人・沢村を評価「ベンチは助かりますよね」 ｜ ショウアップナイター |website=BASEBALL KING |date=2018-05-19 |accessdate=2022-02-26}}</ref>を重ねたものの、夏場以降は安定せずに8月26日の阪神戦では6失点を喫する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201808260000771.html |title=巨人沢村6失点大炎上「反省以上の言葉があれば…」 |website=日刊スポーツ |date=2018-08-26 |access-date=2022-05-09}}</ref>など49試合に投げたものの防御率は4点台後半と完全復活には至らなかった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/12/04/kiji/20181204s00001173336000c.html |title=巨人・沢村は19%減　9年目へ「胴上げ投手になることが目標」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2018-12-04 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20210223133645/https://www.sponichi.co.jp/baseball/news/2018/12/04/kiji/20181204s00001173336000c.html |archivedate=2021-02-23}}</ref>。
+
+{{By|2019年}}は脇腹痛で一時戦列を離れた時期はあったが、主に中継ぎ登板であったが急遽の先発登板（2014年以来の先発登板）もこなし43試合登板で防御率、[[WHIP]]など成績は前年より数字を改善し、優勝に貢献した。年俸も自己最高の1億5400万円（推定）になった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20191203-SY45L6R24VIODHP4MYVLK236P4/ |title=巨人・沢村、3250万円増1億5400万円でサイン」 |website=サンケイスポーツ |date=2019-12-03 |accessdate=2021-08-09}}</ref>。
+
+{{By|2020年}}は[[新型コロナウイルス]]による影響でプロ野球開幕が6月19日まで延期されたが、澤村は開幕ベンチ入りを果たし阪神との開幕三連戦の2試合に登板し無失点の好投、初登板ではシーズン初ホールドを記録する等好スタートを切ったに思えた。しかし、続く対広島3回戦では2番手としてマウンドに上ったが3失点で同点に追いつかれ一死しか取れず降板。続くヤクルト1回戦では一死の登板ながらシーズン初勝利を記録したが不安定な投球は続いた。7月25日は新外国人の[[エンジェル・サンチェス]]が予告先発されていたが、右肩の違和感で先発登板を回避<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202007250000555.html |title=巨人サンチェス先発回避、右肩に違和感　代役は沢村 |website=日刊スポーツ |date=2020-07-25 |accessdate=2021-08-09}}</ref>。急遽先発登板となり4回途中まで2失点の投球でマウンドを降り翌日、サンチェスと共に二軍落ちとなった<ref>{{Cite web ja |url=https://hochi.news/articles/20200726-OHT1T50140.html?page=1 |title=【巨人】サンチェス、沢村が登録抹消　支配下選手登録された田中豊が即１軍昇格 |website=スポーツ報知 |date=2020-07-26 |accessdate=2021-08-09}}</ref>。結果これが巨人での最後の登板となった。その後二軍で調整をしていたが二軍でも防御率こそ1.29ながら、7回を投げて四球10と投球の内容の悪さから二軍監督の阿部慎之助から三軍の降格を告げられた<ref>{{Cite web ja |url=https://hochi.news/articles/20200810-OHT1T50257.html?page=1 |title=【巨人】沢村拓一、剛腕復活のために3軍降格　阿部慎之助2軍監督「このままだと終わる」 |website=スポーツ報知 |date=2020-08-11 |accessdate=2021-08-09}}</ref>。
+
+=== 第一次ロッテ時代 ===
+2020年9月7日、[[香月一也]]との[[トレード]]で、[[千葉ロッテマリーンズ]]へ移籍{{Efn2|本来のトレード期限は7月31日までだが、[[SARSコロナウイルス2|新型コロナウイルス]]の影響で公式戦の開幕が3か月遅れたことに伴う特例措置として、[[日本野球機構]]と[[日本プロ野球選手会]]の合意により、2020年はトレード期限が9月30日まで延長となった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200610-MKNLSKIHF5OBTMBZLXX5YGXW3U/ |title=今季は延長十回まで、トレード期限は９月３０日で合意 |website=サンケイスポーツ |date=2020-06-10 |accessdate=2020-09-20}}</ref>。}}<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/205279 |title=電撃！巨人・澤村とロッテ・香月のトレードが成立 |website=東スポWeb |date=2020-09-07 |accessdate=2021-08-09}}</ref>。推定年俸1億円以上の日本人選手がシーズン途中でトレードされた例は、2001年の[[波留敏夫]]（横浜→中日）、2011年の[[サブロー]]（ロッテ→巨人）に次いでNPB史上3例目で、投手としては初である。推定年俸でも波留の1億円、サブローの1億3000万円を越えているため最高記録となった。背番号は、巨人時代につけていた「'''15'''」は前年オフに加入した大学の先輩、[[美馬学]]が既に使用していたため、香月が着用していた「'''57'''」に決定。9月8日に入団発表会見を行い、直ちに支配下登録及び一軍出場選手登録され、同日に行われた[[北海道日本ハムファイターズ]]戦（[[千葉マリンスタジアム|ZOZOマリンスタジアム]]）にベンチ入りしたが、ユニフォームの新調が間に合わなかったために打撃投手の[[福島明弘|福嶋明弘]]の「106」のユニフォームを借用した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009080000501.html |title=ロッテ沢村背番106でベンチ入り、ユニ間に合わず |website=日刊スポーツ |date=2020-09-08 |accessdate=2021-08-09}}</ref>。6回表に登板して、3者連続三振の1回無失点に抑え、衝撃デビューを果たした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009080000244.html |title=沢村「ホッ」３連続Ｋ！ロッテ５連勝　日本ハム連敗 |website=日刊スポーツ |date=2020-09-08 |accessdate=2021-08-09}}</ref>。
+
+9月20日の日本ハム戦（[[札幌ドーム]]）延長10回裏、3四球を与えながらも無失点でしのぎ、チームの連敗を2で止め、セーブを記録した。シーズン途中の加入でセーブを記録したのはチーム3人目となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009200001148.html |title=ロッテ沢村、シーズン途中加入でセーブは球団３人目 |website=日刊スポーツ |date=2020-09-20 |accessdate=2021-08-09}}</ref>。同年のCSでは、1戦目に登板して1失点で敗戦投手になっている。レギュラーシーズン中の10月17日、海外フリーエージェント権（[[フリーエージェント (日本プロ野球)|FA]]）の取得条件を満たし<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202010170000303.html |title=ロッテ沢村が海外ＦＡ権取得「感謝」も今は優勝集中 |website=日刊スポーツ |date=2020-10-17 |accessdate=2021-08-09}}</ref>、11月30日にメジャー移籍を目的としFA権を行使した。
+
+ロッテは、澤村が残留した場合に背番号14（巨人では[[沢村栄治]]の番号であり永久欠番となっている）と、4年10億円規模の契約を提示した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012090000803.html |title=ロッテが沢村に「14」打診　残留なら伝説の背番号 |website=日刊スポーツ |date=2020-12-09 |accessdate=2021-08-09}}</ref>。
+
+=== レッドソックス時代 ===
+{{By|2021年}}2月16日に[[ボストン・レッドソックス]]と2年契約を結んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202102170000022.html |title=沢村のレッドソックス入団を発表 守護神への期待大 |website=日刊スポーツ |date=2021-02-17 |accessdate=2021-02-16}}</ref><ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/02/red-sox-sign-hirokazu-sawamura-jeffrey-springs-dfa.html |title=Red Sox Sign Hirokazu Sawamura |website=MLB Trade Rumors |date=2021-02-16 |accessdate=2021-02-16 |language=en}}</ref>。3年目の2023年は相互オプションとなる。背番号は暫定的に「22」を着けていたが、3月6日（日本時間）に巨人・レッドソックスの先輩である[[上原浩治]]が着用していた「'''19'''」を背負うことが正式に決まった。[[栃木県]]ならびに同県の高校出身選手として史上初のメジャーリーガーとなった。
+
+開幕戦となった4月2日の[[ボルチモア・オリオールズ]]戦で、9回に5番手として初登板。メジャーデビューを果たし、1回を1安打無失点に抑えた<ref name="nikkansports20210403">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202104030000059.html |title=沢村がメジャーデビュー １回１安打無失点１Ｋ |website=日刊スポーツ |date=2021-04-03 |accessdate=2021-04-03}}</ref>。4月11日のオリオールズ戦では、7回裏に二死走者なしから3番手で救援登板し、1回1/3を投げ、1四球無安打無失点で抑え初[[ホールド]]を挙げた<ref name="hochi20210412">{{Cite web ja |url=https://hochi.news/articles/20210412-OHT1T50018.html?page=1 |title=沢村拓一がデビュー４戦連続無失点で初ホールド |website=スポーツ報知 |date=2021-04-12 |accessdate=2021-04-12}}</ref>。シーズンで新型コロナウイルス感染などで2度の[[故障者リスト#MLB|故障者リスト]]入りもあったが、最終的に55試合に登板して5勝10ホールド、防御率3.06を記録<ref name="baseballking20230128">{{Cite web ja |url=https://baseballking.jp/ns/352484 |title=ロッテが澤村拓一の獲得を発表　背番号54で3年ぶりNPB復帰 |website=BASEBALL KING |date=2023-01-28 |access-date=2023-01-28 |archive-url=https://web.archive.org/web/20230128044331/https://baseballking.jp/ns/352484 |archive-date=2023-01-28}}</ref>し、チームのポストシーズン進出に貢献した。プレーオフでは[[ヒューストン・アストロズ]]と対戦した[[2021年のアメリカンリーグチャンピオンシップシリーズ|リーグチャンピオンシップシリーズ]]のロースターに登録され、3試合に登板した。オフには、レッドソックスに復帰した[[ジャッキー・ブラッドリー・ジュニア]]が、元々着用していた背番号19を希望したため、翌{{By|2022年}}からは過去に[[松坂大輔]]が着用した背番号'''18'''に変更となった<ref>{{Cite web ja |url=https://hochi.news/articles/20220316-OHT1T51006.html?page=1 |title=レッドソックス背番号「１９」は２年ぶり復帰のブラッドリーへ。沢村拓一は、松坂氏が着けていた「１８」に変更 |website=スポーツ報知 |date=2022-03-16 |accessdate=2022-03-16}}</ref>。
+
+2022年8月17日の[[ピッツバーグ・パイレーツ]]戦でMLB通算100試合登板と100奪三振を記録した<ref>{{Cite web ja |url=https://hochi.news/articles/20220818-OHT1T51075.html?page=1 |website=スポーツ報知 |title=沢村拓一がメジャー通算１００試合登板＆１００奪三振マーク　敵地で防御率は驚異の０・４３ |date=2022-08-18 |accessdate=2022-08-24}}</ref>が、前半戦の防御率2点台に対して、後半戦は5点台と大幅悪化したほか、ハードヒット率がメジャー全体のワースト5%に入って痛打を浴びるなど首脳陣の期待する結果を残せていなかったこと。さらに、若手有望株の{{仮リンク|ザック・ケリー|en|Zack Kelly}}を昇格させたかったなどの理由から、8月29日に[[DFA (MLB)|DFA]]となり<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2022/08/red-sox-designate-hirokazu-sawamura-for-assignment.html |title=Red Sox Designate Hirokazu Sawamura, Austin Davis; Select Zack Kelly |author=Darragh McDonald |website=MLB Trade Rumors |language=en |date=2022-08-29 |accessdate=2022-08-31}}</ref>、31日に[[マイナーリーグベースボール|マイナー]]契約で傘下のAAA級[[ウースター・レッドソックス]]へ配属された。その後、9月12日に自由契約となった{{R|MLBstats}}。同年は49試合の登板で1勝1敗3ホールド、防御率3.73の成績だった<ref name="fullcount20230128">{{Cite web ja |url=https://full-count.jp/2023/01/28/post1331882/ |title=ロッテ、澤村拓一獲得を発表　背番号「54」で3年ぶりNPB復帰、昨季Rソックスで49登板 |website=Full-Count |date=2023-01-28 |access-date=2023-01-28 |archive-url=https://web.archive.org/web/20230128045438/https://full-count.jp/2023/01/28/post1331882/ |archive-date=2023-01-28}}</ref>。
+
+=== 第二次ロッテ時代 ===
+{{By|2023年}}1月28日、中継ぎ投手を補強ポイントとしていた{{R|fullcount20230128}}<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/01/28/0016001481.shtml |title=ロッテが沢村拓一の獲得を正式発表　3年ぶりの古巣復帰　背番号は「54」　オスナ流出リリーフ陣の救世主に |website=デイリースポーツ online |date=2023-01-28 |access-date=2023-01-28 |archive-url=https://web.archive.org/web/20230128045847/https://www.daily.co.jp/baseball/2023/01/28/0016001481.shtml |archive-date=2023-01-28}}</ref>千葉ロッテマリーンズが獲得を発表し、3年ぶりの復帰となった<ref name="marines20230128">{{Cite web ja |url=https://www.marines.co.jp/news/detail/202300223076.html |title=澤村投手 入団について |website=千葉ロッテマリーンズ |date=2023-01-28 |access-date=2023-01-28 |archive-url=https://web.archive.org/web/20230128042824/https://www.marines.co.jp/news/detail/202300223076.html |archive-date=2023-01-28}}</ref>{{R|baseballking20230128}}<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202301280000337.html |title=【ロッテ】沢村拓一の入団を発表　メジャーから3年ぶり復帰 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2023-01-28 |access-date=2023-01-28 |archive-url=https://web.archive.org/web/20230128043859/https://www.nikkansports.com/baseball/news/202301280000337.html |archive-date=2023-01-28}}</ref>。背番号は'''54'''{{R|marines20230128|baseballking20230128|fullcount20230128}}。6月4日時点で20試合に登板していたが、防御率6.52と打ち込まれ、再調整のために登録抹消された<ref>{{Cite web ja |url=https://hochi.news/articles/20230604-OHT1T51117.html?page=1 |title=【ロッテ】沢村拓一が出場選手登録抹消「自分の状態を客観的に見てもよくない」 |website= |date=2023-06-04 |accessdate=2023-09-18 |publisher=スポーツ報知}}</ref>。その後14日に再登録され、7月30日の[[福岡ソフトバンクホークス]]戦では延長11回に登板し日米通算1000投球回を達成するが、サヨナラ負けを喫し敗戦投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202307300000909.html |title=【ロッテ】沢村拓一、日米通算1000投球回達成も「負けちゃったから何もない」サヨナラ打許す |website= |date=2023-07-30 |accessdate=2023-09-18 |publisher=日刊スポーツ}}</ref>。同時期から頭痛を感じており、検査入院のため8月2日に登録抹消され、10日には[[可逆性脳血管攣縮症候群]]と診断されたことを球団が発表した<ref>{{Cite web ja |url=https://hochi.news/articles/20230810-OHT1T51229.html?page=1 |title=【ロッテ】沢村拓一、可逆性脳血管攣縮症候群と診断　専門家「通常であれば、数か月で自然に治る」 |website= |date=2023-08-11 |accessdate=2023-09-18 |publisher=スポーツ報知}}</ref>。8月末まで高強度の運動は禁止されていたが、軽めの運動で練習を再開<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/746604 |title=沢村拓一は「可逆性脳血管攣縮症候群」と診断 すでに退院、問題なければ9月から通常練習再開【ロッテ】 |website= |date=2023-08-11 |accessdate=2023-09-18 |publisher=中日スポーツ}}</ref>。8月30日にイースタン・リーグの楽天戦で実戦復帰し、9月3日の楽天戦で一軍復帰登板した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230903-MYSF2UAL2ZIDJOU5YXPD56YEPI/ |title=ロッテ・沢村拓一が「可逆性脳血管攣縮症候群」から１軍復帰登板　ソロ浴び１回１失点もファンから大きな拍手で迎えられる |website= |date=2023-09-03 |accessdate=2023-09-18 |publisher=サンスポ}}</ref>。最終的にこの年は34試合に登板して4勝3敗14ホールド3セーブ、防御率4.91の成績で、14ホールドはチーム3位タイだった<ref>[https://npb.jp/bis/2023/stats/idp1_m.html 2023年度 千葉ロッテマリーンズ 個人投手成績（パシフィック・リーグ）] 日本野球機構（2025年10月9日閲覧）</ref>。
+
+{{By|2024年}}からは背番号が'''11'''に変更された<ref>[https://npb.jp/announcement/2024/registered_m.html 2024年度 支配下選手登録（千葉ロッテマリーンズ）] 日本野球機構（2025年10月9日閲覧）</ref>。同年は一軍で39試合に登板、1勝2敗15ホールド1セーブの成績を残した<ref>[https://npb.jp/bis/2024/stats/idp1_m.html 2024年度 千葉ロッテマリーンズ 個人投手成績（パシフィック・リーグ）] 日本野球機構（2025年10月9日閲覧）</ref>。
+
+{{By|2025年}}は一軍で20試合に登板、防御率3.93ながら18.1回で15四球を与える投球内容で自身初の一軍登板有りでの一軍未勝利だった<ref>[https://npb.jp/bis/2025/stats/idp1_m.html 2024 5年度 千葉ロッテマリーンズ 個人投手成績（パシフィック・リーグ）] 日本野球機構（2025年10月9日閲覧）</ref>。二軍では18試合に登板し、防御率2.00を記録した<ref>[https://npb.jp/bis/2025/stats/idp2_m.html 2025年度 千葉ロッテマリーンズ 個人投手成績（イースタン・リーグ）] 日本野球機構（2025年10月9日閲覧）</ref>。オフにかけて、今後について球団との協議の場が設けられたが、澤村は現役続行を希望。10月9日にこの年限りでロッテを退団することが発表された<ref>{{Cite web ja |url= https://full-count.jp/2025/10/09/post1842453// |title= ロッテ、澤村拓一の退団を発表　現役続行を希望…ファンに感謝「見守ってください」|website= |date=2025-10-09 |accessdate=2025-10-09 |publisher=full-Count}}</ref>。退団後の12月に現役引退を決断し、2026年1月8日に現役引退を表明した<ref>{{Cite web|title=沢村拓一引退 大みそかに家族に報告し決断 坂本勇人「辞めるな」に涙こらえ…日米549試合登板（日刊スポーツ）|url=https://news.yahoo.co.jp/articles/b6428064c3acc52660719267ac5e67b33a4c0e35|website=Yahoo!ニュース|access-date=2026-01-08|language=ja|archiveurl=https://web.archive.org/web/20260108174401/https://news.yahoo.co.jp/articles/b6428064c3acc52660719267ac5e67b33a4c0e35|archivedate=2026-01-08}}</ref><ref>{{Cite web|title=沢村拓一 引退決断…37歳 昨季限りでロッテ退団、現役続行模索も 日米通算549試合登板 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/01/08/kiji/20260109s00001173043000c.html|website=スポニチ Sponichi Annex|access-date=2026-01-08|language=ja}}</ref><ref>{{Cite web|title=剛腕・沢村拓一が引退決断「マウンドに別れを告げる時が来た」巨人、ロッテ、レッドソックスで日米通算５４９試合 （スポーツ報知）|url=https://news.yahoo.co.jp/articles/6c159f2ac35ec200520616fdfba9d917845482ea|website=Yahoo!ニュース|access-date=2026-01-08|language=ja|archiveurl=https://web.archive.org/web/20260108221027/https://news.yahoo.co.jp/articles/6c159f2ac35ec200520616fdfba9d917845482ea|archivedate=2026-01-08}}</ref>。現役最後の登板は2025年9月30日の[[東北楽天ゴールデンイーグルス]]戦だったが、その日は奇しくも同じ中央大学の先輩である美馬の引退試合であり、美馬の後を受けて2番手で救援登板を果たし、0回2/3を投げて無失点に抑えた。
+
+'''現役引退後'''
+
+[[2026年]]からはフリーの[[野球解説者]]、また[[タレント]]としても活動している。
+
+== 選手としての特徴 ==
+[[File:Hirokazu Sawamura on March 24, 2012.jpg|right|thumb|澤村の投球フォーム（2012年）]]
+[[オーバースロー]]から先発時代の平均球速約145km/h<ref name="sb201126">変化球ラーニング スライダー編 澤村拓一『週刊ベースボール』2011年26号、ベースボール・マガジン社、雑誌20441-6/20、24-25頁。</ref>の[[速球|ストレート]]、縦横の[[スライダー (球種)|スライダー]]、[[カーブ (球種)|カーブ]]、[[フォークボール|スプリット]]を投げ分け<ref name="ama201029">『アマチュア野球』第29号、日刊スポーツ出版社、2010年、雑誌66835-98、12-14頁。</ref>、[[クイックモーション|クイック]]も1.0秒台と速い<ref>{{Cite book ja |author=小関順二、西尾典文、石川哲也、場野守泰 |year=2011 |title=プロ野球スカウティングレポート2011 |publisher=廣済堂出版 |pages=2 |id=ISBN 978-4-331-51519-8}}</ref>。2020年にリリーフとして自己最速159km/hを計測<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202011140000535.html |title=ロッテ沢村、自己最速159キロも満塁からV打献上 |website=日刊スポーツ |date=2020-11-14 |accessdate=2021-08-09}}</ref>。スプリットは最速152km/h<ref>{{Cite web ja |url=https://hochi.news/articles/20200621-OHT1T50167.html?page=1 |title=【巨人】沢村拓一、152キロの超高速スプリットで1回0封「良かったです」 |website=スポーツ報知 |date=2020-06-21 |accessdate=2021-08-09}}</ref>のスピードが出ることに加えてスライダー回転するため、縦のスライダーと混同されることもあった<ref>ドラフト候補をたっぷり語る 『アマチュア野球』第29号、日刊スポーツ出版社、2010年、雑誌66835-98、47頁。</ref>。また、[[2012年の日本シリーズ]]から[[速球#ツーシーム・ファストボール|ツーシーム]]を加える<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/wbc/2013/news/p-bb-tp0-20130219-1087121.html |title=沢村「魔球」解禁で先発再浮上 |website=日刊スポーツ |date=2013-02-19 |accessdate=2021-08-09}}</ref>。リリーフ転向後はほぼ全てストレートとスプリットで配球を組み立てており、稀にスライダーやカットボールを投げる。
+
+2013年にリリーフとして起用された際には平均球速約148km/hを記録し<ref>{{Cite book ja |year=2014 |title=野球太郎 2014 プロ野球＆ドラフト候補選手名鑑 |publisher=廣済堂出版 |pages=175 |id=ISBN 978-4-331-80255-7}}</ref>、先発としてもセ・リーグ屈指の球速を誇るが、本人はスピードにはこだわっておらず、高めのストレートと低めの変化球が生命線だと語っている{{R|ama201029}}一方でピッチングに『若さ』を出したいとも語っている<ref name="yk201010">『野球小僧』2010年10月号、白夜書房、雑誌18801-10、172-175頁。</ref>{{R|yk2010dr}}。また右打者の内角をつくストレートに自信を持っている{{R|最強世代1988}}。一方で、ストレートで相手を「制圧」することに固執せず、打者の狙いやタイミングを外す投球を覚えることを課題として自覚している<ref>{{Cite web ja |url=https://web.archive.org/web/20131118031300/http://hochi.yomiuri.co.jp/giants/news/20131117-OHT1T00182.htm |title=沢村、覚悟のオフ「笑い者で終わるのか、そうでないか」 |website=スポーツ報知 |date=2013-11-18 |accessdate=2021-08-09}}</ref>。
+
+== 人物 ==
+{{By|2012年}}に巨人が日本一に輝いた際に出演したテレビ番組『[[中井正広のブラックバラエティ]]』（[[日本テレビ放送網|日本テレビ]]）で「日本一になったら何をするか」と問われ、「トレーニング」というほどの練習好き<ref>{{Cite web ja |url=https://news.livedoor.com/article/detail/7608520/ |title=G澤村、離婚発表も筋肉ツイ連投 |website=R25.jp |date=2013-04-19 |accessdate=2021-08-09|archiveurl=https://web.archive.org/web/20130421050858/https://news.livedoor.com/article/detail/7608520/|archivedate=2013-04-21}}</ref>。特に大学時代から取り組み始めたウエイトトレーニングに熱心で、2011年時点ではスクワットで240kgの重量を10回持ち上げた<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/112778 |title=＜本格派誕生秘話＞ 澤村拓一 「不器用さが生んだ剛速球」(1/4) |website=Number Web |date=2011-04-15 |accessdate=2021-08-09}}</ref>。しかし2014年の自主トレの段階では「3年やったけど、結果を残せなかった。今年、真価が問われる年だと言われているのに、同じことを繰り返しているようではバカでしょう」と言う理由で高重量のバーベルを使った練習は行わなくなり、体を上手く使う技術を追求することを模索しはじめた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140116-1244549.html |title=巨人沢村がバーベルと決別「土台できた」 |website=日刊スポーツ |date=2014-01-16 |accessdate=2021-08-09}}7時37分　紙面から</ref>。
+
+憧れの選手は[[斉藤和巳]]<ref name="yk2010dr">ドラフト指名選手の野球人生ドキュメント『野球小僧』2010ドラフト総決算号、白夜書房、雑誌67614-98、84-89頁。</ref>。座右の銘は「猪突猛進」。趣味は[[家庭用電気機械器具|家電]]で「語ると何時間も話せる」と豪語するほど<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/04/16/kiji/K20110416000638170.html |title=沢村、救援陣打たれ白星消滅も「僕の力不足」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-04-16 |accessdate=2021-08-09 |archiveurl=https://web.archive.org/web/20160304222612/http://www.sponichi.co.jp/baseball/news/2011/04/16/kiji/K20110416000638170.html |archivedate=2016-03-04}}</ref>。
+
+用具は、入団当初[[ミズノ]]、2012年より[[アンダーアーマー]]とアドバイザリー契約を結び、同社のグラブやスパイク、ウェア<ref>{{Cite web ja |url=http://iw2.nikkansports.com/baseball/news/p-bb-tp0-20120129-896210.html |title=巨人沢村“社運”託された契約 |website=日刊スポーツ |date=2012-01-29 |accessdate=2021-08-09}}</ref>を使用した。2016年より[[アシックス]]、2020年から再びミズノを使用している。
+
+中学から大学時代までの監督は揃って「研究熱心な選手」と評し、本人も小さい頃からピッチングフォームについて考えることが好きだったという{{R|yk201010|yk2010dr}}。高校時代と比べて大学では周囲の影響を受けて練習に取り組む意識が変わり、1部リーグに上がったことがターニングポイントとなり{{R|ama201029}}、人に見てもらえる状況になって自分に良いプレッシャーをかけられたと語っている{{R|navi}}。
+
+中央大野球部監督の[[高橋善正]]からは「自分のために野球をする」意識を叩き込まれた。これは自分が良いプレーをすればチームの勝ちにつながり双方にとってプラスになるというもので、味方が打てないなら自分が抑えればいいという考えにつながっている{{R|最強世代1988}}。澤村は、高橋との出会いが自分を変えたと語っている。また大学時代に球速が上がった理由として下半身を鍛えたことを挙げ、言われるままするのではなく、自分で考えながら練習することで他人と差をつけられると語っている{{R|最強世代1988}}。
+
+ロッテ移籍後初登板の際、ユニフォームの新調が間に合わなかったために福嶋明弘から借りて着用した背番号「106」が、ポケットモンスターに登場するかくとうタイプのポケモン「[[ポケモンの一覧 (102-151)#サワムラー|サワムラー]]」の図鑑番号（図鑑No.106）と同じであるとファンから注目されネットニュースになり<ref>[https://hochi.news/articles/20200908-OHT1T50183.html?page=1 【ロッテ】沢村拓一が借りた背番号「１０６」の因縁…ポケモンＧＯで「サワムラー」だった] スポーツ報知 2020年9月8日</ref>、千葉県内の[[ポケモンセンター]]ではサワムラーのぬいぐるみが売り切れとなった<ref>{{Cite web ja |url=https://www.j-cast.com/2020/10/08396257.html |title=「サワムラー」ぬいぐるみ売り切れ続出！いったい何が？→ロッテ澤村の影響という説 |website=J-CAST ニュース |date=2020-10-08 |access-date=2023-01-28}}</ref>。その後、ニュースを知った澤村本人がサワムラーのぬいぐるみとのツーショットを撮った写真が千葉ロッテ球団の[[Twitter]]に投稿された<ref name="fullcount20200927">{{Cite web ja |url=https://full-count.jp/2020/09/27/post914274/ |title=ロッテ澤村＆サワムラーが“一体化” 2ショット実現にファン歓喜「夢の共演」 |website=Full-Count |date=2020-09-27 |accessdate=2020-11-28}}</ref>。また2020年9月のマリンフェスタでは背ネームを「SAWAMURAAA」としている{{R|fullcount20200927}}。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{|{{投手成績}}
+|-
+|style="text-align:center;"|{{By2|2011}}
+|rowspan="9" style="text-align:center; white-space:nowrap;"|[[読売ジャイアンツ|巨人]]
+|29||29||5||1||1||11||11||0||0||.500||786||200.0||149||14||45||1||5||174||5||3||53||45||2.03||0.97
+|-
+|style="text-align:center;"|{{By2|2012}}
+|27||26||2||1||0||10||10||0||0||.500||716||169.2||172||12||54||0||4||138||2||0||56||54||2.86||1.33
+|-
+|style="text-align:center;"|{{By2|2013}}
+|34||22||3||1||0||5||10||0||6||.333||654||158.1||138||18||43||0||5||148||5||0||58||55||3.13||1.14
+|-
+|style="text-align:center;"|{{By2|2014}}
+|12||11||2||1||0||5||3||0||0||.625||299||72.2||69||3||14||0||2||66||5||0||31||30||3.72||1.14
+|-
+|style="text-align:center;"|{{By2|2015}}
+|60||0||0||0||0||7||3||36||3||.700||282||68.1||58||4||21||0||3||60||2||0||12||10||1.32||1.16
+|-
+|style="text-align:center;"|{{By2|2016}}
+|63||0||0||0||0||6||4||'''37'''||4||.600||271||64.1||60||5||22||0||1||55||'''9'''||1||20||19||2.66||1.27
+|-
+|style="text-align:center;"|{{By2|2018}}
+|49||0||0||0||0||1||6||0||24||.143||238||52.1||55||4||27||3||3||54||3||0||29||27||4.64||1.57
+|-
+|style="text-align:center;"|{{By2|2019}}
+|43||2||0||0||0||2||2||1||13||.500||197||48.1||40||3||17||1||3||55||1||0||14||14||2.61||1.19
+|-
+|rowspan="2" style="text-align:center;"|{{By2|2020}}
+|13||1||0||0||0||1||1||0||1||.500||64||13.1||14||1||8||0||2||11||0||0||9||9||6.08||1.65
+|-
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[千葉ロッテマリーンズ|ロッテ]]
+|22||0||0||0||0||0||2||1||13||.000||82||21.0||10||2||10||0||0||29||3||0||4||4||1.71||0.95
+|-style="background-color:#f2f2f2;"
+!style="text-align:center;"|'20計
+|35||1||0||0||0||1||3||1||14||.250||146||34.1||24||3||18||0||2||40||3||0||13||13||3.41||1.29
+|-
+|style="text-align:center"|{{By2|2021}}
+|rowspan="2" style="text-align:center;"white-space:nowrap;"|[[ボストン・レッドソックス|BOS]]
+|55||0||0||0||0||5||1||0||10||.833||233||53.0||45||9||32||6||2||61||8||0||24||18||3.06||1.45
+|-
+|style="text-align:center"|{{By2|2022}}
+|49||0||0||0||0||1||1||0||3||.500||221||50.2||45||4||27||2||0||40||8||0||23||21||3.73||1.42
+|-
+|style="text-align:center"|{{By2|2023}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|ロッテ
+|34||1||0||0||0||4||3||3||14||.571||148||33.0||33||6||18||2||1||24||0||1||18||18||4.91||1.55
+|-
+|style="text-align:center;"|{{By2|2024}}
+|39||0||0||0||0||1||2||1||15||.333||146||35.0||24||3||19||1||2||26||3||0||13||13||3.34||1.23
+|-
+|style="text-align:center;"|{{By2|2025}}
+|20||0||0||0||0||0||1||0||6||.000||84||18.1||16||0||15||0||1||10||1||0||8||8||3.93||1.69
+|-
+!colspan="2"|[[日本野球機構|NPB]]：12年
+|445||92||12||4||1||53||58||79||99||.477||3967||954.2||838||75||313||8||32||850||39||5||325||306||2.88||1.21
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：2年
+|104||0||0||0||0||6||2||0||13||.750||454||103.2||90||13||59||8||2||101||16||0||47||39||3.39||1.44
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+![[年度|年<br /><br />度]]!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!![[登板|登<br /><br />板]]!![[先発投手|先<br /><br />発]]!![[勝利投手|勝<br /><br />利]]!![[敗戦投手|敗<br /><br />戦]]!![[セーブ|セ<br />｜<br />ブ]]!![[打者|打<br /><br />者]]!![[投球回|投<br />球<br />回]]!![[安打|被<br />安<br />打]]!![[本塁打|被<br />本<br />塁<br />打]]!![[四球|与<br />四<br />球]]!![[故意四球|敬<br /><br />遠]]!![[死球|与<br />死<br />球]]!![[三振|奪<br />三<br />振]]!![[暴投|暴<br /><br />投]]!![[ボーク|ボ<br />｜<br />ク]]!![[失点|失<br /><br />点]]!![[自責点|自<br />責<br />点]]!![[防御率|防<br />御<br />率]]
+|-
+|style="text-align:center;"|[[2013 ワールド・ベースボール・クラシック|2013]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|4||0||0||0||0||13||3.1||3||0||0||0||0||3||0||0||1||1||2.70
+|}
+
+=== WBSCプレミア12での投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+![[年度|年<br /><br />度]]!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!![[登板|登<br /><br />板]]!![[先発投手|先<br /><br />発]]!![[勝利投手|勝<br /><br />利]]!![[敗戦投手|敗<br /><br />戦]]!![[セーブ|セ<br />｜<br />ブ]]!![[打者|打<br /><br />者]]!![[投球回|投<br />球<br />回]]!![[安打|被<br />安<br />打]]!![[本塁打|被<br />本<br />塁<br />打]]!![[四球|与<br />四<br />球]]!![[故意四球|敬<br /><br />遠]]!![[死球|与<br />死<br />球]]!![[三振|奪<br />三<br />振]]!![[暴投|暴<br /><br />投]]!![[ボーク|ボ<br />｜<br />ク]]!![[失点|失<br /><br />点]]!![[自責点|自<br />責<br />点]]!![[防御率|防<br />御<br />率]]
+|-
+|style="text-align:center;"|[[2015 WBSCプレミア12|2015]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|2||0||1||0||0||7||2.0||2||0||0||0||0||0||0||0||1||1||4.50
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2011
+|rowspan="9" style="text-align:center;"|巨人
+|29||5||27||3||1||.914
+|-
+|style="text-align:center;"|2012
+|27||11||35||1||4||.979
+|-
+|style="text-align:center;"|2013
+|34||7||20||2||0||.931
+|-
+|style="text-align:center;"|2014
+|12||4||9||0||0||1.000
+|-
+|style="text-align:center;"|2015
+|60||3||11||0||0||1.000
+|-
+|style="text-align:center;"|2016
+|63||1||7||0||0||1.000
+|-
+|style="text-align:center;"|2018
+|49||0||6||1||2||.857
+|-
+|style="text-align:center;"|2019
+|43||2||9||0||0||1.000
+|-
+|rowspan="2" style="text-align:center;"|2020
+|13||2||1||0||0||1.000
+|-
+|rowspan="2" style="text-align:center; white-space:nowrap;"|ロッテ
+|22||0||1||0||0||1.000
+|-style="background-color:#f2f2f2;"
+!style="text-align:center;"|'20計
+|35||2||2||0||0||1.000
+|-
+|style="text-align:center;"|2021
+|rowspan="2" style="text-align:center;"|BOS
+|55||1||3||0||0||1.000
+|-
+|style="text-align:center;"|2022
+|49||1||8||1||1||.900
+|-
+|style="text-align:center;"|2023
+|rowspan="3" style="text-align:center; white-space:nowrap;"|ロッテ
+|34||0||8||0||0||1.000
+|-
+|style="text-align:center;"|2024
+|39||0||7||0||0||1.000
+|-
+|style="text-align:center;"|2025
+|20||0||2||0||0||1.000
+|-
+!colspan="2"|NPB：12年
+|445||35||143||7||7||.962
+|-
+!colspan="2"|MLB：2年
+|104||2||11||1||1||.929
+|}
+
+=== タイトル ===
+* [[最多セーブ投手 (日本プロ野球)|最多セーブ投手]]：1回（2016年）
+
+=== 表彰 ===
+* [[最優秀新人 (日本プロ野球)|新人王]]（2011年）
+* [[最優秀新人 (日本プロ野球)|2011ゴールデン・ルーキー賞]]（2011年）
+* [[日本プロスポーツ大賞]]最高新人賞（2011年）
+* [[東京ドーム#東京ドームMVP賞|東京ドームMVP]]特別賞：1回（2011年）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]MVP：1回（{{NPBオールスター|2013年}}第1戦）
+* 月間[[最優秀バッテリー賞]]：1回（2020年9月 捕手：[[柿沼友哉]]）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2011年4月15日、対[[広島東洋カープ]]1回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、6回2/3を2失点で勝敗つかず<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20110415-761737.html |title=【巨人】沢村「緊張しなかった」初先発 |website=日刊スポーツ |date=2011-04-15 |accessdate=2022-11-18}}</ref>
+* 初奪三振：同上、3回裏に[[倉義和]]から空振り三振
+* 初勝利・初先発勝利：2011年4月21日、対[[阪神タイガース]]3回戦（[[阪神甲子園球場]]）、7回1失点<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20110422-764653.html |title=沢村プロ１勝、巨人エースへ伝説の始まり |website=日刊スポーツ |date=2011-04-22 |accessdate=2022-11-18}}</ref>
+* 初完投・初完投勝利：2011年5月31日、対[[埼玉西武ライオンズ]]1回戦（[[西武ドーム]]）、9回4安打1失点8奪三振<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/06/01/kiji/K20110601000934710.html |title=沢村　プロ初完投で４０日ぶりの２勝目 |website=スポーツニッポン |date=2011-06-01 |accessdate=2021-04-24}}</ref>
+* 初完封勝利：2011年10月8日、対[[中日ドラゴンズ]]20回戦（[[ナゴヤドーム]]）、9回1安打無失点7奪三振<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/10/09/kiji/K20111009001786480.html |title=沢村初完封１０勝　１安打投球で防御率１点台の快挙 |website=スポーツニッポン |date=2011-10-09 |accessdate=2021-04-24}}</ref>
+* 初ホールド：2013年9月12日、対[[横浜DeNAベイスターズ]]23回戦（[[東京ドーム]]）、8回表に2番手で救援登板、0回2/3を無失点
+* 初セーブ：2015年3月27日、対横浜DeNAベイスターズ1回戦（東京ドーム）、9回に3番手で救援登板・完了、1回1失点<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/03/28/kiji/K20150328010064390.html |title=沢村プロ初セーブ　２死から被弾反省「信頼されるクローザーに」 |website=スポーツニッポン |date=2015-03-28 |accessdate=2022-11-18}}</ref>
+;; 打撃記録
+* 初打席：2011年4月15日、対広島東洋カープ1回戦（MAZDA Zoom-Zoom スタジアム広島）、2回表に[[ディオーニ・ソリアーノ]]から見逃し三振
+* 初安打・初打点：2011年5月11日、対横浜ベイスターズ5回戦（東京ドーム）、5回裏に[[クレイトン・ハミルトン]]から左前適時打
+; その他の記録
+* 1イニング4奪三振：2012年4月13日、対[[横浜DeNAベイスターズ]]1回戦（[[横浜スタジアム]]）、5回裏に[[石川雄洋]]・[[黒羽根利規]]・[[小林太志]]（振り逃げ）・[[金城龍彦]]から ※史上最多タイ、史上14人目、セ・リーグ史上7人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20120413-933623.html |title=【巨人】沢村１イニング４奪三振の珍記録 |website=日刊スポーツ |date=2012-04-13 |accessdate=2022-09-16}}</ref>
+* 新人から2年連続2桁勝利 ※巨人では1966 - 1967年の[[堀内恒夫]]（16勝・12勝）以来45年ぶり<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/10/06/kiji/K20121006004270730.html |title=沢村　堀内以来４５年ぶり　新人から２年連続の２ケタ勝利 |website=スポーツニッポン |date=2012-10-06 |accessdate=2022-09-16}}</ref>
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：2回（{{NPBオールスター|2011年|2013年}}）
+
+==== MLB ====
+; 初記録
+* 初登板：2021年4月2日、対[[ボルチモア・オリオールズ]]1回戦（[[フェンウェイ・パーク]]）、9回表に5番手で救援登板・完了、1回無失点{{R|nikkansports20210403}}
+* 初奪三振：同上、9回表に[[オースティン・ヘイズ (野球)|オースティン・ヘイズ]]から空振り三振{{R|nikkansports20210403}}
+* 初ホールド：2021年4月11日、対ボルチモア・オリオールズ6回戦（[[オリオール・パーク・アット・カムデン・ヤーズ]]）、7回裏に3番手で救援登板、1回1/3を無失点{{R|hochi20210412}}
+* 初勝利：2021年4月23日、対[[シアトル・マリナーズ]]2回戦（フェンウェイ・パーク）、4回表に2番手で救援登板、1回1/3を無失点<ref>{{Cite web ja |url=https://full-count.jp/2021/04/24/post1077343/ |title=澤村拓一が好救援でメジャー初勝利　指揮官は賛辞惜しまず「素晴らしい働き」 |website=Full-Count |date=2021-04-24 |accessdate=2021-04-24}}</ref>
+
+==== NPB/MLB通算 ====
+* 1000投球回：2023年7月30日、対[[福岡ソフトバンクホークス]]16回戦（[[福岡ドーム|福岡PayPayドーム]]）、11回裏二死目に[[甲斐拓也]]を右飛（NPB：896.1、MLB：103.2）<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/07/30/kiji/20230730s00001173542000c.html |title=ロッテ・沢村が日米通算1000投球回を達成 |website=スポーツニッポン |date=2023-07-30 |accessdate=2023-07-30}}</ref>
+* 500試合登板：2024年4月30日、対[[オリックス・バファローズ]]4回戦（[[神戸総合運動公園野球場|ほっともっとフィールド神戸]]）、8回裏二死に3番手で救援登板、0回1/3を無失点（NPB：396、MLB：104）
+* 100ホールド：2024年5月12日、対[[北海道日本ハムファイターズ]]9回戦（[[エスコンフィールドHOKKAIDO]]）、8回裏一死に2番手で救援登板、0回2/3を無失点（NPB：87、MLB：13）
+
+=== 背番号 ===
+* '''15'''（2011年 - 2020年9月7日）
+* '''57'''（2020年9月8日 - 同年終了）
+* '''19'''（2021年）{{Efn2|未更改選手がいた関係で2月16日から3月5日までは暫定で背番号「'''22'''」をつけていた。}}
+* '''18'''（2022年）
+* '''54'''（2023年）
+* '''11'''（2024年 - 2025年）
+
+=== 登場曲 ===
+* 「[[フィアレス (テイラー・スウィフトのアルバム)|You Belong with me]]」[[テイラー・スウィフト|Taylor Swift]]（2011年）
+* 「[[Green boys]]」[[GReeeeN]]（2011年5月 - 同年シーズン終了、2012年CS）
+* 「Mirror Mirror feat. COMA-CHI」[[紗羅マリー]]（2011年）※打席時
+* 「[[涙が落ちないように]]」[[DEEP (歌手グループ)|COLOR]]（2012年）
+* 「[[江南スタイル|Gangnam Style]]」[[PSY]]（2012年日本シリーズ）
+* 「[[Follow Me (E-Girlsの曲)|Follow Me]]」[[E-girls]]（2013年）
+* 「まっとーばー」[[かりゆし58]]（2013年）
+* 「[[HOLD YOUR LAST CHANCE]]」[[長渕剛]]（2013年）※打席時
+* 「Try again」[[ビーグルクルー]]（2013年）
+* 「[[ナギイチ]]」[[NMB48]]（2013年）※打席時
+* 「ピタカゲ (CROOKED) -JPN-」[[G-DRAGON]] (from [[BIGBANG]])（2014年）
+* 「[[MY HEAVEN]]」[[BIGBANG]]（2014年）※打席時
+* 「Sandstorm」[[ダルード]]（2015年 - 2017年、2020年9月 - ）
+* 「Danza Kuduro ft. Lucenzo」[[ドン・オマール|Don Omar]]（2018年）
+* 「I Believe」T.O.K.（2019年）
+* 「[[止まらないHa〜Ha]]」[[矢沢永吉]]（2019年7月 - 同年終了）
+* 「中央大学校歌」（2019年9月27日）
+* 「Battle Scars」[[Lupe Fiasco]] & Guy Sebastian（2020年6月19日 - 7月3日）
+* 「Walking with you」[[Novelbright]]（2020年7月）
+
+=== 代表歴 ===
+* [[2013 ワールド・ベースボール・クラシック 日本代表]]
+* [[2015 WBSCプレミア12 日本代表]]
+
+== 著書 ==
+* {{Cite book |和書 |title=だから今日もブルペンに向かう |publisher=ワニブックス |year=2016 |month=8 |isbn=978-4847094828 |url=https://www.wani.co.jp/event.php?id=5183}}
+
+== 参考文献 ==
+* 節丸裕一『最強世代1988 田中将大、斎藤佑樹、坂本勇人、前田健太・・・・・・11人の告白』講談社、2011年
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2|refs=
+<ref name="MLBstats">[[#MLBstats|MLB公式プロフィール]]参照。2022年9月26日閲覧。</ref>
+}}
+
+== 関連項目 ==
+* [[栃木県出身の人物一覧]]
+* [[中央大学の人物一覧]]
+* [[読売ジャイアンツの選手一覧]]
+* [[千葉ロッテマリーンズの選手一覧]]
+* [[ハンカチ世代]]
+* [[メジャーリーグベースボールの選手一覧 S]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+
+== 外部リンク ==
+{{Commonscat|Hirokazu Sawamura}}
+{{Anchors|MLBstats}}
+{{NPB|81985133}}
+{{MLBstats|mlb=617228|espn=2952621|br=s/sawamhi01|fangraphs=27515|brm=sawamu000hir}}
+* [https://www.marines.co.jp/team/player/detail/2024_00001305.html 選手名鑑] - 千葉ロッテマリーンズ公式サイト
+* [https://sp.baseball.findfriends.jp/player/19880042/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|Hsawamura19|澤村拓一　Hirokazu Sawamura}}
+* {{Instagram|hsawamura19}}
+
+{{Navboxes|title=業績
+|list=
+{{日本プロ野球オールスターゲームMVP}}
+{{セントラル・リーグ最多セーブ投手}}
+{{セントラル・リーグ新人王}}
+{{報知プロスポーツ大賞受賞者-フレッシュ賞}}
+{{森麻季}}
+}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#006; color:#fff;
+|list1=
+{{2009年日米大学野球選手権大会日本代表}}
+{{2009 BFAアジア選手権 日本代表}}
+{{2013 ワールド・ベースボール・クラシック 日本代表}}
+{{2015 WBSCプレミア12日本代表}}
+}}
+{{読売ジャイアンツ2010年ドラフト指名選手}}
+{{Normdaten}}
+
+{{Baseball-biography-stub}}
+
+{{デフォルトソート:さわむら ひろかす}}
+[[Category:日本の野球選手]]
+[[Category:佐野日本大学高等学校出身の野球選手]]
+[[Category:中央大学硬式野球部の選手]]
+[[Category:読売ジャイアンツ及び東京巨人軍の選手]]
+[[Category:千葉ロッテマリーンズ及びその前身球団の選手]]
+[[Category:ボストン・レッドソックスの選手]]
+[[Category:最多セーブ投手及び最優秀救援投手 (NPB)]]
+[[Category:セントラル・リーグ最優秀新人 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:NPBオールスターゲームMVP]]
+[[Category:アジアシリーズ選手]]
+[[Category:野球日本代表選手]]
+[[Category:日米大学野球選手権大会日本代表選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2013 ワールド・ベースボール・クラシック選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2015 WBSCプレミア12選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:野球解説者]]
+[[Category:栃木県出身のスポーツ選手]]
+[[Category:栃木市出身の人物]]
+[[Category:1988年生]]
+[[Category:存命人物]]

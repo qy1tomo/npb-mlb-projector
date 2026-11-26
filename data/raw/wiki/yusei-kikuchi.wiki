@@ -1,0 +1,619 @@
+{{Infobox baseball player
+| 選手名 = 菊池 雄星
+| 所属球団 = ロサンゼルス・エンゼルス
+| 背番号 =16 
+| 画像 = Yusei Kikuchi (48035182857).jpg
+| 画像サイズ = 280
+| 画像説明 = シアトル・マリナーズ時代<br />（2019年6月8日）
+| 国籍 = {{JPN}}
+| 出身地 = [[岩手県]][[盛岡市]]
+| 生年月日 = {{生年月日と年齢|1991|6|17}}
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|6|0}}
+| 体重 = {{ポンドとkg (体重用変換)|210}}
+| 利き腕 = 左
+| 打席 = 左
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2009}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = NPB / 2011年6月12日<br /> MLB / 2019年3月21日
+| 最終出場 = <!--NPB / 2018年10月17日<br />（[[2018年のパシフィック・リーグクライマックスシリーズ|パ・リーグ クライマックスシリーズ]]ファイナルステージ第1戦）-->
+| 年俸 = $21,225,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/28282|title=Yusei Kikuchi &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[花巻東高等学校]]
+* [[埼玉西武ライオンズ]] (2010 - 2018)
+* [[シアトル・マリナーズ]] (2019 - 2021)
+* [[トロント・ブルージェイズ]] (2022 - 2024)
+* [[ヒューストン・アストロズ]] (2024)
+* [[ロサンゼルス・エンゼルス]] (2025 - )
+| 派遣歴 = 
+* [[メルボルン・エイシズ]] (2011)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2026 ワールド・ベースボール・クラシック|2026年]]
+}}
+{{Infobox YouTube personality
+| name = 菊池雄星
+| logo =
+| logo caption =
+| image =
+| caption =
+| birth_name =
+| birth_date =
+| birth_place =
+| death_date =
+| death_place =
+| nationality =
+| occupation =
+| website =
+| pseudonym =
+| channel_name = 
+| channel_url = UCo1nNRcBqW08qsp8xkQQ-ZQ?si=EeSk68JQ7h3BAx3m | channel_display_name = 菊池雄星のK.O.Hチャンネル
+| channel_direct_url =
+| years_active = 2024年12月27日 -
+| genre =
+| subscribers = 2.21万人
+| subscriber_date =
+| views = 663490回
+| view_date =
+| network =
+| associated_acts =
+| catchphrase(s) =
+| silver_button =
+| silver_year =
+| gold_button =
+| gold_year =
+| diamond_button =
+| diamond_year =
+| ruby_button =
+| ruby_year =
+| stats_update =
+ {{dts|2025-04-13}} }}
+
+'''菊池 雄星'''（きくち ゆうせい、[[1991年]][[6月17日]] - ）は、[[岩手県]][[盛岡市]]出身の[[プロ野球選手]]（[[投手]]）。左投左打。[[メジャーリーグベースボール|MLB]]の[[ロサンゼルス・エンゼルス]]所属。MLBでの[[愛称]]は「'''U Say'''」他（[[菊池雄星#人物|後述]]）。
+
+[[スポーツエージェント|代理人]]は[[スコット・ボラス]]。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[岩手県]][[盛岡市]]出身。盛岡市立見前小学校3年生の時に見前タイガースで[[一塁手]]として野球を始める{{R|yomiuri20100114}}。
+
+[[盛岡市立見前中学校]]在学中は盛岡東シニアでプレー。この頃から本格的に投手へ転向した。3年春に岩手大会準優勝。東北選抜の一員に選ばれ、全国大会優勝に貢献。[[花巻東高等学校]]に進学{{R|yomiuri20100114}}。
+
+高校1年時、[[第89回全国高等学校野球選手権大会]]に出場。1回戦・[[新潟明訓中学校・高等学校|新潟明訓高]]戦に[[リリーフ]]登板し5回を1失点に抑えるもその1点が決勝点となり0-1で敗退{{R|asahi-080710}}。この試合では145[[キロメートル毎時|km/h]]の速球を投げたが、速球にこだわりすぎたことにより制球が乱れ、秋の県大会では1回戦で敗退した{{R|yomiuri20100115}}。2年春には球速も149km/hまでアップし、腰痛の不安で公式戦初先発となった2年春の東北大会準々決勝・[[仙台育英学園高等学校|仙台育英]]戦では6-2で完投勝利した{{R|nikkan-080615}}。夏は県大会準々決勝で敗退。秋の岩手県大会では決勝で[[一関学院高等学校|一関学院]]を7-1でくだし優勝するも、東北大会は優勝した[[学校法人光星学院|光星学院]]に準決勝で敗れ、ベスト4に留まる。
+
+3年春、秋の試合内容が高く評価され、東北大会で準優勝の一関学院を逆転する形で<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/senbatsu/2009/news/p-bb-tp3-20090124-470230.html |title=花巻東が逆転初出場／センバツ - 第81回センバツ高校野球ニュース |date=2009-01-24 |accessdate=2018-12-20 |website=日刊スポーツ}}</ref>[[第81回選抜高等学校野球大会]]に出場。初戦の[[北海道鵡川高等学校|鵡川高]]戦では最速152km/hを記録、9回一死まで無安打の投球で2安打完封{{R|Senbatsu}}。2回戦[[明豊中学校・高等学校|明豊高]]戦では9安打を打たれたが、勝負どころでは凄みを見せ2試合連続の完封{{R|Senbatsu}}。準々決勝・[[山口県立南陽工業高等学校|南陽工]]戦ではビハインドの状況でリリーフ登板、4回無失点で逆転勝利{{R|nikkan-090401}}。準決勝・[[宮城県利府高等学校|利府高]]戦では2点本塁打を打たれ初失点を喫したが5安打2失点完投{{R|nikkan-090402}}、岩手県勢として春夏通じて初の決勝進出を決めた。決勝では、[[長崎県立清峰高等学校|清峰高]]の[[今村猛]]との投手戦になるも0-1で敗れ、岩手県勢初の優勝とはならなかった{{R|nikkan-090402-02}}。3年夏は春に続き[[第91回全国高等学校野球選手権大会]]に出場{{R|nikkan-090725}}。春の選抜決勝で花巻東と戦った清峰高校は、[[全国高等学校野球選手権長崎大会|長崎大会]]準々決勝で[[大瀬良大地]]を擁する[[長崎日本大学中学校・高等学校|長崎日大高]]に敗れていたが、夏の大会1回戦では清峰を破った長崎日大と当たり、3本塁打を打たれながらも8-5で勝利。夏の大会は後述の背中の痛みを隠しながら登板を続けていた。岩手県勢では夏の甲子園41年ぶりのベスト8進出を決めた[[東北高等学校|東北高]]戦では自己最速となる154km/hを記録（甲子園の電光掲示板には154km/hと表示、[[千葉ロッテマリーンズ]]スカウトのスピードガンでは155km/hを計時）{{R|nikkan-090821}}。準々決勝では[[今宮健太]]を擁する明豊高と当たり、4回までパーフェクトと好投を見せ、7-6で勝利するも、腰痛を訴え5回にベンチに退いた{{R|nikkan-090822}}。準決勝の[[中京大学附属中京高等学校]]戦では背筋痛のため先発せず、4回二死満塁から登板するも打ち込まれ、わずか11球でマウンドを降板、1対11で敗れた{{R|nikkan-090824}}。菊池はその後の精密検査で、左の5本目の[[肋骨]]が折れていたことが判明した{{R|Takeuchi}}。
+
+[[2009年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]前には[[メジャーリーグベースボール|MLB]]球団からも注目され{{R|Takeuchi}}、元々の志望もあり[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]も考え{{R|allabout-090924}}、国内12球団に加え、MLBの8球団とも面談。中でも[[テキサス・レンジャーズ]]との面談では、この年MLBに定着した[[デレク・ホランド]]が同席した{{R|nikkan-091020}}。全球団との面談終了後に菊池は、「どちらも素晴らしいと思いました。今は決めかねているんで、どちらも行きたいのが正直な気持ちで話を聞く前よりも迷っています」と語ったが{{R|nikkan-091020-02}}、10月25日に「まだまだ自分のレベルでは世界で通用しないと思いました。日本の方全員に認められてから、世界でプレーしたいと思いました」として日本のプロ野球でプレーすることを表明した{{R|nikkan-091026}}。
+
+2009年10月29日に行われたドラフト会議では、[[埼玉西武ライオンズ]]、[[阪神タイガース]]、[[東京ヤクルトスワローズ]]、[[東北楽天ゴールデンイーグルス]]、[[中日ドラゴンズ]]、[[北海道日本ハムファイターズ]]の6球団による1巡目指名を受け、競合の末に西武が菊池の交渉権を獲得した。菊池は11月21日に契約金1億円+出来高5000万円、年俸1500万円（金額は推定）で仮契約し、背番号は「'''17'''」に決まった{{R|yomiuri20091122}}。
+
+=== 西武時代 ===
+{{by|2010年}}1月19日に球団から登録名を「'''雄星'''」とすることが発表された{{R|chunichi20100110}}。このため背ネームが「'''KIKUCHI'''」のユニフォームは入団発表で着用しただけで、キャンプからは背ネームも「'''YUSEI'''」となった。2月16日には入学願書を提出していた[[東北福祉大学]][[総合福祉学部]][[通信教育部]][[社会福祉学科]]に合格。これは、野球選手を引退後もスムーズに働けるようにとの考えからである{{R|sankei-100216}}。また、プロ入り後に大学に合格した例は極めて珍しく、プロ野球選手としての生活の傍ら、[[大学通信教育]]で[[教育職員免許状]]を目指すとしていた{{Efn|2010年度4月入学者は、同通信教育部の学則により10年後の2020年3月までは在籍可能（万一、休学を余儀なくされた場合でも上限の4回までの休学ならば、在籍自体は2024年3月まで可能）。ただし、2016年度末までに介護実習、2017年度末までに[[教育実習]]・教職実践演習の単位を確定させなければ、東北福祉大学での教育職員免許状に必要な単位がそろわないことになる。}} {{Efn|併せて、[[特別支援学校]]の免許を目指すのであれば、併せて障害者教育実習の単位の確定を要するが、東北福祉大の事情により、万が一かなわない場合は、他学で[[教育職員免許状]]のための単位履修が必要になる。これも、期限は2017年度末となる、2018年3月までとなる。}}。
+
+同年の新人としては非常に注目され、かつ契約金等も高かったことから、その契約金を元手に「ぜひ後輩にも使ってほしい」との心意気で、3月24日には420万円の[[酸素カプセル]]を購入し、寮の自室に設置した。しかし、部屋の一角を大きく占有したうえ、取扱説明書をよく読まずに操作したため、機械から蒸気が出て部屋の温度が30度という熱帯状態を作りだした揚句、故障したという{{R|sanspo-100325}}。
+
+シーズンでは左肩痛の発症により一軍（[[パシフィック・リーグ]]）公式戦での登板はなく、[[埼玉西武ライオンズ (ファーム)|二軍]]（[[イースタン・リーグ]]）戦でも5月4日以来登板はなく、[[リハビリ]]に終始した{{R|sponichi-100909|sponichi-101002}}。また、左肩痛のため、[[投法|投球フォーム]]も高校時代の[[スリークォーター]]からより[[オーバースロー|リリースポイントの高いフォーム]]に改造するなど、試行錯誤を繰り返す{{R|sponichi-110118}}。オフには[[ホリプロ]]とマネジメント契約を結び{{R|nikkan-101216}}、12月24日には本人の希望により登録名を本名の「'''菊池雄星'''」に変更すると発表された{{R|nikkan-101225}}。
+
+{{by|2011年}}はフォームを高校時代のスリークォーターに戻し{{R|sponichi-110118}}、開幕一軍入りを果たす。中継ぎ投手としてベンチ入りするも登板機会は無く、4月22日に登録抹消となった。二軍での調整後{{R|sponichi-20110421}}、6月12日の[[阪神タイガース]]戦で一軍初登板・初先発するも2.1回を4失点で降板。それでも初めての一軍登板を終えた嬉しさからか、試合後のインタビューでは涙を流した。その後、二軍での調整を経て30日の[[オリックス・バファローズ]]戦に先発し、5回を2失点でプロ初[[勝利投手|勝利]]を挙げた{{R|sponichi-110630}}。8月18日の[[東北楽天ゴールデンイーグルス]]戦では8回まで無失点の好投をし、9回表に[[山﨑武司]]に通算400[[本塁打]]を打たれたものの、初[[完投]]勝利。8月31日には、故郷・岩手県での試合に登板し、打線の援護がなくプロ初黒星を喫したものの、シーズン2度目の完投。結局9試合に先発し、4勝を挙げた。
+
+シーズン終了後の11月8日から12月22日まで、[[オーストラリア]]の[[ウィンターリーグ]]である[[オーストラリアン・ベースボールリーグ]]（ABL）の[[メルボルン・エイシズ]]に派遣された。5試合の登板で1勝2敗、[[防御率]]4.38、[[WHIP]]1.54の成績を残し、[[ABLオールスターゲーム|オールスターゲーム]]にも出場。12月26日に契約更改した{{R|sponichi-111226}}。
+
+{{by|2012年}}は開幕を二軍で迎え、7月1日の[[北海道日本ハムファイターズ]]戦で一軍に昇格し、先発。8回を投げ6安打3失点で勝敗はつかなかったものの、プロ入り後の最速となる150 km/hを記録{{R|nikkan-120702}}。15日のオリックス戦では6回から登板し、4回を無失点に抑え、プロ入り後初セーブを記録している{{R|nikkan-120716}}。8月から9月にかけては8試合に先発し、3勝2敗、防御率2.20、WHIP1.05と好投を続けた。12月4日に300万円増の年俸2300万円で契約更改した{{R|nikkan-121201}}。
+
+{{by|2013年}}は開幕一軍入りし、3月30日の日本ハム戦では高校の後輩でもある[[大谷翔平]]と対戦し、2三振に抑えた{{R|nikkan-130331|nikkan-130331-02}}。4月13日の楽天戦では9回を3安打無失点に抑え、プロ入り後自己最速となる最速153 km/hも記録する投球で、プロ入り後初[[完封]]勝利を挙げる{{R|nikkan-130414}}。6月12日の[[中日ドラゴンズ]]戦では9回一死まで[[ノーヒットノーラン]]の好投を見せる{{R|nikkan-130613}}。7月5日のロッテ戦で9勝目を挙げ{{R|nikkan-130706}}、[[2013年のオールスターゲーム (日本プロ野球)|オールスター]]に初選出される{{R|nikkan-130719|nikkan-130720}}。しかし後半戦からは2試合連続で4失点を喫し、7月から異変があったという左肩の炎症で8月7日に登録抹消され{{R|nikkan-130808}}、そのままシーズンを終え、自身初の2桁勝利を逃した。シーズン終了後、現役引退したばかりの[[石井一久]]の背番号を引き継ぎ、「'''16'''」へ変更{{R|lions-news-131122}}。
+
+{{by|2014年}}も開幕一軍入りし[[先発ローテーション]]での活躍が期待された。しかしこの年は調子が上がらず、前年の活躍から一転不振に陥る。防御率自体は3.54とそこまで悪くなかったが、[[規定投球回]]に届いていないにもかかわらずリーグ1位の78個の四球を与えるなど制球に苦しんだ。最終的に前年を上回る23試合に登板したものの、5勝11敗と負け越した。
+
+{{by|2015年}}7月16日に[[2015 WBSCプレミア12|第1回WBSCプレミア12]]の[[2015 WBSCプレミア12 日本代表|日本代表]]第1次候補選手65名に選出されていた{{R|samurai-japan-150716}}が、9月に発表されたトップチーム候補選手45名からは漏れた{{R|samurai-japan}}。9月13日のロッテ戦（[[西武ドーム|西武プリンスドーム]]）の初回にプロ入り後の自己最速を更新する155km/hを記録すると、続く2回にはプロ野球一軍戦における当時左腕史上最速となる157km/hを記録した{{R|nikkan-150913}}。
+
+{{by|2016年}}は自身初の[[開幕投手]]を務め、8月26日の日本ハム戦（[[埼玉県営大宮公園野球場]]）で、自身初の2桁勝利を達成し、9月28日の対日本ハム戦（西武プリンスドーム）で6回を投げ1失点、規定投球回にちょうど達し、自身初の規定投球回をクリアし防御率はリーグ2位だった。この試合は、日本ハム優勝決定試合かつ大谷と同高出身対決で大谷が1安打完封し、菊池には負けがついた。プライベートでは6月24日にフリーアナウンサーの深津瑠美と入籍した{{R|oricon160706}}。
+
+{{by|2017年}}は2年連続の開幕投手を務め、7回1失点で勝利投手となり、4月21日の日本ハム戦では被安打1で4年ぶりの完封勝利を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/04/21/kiji/20170421s00001173411000c.html |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |title=雄星、９回１４４球投げ切った！４年ぶり完封に「めっちゃ気持ちいい」 |date=2017-04-21 |accessdate=2017-04-21}}</ref>。7月7日の楽天戦ではシーズン2度目の完封勝利を達成し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/07/07/kiji/20170707s00001173302000c.html |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |title=西武４連勝！雄星　１４奪三振完封で８勝目　楽天は首位陥落 |date=2017-07-07 |accessdate=2017-07-07}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/07/07/kiji/20170707s00001173428000c.html |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |title=西武　雄星　志願の１４０球１４奪三振完封「いきたいと伝えた」 |date=2017-07-07 |accessdate=2017-07-07}}</ref>、7月はこの1完封を含む3勝0敗で防御率0.81の好成績を記録したが、同じく3勝0敗で防御率1.33の[[東浜巨]]が7月度の[[月間MVP (日本プロ野球)|月間MVP]]を受賞し、月間MVPの初受賞を逃した<ref>{{Cite web ja |url=https://dot.asahi.com/articles/-/97753 |title=西武・菊池雄星、今度こそ初受賞か？　月間MVPは誰の手に… |website=AERA dot. |date=2017-08-03 |accessdate=2017-10-07}}</ref>。8月3日の楽天戦では、当時左腕史上最速の158km/hを記録し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/08/03/kiji/20170803s00001173207000c.html |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |title=西武２６年ぶり１２連勝！雄星８回１失点、左腕最速１５８キロも出た」 |date=2017-08-03 |accessdate=2017-08-03}}</ref>、8回1失点で勝利投手となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/08/03/kiji/20170803s00001173323000c.html |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |title=雄星　初回コケても８回１１Ｋで１１勝目「勢い加速させたい」」 |date=2017-08-03 |accessdate=2017-08-03}}</ref>。シーズン通算では、防御率は2位の[[則本昂大]]に0.6の差をつけて[[最優秀防御率 (日本プロ野球)|最優秀防御率]]を獲得、白星も東浜と並ぶ16勝で[[最多勝利 (日本プロ野球)|最多勝利]]を獲得。[[奪三振]]は1位の則本と5個差のリーグ2位、[[WHIP]]はリーグで唯一の1.0未満であった。自身初の[[2017年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]ではファーストステージ第1戦で[[完封]]勝利を記録したものの、チームは1勝2敗でステージ敗退となった。
+
+{{by|2018年}}は3年連続で開幕投手を務め、7回8奪三振2失点でシーズン初勝利を挙げると<ref>{{Cite web ja |url=https://hochi.news/articles/20180331-OHT1T50048.html?page=1 |title=【西武】菊池雄星、“２段モーション解禁”で球団左腕初の開幕戦２連勝 |website=スポーツ報知 |date=2018-03-31 |accessdate=2018-10-05}}</ref>、4月28日の楽天戦まで5連勝する。開幕投手による開幕5戦5勝は球団では初だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201804280000909.html |title=西武菊池雄星「自分の投球をしよう」無傷の５連勝 |website=日刊スポーツ |date=2018-04-28 |accessdate=2018-10-05}}</ref>。5月6日に左肩の張りで一軍登録を抹消された。6月1日に復帰すると、その日の阪神戦では6回無失点で6勝目を挙げた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20180601-DWJ5AIEBYRIM7MTA5R3BUHSLF4/ |title=西武・菊池雄星、復帰登板で無傷の６勝目　６回９Ｋ無失点で阪神打線封じる |website=SANSPO.COM |date=2018-06-01 |accessdate=2018-10-05}}</ref>。9月21日のロッテ戦で史上352人目の通算1000投球回を達成<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASL9P76G0L9PUTQP02W.html |title=菊池、雨にも風にも負けず４連勝　初回３失点から修正 |website=朝日新聞デジタル |date=2018-09-21 |accessdate=2018-10-05}}</ref>。9月28日の[[福岡ソフトバンクホークス]]戦では7回3失点で初めてソフトバンクに勝利し、チームの優勝に王手をかけた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809290000042.html |title=菊池雄星で王手、真のエースへ必要だった天敵の１勝 |website=日刊スポーツ |date=2018-09-29 |accessdate=2018-10-05}}</ref>。しかし、リーグ優勝をして迎えたソフトバンクとの[[2018年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]では初戦に先発するも5回6失点で敗戦投手となり、チームもアドバンテージを含め2勝4敗で敗退。シーズン成績は勝利数・防御率・奪三振数はリーグ2位、勝率は規定投球回以上では1位も規定により最高勝率は[[マイク・ボルシンガー]]に譲り、タイトルを逃した。また、前年はリーグ2位/1位だった完投/完封も、本年は完投が1度のみ、完封は0と、5月の戦線離脱のみならず、シーズンを通してなかなかコンディションが整わない1年となった。
+
+シーズン終了後、[[スコット・ボラス]]を代理人として[[ポスティングシステム]]によるMLB移籍を表明。そして、現地時間12月31日に[[シアトル・マリナーズ]]と契約合意したことが報じられる<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/01/01/kiji/20181231s00001007260000c.html |title=菊池雄星　マリナーズと４年契約で合意　希望していた西海岸の球団 |website=スポーツニッポン |date=2019-01-01 |accessdate=2021-09-05}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20190101100802/https://www.sanspo.com/baseball/news/20190101/mlb19010109530004-n1.html |title=菊池雄星、チーム再建図るマリナーズと合意　西武からポスティング |website=サンケイスポーツ |date=2019-01-01 |accessdate=2021-09-05}}</ref>。2019年1月8日、NPBより[[自由契約]]選手として公示された<ref>{{Cite web ja |url=https://npb.jp/announcement/2018/pn_released.html |title=自由契約選手 2018年度公示 |website=NPB.jp 日本野球機構 |date= |accessdate=2019-01-08}}</ref>。
+
+=== マリナーズ時代 ===
+[[File:Yusei_Kikuchi_and_Shohei_Ohtani_on_June_8,_2019.jpg|リンク=https://en.wikipedia.org/wiki/File:Yusei_Kikuchi_and_Shohei_Ohtani_on_June_8,_2019.jpg|サムネイル|[[シアトル・マリナーズ]]での菊池。　走者は[[大谷翔平]]。]]
+{{by|2019年}}1月2日にマリナーズと4年契約で正式に契約を結ぶ。契約は3年総額4300万ドルを基本とし、3年目終了時に選手側と球団側それぞれに契約オプションがある。双方共にオプションを行使しない場合、事実上オプトアウトでの[[フリーエージェント (プロスポーツ)#メジャーリーグベースボール|FA]]となることができる。契約オプションは選手側が単年1300万ドル、球団側が4年総額6600万ドル<ref>{{Cite web ja |url=https://www.mlb.com/news/yusei-kikuchi-agrees-to-deal-with-mariners-c302277548 |title=Mariners sign left-handed pitcher Yusei Kikuchi to four-year contract |website=MLB.com |date=2019-01-03 |accessdate=2019-01-03 |language=en}}</ref>。1月4日に入団会見を行った。背番号は「'''18'''」<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201901040000019.html |title=菊池雄星マリナーズ入団会見「新たな旅」背番18 |website=日刊スポーツ |date=2019-01-04 |accessdate=2019-01-04}}</ref>。
+
+同年は[[オークランド・アスレチックス]]と[[東京ドーム]]で開催されたMLB日本開幕戦のメンバーとして帯同された。3月21日の試合に先発登板し、メジャーデビューを果たした。日本人投手の日本でのMLB初登板は史上初だった<ref>{{Cite web ja |title=菊池がメジャー初登板、勝敗は付かず イチロー無安打（写真＝共同） |url=https://www.nikkei.com/article/DGXLSSXK40594_R20C19A3000000/ |website=日本経済新聞 電子版 |date=2019-03-22 |accessdate=2019-09-16}}</ref>。この試合で[[イチロー]]が現役引退を表明し、菊池は涙を流しながらハグを交わし、謝意を表した<ref>{{Cite web ja |title=菊池雄星号泣デビュー イチローから「頑張れ」ハグ |url=https://www.nikkansports.com/baseball/mlb/news/201903220000106.html |website=日刊スポーツ |date=2019-03-22 |accessdate=2019-09-16}}</ref><ref>{{Cite web ja |title=菊池雄星、イチローへの思いこもる一分間の沈黙 デビュー戦は「勇気を貰いながら投げられた試合」 |url=https://www.baseballchannel.jp/mlb/63133/ |website=ベースボールチャンネル |date=2019-03-22 |accessdate=2019-09-16}}</ref>。4月20日の対[[ロサンゼルス・エンゼルス]]戦で6度目の先発登板にて5回10安打4失点でMLB初勝利を記録した。日本人投手として先発6度以上で初勝利は{{mlby|1995}}年の[[野茂英雄]]（当時[[ロサンゼルス・ドジャース|ドジャース]]）の7試合目に次ぐ遅さだった<ref>{{Cite web ja |title=菊池雄星、６度目先発で初勝利は野茂に次ぐ難産記録 |url=https://www.nikkansports.com/baseball/mlb/news/201904210000594.html |website=日刊スポーツ |date=2019-04-21 |accessdate=2019-04-21}}</ref>。8月18日の対[[トロント・ブルージェイズ]]戦（[[ロジャーズ・センター]]）で9回2安打無失点（8三振、1四球）でMLB初完封勝利を記録した<ref>{{Cite web ja |title=菊池雄星メジャー初完封「やっと貢献できてほっと」 |url=https://www.nikkansports.com/baseball/mlb/news/201908190000120.html |website=日刊スポーツ |date=2019-08-19 |accessdate=2019-08-19}}</ref>。球数はわずか96球で、100球未満の完封（[[マダックス (記録)|マダックス]]）は自身初となった<ref>{{Cite web ja |title=シアトル紙、雄星は「２０１９年のベストピッチングで返答した」 |url=https://www.sanspo.com/article/20190819-SKGWF3JDYRLTNPTWRJYDWOOK2Q/ |website=SANSPO.COM（サンスポ） |date=2019-08-19 |accessdate=2019-08-19}}</ref>。規定投球回到達には一死だけ足りず、32試合登板で6勝11敗、防御率5.46、161.2回を投げて116奪三振の成績でシーズンを終えた。シーズン被本塁打36本は、2000年[[コロラド・ロッキーズ]]に在籍していた[[吉井理人]]が記録したシーズン32被本塁打を更新する日本人ワースト記録となった。
+
+{{by|2020年}}は[[2019年コロナウイルス感染症によるスポーツへの影響#野球|COVID-19の影響]]で60試合の短縮シーズンとなる中、9試合の登板で2勝4敗、防御率5.17、47奪三振だった。しかし、監督の[[スコット・サービス]]からは「球の質が良くなった」と好評価された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202012170000064.html |title=マリナーズ監督「大きな年に」菊池雄星に期待 |website=日刊スポーツ |date=2020-12-17 |accessdate=2021-09-05}}</ref>。
+
+{{by|2021年}}は開幕4戦で防御率5.70と苦しんだが、4月30日のアストロズ戦で7回1安打無失点と好投、5月6日のオリオールズ戦の前日に特任コーチである[[岩隈久志]]からチェンジアップについての助言を受けると<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202105060000104.html |title=菊池雄星２敗目も好投光る　岩隈コーチ助言のチェンジアップで三振奪う |website=日刊スポーツ |date=2021-05-06 |accessdate=2021-05-06}}</ref>、そこからピッチングの安定感が増していき6試合連続で[[クオリティ・スタート]]を記録した。しかし、6月6日のエンゼルス戦の5回裏に打球を右膝に受けて緊急降板となり連続QS記録が途絶えた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/06/kiji/20210606s00001007402000c.html |title=雄星　5回にアクシデントで緊急降板　右ひざ内側に打球直撃　自身3連勝、4勝目ならず |website=Sponichi Annex |date=2021-06-06 |accessdate=2021-06-06}}</ref>。幸い大事には至らず、その後も安定したピッチングを続けると7月4日に自身初めてとなる[[2021年のMLBオールスターゲーム|MLBオールスターゲーム]]に選出された<ref>{{Cite web ja |url=https://www.mlb.com/news/2021-mlb-all-stars-by-position |title=Your 2021 MLB All-Stars by position |website=MLB.com |language=en |author=Sarah Langs, Thomas Harrigan |date=2021-07-11 |accessdate=2021-07-13}}</ref>。オールスターゲーム前日の7月12日にコロナ関連で故障者リスト入りし、出場選手登録からは外れたものの<ref>{{Cite web ja |url=https://www.mlb.com/mariners/news/yusei-kikuchi-replaced-on-all-star-game-roster |title=Kikuchi replaced on All-Star roster |website=MLB.com |language=en |author=Daniel Kramer |date=2021-07-13 |accessdate=2021-07-14}}</ref>試合前のセレモニーには家族3人で参加し、また試合中もベンチに入りオールスターゲームの雰囲気を満喫した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/07/14/kiji/20210714s00001007317000c.html |title=雄星　出場選手登録外れるも球宴の雰囲気満喫「凄く楽しんでます」　ベンチでは大谷と談笑 |website=Sponichi Annex |date=2021-07-14 |accessdate=2021-08-10}}</ref>。体調を崩した影響と故障者続出により先発ローテーションが5人制に変わったこともあり7月後半からは調子を落とし、9月7日のアストロズ戦では2回途中3安打4四球と大荒れで（ショートスターターとして起用された2019年4月26日のレンジャーズ戦を除いて）MLB移籍後自己最短となる1.2回で降板した<ref>{{Cite web ja |url=https://full-count.jp/2021/09/07/post1130242/ |title=菊池雄星、2回途中6失点KOに曇り顔「なんか違うな、がずっと続いている」 |website=Full-Count |date=2021-09-07 |accessdate=2021-09-07}}</ref>。オフの11月3日に契約延長オプションを破棄し<ref>{{Cite web ja |url=https://www.mlb.com/mariners/news/yusei-kikuchi-declines-option-free-agent |title=Kikuchi declines option, becomes free agent |website=MLB.com |language=en |author=Daniel Kramer |date=2021-11-04 |accessdate=2021-11-05}}</ref>、FAとなった<ref>{{Cite web ja |url=https://www.mlbplayers.com/post/160-players-become-xx-b-free-agents-2021 |title=160 Players Become XX(B) Free Agents |website=mlbplayers.com |language=en |date=2021-11-03 |accessdate=2021-11-05}}</ref>。
+
+=== ブルージェイズ時代 ===
+{{by|2022年}}3月14日に[[トロント・ブルージェイズ]]と3年総額3600万ドルの契約を結んだ<ref>{{Cite web ja |title=Press release: Blue Jays sign free agent Yusei Kikuchi |url=https://www.mlb.com/press-release/press-release-blue-jays-sign-free-agent-yusei-kikuchi |website=MLB.com |date= |accessdate=2022-03-15 |language=en}}</ref>。内訳は2022年が1600万ドルで、2023年と2024年がそれぞれ1000万ドル<ref>{{Cite web ja |title=Blue Jays To Sign Yusei Kikuchi |url=https://www.mlbtraderumors.com/2022/03/blue-jays-to-sign-yusei-kikuchi.html |website=MLB Trade Rumors |date= |accessdate=2022-03-15 |language=en}}</ref>。
+
+2022年は開幕ロースター入りし、先発ローテーションの5番手として開幕を迎えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204010000078.html |title=ブルージェイズ菊池雄星が先発ローテの５番手に　13日ヤンキース戦に先発見込み |website=日刊スポーツ |date=2022-04-01 |accessdate=2022-04-13}}</ref>。4月12日のヤンキー・スタジアムでの[[ニューヨーク・ヤンキース]]戦でブルージェイズ移籍後初先発登板を果たしたが<ref>{{Cite web ja |url=https://www.mlb.com/bluejays/news/yusei-kikuchi-struggles-in-first-start-for-blue-jays |title=As starters struggle, D keeps stepping up |website=MLB.com |language=en |author=Keegan Matheson |date=2022-04-13 |accessdate=2022-04-14}}</ref>、3回1/3を投げ4安打、3失点の内容で敗戦投手となった<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/172183 |website=東京スポーツ |title=ブルージェイズの菊池雄星が新天地初登板で黒星　４回途中３失点ＫＯ |date=2022-04-13 |accessdate=2022-04-13}}</ref>。その後3試合に先発するもいずれも勝敗が付かず、0勝1敗・防御率5.52という成績で4月を終えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202205020000092.html |title=ブルージェイズ菊池雄星　次回登板は５日のヤンキース戦　今季ここまで４試合で０勝１敗 |website=日刊スポーツ |date=2022-05-02 |accessdate=2022-05-05}}</ref>。5月4日のロジャーズ・センターでのヤンキース戦にて6回1失点7奪三振の好投をみせ、移籍後初勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202205050000319.html |website=日刊スポーツ |title=ブルージェイズ菊池雄星が今季５試合目の登板で移籍初勝利　ヤンキース戦６回１失点７Ｋの好投 |date=2022-05-05 |accessdate=2022-05-05}}</ref>。同月16日の古巣・マリナーズ戦でシーズン2勝目を挙げ、日米通算90勝目を挙げた<ref>{{Cite web ja |url=https://full-count.jp/2022/05/17/post1222353/ |website=Full-Count |title=菊池雄星が日米通算90勝　6回6K無失点で2勝目、古巣マリナーズと初対決で快投 |date=2022-05-17 |accessdate=2022-11-11}}</ref>。しかしその後は再び不振に陥り、7月7日に首痛で[[故障者リスト]]入りし<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202207080000146.html |website=日刊スポーツ |title=ブルージェイズ菊池雄星が首痛で15日間の負傷者リスト入り |date=2022-07-08 |accessdate=2022-07-29}}</ref>マイナーでのリハビリ登板を行うなど調整を続けた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220723-7XE24E6L3NOYRK4SZHXNITXRGI/ |website=サンケイスポーツ |title=菊池雄星、マイナーで５回無失点　ＩＬ入り後初登板 |date=2022-07-23 |accessdate=2022-11-11}}</ref>が、シーズン20試合目の先発登板となった8月15日の[[ボルチモア・オリオールズ]]戦で敗戦投手となった試合後にチームの監督代行（当時）の[[ジョン・シュナイダー (野球)|ジョン・シュナイダー]]から中継ぎへの配置転換が明言された<ref>{{Cite web ja |url=https://hochi.news/articles/20220818-OHT1T51021.html?page=1 |title=不振が続く菊池雄星がブルペンに配置転換と監督代行が決断 |website=スポーツ報知 |date=2022-08-18 |accessdate=2023-02-04}}</ref>。この時点での成績は4勝7敗、防御率5.25であった。同月18日のヤンキース戦でメジャー初の中継ぎ登板を果たす<ref>{{Cite web ja |url=https://full-count.jp/2022/08/19/post1268271/ |title=菊池雄星、メジャー初救援で157キロ無失点　ヤ軍相手に2奪三振でピンチをしのぐ |website=Full-Count |date=2022-08-19 |accessdate=2022-11-11}}</ref>と、9月30日の[[ボストン・レッドソックス]]戦ではメジャー移籍後初[[セーブ]]を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202210010000346.html |website=日刊スポーツ |title=菊池雄星メジャー初セーブ、西武時代の12年以来　試合後はPO進出祝うシャンパンファイト |date=2022-10-01 |accessdate=2022-11-11}}</ref>。中継ぎ転向後は12試合に登板し、シーズン通しての最終的な成績は32試合の登板で6勝7敗1セーブ、防御率5.19であった。
+
+{{by|2023年}}はオープン戦7試合に登板し、20.2回を投げ被安打9、11与四球、31奪三振、2失点と好調さをアピールし、防御率0.87は20イニング以上投げたア・リーグの投手の中ではトップの数値だった。先発ローテーションの座を再奪取した。シーズン初登板の4月4日の[[カンザスシティ・ロイヤルズ]]戦でも好調を維持したまま、5回を投げて3安打、1失点、2奪三振、1与四球の好投で勝利投手となった<ref>{{Cite web ja |title=オープン戦絶好調の菊池雄星が５回３安打１失点で勝利投手　味方のビッグプレーから立ち直る |website=スポーツ報知 |date=2023-04-05 |url=https://hochi.news/articles/20230405-OHT1T51064.html?page=1 |accessdate=2023-04-05}}</ref>。5月30日のブルワーズ戦でMLB通算500奪三振<ref>{{Cite web ja |url=https://www.mlb.com/bluejays/news/blue-jays-ride-14-hit-attack-to-win-over-brewers |title=Vladdy a spark as Toronto bats rake top to bottom |website=MLB.com |language=en |author=Keegan Matheson |date=2023-05-31 |accessdate=2023-06-01}}</ref>、NPB/MLB通算100勝を達成した<ref>{{YouTube|BtVMC6qpy0I|Yusei Kikuchi's record-breaking night!}} 2023年6月1日閲覧</ref>。シーズン終盤となる9月下旬にはMLBにおける自身初の2桁勝利<ref>{{Cite web ja |title=菊池雄星　念願の２ケタ勝利到達！　６回緊急降板も１失点　チームも４連勝でワイルドカード２位キープ |website=スポーツ報知 |date=2023-09-20 |url=https://hochi.news/articles/20230920-OHT1T51047.html?page=1 |accessdate=2023-12-16}}</ref>および規定投球回クリア<ref>{{Cite web ja |title=菊池雄星が米５年目で初の規定投球回到達　４回３失点で勝敗つかずもブルージェイズ快勝でプレーオフ前進 |website=スポーツ報知 |date=2023-09-25 |url=https://hochi.news/articles/20230925-OHT1T51028.html?page=1 |accessdate=2023-12-16}}</ref>を達成した。最終的には、完封勝利こそなかったものの11勝6敗、700人の打者を相手に防御率4点未満、WHIP1.3未満、与四球50未満、奪三振180以上という、初年度の2019年を上回る安定した成績でシーズンを終えた。
+
+=== アストロズ時代 ===
+{{by|2024年}}7月29日に[[ジェイク・ブロス]]、{{仮リンク|ジョーイ・ロペルフィド|en|Joey Loperfido}}、[[ウィル・ワグナー]]とのトレードで[[ヒューストン・アストロズ]]に移籍した<ref>{{Cite web |url=https://www.mlb.com/news/yusei-kikuchi-astros-blue-jays-trade |title=https://www.mlb.com/news/yusei-kikuchi-astros-blue-jays-trade |website=MLB.com |date=2024-07-29 |accessdate=2024-07-30 |language=en}}</ref><ref>{{Cite web ja|url=https://www.sponichi.co.jp/baseball/news/2024/07/30/kiji/20240730s00001007145000c.html |title=アストロズが菊池雄星の獲得を正式発表！1対3“異例”トレードに「ビッグリターン」と米記者　その理由は |website=スポーツニッポン |date=2024-07-30 |accessdate=2024-07-30}}</ref>。なお、菊池はアストロズに所属した初の日本人投手である<ref>{{Cite web |title=アストロズが菊池雄星をブルージェイズからトレードで獲得 両球団から正式発表 - ＭＬＢ : 日刊スポーツ |url=https://www.nikkansports.com/baseball/mlb/news/202407300000630.html |website=nikkansports.com |date=2024-07-30 |access-date=2024-07-31}}</ref>。9月8日、ダイヤモンドバックス戦に先発し、今季8勝目を挙げ、メジャー通算40勝目となり石井一久を抜いて日本人投手の左腕通算勝利数で単独トップとなった。またこの日の6奪三振で今季183奪三振とし、昨季を2個上回って自己最多を更新した<ref>{{Cite web |title=菊池雄星 6回7安打4失点も8勝目 チームは逆転で登板試合7戦全勝 日本投手左腕最多40勝 - スポニチ Sponichi Annex 野球 |url=https://www.sponichi.co.jp/baseball/news/2024/09/08/kiji/20240908s00001007095000c.html |website=スポニチ Sponichi Annex |access-date=2024-09-08 |language=ja}}</ref>。オフの11月1日にFAとなった<ref>{{cite web|url=https://www.mlbplayers.com/post/144-players-become-xx-b-free-agents-2024
+|title=144 Players Become XX(B) Free Agents|work=mlbplayers.com|language=en|date=2024年11月1日|accessdate=2024年11月2日}}</ref>。
+
+=== エンゼルス時代 ===
+2024年11月27日に[[ロサンゼルス・エンゼルス]]と3年6300万ドルの契約を結んだ<ref>{{Cite news|url= https://www.nikkansports.com/baseball/mlb/news/202411280000046.html |title= エンゼルス、菊池雄星の獲得発表　３年総額97億円の大型契約　新天地でエース格の働き期待 |newspaper= 日刊スポーツ |publisher= 日刊スポーツNEWS |date= 2024-11-28 |accessdate= 2024-11-28 }}</ref><ref>{{Cite web |url= https://www.mlb.com/angels/press-release/press-release-angels-sign-lhp-yusei-kikuchi |title= Angels sign LHP Yusei Kikuchi |website=MLB.com |date=2024-11-28 |accessdate=2024-11-28 |language=en}}</ref>。背番号は「'''16'''」。
+
+[[2025年の野球|2025年]]は自身初めてとなるMLBの開幕投手を務めることが決定した。これで、ドジャースの山本由伸、カブスの今永昇太とともに'''史上初の同シーズンで3人の日本人が開幕投手を務める'''ことになった<ref>{{Cite web |title=エンジェルス 菊池雄星 開幕投手へ 日本選手3人は史上初 {{!}} NHK |url=https://news.web.nhk/newsweb/na/na-k10014728871000 |website=NHKニュース |date=2025-02-21 |access-date=2025-03-19 |last=日本放送協会}}</ref>。5月24日の[[マイアミ・マーリンズ]]戦では、6回途中まで無失点の好投。試合は7-4で勝利し、移籍後初勝利を挙げた<ref>{{cite web|url=https://www.mlb.jp/2025/05/24/81483/|title=エンゼルス11年ぶりの８連勝で５割復帰　菊池は待望の今季初勝利|date=2025年5月24日|accessdate=2025年5月27日|publisher=MLB.jp|language=}}</ref>。9月6日、アスレチックス戦で先頭打者の[[シェイ・ランゲリアーズ]]から三振を奪い、日本人投手4人目となるメジャー通算1000奪三振を達成した<ref>{{Cite web|title=エンゼルス・菊池雄星がメジャー通算1000奪三振達成！ 日本人4人目の快挙 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2025/09/07/kiji/20250906s00001007368000c.html?page=1|website=スポニチ Sponichi Annex|access-date=2025-09-10|language=ja}}</ref>。シーズンオフの12月26日、[[2026年]]3月に開催される[[ワールド・ベースボール・クラシック|WBC]][[野球日本代表|日本代表]]の先行発表が行われ、前回のWBCでも選出された[[大谷翔平]]や[[松井裕樹]]を含めた数名と共に自身も初めて選出され<ref>{{Cite web|title=菊池雄星、悲願のWBC初選出「日本のために全力で」 日米通算121勝 実績十分の本格派左腕、侍入りに「大変うれしい」|url=https://www.sanspo.com/article/20251226-3PIRQASAQJOXXD3FZ4KEBUB63Q/|website=サンスポ|date=2025-12-26|access-date=2025-12-28|language=ja}}</ref>、背番号は「'''17'''」と発表された<ref>{{Cite web|title=【WBC】菊池雄星が17番で大谷翔平は16番 侍ジャパン先行メンバー背番号発表（日テレNEWS NNN）|url=https://news.yahoo.co.jp/articles/c74ff456e97b7c7e5765cfa8e1569c9fac74fe8c|website=Yahoo!ニュース|access-date=2025-12-28|language=ja|archiveurl=https://web.archive.org/web/20251229182515/https://news.yahoo.co.jp/articles/c74ff456e97b7c7e5765cfa8e1569c9fac74fe8c|archivedate=2025-12-29}}</ref>。
+
+== 選手としての特徴 ==
+球持ちのよい[[スリークォーター]]から最速99mph<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202105310000111.html |title=菊池雄星3勝目 最速159キロ 7回途中2失点、5回まで無安打快投 |website=日刊スポーツ |date=2021-05-31 |accessdate=2021-09-05}}</ref>（約159km/h）・平均95.5mph<ref>{{Cite web ja |url=https://baseballsavant.mlb.com/savant-player/yusei-kikuchi-579328 |title=Yusei Kikuchi Statcast, Visuals & Advanced Metrics |website=savant |date= |accessdate=2024-11-02 |language=en}}</ref>（約153.7km/h、2024年シーズン）の[[速球|ストレート]]と、平均約136km/hの[[スライダー (球種)|スライダー]]{{R|chunichi20100110|Amateur}}の2球種で全投球の8割超を占め、その他に平均約117km/hの[[カーブ (球種)#ドロップカーブ|縦のカーブ]]{{R|Amateur}}、稀に[[チェンジアップ]]や[[フォークボール|フォーク]]{{R|nikkan-110630}}を使用する<ref name="1.02">{{Cite web ja |url=http://1point02.jp/op/gnav/leaders/pl/pps_pitchType.aspx?sn=2017&lg=2&tm=2008001&ps=1&sl=1&sr=0&pn=-1 |title=1.02 - Essence of Baseball |website=DELTA Inc. |date= |accessdate=2017-05-19}}</ref>{{Efn|平均球速は2017年シーズンに基づく（2017年7月28日現在）。}}。
+
+肩甲骨の可動域が広く、投球フォームは「外旋が一番効く」という[[スリークォーター]]だが、「スリークォーターの意識だと[[オーバースロー]]になる」ため[[サイドスロー]]を意識することでスリークォーターで投げているという{{R|sportsnavi-130621}}。[[クイックモーション|クイック]]は高校時代には1.0秒台を記録していた{{R|pia}}。
+
+テレビゲーム『[[実況パワフルプロ野球]]』の影響で2013年からチェンジアップを投球に加え{{R|sponichi-160612}}、同年は被打率.106を記録する決め球となった{{R|nippon-sports-2014}}。しかしその後球速が増加してからは制球が難しくなりチェンジアップの投球割合は減少{{R|weeklybaseball20160620}}。菊池本人は「ストレートが走り出すと抜く変化球は難しいのかな」と語っている{{R|weeklybaseball20160620}}2025年6月に自身のYoutubeチャンネルにて、K.O.Hのピッチングコーチ協力の元、握りを変えてチェンジアップを改良した内容の動画が公開された。
+
+高校時代に[[第81回選抜高等学校野球大会]]で菊池と対戦経験がある[[今宮健太]]は、「100%（内角速球）来るとわかっていても打てなかった」と語っていた{{R|nikkan-091030}}。プロ入り当初は球威を失っていたが、投球フォームを安定させボールの回転が真っ直ぐになったことで球威が復活した{{R|sportiva-130419}}。
+
+打者走者としても一塁到達まで4.0秒台を記録する俊足を誇っている{{R|pia}}。打者としてホームランを今まで打ったことがないと告白した<ref>{{Cite web|url=https://togetter.com/li/942489?page=3|title=【水曜日のダウンタウン】TL騒然！ 「人生で一度もホームラン打った事ないプロ野球選手などいない説」の意外な結果 (3ページ目)|website=Togetter|publisher=|date=2026-03-11|accessdate=2026-03-11}}</ref>。
+
+西武時代は[[福岡ソフトバンクホークス]]を苦手とし、デビューからの同一カード連敗記録を更新し、防御率でも、他のパシフィック・リーグ4球団および交流戦の防御率は全て2点台にもかかわらず、対ソフトバンクだけは5点台と相性が悪い。2018年8月24日には、通算で一軍公式戦18試合目の対戦で13敗目を喫し、1960年から1963年にかけて[[梶本隆夫]]（阪急ブレーブス）が対南海戦で13連敗を記録して以来55年ぶりにリーグの同一カード連敗記録に並んだ<ref>{{Cite web ja |date=2018-08-25 |url=https://www.nikkansports.com/baseball/news/201808240000976.html |title=西武菊池雄星　55年ぶり同一カードで13連敗 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |accessdate=2018-08-25}}</ref><ref name="sponichi-170824">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/08/24/kiji/20170824s00001173237000c.html |title=雄星　大崩れ３回７失点ＫＯ　初回初球に反則投球宣告され… |website=スポーツニッポン |date=2017-08-24 |accessdate=2017-08-24}}</ref>。2017年、16勝を挙げ最多勝のタイトルを獲得した年に6敗しているが、そのうち4敗はソフトバンクに対するものであった。2018年9月28日には7回3失点で、19試合目にして初勝利を挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/09/28/kiji/20180928s00001173320000c.html |title=プロ９年１９戦目ついに…雄星　涙の鬼門ソフトＢ初勝利「鳥肌が止まらなかった」 |website=スポニチアネックス |date=2018-09-28 |accessdate=2018-09-28}}</ref>。しかし、[[2018年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズファイナルステージ]]では初戦に先発するも5回6失点でKOされ敗戦投手となっている。一方で、他のパ4球団には通算で2桁勝利を挙げている。特に、東北楽天ゴールデンイーグルスに強く、2017年だけで8勝0敗・CS第1ステージでも勝利した。楽天戦の通算成績は、21勝6敗。
+
+マリナーズ1年目を終えたオフにテイクバックを中心とした大胆なフォーム改造に着手した<ref>{{Cite web ja |url=https://full-count.jp/2020/02/15/post690753/ |title=菊池雄星の新フォームにダルも注目　「ここまで変えられるってマジですごい」 |website=Full-Count |date=2020-02-15 |accessdate=2020-02-15}}</ref>。またこれまで投げていた変化球の球速を上げ、スライダーはカットボール、カーブはスライダーとなり、本人もカーブは実質投げていない状態と語っている<ref>{{Cite web ja |url=https://web.archive.org/web/20210606173838/https://www.jiji.com/jc/article?k=2020090800782&g=spo |title=マリナーズ菊池、持ち球に進化の兆し　「昨年とは全て違う」―米大リーグ |website=時事通信 |date=2020-09-08 |accessdate=2020-09-08}}</ref>。
+
+移籍後も西武時代から引き続きチェンジアップの精度に苦労していたが、2021年からマリナーズの特任コーチに就任した[[岩隈久志]]から「バドミントンの羽根を打つイメージで」と助言を受けたことを機にチェンジアップの精度が格段にアップした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202105310000437.html |title=菊池雄星３勝、岩隈コーチ助言で激変　降板時にスタンディングオベーション |website=日刊スポーツ |date=2021-05-31 |accessdate=2021-05-31}}</ref>。
+
+== 人物 ==
+[[利き手]]は左だが、箸は右利き{{R|lions-news-110825}}<!-- リンク先画像で箸を右手で持っている -->。生まれつき右利きであったが、保育園に入園した際に保育士が勘違いして左利きとして接していたら、そのまま左利きになった。小学生時代には野球以外にも[[バレーボール]]、[[水泳]]、器械体操、習字、ピアノ、そろばん、[[将棋]]、絵など数々の習いごとをしていた{{R|sankei-110109}}。
+
+趣味は[[ラーメン]]の食べ歩きと[[読書]]で{{R|Takeuchi|asahi20100107}}、[[若獅子寮]]入寮の際は「（持っている本の）10分の1くらい」としながらも50冊を超える本を持ち込んだ{{R|asahi20100107}}。[[日本経済新聞]]で読書日記を連載した際には、愛読した本として[[司馬遼太郎]]『[[燃えよ剣]]』、[[浅田次郎]]『[[壬生義士伝]]』、[[童門冬二]]『上杉鷹山』、[[清水潔 (ジャーナリスト)|清水潔]]『殺人犯はそこにいる』、[[沢木耕太郎]]『敗れざる者たち』などに言及している<ref>[[日本経済新聞]] 2018年1月4、11、18、25日夕刊</ref>。故郷で行われている岩手読書感想文コンクールでは2020年の第53回から「菊池雄星特別賞」が設けられ自身も審査している<ref>[https://www.iwate-np.co.jp/page/dokusho56-result 2023年 菊池雄星文化プロジェクト第56回岩手読書感想文コンクール入賞・入選・特別賞作品]</ref>。
+上記のような読書好きのためか、2025年に発刊される予定の自著は[[ゴーストライター]]を入れずに書く条件で引き受けたといい1万5000字もの原稿を自筆で書き上げた。
+
+好きな投手には[[クレイトン・カーショウ]]と[[ジオ・ゴンザレス]]を挙げ{{R|weeklybaseball20160620}}、理想の投手には[[ランディ・ジョンソン]]を挙げている{{R|sportiva-130716}}。球速へのこだわりがあり、世界最速記録となる105mph（約169km/h）を計時した[[アロルディス・チャップマン]]も目標としている{{R|nikkan-130414}}。
+
+愛称はMLBでは「'''U Say'''」で2019年の{{仮リンク|プレイヤーズ・ウィークエンド|en|Players Weekend}}でも背ネームに用いた<ref>{{Cite web ja |url=https://www.mlb.com/mariners/news/mariners-players-weekend-nicknames |title=Here are Mariners Players' Weekend nicknames |website=MLB.com |language=en |author=Greg Johns |date=2019-08-24 |accessdate=2021-11-05}}</ref>。MLB移籍当初は監督やコーチから頭文字を取った'''YK'''と呼ばれていたが、菊池自身が気に入っていなかった<ref>{{Cite web ja |url=https://hochi.news/articles/20190213-OHT1T50275.html?page=1 |title=菊池雄星、「ＹＫ」は嫌！「ユウセイ」と呼んで！　自己紹介で懇願予定 |website=スポーツ報知 |date=2019-02-14 |accessdate=2021-11-06}}</ref>。
+登板前には睡眠時間が長く必要とするタイプで、11時間眠っても「睡眠不足」による首痛を発症したことがある<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/98365f50ae7d4ae1ac771fe536173b55 |title=菊池雄星 痙攣で緊急降板 「睡眠が11時間しかとれなかった」と原因を現地記者が報じる |website=日テレNEWS |date=2023-09-20 |accessdate=2024-05-21}}</ref>。
+
+出身地の岩手県にある[[花巻市総合体育館]]の隣地に自費を投じて室内練習場「King of the Hill」を建設し2024年11月から利用を開始した<ref>[https://www.youtube.com/watch?v=sjGxROzDdLY 菊池雄星投手立案の全天候野球施設が開業　Ｋｉｎｇ　ｏｆ　ｔｈｅ　Ｈｉｌｌ　岩手・花巻市 (24/11/17 18:30)]</ref><ref name="iwate20240101">{{Cite web ja |url=https://www.iwate-np.co.jp/article/2024/1/1/156095 |title=菊池雄星、花巻に屋内練習場「King of the Hill」を建設へ |website=岩手日報 |date=2024-01-01 |accessdate=2024-06-16}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20240204020847/https://www3.nhk.or.jp/lnews/morioka/20240203/6040020564.html |title=菊池雄星投手が花巻市に造る野球の屋内練習場の起工式 |website=NHK |date=2024-02-03 |accessdate=2024-06-16}}</ref>。鉄骨造の平屋（広さは約1400平方メートル）で、投球練習場と打撃練習場を各2か所、トレーニング室などの他に[[トラックマン]]など最新の機材も導入された{{R|iwate20240101}}。
+
+2026年現在日本国内でのマネジメントは、合同会社K.O.Hが担当する（同社は「King of the Hill」を運営している）。
+
+== 家族 ==
+[[妻]]は元フリーアナウンサーの[[深津瑠美]]{{R|oricon160706}}。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績}}
+|-
+|style="text-align:center"|{{by2|2011}}
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[埼玉西武ライオンズ|西武]]
+|10||9||2||0||0||4||1||0||0||.800||231||54.1||63||6||8||0||3||24||1||0||26||25||4.14||1.31
+|-
+|style="text-align:center;"|{{by2|2012}}
+|14||12||0||0||0||4||3||1||0||.571||339||81.1||75||5||25||0||1||57||3||0||34||28||3.10||1.23
+|-
+|style="text-align:center;"|{{by2|2013}}
+|17||17||3||'''3'''||1||9||4||0||0||.692||441||108.0||79||5||44||0||3||92||2||0||28||23||1.92||1.14
+|-
+|style="text-align:center;"|{{by2|2014}}
+|23||23||1||0||0||5||11||0||0||.313||615||139.2||133||9||'''78'''||0||5||111||7||1||61||55||3.54||1.51
+|-
+|style="text-align:center;"|{{by2|2015}}
+|23||21||0||0||0||9||10||0||0||.474||542||133.0||97||9||55||1||2||122||5||1||48||42||2.84||1.14
+|-
+|style="text-align:center;"|{{by2|2016}}
+|22||22||2||0||0||12||7||0||0||.632||595||143.0||117||7||67||0||2||127||3||0||51||41||2.58||1.29
+|-
+|style="text-align:center;"|{{by2|2017}}
+|26||26||6||'''4'''||0||'''16'''||6||0||0||.727||735||'''187.2'''||122||16||49||0||6||217||6||0||49||41||'''1.97'''||'''0.91'''
+|-
+|style="text-align:center;"|{{by2|2018}}
+|23||23||1||0||0||14||4||0||0||.778||654||163.2||124||16||45||0||4||153||'''7'''||0||59||56||3.08||1.03
+|-
+|style="text-align:center;"|{{mlby|2019}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|[[シアトル・マリナーズ|SEA]]
+|32||32||1||1||0||6||11||0||0||.353||721||161.2||195||36||50||0||6||116||5||1||109||98||5.46||1.52
+|-
+|style="text-align:center;"|{{mlby|2020}}
+|9||9||0||0||0||2||4||0||0||.333||194||47.0||41||3||20||0||0||47||3||0||27||27||5.17||1.30
+|-
+|style="text-align:center;"|{{mlby|2021}}
+|29||29||0||0||0||7||9||0||0||.438||666||157.0||145||27||62||0||5||163||6||0||82||77||4.41||1.32
+|-
+|style="text-align:center;"|{{mlby|2022}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|[[トロント・ブルージェイズ|TOR]]
+|32||20||0||0||0||6||7||1||0||.462||454||100.2||93||23||58||0||9||124||3||0||67||58||5.19||1.50
+|-
+|style="text-align:center;"|{{mlby|2023}}
+|32||32||0||0||0||11||6||0||0||.647||700||167.2||165||27||48||0||4||181||7||0||78||72||3.86||1.27
+|-
+|rowspan="2" style="text-align:center"|{{mlby|2024}}
+|22||22||0||0||0||4||9||0||0||.308||497||115.2||125||17||30||0||2||130||2||0||63||61||4.75||1.34
+|-
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[ヒューストン・アストロズ|HOU]]
+|10||10||0||0||0||5||1||0||0||.833||239||60.0||42||8||14||0||0||76||2||0||22||18||2.70||0.93
+|-
+|-style="background-color:#f2f2f2"
+!style="text-align:center; white-space:nowrap;"|'24計
+|32||32||0||0||0||9||10||0||0||.474||736||175.2||167||25||44||0||2||206||4||0||85||79||4.05||1.20
+|-
+|style="text-align:center;"|{{mlby|2025}}
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[ロサンゼルス・エンゼルス|LAA]]
+|33||'''33'''||0||0||0||7||11||0||0||.389||772||178.1||'''180'''||24||74||3||3||174||8||0||87||79||3.99||1.42
+|-
+!colspan="2"|[[日本野球機構|NPB]]：8年
+|158||153||15||7||1||73||46||1||0||.613||4152||1010.2||810||73||371||1||26||903||34||2||356||311||2.77||1.17
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：7年
+|199||187||1||1||0||48||58||1||0||.453||3651||988.0||986||165||356||3||29||1011||36||1||535||490||4.46||1.36
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== MLBポストシーズン投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!球<br /><br />団!!style="width:6%"|[[ポストシーズン|シ<br />リ<br />｜<br />ズ]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!ホ<br />｜<br />ル<br />ド!!勝<br /><br />率!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率!!W<br />H<br />I<br />P
+|-
+|style="text-align:center;"|[[2023年のトロント・ブルージェイズ|2023]]
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[トロント・ブルージェイズ|TOR]]
+|style="text-align:center;"|[[:en:2023 American League Wild Card Series|ALWC]]
+|1||0||0||0||0||0||.---||8||1.2||3||0||1||0||0||0||0||0||1||1||5.40||2.40
+|-
+!colspan="3"|出場：1回
+|1||0||0||0||0||0||.---||8||1.2||3||0||1||0||0||0||0||0||1||1||5.40||2.40
+|}
+* 2025年度シーズン終了時
+
+=== 年度別投手（先発）成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!完<br /><br />投!!完<br /><br />封!!勝<br /><br />利!!勝<br /><br />率!!投<br />球<br />回!!奪<br />三<br />振!!防<br />御<br />率
+|-
+|2011||20||rowspan="8"|[[パシフィック・リーグ|パ・リーグ]]
+| - || - || - || - || - || - || - 
+|-
+|2012||21
+| - || - || - || - || - || - || - 
+|-
+|2013||22
+|4位||style="background:gold;"|1位|| - || - || - || - || - 
+|-
+|2014||23
+| - || - || - || - || - || - || - 
+|-
+|2015||24
+| - || - || - || - || - ||7位|| - 
+|-
+|2016||25
+|5位|| - ||4位||5位|| - ||7位||style="background:silver;"|2位
+|-
+|2017||26
+|style="background:silver;"|2位||style="background:gold;"|1位||style="background:gold;"|1位||style="background: #c96;"|3位||style="background:gold;"|1位||style="background:silver;"|2位||style="background:gold;"|1位
+|-
+|2018||27
+|10位|| - ||style="background:silver;"|2位||style="background:silver;"|2位||4位||style="background:silver;"|2位||style="background:silver;"|2位
+|-
+|2019||28||rowspan="7"|[[アメリカンリーグ|ア・リーグ]]
+|7位||style="background: #c96;"|3位|| - || - || - || - || - 
+|-
+|2020||29
+| - || - || - || - || - || - || - 
+|-
+|2021||30
+| - || - || - || - || - || - || - 
+|-
+|2022||31
+| - || - || - || - || - || - || - 
+|-
+|2023||32
+| - || - || - || 7位 || - || - || - 
+|-
+|2024||33
+| - || - || - || - || - || 5位 || - 
+|-
+|2025||34
+| - || - || - || - || - || - || - 
+|}
+* - は10位未満
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align: center;"
+!年<br /><br />度!![[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />丨<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />丨<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align: center;"|[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web|title=2026 WBC Player Pitching Stats|url=https://www.mlb.com/world-baseball-classic/stats/pitching/japan/2026|website=MLB.com|accessdate=2026-05-09|language=en}}</ref>
+|rowspan="1" style="text-align: center;"|[[野球日本代表|日本]]
+|2||1||0||0||0||19||4.0||7||0||0||0||0||5||0||0||3||3||6.75
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手|投手（P）]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2011
+|rowspan="8" style="text-align:center; white-space:nowrap;"|西武
+|10||1||12||1||1||.929
+|-
+|style="text-align:center;"|2012
+|14||3||14||0||0||1.000
+|-
+|style="text-align:center;"|2013
+|17||6||16||1||1||.957
+|-
+|style="text-align:center;"|2014
+|23||6||33||2||0||.951
+|-
+|style="text-align:center;"|2015
+|23||9||15||3||0||.889
+|-
+|style="text-align:center;"|2016
+|22||11||33||1||3||.978
+|-
+|style="text-align:center;"|'''2017'''<ref>{{Cite web ja |url=https://npb.jp/bis/2017/stats/idf1_l.html |title=2017年度 埼玉西武ライオンズ個人守備成績（パシフィック・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-09-05}}</ref>
+|26||14||38||2||4||.963
+|-
+|style="text-align:center;"|2018
+|23||10||18||5||2||.848
+|-
+|style="text-align:center;"|2019
+|rowspan="3" style="text-align:center; white-space:nowrap;"|SEA
+|32||10||12||1||1||.957
+|-
+|style="text-align:center;"|2020
+|9||3||5||0||0||1.000
+|-
+|style="text-align:center;"|2021
+|29||6||13||0||1||1.000
+|-
+|style="text-align:center;"|2022
+|rowspan="3" style="text-align:center; white-space:nowrap;"|TOR
+|32||4||11||1||1||.938
+|-
+|style="text-align:center;"|2023
+|32||4||10||1||2||.933
+|-
+|rowspan="2" style="text-align:center;"|2024
+|22||5||11||0||0||1.000
+|-
+|rowspan="2" style="text-align:center; white-space:nowrap;"|HOU
+|10||2||2||0||0||1.000
+|- style="background-color:#f2f2f2"
+! style="text-align:center; white-space:nowrap;" |'24計
+|32||7||13||0||0||'''1.000'''
+|-
+|style="text-align:center;"|2025
+|style="text-align:center; white-space:nowrap;"|LAA
+|33||5||11||2||0||.889
+|-
+!colspan="2"|NPB
+|158||60||179||15||11||.941
+|-
+!colspan="2"|MLB
+|199||39||75||5||5||.958
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* 各年度の'''太字年'''は[[ゴールデングラブ賞]]受賞
+
+=== タイトル ===
+; NPB
+:* [[最多勝利 (日本プロ野球)|最多勝利]]：1回（2017年）
+:* [[最優秀防御率 (日本プロ野球)|最優秀防御率]]：1回（2017年）
+
+=== 表彰 ===
+; NPB
+:* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（投手部門：2017年、2018年）
+:* [[ゴールデングラブ賞]]：1回（投手部門：2017年）
+:* [[月間MVP (日本プロ野球)|月間MVP]]：1回（投手部門：2017年9月）
+:* [[最優秀バッテリー賞]]：1回（2017年 捕手：[[炭谷銀仁朗]]）
+:* [[「ジョージア魂」賞]]：1回（2013年度第4回）
+:* [[セ・パ交流戦]] 日本生命賞：1回（2015年）
+; その他
+:* [[日本スポーツ学会]]大賞（2021年）<ref>{{Cite news|title=大谷翔平、菊池雄星、花巻東・佐々木洋監督が日本スポーツ学会大賞受賞|newspaper=日刊スポーツ|date=2021-12-28|url=https://www.nikkansports.com/baseball/mlb/news/202112280000636.html|accessdate=2025-01-25}}</ref>
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2011年6月12日、対[[阪神タイガース]]4回戦（[[西武ドーム]]）、2回1/3を4失点で勝敗つかず
+* 初奪三振：同上、1回表に[[クレイグ・ブラゼル]]から空振り三振
+* 初勝利・初先発勝利：2011年6月30日、対[[オリックス・バファローズ]]6回戦（[[大阪ドーム|京セラドーム大阪]]）、5回2失点
+* 初完投・初完投勝利：2011年8月18日、対[[東北楽天ゴールデンイーグルス]]14回戦（西武ドーム）、9回1失点
+* 初セーブ：2012年7月15日、対オリックス・バファローズ10回戦（[[神戸総合運動公園野球場|ほっともっとフィールド神戸]]）、6回裏に2番手で救援登板・完了、4回無失点
+* 初完封：2013年4月13日、対東北楽天ゴールデンイーグルス2回戦（[[宮城球場|日本製紙クリネックススタジアム宮城]]）、9回3被安打無与四死球
+;; 打撃記録
+* 初打席・初安打：2013年5月28日、対[[横浜DeNAベイスターズ]]1回戦（[[横浜スタジアム]]）、3回表に[[三浦大輔]]から左前安打
+; 節目の記録
+* 1000投球回：2018年9月21日、対[[千葉ロッテマリーンズ]]23回戦（[[千葉マリンスタジアム|ZOZOマリンスタジアム]]）、4回裏一死目に[[井上晴哉]]から空振り三振 ※史上352人目
+; その他の記録
+* [[開幕投手]]：3回（2016年 - 2018年）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：3回（{{NPBオールスター|2013年|2017年|2018年}}）
+==== MLB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2019年3月21日、対[[オークランド・アスレチックス]]2回戦（[[東京ドーム]]）、4回2/3を2失点で勝敗つかず
+* 初奪三振：同上、1回裏に[[マット・チャップマン (野球)|マット・チャップマン]]から空振り三振
+* 初勝利・初先発勝利：2019年4月20日、対[[ロサンゼルス・エンゼルス]]5回戦（[[エンゼル・スタジアム・オブ・アナハイム]]）、5回4失点
+* 初完投・初完投勝利・初完封：2019年8月18日、対[[トロント・ブルージェイズ]]3回戦（[[ロジャーズ・センター]]）、9回2被安打1与四球
+* 初セーブ：2022年9月30日、対[[ボストン・レッドソックス]]17回戦（ロジャーズ・センター）、7回表に2番手で救援登板・完了、3回無失点<ref>{{Cite web ja |title=菊池雄星がメジャー初セーブ　８点差から３イニングを１安打５奪三振無失点 |url=https://hochi.news/articles/20221001-OHT1T51068.html?page=1 |website=スポーツ報知 |date=2022-10-01 |accessdate=2022-10-01}}</ref>
+;; 打撃記録
+* 初打席：2019年9月19日、対[[ピッツバーグ・パイレーツ]]3回戦（[[PNCパーク]]）、2回表に[[ジョー・マスグローブ]]から投犠失
+; 節目の記録
+* 1000奪三振：2025年9月6日、対アスレチックス12回戦（エンゼル・スタジアム・オブ・アナハイム）、1回表に[[シェイ・ランゲリアーズ]]から空振り三振
+* 1000投球回：2026年4月7日、対[[アトランタ・ブレーブス]]2回戦（エンゼル・スタジアム・オブ・アナハイム）、3回表一死目に[[ホルヘ・マテオ]]から空振り三振 ※日本人史上6人目<ref>{{Cite web|title=菊池雄星「けがなく８年間プレーできているのは大事なこと」５回４失点もメジャー1000投球回達成 - ＭＬＢ : 日刊スポーツ|url=https://www.nikkansports.com/baseball/mlb/news/202604080000940.html|website=nikkansports.com|access-date=2026-06-27|language=ja|last=}}</ref>
+; その他の記録
+* 8者連続奪三振：2024年8月2日 ※日本人最多タイ記録、[[ヒューストン・アストロズ]]球団記録、球団デビュー戦での達成はMLB史上初<ref>{{Cite web ja |url= https://www.nikkansports.com/baseball/mlb/news/202406270001000.html |title= 菊池雄星がMLB初の快挙　デビュー戦で8者連続奪三振、バーランダーら球団記録にも並ぶ |publisher=Full-Count|date=2024-08-03 |accessdate=2024-08-03}}</ref>
+* [[MLBオールスターゲーム]]選出：2回（[[2021年のMLBオールスターゲーム|2021年]]、[[2025年のMLBオールスターゲーム|2025年]]）
+* 開幕投手：1回（2025年）
+
+==== NPB/MLB通算 ====
+* 1000奪三振：2019年8月18日、対トロント・ブルージェイズ3回戦（ロジャーズ・センター）、1回裏に[[キャバン・ビジオ]]から空振り三振（NPB：903、MLB：97）
+* 1500投球回：2023年4月26日、対[[シカゴ・ホワイトソックス]]3回戦（ロジャーズ・センター）、2回表二死目に[[アンドリュー・ベニンテンディ]]から遊ゴロ（NPB：1010.2、MLB：489.1）
+* 1500奪三振：2023年5月24日、対[[タンパベイ・レイズ]]6回戦（[[トロピカーナ・フィールド]]）、5回裏に[[ルーク・ラリー]]から見逃し三振（NPB：903、MLB：597）
+* 100勝：2023年5月30日、対[[ミルウォーキー・ブルワーズ]]1回戦（ロジャーズ・センター）、5回2失点（NPB：73、MLB：27）<ref>{{Cite web ja |title=ブルージェイズ菊池雄星、日米通算100勝＆メジャー通算500奪三振　５回２失点粘投で６勝目 |url=https://www.nikkansports.com/baseball/mlb/news/202305310000292.html |website=日刊スポーツ |date=2023-05-31 |accessdate=2023-05-31}}</ref>
+* 100敗：2025年7月24日、対[[シアトル・マリナーズ]]6回戦（エンゼル・スタジアム・オブ・アナハイム）、4回2/3を3失点（NPB：46、MLB：54）
+* 2000投球回：2026年3月27日、対ヒューストン・アストロズ2回戦（[[ダイキン・パーク]]）、2回裏一死目に[[クリスチャン・ウォーカー (野球)|クリスチャン・ウォーカー]]から三ゴロ（NPB：1010.2、MLB：989.1）
+
+=== 背番号 ===
+* '''17'''（2010年 - 2013年、2026年WBC）
+* '''16'''（2014年 - 2018年、2022年 - ）
+* '''18'''（2019年 - 2021年）
+
+=== 登録名 ===
+* '''雄星'''（ゆうせい、2010年）
+* '''菊池 雄星'''（きくち ゆうせい、2011年 - ）
+
+=== 登場曲 ===
+* 「[[Keep On Fighting|桜島 SAKURAJIMA]]」[[長渕剛]]（2011年）
+* 「[[:en:Danger Zone (song)|デンジャー・ゾーン]]」[[ケニー・ロギンス]]（2012年）
+* 「[[止まらないHa〜Ha]]」[[矢沢永吉]]（2013年 - 2014年）
+* 「[[ジンギスカン (曲)|ジンギスカン]]」[[ジンギスカン (グループ)|ジンギスカン]]（2014年 - 、打席登場時）
+* 「[[希望の轍]]」[[サザンオールスターズ]]（2015年）
+* 「[[伝説のヤングマン〜ウィー・アー・ヤング〜|We Are Young]] ft. [[ジャネール・モネイ|Janelle Monáe]]」[[FUN.]]（2016年 - 2024年7月）
+* 「[[:en:The_Nights|The Nights]]」[[アヴィーチー]]（2024年8月 - ）<ref>「[https://x.com/Chandler_Rome/status/1819525787596316844 菊池雄星のウォームアップミュージックはアヴィーチーの『The Nights』]」チャンドラー・ローム、ヒューストン・アストロズのメディア特派員、2024年8月2日。2024年8月3日閲覧。</ref>
+
+=== 代表歴 ===
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+== 著書 ==
+
+* こうやって、僕は戦い続けてきた。 「理想の自分」に近づくための77の習慣（[[PHP研究所]]、2026年2月19日）
+
+== 関連情報 ==
+=== ドキュメンタリー ===
+*[[情熱大陸]]（2026年3月1日、毎日放送）<ref>{{Cite web|title=貯金ゼロの状態で結婚、全財産を注ぎ込んでいたのは…菊池雄星が3月1日放送の『情熱大陸』に出演 {{!}} マイナビニュース|url=https://news.mynavi.jp/article/20260228-4173250/|website=news.mynavi.jp|date=2026-02-28|access-date=2026-03-02|language=ja}}</ref>
+
+=== CM ===
+* [[佐藤製薬]]「[[ユンケル黄帝液|ユンケル]]」シリーズ（2024年3月29日 - ）<ref>{{Cite press release |和書 |url=https://prtimes.jp/main/html/rd/p/000000005.000050251.html |title=山本由伸選手・ヌートバー選手・吉田正尚選手など、MLB注目選手が出演佐藤製薬 ユンケル 新TVCM「世界でユンケル！」篇公開 |publisher=佐藤製薬株式会社 |date=2024-03-29 |accessdate=2024-03-29}}</ref>
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist}}
+
+=== 出典 ===
+{{Reflist|2|refs=
+<ref name="asahi-080710">{{Cite web ja |url=http://www2.asahi.com/koshien/news/TKY200708100312.html |title=新潟明訓、1-0で花巻東下す 高校野球第4試合 |website=asahi.com |publisher=朝日新聞社 |date=2007-08-10 |accessdate=2010-01-29}}</ref>
+<ref name="asahi20100107">{{Cite web ja |url=http://www.asahi.com/sports/update/0107/TKY201001070383.html |title=菊池雄星、西武「若獅子寮」に入寮 50冊超の愛読書も |website=asahi.com |publisher=朝日新聞社 |date=2010-01-07 |accessdate=2010-01-27 |archiveurl=https://web.archive.org/web/20100110084121/http://www.asahi.com/sports/update/0107/TKY201001070383.html |archivedate=2010-01-10}}</ref>
+<ref name="Takeuchi">{{Cite web ja |url=http://www.asahi.com/sports/column/TKY201001120265.html |title=菊池雄星（プロ野球・西武）涙もろい150キロ左腕 |website=asahi.com |publisher=朝日新聞社 |date=2010-01-12 |accessdate=2010-01-27 |archiveurl=https://web.archive.org/web/20100113151629/http://www.asahi.com/sports/column/TKY201001120265.html |archivedate=2010-01-13}}</ref>
+<ref name="allabout-090924">{{Cite web ja |author=瀬戸口仁 |url=https://web.archive.org/web/20090928102911/http://allabout.co.jp/sports/baseball/closeup/CU20090924A/ |title=日米争奪戦に……先駆けとなるか菊池雄星 |website=allabout |publisher=オールアバウト |date=2009-09-24 |accessdate=2010-01-29}}</ref>
+<ref name="oricon160706">{{Cite web ja |url=https://www.oricon.co.jp/news/2074612/full/ |title=西武・菊池雄星がブログで結婚発表 お相手はフリーキャスターの深津瑠美「彼の夢を支える」 |website=ORICON STYLE |date=2016-07-06 |accessdate=2016-07-06}}</ref>
+<ref name="pia">{{Cite book ja |author=小関順二 |year=2009 |title=WBC日本代表はなぜ世界一になれたのか？ |publisher=ぴあ株式会社 |pages=195-197 |id=ISBN 978-4-8356-1740-4}}</ref>
+<ref name="samurai-japan-150716">{{Cite_news |url=https://www.japan-baseball.jp/jp/news/press/20150716_1.html |title=トップチーム第一次候補選手発表！11月に行われる「WBSC世界野球プレミア12」へ向けて65名が名を連ねる |publisher=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-07-16 |accessdate=2015-08-04}}</ref>
+<ref name="samurai-japan">{{Cite web ja |title=「WBSC世界野球プレミア12」侍ジャパントップチーム候補選手45名を発表 |website=侍ジャパンオフィシャルサイト |date=2015-09-10 |url=https://www.japan-baseball.jp/jp/news/press/20150910_1.html |accessdate=2021-07-13}}</ref>
+<ref name="sankei-100216">{{Cite web ja |url=http://sankei.jp.msn.com/sports/baseball/100216/bbl1002161957003-n1.htm |title=【プロ野球】西武・雄星、通信制大学合格も投球は足踏み |website=MSN産経ニュース |publisher=産経デジタル |date=2010-02-16 |accessdate=2010-03-25 |archiveurl=https://web.archive.org/web/20100222092521/http://sankei.jp.msn.com/sports/baseball/100216/bbl1002161957003-n1.htm |archivedate=2010-02-22}}</ref>
+<ref name="sankei-110109">{{Cite web ja |url=http://www.iza.ne.jp/news/newsarticle/sports/npb/354363/ |title=西武・雄星「教師になって教壇に立ちたい」 |website=イザ！ |publisher=産経デジタル |date=2010-02-05 |accessdate=2011-01-09 |archiveurl=https://web.archive.org/web/20100209195032/http://www.iza.ne.jp/news/newsarticle/sports/npb/354363 |archivedate=2010-02-09}}</ref>
+<ref name="sanspo-100325">{{Cite web ja |url=http://www.sanspo.com/baseball/news/100325/bsg1003250512000-n1.htm |title=西武・雄星、420万円酸素カプセル破壊… |website=SANSPO.COM |publisher=産経デジタル |date=2010-03-25 |accessdate=2010-04-12 |archiveurl=https://web.archive.org/web/20100418001929/http://www.sanspo.com/baseball/news/100325/bsg1003250512000-n1.htm |archivedate=2010-04-18}}</ref>
+<ref name="sportiva-130419">{{Cite_news |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2013/04/19/post_223/?page=2 |title=「未完の大器」がついに開花？今年の菊池雄星はココが違う！ |author=中島大輔 |website=web Sportiva |publisher=集英社 |date=2013-04-19}}</ref>
+<ref name="sportiva-130716">{{Cite_news |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2013/07/16/post_263/?page=5 |title=菊池雄星「ピッチングの『教科書』は捨てました」 |website=web Sportiva |publisher=集英社 |date=2013-07-16 |accessdate=2013-08-23}}</ref>
+<ref name="sponichi-100909">{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2010/09/09/07.html |title=雄星 2週間ぶりにキャッチボール再開 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-09-09 |accessdate=2010-10-02 |archiveurl=https://web.archive.org/web/20100912183613/http://www.sponichi.co.jp/baseball/news/2010/09/09/07.html |archivedate=2010-09-12}}</ref>
+<ref name="sponichi-101002">{{Cite web ja |url=http://www.sponichi.co.jp/baseball/flash/KFullFlash20101002012.html |title=工藤退団にショック…雄星「ずっとアドバイスもらった」 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-10-02 |accessdate=2010-10-02 |archiveurl=https://web.archive.org/web/20101003072615/http://www.sponichi.co.jp/baseball/flash/KFullFlash20101002012.html |archivedate=2010-10-03}}</ref>
+<ref name="sponichi-110118">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/01/18/kiji/K20110118000069440.html |title=雄星改め菊池“原点回帰”で2年目の飛躍を |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-01-18 |accessdate=2021-07-13}}</ref>
+<ref name="sponichi-20110421">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/04/21/kiji/K20110421000667860.html |title=雄星 登録抹消も前向き「肉体改造してきます」 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-04-21 |accessdate=2021-07-13}}</ref>
+<ref name="sponichi-110630">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/07/01/kiji/K20110701001122810.html |title=雄星、苦難乗り越えプロ1勝「自分を褒めたい」 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-06-30 |accessdate=2021-07-13}}</ref>
+<ref name="sponichi-111226">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/12/26/kiji/K20111226002318420.html |title=雄星 年俸2000万円 カーブで来季は「投手戦を演じられる投手に」 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-12-26 |accessdate=2021-07-13}}</ref>
+<ref name="sponichi-160612">{{Cite_news |url=https://www.sponichi.co.jp/baseball/news/2016/03/18/kiji/K20160318012233920.html |title=テレビゲームがきっかけ 雄星 チェンジアップ使える! 7K 開幕ゴー |date=2016-03-18 |accessdate=2016-06-12}}</ref>
+<ref name="Amateur">{{Cite journal |和書 |author=田尻賢誉 |year=2009 |month=5 |title=菊池雄星（花巻東高） |journal=アマチュア野球 |issue=23 |pages=pp.17 - 20 |publisher=日刊スポーツ出版社}}</ref>
+<ref name="chunichi20100110">{{Cite web ja |url=http://www.chunichi.co.jp/chuspo/article/npb/news/CK2010012002000132.html |title=登録名は「雄星」 |website=中日スポーツ |publisher=中日新聞社 |date=2010-01-10 |accessdate=2010-01-27 |archiveurl=https://web.archive.org/web/20100122015508/http://www.chunichi.co.jp/chuspo/article/npb/news/CK2010012002000132.html |archivedate=2010-01-22}}</ref>
+<ref name="nikkan-080615">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20080615-372342.html |title=花巻東が仙台育英撃破 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2008-06-15 |accessdate=2010-01-29}}</ref>
+<ref name="Senbatsu">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/senbatsu/2009/news/p-bb-tp3-20090331-477313.html |title=花巻東・菊池雄星「あと3つ!」とV宣言 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-03-31 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090401">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/senbatsu/2009/news/p-bb-tp3-20090401-477594.html |title=花巻東雄星0封救援&V打4強 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-04-01 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090402">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/senbatsu/2009/news/p-bb-tp3-20090402-477962.html |title=利府力尽く…花巻東に優勝託す |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-04-02 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090402-02">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/senbatsu/2009/news/f-bb-tp3-20090402-478097.html |title=準V花巻東・菊池雄星号泣 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-04-02 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090725">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/sensyuken/2009/chihou/iwate/iwate-victory.html |title=雄星独り舞台! 春夏連続決めた |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-07-25 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090821">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/sensyuken/2009/news/p-bb-tp3-20090821-533467.html |title=雄星155キロ花巻東8強進出 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-08-21 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-090822">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/sensyuken/2009/news/p-bb-tp3-20090822-533898.html |title=雄星背筋痛降板…準決回避も |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-08-22 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-090824">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/sensyuken/2009/news/p-bb-tp3-20090824-534736.html |title=雄星号泣、最後の舞台は11球 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-08-24 |accessdate=2010-01-29}}</ref>
+<ref name="nikkan-091020">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2009/news/p-bb-tp1-20091020-558344.html |title=雄星興奮！現役メジャーが学校に来た |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-10-20 |accessdate=2009-10-20}}</ref>
+<ref name="nikkan-091020-02">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2009/news/f-bb-tp1-20091020-558345.html |title=雄星「決めかねる」日米20球団と面談終了 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-10-20 |accessdate=2009-10-20}}</ref>
+<ref name="nikkan-091026">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2009/news/p-bb-tp1-20091026-559542.html |title=雄星涙の国内表明、米メジャーは日本一になって |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-10-26 |accessdate=2009-10-26}}</ref>
+<ref name="nikkan-091030">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2009/news/p-bb-tp1-20091030-561014.html |title=ソフトB1位今宮の夢3000安打 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-10-30 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-101216">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20101216-714408.html |title=雄星の来季所属はホリプロ!? |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2010-12-16 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-101225">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20101225-717302.html |title=「雄星」やめて「菊池」で出直し原点戻る |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2010-12-25 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-110630">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20110630-797586.html |title=雄星きょう先発「スプリットチェンジ」挑戦 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2011-06-30 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-120702">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120702-976434.html |title=一軍初の大台 雄星の岐路150キロ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-02 |accessdate=2012-07-02}}</ref>
+<ref name="nikkan-120716">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120716-984063.html |title=雄星初S 4回0封！球宴後は先発だ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-16 |accessdate=2012-07-16}}</ref>
+<ref name="nikkan-121201">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20121204-1055457.html |title=【西武】雄星300万円増「来年は10勝」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-12-01 |accessdate=2012-12-01}}</ref>
+<ref name="nikkan-130331">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130331-1105436.html |title=大谷バット空…花巻東の先輩雄星に2三振 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-03-31 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130331-02">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130331-1105429.html |title=雄星後輩大谷に貫禄連続Kも「たまたま」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-03-31 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130414">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130414-1112201.html |title=雄星4年目初完封！プロ最速153キロ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-04-14 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130613">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130613-1141717.html |title=雄星あと2人…もう1歩ノーラン |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-06-13 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130706">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130706-1152954.html |title=雄星9勝、田中上回る被打率1割8分7厘 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-06 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130719">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20130719-1160155.html |title=雄星、無失点デビュー「楽しめた」／球宴 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-19 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130720">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130720-1160254.html |title=雄星「怪童後輩・大谷」にほれぼれ／球宴 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-20 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-130808">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130808-1169836.html |title=雄星長期離脱へ…「ここ数試合痛かった」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-08-08 |accessdate=2021-07-13}}</ref>
+<ref name="nikkan-150913">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1537637.html |title=西武菊池雄星157キロ　プロ野球左腕史上最速 |website=日刊スポーツ |date=2015-09-13 |accessdate=2021-07-13}}</ref>
+<ref name="nippon-sports-2014">{{Cite book ja |year=2014 |title=2014 プロ野球オール写真選手名鑑 |publisher=日本スポーツ企画出版社 |pages=24 |id=ISBN 978-4-905411-17-8}}</ref>
+<ref name="weeklybaseball20160620">{{Cite journal |和書 |title=左腕スペシャルインタビュー 運命に導かれた左腕 菊池雄星 |journal=週刊ベースボール |issue=2016年6月20日号 |publisher=ベースボール・マガジン社 |pages=4-8 |id=雑誌20443-6/20}}</ref>
+<ref name="sportsnavi-130621">{{Cite_news |url=http://sportsnavi.yahoo.co.jp/sports/baseball/npb/2013/columndtl/201306200012-spnavi |title=菊池雄星ついに覚醒！今季勝てる3つの理由 |author=中島 大輔 |website=sportsnavi |publisher=Yahoo!スポーツ |date=2013-06-21 |archiveurl=https://web.archive.org/web/20130724025420/http://sportsnavi.yahoo.co.jp/sports/baseball/npb/2013/columndtl/201306200012-spnavi |archivedate=2013-07-24}}</ref>
+<ref name="yomiuri20091122">{{Cite web ja |url=http://www.yomiuri.co.jp/sports/feature/draft09/dr20091122_01.htm |title=菊池、背番号「17」…西武と仮契約 |website=YOMIURI ONLINE |publisher=読売新聞社 |date=2009-11-22 |accessdate=2010-01-29 |archiveurl=https://web.archive.org/web/20100513201538/http://www.yomiuri.co.jp/sports/feature/draft09/dr20091122_01.htm |archivedate=2010-05-13}}</ref>
+<ref name="yomiuri20100114">{{Cite web ja |url=http://www.yomiuri.co.jp/sports/feature/draft09/dr20100114_01.htm |title=プロの星へ 挑む菊池雄星（上） |website=YOMIURI ONLINE |publisher=読売新聞社 |date=2010-01-15 |accessdate=2010-01-29 |archiveurl=https://web.archive.org/web/20100226150037/http://www.yomiuri.co.jp/sports/feature/draft09/dr20100114_01.htm |archivedate=2010-02-26}}</ref>
+<ref name="yomiuri20100115">{{Cite web ja |url=http://www.yomiuri.co.jp/sports/feature/draft09/dr20100115_01.htm |title=プロの星へ 挑む菊池雄星（中） |website=YOMIURI ONLINE |publisher=読売新聞社 |date=2010-01-15 |accessdate=2010-01-29 |archiveurl=https://web.archive.org/web/20100226153131/http://www.yomiuri.co.jp/sports/feature/draft09/dr20100115_01.htm |archivedate=2010-02-26}}</ref>
+<ref name="lions-news-110825">{{Cite web ja |url=https://www.seibulions.jp/news/detail/5047.html |title=菊池投手が初プロデュース!「雄星の東北名産たっぷり弁当」 |website=埼玉西武ライオンズニュース |publisher=埼玉西武ライオンズ |date=2011-08-25 |accessdate=2013-05-07}}</ref>
+<ref name="lions-news-131122">{{Cite web ja |url=https://www.seibulions.jp/news/detail/8418.html |title=来季背番号変更のお知らせ｜埼玉西武ライオンズ オフィシャルサイト |website=埼玉西武ライオンズニュース |publisher=埼玉西武ライオンズ |date=2013-11-22 |accessdate=2016-07-14}}</ref>
+}}
+
+== 関連項目 ==
+* [[岩手県出身の人物一覧]]
+* [[埼玉西武ライオンズの選手一覧]]
+* [[メルボルン・エイシズの選手一覧]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[ホリプロの人物一覧]]
+
+== 外部リンク ==
+{{commonscat|Yusei Kikuchi}}
+{{MLBstats|mlb=579328|espn=41415|br=k/kikucyu01|fangraphs=20633|cube=Yusei-kikuchi|brm=kikuch000yus}}
+* [https://www.milb.com/player/yusei-kikuchi-579328 Yusei Kikuchi stats] MiLB.com {{en icon}}
+{{NPB|51755131}}
+* [https://sp.baseball.findfriends.jp/player/19910029/ 選手情報] - 週刊ベースボールONLINE
+* {{Wayback|url=https://lineblog.me/kikuchiyusei/ |title=菊池雄星 |date=20150518025009}} - [[LINE BLOG]]（2015年5月14日 - ）
+* {{Instagram|yuseik18}}
+* {{Twitter|Yuseikikuchi16}}
+* {{stand.fm|616c3fe5afa93b18fc8fab38|菊池雄星チャンネル}}
+* [https://koh.sport/ King of the Hill]：菊池が企画・出資し、出身地に建設した室内練習場。
+
+* {{YouTube|channel= UCo1nNRcBqW08qsp8xkQQ-ZQ?si=EeSk68JQ7h3BAx3m |菊池雄星のK.O.Hチャンネル}}
+
+{{ロサンゼルス・エンゼルス}}
+{{Navboxes|title=業績
+|list1=
+{{パシフィック・リーグ最多勝投手}}
+{{パシフィック・リーグ最優秀防御率}}
+{{パシフィック・リーグ ベストナイン (投手)}}
+{{パシフィック・リーグ ベストナイン|2017|2018}}
+{{パシフィック・リーグ ゴールデングラブ (投手)}}
+{{パシフィック・リーグ ゴールデングラブ|2017}}
+{{パシフィック・リーグ 最優秀バッテリー賞}}
+{{日本プロ野球交流戦優秀選手}}
+{{埼玉西武ライオンズ開幕投手|埼玉西武ライオンズ}}
+}}
+{{埼玉西武ライオンズ2009年ドラフト指名選手}}
+{{ホリプロ}}
+{{Navboxes
+|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle = background:#000033; color:#FFFFFF;
+|list1=
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{Normdaten}}
+
+{{デフォルトソート:きくち ゆうせい}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:在カナダ外国人の野球選手]]
+[[Category:花巻東高等学校出身の野球選手]]
+[[Category:埼玉西武ライオンズ及びその前身球団の選手]]
+[[Category:メルボルン・エイシズの選手]]
+[[Category:シアトル・マリナーズの選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:トロント・ブルージェイズの選手]]
+[[Category:ヒューストン・アストロズの選手]]
+[[Category:最多勝利 (NPB)]]
+[[Category:最優秀防御率 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:MLBオールスターゲーム選出選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:ホリプロ所属者]]
+[[Category:在カナダ日本人]]
+[[Category:岩手県出身のスポーツ選手]]
+[[Category:盛岡市出身の人物]]
+[[Category:1991年生]]
+[[Category:存命人物]]

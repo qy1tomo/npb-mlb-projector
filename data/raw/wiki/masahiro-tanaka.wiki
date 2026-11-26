@@ -1,0 +1,925 @@
+{{otheruses||[[ももいろクローバーZ]]による同名の[[コンピレーション・アルバム]]|田中将大 (アルバム)}}
+{{Infobox baseball player
+| 選手名 = 田中 将大
+| 所属球団 = 読売ジャイアンツ
+| 背番号 = 11
+| 画像 = Masahiro_Tanaka_20250319.jpg
+| 画像サイズ = 250
+| 画像説明 = 2025年3月9日 [[阪神甲子園球場]]
+| 国籍 = {{JPN}}
+| 出身地 = [[兵庫県]][[伊丹市]]
+| 生年月日 = {{生年月日と年齢|1988|11|1}}
+| 没年月日 = 
+| 身長 = 188
+| 体重 = 102
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2006}}
+| ドラフト順位 = 高校生ドラフト1巡目
+| 初出場 = NPB / 2007年3月29日<br />MLB / 2014年4月4日
+| 最終出場 = <!--NPB / <br />MLB / 2020年9月23日-->
+| 年俸 = 8000万円（2027年）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412250000450.html |title=【巨人】田中将大「ファンだったジャイアンツのユニホームを着ることができて光栄」入団会見 |website=日刊スポーツ |date=2024-12-25 |accessdate=2024-12-25}}</ref>
+| 経歴 = 
+* [[駒澤大学附属苫小牧高等学校]]
+* [[東北楽天ゴールデンイーグルス]] (2007 - 2013)
+* [[ニューヨーク・ヤンキース]] (2014 - 2020)
+* 東北楽天ゴールデンイーグルス (2021 - 2024)
+* [[読売ジャイアンツ]] (2025 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2008年北京オリンピックの野球競技|2008年]]、[[2020年東京オリンピックの野球競技|2021年]]
+| WBC = [[2009 ワールド・ベースボール・クラシック|2009年]]、[[2013 ワールド・ベースボール・クラシック|2013年]]
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2009 ワールド・ベースボール・クラシック|2009]]}}
+{{MedalCompetition|[[オリンピックの野球競技|オリンピック]]}}
+{{MedalGold|[[2020年東京オリンピックの野球競技|2020]]|野球}}
+{{MedalBottom}}
+{{Infobox YouTube personality
+| birth_date = 
+| birth_place = 
+| occupation = [[プロ野球選手]]<br />[[タレント]]<br />[[YouTuber]]
+| height = 
+| website = 
+| pseudonym = マー君<br />マサ<br />タナカタイム（TANAKATIME）<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=3667 |title=田中将大が強力アストロズ打線を6回0封で「#TanakaTime」がトレンド入り。“伝説左腕”コーファックスの記録も更新！ |website=THE DIGEST |date=2019-10-13 |accessdate=2021-08-15}}</ref>
+| network = 
+| associated_acts = 
+| channel_display_name = マー君チャンネル 田中将大
+| channel_url = UCeN36Ng05GquETw5HkPJP6g
+| years_active = 2021年<!-- 1月27日 --> -
+| subscribers = 22.6万人
+| views = 1502万回
+| stats_update = {{dts|2023-11-2}}
+| silver_button = yes
+| silver_year = 2021年<!-- 2月1日 -->
+| gold_button = 
+| gold_year = 
+}}
+'''田中 将大'''（たなか まさひろ、[[1988年]][[11月1日]] - ）は、[[兵庫県]][[伊丹市]]出身の[[プロ野球選手]]（[[投手]]）。右投右打{{R|rakuteneagles20210128}}。[[読売ジャイアンツ]]所属。
+
+{{by|2007年}}から{{by|2013年}}まで[[日本野球機構|NPB]]の[[東北楽天ゴールデンイーグルス]]でプレーし、2013年には[[パシフィック・リーグ]]優勝と[[2013年の日本シリーズ|日本シリーズ]]優勝に貢献した（[[2013年の東北楽天ゴールデンイーグルス]]）。個人ではNPBで合計16個のタイトル（7個）{{refnest|group=注|[[最多勝利 (日本プロ野球)|最多勝利]]2個、[[最優秀防御率 (日本プロ野球)|最優秀防御率]]2個、[[最多奪三振 (日本プロ野球)|最多奪三振]]1個、[[勝率第一位投手|最高勝率]]2個}}・主要表彰（9個）{{refnest|group=注|[[沢村栄治賞]]2個、[[最優秀選手 (日本プロ野球)|最優秀選手]]1個、[[最優秀新人 (日本プロ野球)|新人王]]、[[ベストナイン (日本プロ野球)|ベストナイン]]2個、[[ゴールデングラブ賞]]3個}}を獲得している<ref>[https://sp.baseball.findfriends.jp/player/19880067/ 田中将大（東北楽天ゴールデンイーグルス） | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。{{by|2014年}}から{{by|2020年}}までは[[メジャーリーグベースボール|MLB]]の[[ニューヨーク・ヤンキース]]でプレーし、{{by|2019年}}には[[アメリカンリーグ東地区]]優勝に貢献した。この間は活動拠点を[[北アメリカ|北米]]<!--MLBは、カナダ本拠地の球団も含まれていることから、このように記述します。-->に移し、現地の代理人はエクセル・スポーツ・マネージメント社となっていた<ref name="weeklybaseball20140109">{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=063-20140120-01 |title=田中将大が選ぶべきベストの契約とは |website=週刊ベースボールONLINE |date=2014-01-09 |accessdate=2021-08-15}}</ref>。{{by|2021年}}から楽天に復帰して{{by|2024年}}までプレー、{{by|2025年}}からは巨人でプレーし、同年には'''日米通算200勝'''を達成した<ref name="daily20250930">{{Cite news ja |title=巨人・田中将大が日米通算200勝達成 6回4安打2失点 王手から4度目の先発で悲願 東京ドーム熱狂 |newspaper=デイリースポーツ |date=2025-09-30 |url=https://www.daily.co.jp/baseball/2025/09/30/0019536120.shtml |agency=神戸新聞社 |accessdate=2025-09-30}}</ref>。
+
+野球（[[プロスポーツ]]部門）の連続勝利（34）の[[ギネス世界記録]]保持者<ref>[https://www.guinnessworldrecords.jp/news/2013/11/%E6%A5%BD%E5%A4%A9%E3%83%BB%E7%94%B0%E4%B8%AD%E5%B0%86%E5%A4%A7%E9%81%B8%E6%89%8B%E3%81%AE%E9%80%A3%E5%8B%9D%E4%B8%96%E7%95%8C%E8%A8%98%E9%8C%B2!! 楽天・田中将大選手の連勝世界記録!!] - Guinness World Records 2013年11月26日</ref>。2013年に[[日本のプロ野球|NPB]]史上4人目の'''シーズン勝率10割'''を達成している<ref name="npb_ssp_pct">{{Cite web ja |url=https://npb.jp/bis/history/ssp_pct.html |title=歴代最高記録 勝率 【シーズン記録】 |website=NPB.jp 日本野球機構 |date= |accessdate=2021-05-13}}</ref>。2021年開催の[[2020年東京オリンピックの野球競技|東京オリンピック]]野球[[金メダリスト]]。
+
+妻は[[実業家]]、[[タレント]]の[[里田まい]]。
+
+== 経歴 ==
+=== プロ入り前 ===
+{{Wikinews|日本ハム、駒大・田中指名を確定―高校生ドラフト}}
+[[兵庫県]][[伊丹市]]出身<ref name="マー君最古のサイン　故郷伊丹の公園に">{{Cite web ja |url=https://www.kobe-np.co.jp/news/backnumber/201405/0011512396.shtml |title=マー君“最古のサイン”　故郷伊丹の公園に |website=神戸新聞 |date=2014-05-20 |accessdate=2021-09-17}}</ref>。[[伊丹市立昆陽里小学校]]1年時に[[軟式野球|軟式]][[少年野球]]チーム「昆陽里タイガース」で[[野球]]を始め{{R|nikkansports20061005}}、「4番・[[捕手]]」として[[坂本勇人]]と[[バッテリー (野球)|バッテリー]]を組んでいた。[[打撃 (野球)|打撃]]練習では左翼方向への[[本塁打]]を連発し、同じ方角にある校舎の窓を直撃したことが何度もあったという<ref name="マー君最古のサイン　故郷伊丹の公園に"/>。小学校時代の最高成績は6年時の県大会準優勝。[[伊丹市立松崎中学校]]時代に[[ボーイズリーグ]]の宝塚ボーイズで[[硬式野球]]を始めると強肩を買われて投手も兼任するようになり<ref name="weeklybaseball">{{Cite journal |和書 |journal=週刊ベースボール 第78回選抜高校野球大会完全ガイド |year=2006 |issue=2006年別冊春季号 |publisher=ベースボール・マガジン社 |page={{要ページ番号 |date=2016年11月}}}}</ref>、3年時には関西南選抜チームに選出された<ref>{{Kotobank|田中将大}}</ref>。
+
+2004年、[[駒澤大学附属苫小牧高等学校]]入学。1年秋の[[明治神宮野球大会]]（35回大会）では背番号2の正捕手であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/column/kunikaraheisei/news/201811220000377.html |title=「捕手目線」が投手に直結／田中将大３ |website=日刊スポーツ |date=2018-11-23 |accessdate=2021-05-13}}</ref><ref>{{Cite web ja |url=https://www.chunichi.co.jp/chuspo/article/column/legendschool/CK2018082802000238.html |title=自信を確信に変えつかんだ連覇　駒大苫小牧 |website=中日スポーツ |date=2018-08-28 |accessdate=2021-05-13 |archiveurl=https://web.archive.org/web/20180829064001/https://www.chunichi.co.jp/chuspo/article/column/legendschool/CK2018082802000238.html |archivedate=2018-08-29}}</ref>。1回戦の[[新田高校]]戦では捕手、準々決勝の[[羽黒高校]]戦では投手で出場している（チームは準々決勝で敗退）。
+
+[[ファイル:Waseda JH v. Komazawa Tth 1.jpg|thumb|250px|right|決勝再試合のスコアボード]]
+'''{{by|2005年}}'''、2年夏の[[第87回全国高等学校野球選手権大会]]ではチーム最多となる25回2/3を投げ、チームも大会連覇を果たす<ref>{{Cite web ja |url=https://www.asahi.com/koshien/shokkaido/news/TKY200508220104.html |title=駒苫Ｖ２「守りからリズム」野球実践　勝負強さ光る |website=朝日新聞 |publisher=朝日新聞社 |date=2005-08-22 |accessdate=2016-11-04}}</ref>。決勝戦で優勝を決めた最後の1球は2年生では史上初の150[[キロメートル毎時|km/h]]を計測した<ref>{{Cite web ja |url=https://www.asahi.com/koshien/news/TKY200508200232.html |title=田中、9回気迫の3K150キロ |website=朝日新聞 |publisher=朝日新聞社 |date=2005-08-21 |accessdate=2016-11-04}}</ref>。大会後、[[第6回AAAアジア野球選手権大会|AAAアジア野球選手権大会]]の[[第6回AAAアジア選手権大会日本代表|日本代表]]に2年生では[[堂上直倫]]と2人だけ選出され<ref name="sportsnavi20060921">{{Cite web ja |url=http://archive.sportsnavi.yahoo.co.jp/baseball/npb/draft/06season/topics/200609/at00010677.html |title=プロの必須条件を兼ね備えた田中と堂上 高校生ドラフト直前リポート |website=スポーツナビ |author=田尻賢誉 |date=2006-09-21 |accessdate=2013-02-16 |archiveurl=https://archive.fo/6limz |archivedate=2013-04-23}}</ref> 優勝。秋から[[香田誉士史]]が監督に就任後初のエース兼主将となり{{R|weeklybaseball}}、秋季北海道大会では堂上を参考にフォーム改造した{{R|sportsnavi20060921}}打撃でも決勝を含む5試合中4試合で本塁打を打つなど活躍。決勝では過去最多の13点差で優勝した<ref>{{Cite web ja |url=https://www.asahi.com/koshien/news/TKY200510170210.html |title=駒大苫小牧、力の差示し夏・秋連覇 決勝13点差は最多 |website=朝日新聞 |publisher=朝日新聞社 |date=2005-10-09 |accessdate=2016-11-04}}</ref>。その後行われた[[第36回明治神宮野球大会]]でも北海道勢として初めて決勝に進出して優勝し、[[第78回選抜高等学校野球大会]]では優勝候補に挙げられていたが、部員の不祥事により出場辞退となった。
+[[ファイル:komatoma 02.jpg|thumb|250px|right|高校時代の田中（2006年8月17日、[[阪神甲子園球場]]）]]
+'''{{by|2006年}}'''、史上2校目の夏3連覇が懸かった[[第88回全国高等学校野球選手権大会]]では大会直前から体調を崩したが<ref name="nikkansports20060822">{{Cite web ja |title=駒苫田中「悔いありません」／夏の甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=白船誠日 |url=http://highschool.nikkansports.com/2006/koshien/news/p-hb-tp1-20060822-0005.html |date=2006-08-22 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20061117162841/http://highschool.nikkansports.com/2006/koshien/news/p-hb-tp1-20060822-0005.html |archivedate=2006-11-17}}</ref>、チームは決勝に進出。[[早稲田大学系属早稲田実業学校初等部・中等部・高等部|早稲田実業学校高等部]]との[[第88回全国高等学校野球選手権大会決勝|決勝戦]]では3回途中から[[救援投手|リリーフ登板]]して延長15回まで1失点。チームは1-1で引き分け、37年ぶりの決勝引き分け再試合となった<ref>{{Cite web ja |url=http://highschool.nikkansports.com/2006/koshien/news/p-hb-tp1-20060821-0001.html |title=駒苫田中V3へ執念165球／夏の甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=白船誠日 |date=2006-08-21 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20160304185714/http://highschool.nikkansports.com/2006/koshien/news/p-hb-tp1-20060821-0001.html |archivedate=2016-03-04}}</ref>。再試合でも1回途中から登板し、7回3分の1を投げ3失点に抑えたが、チームは3対4で敗れる。自身が最後の打者となった（空振り三振）{{R|nikkansports20060822}}<ref>{{Cite web ja |url=http://highschool.nikkansports.com/2006/koshien/news/f-hb-tp1-20060821-0013.html |title=駒苫、公式戦連勝48で止まる／夏の甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2006-08-21 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20061117162938/http://highschool.nikkansports.com/2006/koshien/news/f-hb-tp1-20060821-0013.html |archivedate=2006-11-17}}</ref><ref>{{Cite web ja |url=http://highschool.nikkansports.com/2006/koshien/news/f-hb-tp1-20060821-0011.html |title=駒苫、夏3連覇は見果てぬ夢／夏の甲子園 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2006-08-21 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20061117163521/http://highschool.nikkansports.com/2006/koshien/news/f-hb-tp1-20060821-0011.html |archivedate=2006-11-17}}</ref>。甲子園通算成績は春夏12試合の登板で8勝無敗だった{{R|nikkansports20061005}}。大会後は日本高校野球選抜としてアメリカ遠征に参加した<ref>{{Cite web ja |url=http://www.47news.jp/CN/200609/CN2006090101002491.html |title=本場スカウトから熱い視線　斎藤、田中ら日本投手陣 |website=47NEWS |publisher=共同通信社 |date=2006-09-01 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20150122100819/http://www.47news.jp/CN/200609/CN2006090101002491.html |archivedate=2015-01-22}}</ref>。
+
+9月25日の[[2006年度新人選手選択会議 (日本プロ野球)|高校生ドラフト会議]]では、[[北海道日本ハムファイターズ]]、[[オリックス・バファローズ]]、[[横浜DeNAベイスターズ|横浜ベイスターズ]]、[[東北楽天ゴールデンイーグルス]]から1巡目指名を受け、抽選の結果楽天が交渉権を獲得<ref>{{Cite web ja |url=http://www.47news.jp/CN/200609/CN2006092501000545.html |title=田中は抽選で楽天に交渉権　プロ野球高校生ドラフト |website=47NEWS |publisher=共同通信社 |date=2006-09-25 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20140814034602/http://www.47news.jp/CN/200609/CN2006092501000545.html |archivedate=2014-08-14}}</ref>。11月2日に楽天と仮契約を結んだ。背番号は'''18'''<ref name="rakuteneagles20061102">{{Cite web ja |url=http://www.rakuteneagles.jp/news/eagles/061102tanaka.php |title=球団からのお知らせ |website=東北楽天ゴールデンイーグルス |date=2006-11-02 |accessdate=2015-01-22 |archiveurl=https://web.archive.org/web/20070707132749/http://www.rakuteneagles.jp/news/eagles/061102tanaka.php |archivedate=2007-07-07}}</ref>。
+
+9月30日に開幕した秋の[[第61回国民体育大会|のじぎく兵庫国体]]では1回戦で13奪三振、無失点に抑える<ref>{{Cite web ja |url=http://www.47news.jp/CN/200609/CN2006093001000452.html |title=駒大苫小牧など８強へ　兵庫国体が開幕 |website=47NEWS |publisher=共同通信社 |date=2006-09-30 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20150122110704/http://www.47news.jp/CN/200609/CN2006093001000452.html |archivedate=2015-01-22}}</ref> など決勝までの3試合24イニングを無失点で抑えるも、10月4日の早稲田実業高等学校との決勝戦では甲子園でも投げ合った[[斎藤佑樹]]に適時打を打たれ、0-1で敗れ準優勝{{R|nikkansports20061005}}<ref>{{Cite web ja |url=http://www.asahi.com/koshien/88/news/OSK200610040020.html |title=早実・駒苫に大きな拍手　国体高校野球に7200人 |website=朝日新聞 |publisher=朝日新聞社 |date=2006-10-04 |accessdate=2016-11-04}}</ref>。
+
+高校時代の公式戦通算成績は57試合の登板で35勝3敗、計329回2/3を投げ、防御率1.31、[[三振#奪三振|奪三振]]数は[[横浜中学校・高等学校|横浜高等学校]]の[[松坂大輔]]を上回る458奪三振を記録<ref name="nikkansports20061005">{{Cite web ja |title=駒苫・田中次は楽天でエースだ／兵庫国体 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=白船誠日 |url=http://hokkaido.nikkansports.com/baseball/amateur/highschool/p-hh-tp0-20061005-99573.html |date=2006-10-05 |accessdate=2014-05-21 |archiveurl=https://web.archive.org/web/20111124064015/http://hokkaido.nikkansports.com/baseball/amateur/highschool/p-hh-tp0-20061005-99573.html |archivedate=2011-11-24}}</ref>。周囲からは「怪物」「世代最強エース」などと評された{{R|nikkansports20061005}}。高校通算本塁打数はベースボール専門メディア「フルカウント」の記事によると13本であるが<ref>{{Cite web ja |url=https://full-count.jp/2014/05/09/post2538/ |title=【米国はこう見ている】ヤンキースの“エース”田中将大はメジャー初打席に無関心! 　米メディアの取材にバッティングは「怖い」と回答 |website=Full-Count |date=2014-05-09 |accessdate=2023-01-22}}</ref>、田中本人によると17本とのこと<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/01/22/kiji/20230122s00001173483000c.html |title=マー君が初のファンミーティング開催、ウィキペディアの誤情報を一緒に訂正 |website=Sponichi Annex |date=2023-01-22 |accessdate=2023-08-20}}</ref>。
+
+=== 第一次楽天時代 ===
+[[ファイル:Masahiro Tanaka.JPG|right|thumb|200px|第一次楽天時代<br />（2007年6月26日、[[宮城球場]]）]]
+'''{{by|2007年}}'''は春季キャンプでのフリー打撃、紅白戦、[[オープン戦]]の初登板が全て雨で中止か延期となり、チーム内で[[雨男]]とあだ名された。3月29日の対[[福岡ソフトバンクホークス]]戦で初登板初先発、1回2/3を投げて打者12人に対し6[[被安打|安打]]3奪三振1[[四球]]で6失点。4試合目の登板となった4月18日の対ソフトバンク戦で9回を2失点13奪三振に抑え初勝利初完投。6月13日の対[[中日ドラゴンズ]]戦で高卒新人では{{by|2005年}}の[[ダルビッシュ有]]以来の完封勝利を記録。同年の[[2007年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に高卒新人では{{by|1999年}}の松坂大輔以来となる[[オールスターゲーム (日本プロ野球)#選出方法|ファン投票]]で選出された。7月21日の第2戦に先発して自己最速の153km/hを記録した（2回6失点）。7月10日には高卒新人として松坂大輔以来史上6人目、[[江夏豊]]と並び最速タイとなる96回2/3でのシーズン100奪三振を記録。8月31日の[[埼玉西武ライオンズ]]戦で松坂大輔以来となる高卒新人、および球団史上初となる2桁勝利を挙げた他[[規定投球回]]にも到達した。楽天球団の高卒新人による規定投球回到達は球団初である。リーグ4位の186回1/3を投げて11勝を挙げ、リーグ2位で高卒新人では歴代4位の196奪三振を記録。高卒1年目で[[最優秀新人 (日本プロ野球)|新人王]]を受賞した。これは松坂大輔以来8年ぶり、2021年現在では田中が最後。同年は連敗ストッパーとなることが多く、監督の[[野村克也]]は「だって（田中は）ウチのエースだもん」と答えたこともあった。ソフトバンクとの相性が良く、登板6試合のうち5試合で勝利投手になった。
+
+'''{{by|2008年}}'''はシーズン前に[[2年目のジンクス]]について聞かれると「全く考えていない。いまやるべきことをやるだけ。そのことは二度と聞かないでほしい」と答えた<ref>{{Cite book ja |title=NHKスポーツ大陸 松坂大輔・金本知憲・田中将大 |editor=NHK「スポーツ大陸」制作班 |editor-link=スポーツ大陸 |year=2010 |publisher=金の星社 |page={{要ページ番号 |date=2016年11月}} |isbn=9784323071930}}</ref>。5月4日の対[[北海道日本ハムファイターズ]]戦（[[札幌ドーム]]）で勝利投手となり、北海道で初勝利を挙げた。また、この試合後には同球場では史上初の対戦チーム選手のヒーローインタビューが流された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2008/05/05/kiji/K20080505Z00001030.html |title=マー君4勝目!第2の故郷で初勝利 |website=Sponichi Annex |publisher=スポーツニッポン |date=2008-05-05 |accessdate=2016-11-04}}</ref>{{refnest|group=注|2014年の交流戦まで同球場ではビジターチームのヒーローインタビューは流されなかったが、2014年6月28日からビジターチームもヒーローインタビューが流されるようになった。}}。交流戦の最終戦の対[[広島東洋カープ]]戦（[[広島市民球場 (初代)|広島市民球場]]）ではプロ入り初セーブを挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2008/06/22/kiji/K20080622Z00000380.html |title=岩隈が11勝目、マー君プロ初セーブ |website=Sponichi Annex |publisher=スポーツニッポン |date=2008-06-22 |accessdate=2016-11-04}}</ref>。レギュラーシーズン最終戦の10月7日の対ソフトバンク戦（[[宮城球場|Kスタ宮城]]）で9回を6安打無失点に抑え、チームは延長12回にサヨナラ勝利するが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2008/10/07/kiji/K20081007Z00000940.html |title=山崎武がサヨナラ打 ソフトBが最下位に |website=Sponichi Annex |publisher=スポーツニッポン |date=2008-10-07 |accessdate=2016-11-04}}</ref> 田中は勝利投手とならず、この年は9勝に終わったものの、高卒新人としては40年ぶりの2年連続150奪三振を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2008/10/08/kiji/K20081008Z00002100.html |title=マー君 王監督の前で快投、次世代は任せて |website=Sponichi Annex |publisher=スポーツニッポン |date=2008-10-08 |accessdate=2016-11-04}}</ref>。
+
+'''{{by|2009年}}'''はホーム開幕戦となる、ソフトバンク戦に先発し完封でシーズン初勝利を挙げた。また、4月14日の対[[千葉ロッテマリーンズ]]戦で1失点完投、4月22日のロッテ戦で完封、4月29日の日本ハム戦で野村克也の監督通算1500勝目となる1失点完投と、{{by|1993年}}の[[小宮山悟]]、[[長谷川滋利]]以来となる開幕から4試合連続完投勝利を記録し、自身初の[[月間MVP (日本プロ野球)|月間MVP]]に選出された。5月13日の対日本ハム戦で完投は途切れたが、6月3日の対[[阪神タイガース]]戦で敗れるまで開幕7連勝を記録。6月11日の中日戦で8勝目を挙げた後は、7月20日の対ソフトバンク戦で抑えとして登板して自己最速を更新する155km/hを計測し、防御率1点台を維持しつつも[[2009年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]後まで勝ち星からは遠ざかっていた。8月7日の日本ハム戦で約2か月ぶりの勝利となる9勝目を挙げて以降は安定した結果を残し、8月27日の西武戦で自己最多となる12勝目を記録。8月には4試合に登板して4勝0敗、防御率1.44、30奪三振で自身2度目となる月間MVPに選出される。援護率がパ・リーグでワースト2位の3.54だったにもかかわらず、最終的にリーグ2位タイ、チームトップとなる15勝、リーグ3位となる防御率2.33を記録。10月17日の[[2009年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]第1ステージ第2戦の対ソフトバンク戦では自身初の無四球完投勝利を挙げ、チームの第2ステージ進出に貢献した。12月25日の契約更改では1億500万円増、プロ入り4年目の選手としてはダルビッシュに次ぐ史上2番目の高額契約となる推定年俸1億8000万円で契約。
+
+'''{{by|2010年}}'''はシーズン開幕から低調なチームの中でも奮闘した。5月には自身3度目となる月間MVPを受賞し、6月までにチームトップの8勝を挙げた。しかし7月に太腿の肉離れで戦線離脱。8月に復帰するも、8月29日の対西武戦で投球中に違和感を訴えて降板すると右大胸筋部分断裂と診断され、以降の試合は欠場している。最終成績の11勝、防御率2.50はチームトップだったが、奪三振や投球回はプロ入り後最低となった。11月15日にはタレントの[[里田まい]]との交際を自身のブログで公表した。
+
+'''{{by|2011年}}'''1月12日に[[ホリプロ]]よりマネジメント契約を結んだことが明らかにされた<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/83832/full/ |title=雄星に続きマー君もホリプロと契約 |website=ORICON STYLE |date=2011-01-12 |accessdate=2013-08-18}}</ref>。公式戦シーズンは、6月と7月に2か月連続で月間MVPを受賞、8月7日の対日本ハム戦を迎えるまでの開幕から16試合連続で[[クオリティ・スタート]]を達成し、8月27日の対ソフトバンク戦では[[野田浩司]]に次ぐ歴代2位（当時{{Efn2|2022年に[[佐々木朗希]]が野田とタイの記録を出したため、現在は歴代3位。}}）の1試合18奪三振を記録。9月10日の対日本ハム戦では、2006年夏の甲子園の決勝以来となる斎藤佑樹との対戦となり、前売り券のみで売切れるほどの大きな盛り上がりを見せ、結果は田中が1失点完投で勝利した。この試合は[[「ジョージア魂」賞]]の年間大賞に選ばれている。シーズン前半は10回無失点ながら勝ちが付かないなど、中々打線の援護に恵まれなかったが後半に勝ち星を伸ばし、最終的に19勝5敗。前述の6、7月の他に10月も月間MVPを受賞し、リーグ史上初となる年間3度の月間MVP受賞を果たした。投球回は初の200イニング超えの226回1/3イニング、年々減っていた奪三振は241とイニング数を超える数を記録。防御率はパ・リーグ史上2位となる1.27で、2リーグ制以降では歴代5位の記録である。この年は[[最多勝利 (日本プロ野球)|最多勝利]]（[[D.J.ホールトン]]と同数）、[[最優秀防御率 (日本プロ野球)|最優秀防御率]]、[[最優秀投手]]、最多完封（6試合、ダルビッシュと同数）の4冠を獲得。他に両リーグトップの完投（14試合、ただし、2試合10イニングを投げた試合があるがいずれも決着が付かなかったため完投ならず）、無四球試合（5試合）も記録。四球の数も減り、過去最多のイニングを投げながら四球は僅か27と過去最少で、パ・リーグの規定投球回に到達した投手の中では3番目に少なく与四球率1.07、K/BBは[[最多奪三振 (日本プロ野球)|最多奪三振]]を記録したダルビッシュの7.67を上回る8.93を記録し、[[沢村栄治賞]]を初受賞<ref>{{Cite web ja |url=http://hochi.yomiuri.co.jp/baseball/npb/news/20111114-OHT1T00201.htm |title=マー君、沢村賞初受賞!ダルとの一騎打ち僅差で制す…楽天 |website=スポーツ報知 |publisher=報知新聞社 |date=2011-11-14 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20111114192634/http://hochi.yomiuri.co.jp/baseball/npb/news/20111114-OHT1T00201.htm |archivedate=2011-11-14}}</ref>、他にも[[ベストナイン (日本プロ野球)|ベストナイン]]にも選出され、[[ゴールデングラブ賞]]、[[最優秀バッテリー賞]]も獲得した。
+
+'''{{by|2012年}}'''1月26日に里田との婚約を発表<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/01/26/kiji/K20120126002511831.html |title=里田まい マー君との婚約を発表「彼はとても真っ直ぐな人」 |website=スポーツニッポン |date=2012-01-26 |accessdate=2012-01-26}}</ref>。シーズン開幕を控えた3月20日に里田との[[婚姻届]]を提出した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20120320-920428.html |title=マー君「本日、入籍しました」 |website=日刊スポーツ |date=2012-03-20 |accessdate=2012-03-20}}</ref>。3月30日の開幕戦では自身初の[[開幕投手]]を務めたが、6回5失点で敗戦投手となった。4月22日に腰痛で2年ぶりに戦線離脱した。復帰後の5月30日の対巨人戦は先発の[[杉内俊哉]]と互いに8回まで投げ2桁奪三振を記録する勝負だったが、チームは[[ノーヒットノーラン]]で敗れ敗戦投手に。7月6日の西武戦では先発登板が予定されていたが、投球練習中に右脇腹に違和感を訴えて先発登板を回避し、代役として中7日で[[塩見貴洋]]が登板することになった。8月19日の対西武戦（[[西武ドーム]]）では通算1000奪三振を記録するものの6失点で敗戦投手となるが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/19/kiji/K20120819003937970.html |title=マー君　6失点で降板も…通算千奪三振　史上6位のペース |website=Sponichi Annex |publisher=スポーツニッポン |date=2012-08-19 |accessdate=2016-11-04}}</ref>、8月26日の対日本ハム戦では延長10回を無四球完封勝利を挙げ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/26/kiji/K20120826003982420.html |title=楽天2夜連続のサヨナラ勝ち！マー君完封「久しぶり」の7勝目 |website=Sponichi Annex |publisher=スポーツニッポン |date=2012-08-26 |accessdate=2016-11-04}}</ref>、これより翌シーズンにかけての連勝記録をスタートさせることになる<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/npb/2013/team/eagles/tanaka.html |title=楽天・田中の連勝登板内容 |website=スポーツニッポン |date= |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20150924164602/http://www.sponichi.co.jp/baseball/npb/2013/team/eagles/tanaka.html |archivedate=2015-09-24}}</ref>。シーズン終盤に4連勝し、最終戦で10勝目を挙げ、4年連続の2桁勝利となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/10/08/kiji/K20121008004285310.html |title=マー君 8回無失点で4年連続2桁勝利！楽天5割締め |website=Sponichi Annex |publisher=スポーツニッポン |date=2012-10-08 |accessdate=2012-10-08}}</ref>。防御率は2年連続の1点台となる1.87、リーグ最多奪三振を記録。また完投、完封もリーグトップを記録。規定投球回達成者では最少となる19四球、BB/9は0.99と1を割り込んだ。オフの12月22日に3年12億円＋出来高で契約を更改し、「将来的に、そういうところ（メジャー）でやろうという気持ちが芽生えたので、早いうちに伝えようと思いました」と将来的な[[日本人選手のメジャーリーグ挑戦|メジャーリーグ挑戦]]の意思があることを明らかにした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20121222-1062890.html |title=【楽天】マー君3年契約もMLB挑戦表明 |website=日刊スポーツ |date=2012-12-22 |accessdate=2016-11-04}}</ref>。
+
+[[ファイル:Tanaka masahiro.jpg|right|thumb|200px|楽天時代<br />（2013年5月12日 [[千葉マリンスタジアム|QVCマリンフィールド]]）]]
+'''{{by|2013年}}'''は開幕から連勝を重ねた。4月は4試合に登板し、3勝0敗。なお4月16日の対ソフトバンク戦では7回3失点でリードのまま降板しているが、チームがその後逆転負け。田中に勝ち負けはつかなかったが、この年のシーズン公式戦では唯一の田中が登板しての敗戦となった<ref name="asahi20131103">朝日新聞 2013年11月3日 スポーツ面</ref>。5月は5試合に登板し4勝0敗で、通算8度目となる月間MVPを獲得した。これは、投手としてはパ・リーグ最多、プロ野球史上初の5年連続受賞<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/06/05/kiji/K20130605005950800.html |title=マー君、パ投手最多の8度目月間MVP!中日ルナは初受賞 |website=スポーツニッポン |date=2013-06-05 |accessdate=2016-11-04}}</ref> である。6月16日の対阪神戦（Kスタ宮城）で球団新記録の開幕から9連勝<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/06/16/kiji/K20130616006025160.html |title=マー君、今季初完封!球団新開幕9連勝「ヒヤヒヤさせましたが…」 |website=スポーツニッポン |date=2013-06-16 |accessdate=2016-11-04}}</ref>。6月は4試合登板で3勝0敗で、史上初の2度目の2か月連続、通算9度は投手としては日本プロ野球最多タイの月間MVP受賞<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/07/04/kiji/K20130704006148630.html |title=マー君、9度目の月間MVP!能見とともに2カ月連続受賞 |website=スポーツニッポン |date=2013-07-04 |accessdate=2016-11-04}}</ref>。7月は4試合登板で3完投の4勝0敗として、パ・リーグ初の3か月連続、日本プロ野球タイ記録の年間3度目、通算10度目（いずれも[[イチロー]]の記録に並ぶ）の月間MVP受賞となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/08/06/kiji/K20130806006367300.html |title=3カ月連続受賞喜ぶマー君、周囲に感謝「チーム全体の賞」 |website=スポーツニッポン |date=2013-08-06 |accessdate=2016-11-04}}</ref>。
+
+8月2日の対日本ハム戦（札幌ドーム）で、開幕から15連勝として[[間柴茂有]]（{{by|1981年}}）と[[斉藤和巳]]（{{by|2005年}}）の日本プロ野球記録に並んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/08/02/kiji/K20130802006344790.html |title=マー君 開幕15連勝 1失点完投でプロ野球タイ記録 |website=スポーツニッポン |date=2013-08-02 |accessdate=2016-11-04}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130803-1167264.html |title=楽天田中、日本一の開幕15連勝 |website=日刊スポーツ |author=古川真弥 |date=2013-08-03 |accessdate=2013-08-27}}</ref>。8月9日の対ソフトバンク戦（Kスタ宮城）で日本プロ野球新記録の開幕16連勝<ref>{{Cite web|title=マー君日本新開幕16連勝＆神様タイ20連勝 - プロ野球ニュース|url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130810-1170938.html|access-date=2026-08-09|date=2013-08-10|publisher=[[日刊スポーツ]]}}</ref><ref>{{Cite web|title=マー君 日本新開幕１６連勝！楽天 貯金２０の大台に乗せた|url=https://www.sponichi.co.jp/baseball/news/2013/08/09/articles/K20130809006386700.html|website=Sponichi Annex|access-date=2026-08-09|date=2013-08-09|publisher=[[スポーツニッポン]]}}</ref>、また前年から20連勝で、[[松田清]]（{{by|1951年}} - {{by|1952年}}）と[[稲尾和久]]（{{by|1957年}}）の日本プロ野球記録に並んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/08/09/kiji/K20130809006386700.html |title=マー君 日本新開幕16連勝!楽天 貯金20の大台に乗せた |website=スポーツニッポン |date=2013-08-09 |accessdate=2016-11-04}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130810-1170938.html |title=マー君日本新開幕16連勝＆神様タイ20連勝 |website=日刊スポーツ |author=古川真弥 |date=2013-08-10 |accessdate=2013-08-27}}</ref> が、先発登板だけで20連勝は史上初である<ref>朝日新聞 2013年8月3日運動面</ref>。8月16日の対西武戦（西武ドーム）で日本プロ野球新記録の21連勝<ref>{{Cite web|和書|url=https://www.sponichi.co.jp/baseball/news/2013/08/16/kiji/K20130816006431830.html|title=マー君 神様超え!プロ野球新記録の21連勝、稲尾ら抜く|publisher=[[スポーツニッポン]]|date=16 Aug 2013|accessdate=2026-09-06|website=Sponichi Annex}}</ref><ref>{{Cite web|和書|url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130817-1174459.html|title=祝日本新！マー君21連勝 神様をも超えた|publisher=[[日刊スポーツ]]|date=17 Aug 2013|accessdate=2026-09-06}}</ref><ref>{{Cite web|和書|url=https://www.sponichi.co.jp/baseball/news/2013/08/17/kiji/K20130817006432240.html|title=マー君　日本新２１連勝　１年間負け知らず「いい緊張感で幸せ」|publisher=[[スポーツニッポン]]|date=2013-08-17|accessdate=2026-09-06|website=Sponichi Annex}}</ref>。8月30日の対ソフトバンク戦（[[福岡ドーム|ヤフオク]]）で開幕からの連勝を19として、[[ルーブ・マーカード]]が{{by|1912年}}に記録した[[メジャーリーグベースボール|メジャーリーグ]]の開幕連勝記録に並んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/08/30/kiji/K20130830006516550.html |title=マー君7回3失点 開幕19連勝で“世界記録”に並んだ！ |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-08-30 |accessdate=2016-11-04}}</ref>。8月は5試合に登板し、5勝0敗で、日本プロ野球新記録の4か月連続、年間4度目、通算11度目となる月間MVPを受賞<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/06/kiji/K20130906006563530.html |title=マー君、また金字塔！4カ月連続11度目の月間MVPで“イチ超え” |website=スポーツニッポン |date=2013-09-06 |accessdate=2013-09-06}}</ref>。9月6日の対日本ハム戦（Kスタ宮城）で稲尾和久（{{by|1957年}}）の記録に並ぶ日本プロ野球タイ記録のシーズン20連勝。シーズン20勝は2008年の楽天の[[岩隈久志]]以来。メジャーリーグの開幕連勝記録を上回った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/06/kiji/K20130906006565120.html |title=マー君 開幕20連勝完投勝利！101年前の世界記録更新！ |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-09-06 |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20130908002851/https://www.sponichi.co.jp/baseball/news/2013/09/06/kiji/K20130906006565120.html |archivedate=2013-09-08}}</ref>。9月13日の対オリックス戦（Kスタ宮城）でシーズン21連勝、日本プロ野球新記録となり、[[カール・ハッベル]]が{{by|1936年}}から{{by|1937年}}にかけて記録したメジャーリーグ連勝記録を上回った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/13/kiji/K20130913006609630.html |title=今度は76年ぶり！マー君通算25連勝の“世界記録”更新 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-09-13 |accessdate=2016-11-04}}</ref>。9月21日の対日本ハム戦（札幌ドーム）で日本プロ野球では1980年の[[木田勇]]以来33年ぶり、2008年の岩隈久志を上回る球団新記録のシーズン22勝目で、2003年の斉藤和巳以来の日本プロ野球タイ記録の15試合連続登板勝利<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/22/kiji/K20130922006666320.html |title=6・9から田中15戦15勝 その間防御率0・81 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-09-22 |accessdate=2016-11-04}}</ref>。楽天の優勝へのマジック2で迎えた9月26日の対西武戦（西武ドーム）で1点差で迎えた9回裏に、同季初のリリーフで登板。この時、ほぼ同時刻に2位のロッテが敗れて[[マジックナンバー (野球)|マジック]]が1となり、このまま勝てば優勝決定の場面で、田中は走者を2人出したものの無失点で抑えて[[胴上げ]]投手となり、チームは初のリーグ優勝を決めた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/09/26/kiji/K20130926006693490.html |title=マー君締めた!星野監督舞った!楽天、悲願のリーグ初V |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-09-26 |accessdate=2016-11-04}}</ref>。田中のセーブは4年ぶり<ref name="sponichi20131005">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/10/04/kiji/K20131004006746340.html |title=マー君、自らの記録更新!5カ月連続12度目の月間MVP |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-10-05 |accessdate=2016-11-04}}</ref>{{refnest|group=注|20勝投手によるセーブは、1982年9月25日の[[北別府学]]（20勝8敗1セーブ）以来31年ぶりであった。}}。9月は4試合登板で3勝1セーブとして、5か月連続、通算12度目の月間MVPを受賞{{R|sponichi20131005}}。その後も連勝は途切れることなく、同季最終登板となった10月8日の対オリックス戦（Kスタ宮城）でシーズン24勝目を挙げた<ref>{{Cite web|title=マー君2013年プロ野球に新伝説 24勝０敗|url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131009-1201637.html|access-date=2026-08-09|date=2013-10-09|publisher=[[日刊スポーツ]]}}</ref><ref name="sponichi20131008">{{Cite web|title=マー君無傷の２４連勝締め！打線が援護で後押し|url=https://www.sponichi.co.jp/baseball/news/2013/10/08/kiji/K20131008006774440.html|website=Sponichi Annex|access-date=2026-08-09|date=2013-10-08|publisher=[[スポーツニッポン]]}}</ref>。シーズン中の田中のクオリティ・スタート率は100％であり、全試合を6イニング以上、自責点3以下に抑えた。
+
+ロッテとの[[2013年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ（CS）]]ファイナルステージでは第1戦（Kスタ宮城）に先発登板し2対0で、CSでは初の完封勝利<ref>朝日新聞 2013年10月18日 スポーツ面</ref>。CSで3試合連続勝利はタイ記録で史上3人目、3試合連続完投勝利はCS新記録<ref name="sponichi20131018">スポーツニッポン関西版12版2013年10月18日4-5面</ref>。日本シリーズ進出を決めた第4戦でも9回表にリリーフで登板し無失点に抑えて、パ・リーグCSの最優秀選手に選ばれている<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/10/21/kiji/K20131021006853390.html |title=【CSファイナルS第4戦】マー君締め!楽天、日本S進出決定! |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-10-21 |accessdate=2016-11-05}}</ref>。巨人との[[2013年の日本シリーズ|日本シリーズ]]では第2戦（Kスタ宮城）に先発し、シリーズ史上18人目20度目の2桁奪三振<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/print/20131028/gol13102805100004-c.html |title=無敵マー君、巨人も斬った！楽天、仙台で歴史的１勝 |website=SANSPO.COM |publisher=産経デジタル |author=広岡浩二 |date=2013-10-28 |accessdate=2016-11-05 |archiveurl=https://web.archive.org/web/20131101014438/http://www.sanspo.com/baseball/print/20131028/gol13102805100004-c.html |archivedate=2013-11-01}}</ref>、シリーズ史上3人目の毎回の12奪三振で、自身と球団シリーズ初勝利を挙げるが<ref name="npb20131027">{{Cite web ja |url=http://nipponseries.npb.or.jp/2013/result/20131027.html |title=第2戦 試合結果 |website=NPB.jp 日本野球機構 |date=2013-10-27 |accessdate=2016-11-05}}</ref>、チームの日本一まで残り1勝だった第6戦（Kスタ宮城）では、9回を160球で完投も被安打12で<ref>{{Cite web ja |url=http://nipponseries.npb.or.jp/2013/result/20131102.html |title=第6戦 試合結果 |website=NPB.jp 日本野球機構 |date=2013-11-02 |accessdate=2016-11-05}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131103-1213027.html |title=マー君が負けた 4失点志願の160球完投 |website=日刊スポーツ |author=古川真弥 |date=2013-11-03 |accessdate=2014-01-13}}</ref>、この年のシーズン公式戦から含めてワーストとなる4失点で敗戦投手となった{{R|asahi20131103}}<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/11/02/kiji/K20131102006935090.html |title=マー君　昨年8月西武戦以来の440日ぶり黒星＆4失点 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-11-02 |accessdate=2016-11-05}}</ref>。翌日の第7戦（Kスタ宮城）でも3点リードで迎えた9回から登板。打者5人に15球で無失点で抑えてセーブを挙げ、球団史上初の日本一が決定すると共に、田中が胴上げ投手となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/11/03/kiji/K20131103006943780.html |title=160球完投から連投！マー君、胴上げ投手「魂の15球」VTR |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-11-03 |accessdate=2016-11-05}}</ref>。
+
+この年は、[[最多勝利 (日本プロ野球)|最多勝]]、[[最優秀防御率 (日本プロ野球)|最優秀防御率]]、[[勝率第一位投手|勝率第1位]]投手を獲得。前年からの連勝を28、開幕からの連勝を24としてそれぞれ日本プロ野球新記録を達成。[[規定投球回]]数に達し、勝率10割としたのは日本プロ野球史上4人目{{refnest|group=注|[[景浦將]]（6勝）、[[御園生崇男]]（11勝）、間柴茂有（15勝）、田中（24勝）。}}で、シーズン無敗で最多勝は日本プロ野球史上初{{R|sponichi20131008}}<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/10/13/kiji/K20131013006803400.html |title=パ個人タイトル確定　金子200Kで初の最多奪三振 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-10-13 |accessdate=2016-11-05}}</ref>。沢村賞は選考委員会でわずか10分満場一致により選出され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/10/28/kiji/K20131028006900790.html |title=楽天・田中　2度目の沢村賞!開幕24連勝、満場一致で選出 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-10-28 |accessdate=2016-11-05}}</ref>、[[ベストナイン (日本プロ野球)|ベストナイン]]投手部門では24年ぶり{{refnest|group=注|{{by|1989年}}に[[大阪近鉄バファローズ|近鉄]]・[[阿波野秀幸]]が満票で受賞。}}<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/11/21/kiji/K20131121007055550.html |title=マー君　24年ぶり満票でベストナイン　パは7人が初受賞　阿部は7年連続 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-11-21 |accessdate=2016-11-05}}</ref>、自身初の[[最優秀選手 (日本プロ野球)|MVP]]では投手野手通じて48年ぶりに、記者投票で満票を獲得しての受賞となった{{refnest|group=注|{{by|1959年}}に[[福岡ソフトバンクホークス|南海]]・[[杉浦忠]]（投手）、{{by|1965年}}に南海・[[野村克也]]（捕手）が満票で受賞。}}<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/11/26/kiji/K20131126007088720.html |title=マー君　48年ぶり満票でＭＶＰ受賞　バレンティン　最下位球団から初の受賞 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-11-26 |accessdate=2016-11-05}}</ref>。
+
+11月23日に行われた球団のファン感謝祭において、開幕からのシーズン24連勝に前年からの28連勝と、これにポストシーズンの2勝を含めた30連勝の3つが[[ギネス世界記録]]として認定され、認定証が贈られた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/11/23/kiji/K20131123007069270.html |title=マー君がギネスに　3つの連勝記録を認定　24、28、30 |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-11-23 |accessdate=2016-11-05}}</ref>。
+
+[[ポスティングシステム]]の新協定成立後の12月17日には翌シーズンの[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]を希望していることを表明し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20131217-1232608.html |title=マー君「新たなステージで」／一問一答 |website=日刊スポーツ |date=2013-12-17 |accessdate=2014-01-22}}</ref>、25日に球団からポスティングシステムの行使を容認される<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131226-1235995.html |title=立花社長「最後は三木谷オーナーの英断」 |website=日刊スポーツ |date=2013-12-26 |accessdate=2014-01-22}}</ref>。マネジメント契約を結んでいたホリプロとの契約はこの年で終了し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140108-1241025.html |title=マー君ホリプロとのマネジメント契約終了 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-01-08 |accessdate=2014-01-23}}</ref>、[[エクセル・スポーツ・マネジメント]]の{{仮リンク|ケーシー・クロース|en|Casey Close}}を代理人として契約交渉を行う。田中はプロ入り当初からメジャー願望を持っていたことを当時の監督であった野村が後に明かしている<ref>{{Cite web ja |url=https://dot.asahi.com/articles/-/104501 |title=野村克也氏　メジャーで田中将大投手が勝つには「頭」と「目」が必要 |website=AERA dot. |publisher=朝日新聞出版 |date=2013-11-14 |accessdate=2016-11-05}}</ref>。
+
+=== ヤンキース時代 ===
+[[File:Masahiro Tanaka 6-28-2014.jpg|thumb|ニューヨーク・ヤンキース時代<br />（2014年6月28日）]]
+[[File:Masahiro Tanaka in 2014 (1).jpg|thumb|ニューヨーク・ヤンキース時代<br />（2014年7月8日）]]
+'''{{by|2014年}}'''1月22日にニューヨーク・ヤンキースと総額1億5500万[[アメリカ合衆国ドル|ドル]]の7年契約に合意したことが発表された<ref>{{Cite press release |title=Yankees sign RHP Masahiro Tanaka |publisher=ニューヨーク・ヤンキース |date=2014-01-22 |language=en |url=http://newyork.yankees.mlb.com/news/article.jsp?ymd=20140122&content_id=66940902&vkey=pr_nyy&c_id=nyy |accessdate=2014-01-23}}</ref>。投手としてはMLB史上5位の契約額となり、4年目終了後には契約を[[オプトアウト]]して[[フリーエージェント (プロスポーツ)#メジャーリーグベースボール|FA]]となれる条項が付く<ref>{{Cite web ja |author=Bryan Hoch |url=http://newyork.yankees.mlb.com/news/article/nyy/masahiro-tanaka-signs-seven-year-155-million-contract-with-new-york-yankees?ymd=20140122&content_id=66923096&vkey=news_nyy |title=Tanaka signs $155 million contract with Yankees |website=ニューヨーク・ヤンキース |date=2014-01-22 |accessdate=2014-01-22}}</ref>。合意後の会見ではヤンキースとの契約を選んだ理由について「最大限の評価をしてもらった。世界でも名門のチームだし、いろいろなものを感じながら、違ったものを感じながらプレーすることができるのではないかなと思っています」と語った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140123-1247869.html |title=マー君が会見「目標は世界一」／一問一答 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-01-23 |accessdate=2021-08-15}}</ref>。24日には背番号が'''19'''に決定したことが球団から発表された<ref name="sponichi20140125">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/01/25/kiji/K20140125007456200.html |title=マー君　ノムさんと同じ背番号「19」に決定　過去殿堂入り左腕が付けていた |website=Sponichi Annex |publisher=スポーツニッポン |date=2014-01-25 |accessdate=2016-11-05}}</ref>（楽天時代の背番号18はすでに[[黒田博樹]]が使用していたため）。これにより、田中は楽天から3人目のメジャー移籍選手（1人目は[[福盛和男]]、2人目は[[岩隈久志]]）となったが、楽天生え抜き選手だけなら田中が最初の選手となった。渡米時には、本人や家族と関係者計5人と愛犬1匹のため、かつ入団会見やキャンプに「ベストなコンディションで臨むため」に[[日本航空]]の[[ボーイング787]]を自費負担で[[チャーター便#航空機|チャーター]]したことが話題となった<ref>{{Cite web ja |url=https://full-count.jp/2014/02/11/post1534/ |title=【米国はこう見ている】マー君の超豪華フライトがニューヨークでも話題に |website=Full-Count |date=2014-03-22 |accessdate=2014-03-22}}</ref>。[[スプリングトレーニング]]では3度の先発を含む5試合に登板し、2勝0敗、防御率2.14、WHIP0.86と好投。3月29日にはスプリングトレーニングで活躍した1年目のヤンキースの選手に与えられる「[[:en:New York Yankees award winners and league leaders#James P. Dawson Award|James P. Dawson Award]]」を受賞した<ref>{{Cite press release |title=Masahiro Tanaka wins 2014 James P. Dawson Award |publisher=ニューヨーク・ヤンキース |url=http://newyork.yankees.mlb.com/news/article.jsp?ymd=20140329&content_id=70414892&vkey=pr_nyy&c_id=nyy |date=2014-03-29 |language=en |accessdate=2014-04-05}}</ref>。
+
+開幕4戦目となる4月4日の[[トロント・ブルージェイズ]]戦でMLB初登板となる初先発を果たした。1回裏に先頭打者の[[メルキー・カブレラ]]に本塁打を打たれたが、7回を6安打3失点（自責点2）8奪三振の投球で、NPB/MLB通算100勝目となるMLB初勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140405-1280753.html |title=マー君白星デビューで日米通算100勝目 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-04-05 |accessdate=2016-11-05}}</ref>。5月14日の[[ニューヨーク・メッツ]]戦では9回を4安打無失点の好投でMLB初完封勝利を挙げ、9回の第三打席ではMLB初安打も記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140515-1301267.html |title=マー君 メジャー初完封&初安打で6連勝 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-05-15 |accessdate=2016-11-05}}</ref>。5月20日の[[シカゴ・カブス]]戦では6回8安打4失点（自責点3）でMLBでの初敗戦投手となり、2012年8月26日から続いたNPB/MLBレギュラーシーズンでの連勝記録は34で止まった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140522-1304806.html |title=マー君640日ぶり黒星 連勝34でストップ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=四竈衛 |date=2014-05-22 |accessdate=2016-11-05}}</ref>。6月3日には日本人投手史上3人目となる5月のリーグ[[ピッチャー・オブ・ザ・マンス]]を受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140604-1311934.html |title=マー君が月間MVP「あ、獲れたんだ」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-06-04 |accessdate=2016-11-05}}</ref>。ヤンキースの新人投手では史上初の受賞となった。6月28日の[[ボストン・レッドソックス]]戦では9回2失点の投球で敗戦投手となり、プロ入り後では2010年6月以来の連敗を喫するが、{{by|1973年}}の[[スティーブ・ロジャース (野球)|スティーブ・ロジャース]]以来となるMLB最長タイ記録となるメジャーデビューからの16試合連続クオリティ・スタートを達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140629-1325786.html |title=マー君 16戦連続QS達成も3敗目 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-06-29 |accessdate=2016-11-05}}</ref>。前半戦は18試合の先発で12勝4敗、防御率2.51、WHIP1.01の成績を残し、[[2014年のMLBオールスターゲーム|オールスターゲーム]]に選手間投票1位で選出される<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2014/07/08/1p_0007124421.shtml |title=マー君日本の誉れ!球宴選手間投票1位 |website=デイリースポーツ online |publisher=デイリースポーツ |date=2014-07-08 |accessdate=2016-11-05}}</ref> が、7月9日に右肘の違和感を訴え15日間の[[故障者リスト]]入りしオールスターゲームを辞退した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140710-1331677.html |title=マー君 右ヒジ違和感で故障者リスト入り |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-07-10 |accessdate=2016-11-05}}</ref>。翌日に右肘[[靭帯]]の部分断裂で全治6週間と診断され<ref>{{Cite web ja |url=https://full-count.jp/2014/07/11/post3466/ |title=【米国はこう見ている】田中将大が右肘靭帯の部分断裂で全治6週間 |website=Full-Count |date=2014-07-11 |accessdate=2016-11-05}}</ref>、PRP療法という保存療法での回復を目指しリハビリを行う<ref>{{Cite web ja |url=https://full-count.jp/2014/07/18/post3615/ |title=【米国はこう見ている】田中将大が受けているPRP療法って何？　ヤンキース主治医がその効果を語る |website=Full-Count |date=2014-07-18 |accessdate=2016-11-05}}</ref>。9月21日のブルージェイズ戦で復帰し、投球数70球で5回1/3を5安打1失点の投球で13勝目を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140923-1371351.html |title=マー君「ホッとした」75日ぶり登板13勝 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=四竈衛 |author2=水次祥子 |date=2014-09-23 |accessdate=2016-11-05}}</ref>。シーズン最終登板となった復帰2戦目のレッドソックス戦ではMLB移籍後最短の1回2/3を7安打5自責点と打ち込まれる<ref>{{Cite web ja |title=マー君 右肩グルグルも「体は大丈夫」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=四竈衛 |author2=水次祥子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140929-1374615.html |date=2014-09-29 |accessdate=2016-11-05}}</ref>。チームはポストシーズン出場を逃したが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/09/27/kiji/K20140927008999420.html |title=マー君 V逸をジーターに“ざんげ”「僕にも責任がある」 |website=Sponichi Annex |publisher=スポーツニッポン |date=2014-09-27 |accessdate=2016-11-05}}</ref>、復帰後は右肘に異常なくシーズンを終えた。この年は離脱の影響もありNPBでは全ての年で満たしていた規定投球回に初めて届かなかった<ref>{{Cite web ja |url=https://full-count.jp/2014/09/29/post5325/ |title=【米国はこう見ている】今季最終登板から一夜明けても田中将大の右肘に異常なし ヤンキース監督が語る |website=Full-Count |date=2014-09-29 |accessdate=2016-11-05}}</ref>。
+
+'''{{by|2015年}}'''4月6日の[[トロント・ブルージェイズ]]との[[開幕戦]]で日本人4人目となる[[開幕投手]]を務めたが、4回5失点（自責点4）で[[敗戦投手]]となった。4月23日の登板後、右肘の不調で1か月以上登板できなかった。前半戦は11試合に先発して5勝3敗・防御率3.63を記録した。8月28日の[[アトランタ・ブレーブス]]戦で7回5安打3失点に抑えてシーズン10勝目（6敗）を挙げた。9月6日、妻の里田が第1子妊娠を公表<ref>{{Cite web ja |url=https://www.sponichi.co.jp/entertainment/news/2015/09/06/kiji/K20150906011078610.html |title=里田まい 第１子妊娠５カ月を発表！結婚４年目、マー君パパに |website=Sponichi Annex |publisher=スポーツニッポン |date=2015-09-06 |accessdate=2015-09-06}}</ref>。この年は24試合に先発し、12勝7敗、防御率3.51の数字を残し、シーズンオフの10月に右肘の骨片を取り除く手術を受けた<ref>{{Cite web ja |url=https://jp.reuters.com/article/2015/10/21/tanaka-idJPKCN0SF00J20151021/ |title=ヤンキース田中投手、右ひじを手術 |website=ロイター |date=2015-10-21 |accessdate=2015-11-05}}</ref>。この年も1か月以上登板できなかった影響で2年連続で規定投球回を逃した。
+
+'''{{by|2016年}}'''2月15日に里田が[[ニューヨーク]]の病院で第1子となる長男を出産<ref>{{Cite web ja |url=https://ameblo.jp/satodamai/entry-12129415770.html |title=ご報告 |website=里田まいオフィシャルブログ |date=2016-02-16 |accessdate=2017-03-07}}</ref>。母子ともに健康とされる。田中は[[フロリダ州]][[タンパ]]でのトレーニングを切り上げてニューヨークに向かい、出産に立ち会っている<ref>{{Cite web ja |url=http://www.asahi.com/articles/GCO2016021601001439.html |title=ヤンキース田中投手に長男誕生　里田まい夫人が出産 |website=朝日新聞 |publisher=朝日新聞デジタル |date=2016-02-16 |accessdate=2016-02-19 |archiveurl=https://web.archive.org/web/20160217221014/http://www.asahi.com/articles/GCO2016021601001439.html |archivedate=2016-02-17}}</ref><ref>{{Cite web ja |url=https://ameblo.jp/satodamai/entry-12131077295.html |title=初めての出産 |website=里田まいオフィシャルブログ |date=2016-02-21 |accessdate=2017-03-07}}</ref>。オープン戦では防御率7.36と振るわなかった。4月5日の[[ヒューストン・アストロズ]]との開幕戦、日本人2人目となる2年連続の開幕投手を務め、{{frac|5|2|3}}回2失点と好投したものの勝ち負けはつかなかった<ref>{{Cite web ja |url=https://www.baseball-reference.com/boxes/NYA/NYA201604050.shtml |title=Houston Astros at New York Yankees Box Score, April 5, 2016 |website=Baseball-Reference.com |language=en |date=2016-04-05 |accessdate=2017-03-07}}</ref><ref>{{Cite web ja |url=https://www.asahi.com/articles/ASJ461BYPJ45UTQP02N.html|title=ヤンキース田中2失点、白星ならず　2年連続開幕投手 |website=朝日新聞 |publisher=朝日新聞デジタル |date=2016-04-06 |accessdate=2016-04-29}}</ref>。9月21日の[[タンパベイ・レイズ]]戦では自己最多となる14勝目を記録したが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/09/23/kiji/K20160923013404620.html |title=マー君　自己最多14勝も…人生初1イニング4被弾 |website=Sponichi Annex |publisher=スポーツニッポン |author=東尾洋樹 |date=2016-09-23 |accessdate=2016-10-01}}</ref>、右前腕の張りのため先発が予定されていた同月26日の登板を回避した<ref>{{Cite web ja |url=https://web.archive.org/web/20160928064915/http://www.yomiuri.co.jp/sports/mlb/20160928-OYT1T50047.html |title=右腕の違和感「全くない」…田中が復帰へ始動 |website=YOMIURI ONLINE |date=2016-09-28 |accessdate=2016-10-01}}</ref>。それでも、メジャー3シーズン目にして初めて規定投球回に到達。チームトップの14勝を挙げた<ref>{{Cite web ja |url=https://www.baseball-reference.com/teams/NYY/2016.shtml#team_pitching::none |title=2016 New York Yankees Pitching Statistics |website=Baseball-Reference.com |language=en |date= |accessdate=2016-10-06}}</ref> ほか、防御率は最終盤まで[[最優秀防御率 (MLB)|最優秀防御率]]獲得のチャンスがあったが最終的に3.07のリーグ3位で1位とは0.07差で終えた。
+
+'''{{by|2017年}}'''1月23日に自身の[[Twitter]]で[[2017 ワールド・ベースボール・クラシック|第4回WBC]]の[[2017 ワールド・ベースボール・クラシック日本代表|日本代表]]不参加の意思を表明した<ref>{{Cite tweet |user=t_masahiro18 |author=田中将大/MASAHIRO TANAKA |number=823465228893495296 |title=既に報道で出ていますが、今回自分なりに色々な状況を踏まえて、WBCは参加しない決断をさせていただきました。小久保監督からも直接オファーをしていただき、大変光栄でした。シーズンに向けてしっかりと準備して、チームに貢献できるように頑張ります。 |date=2017-01-23 |accessdate=2021-01-30}}</ref>。[[スプリングトレーニング]]では開始早々に当時の監督である[[ジョー・ジラルディ]]から開幕投手に指名され、シーズンの目標として「34試合[[登板]]、230[[イニング]]」を宣言した<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/mlb/20170216-OHT1T50219.html |title=マー君、スーパーエースへ34登板230イニング目標 |website=スポーツ報知 |date=2017-02-17 |accessdate=2017-02-18 |archiveurl=https://web.archive.org/web/20170218151124/https://www.hochi.co.jp/baseball/mlb/20170216-OHT1T50219.html |archivedate=2017-02-18}}</ref>。オープン戦は3勝1敗、防御率0.42を記録。開幕戦の4月2日のレイズ戦に先発し、日本人投手初の3年連続開幕投手となったが、3回途中で7失点と炎上した<ref>{{Cite web ja |url=https://full-count.jp/2017/04/09/post64540/ |title=田中将大が2戦目も「グッドに程遠い」投球　NY紙「こんなのタナカじゃない」 |website=Full-Count |date=2017-04-09 |accessdate=2017-04-14}}</ref>。14日のカージナルス戦で同年シーズン初勝利を記録<ref>{{Cite web ja |url=https://full-count.jp/2017/04/15/post65096/ |title=田中将大が今季初勝利！　日米通算250先発試合で7回途中5安打3失点の粘投 |website=Full-Count |date=2017-04-15 |accessdate=2017-04-23}}</ref>。27日のレッドソックス戦では2014年5月14日のメッツ戦以来となる完封勝利を記録した<ref>{{Cite web ja |url=https://full-count.jp/2017/04/28/post66690/ |title=田中将大、97球3安打の完封劇　指揮官も絶賛「ただただ圧巻の投球だった」 |website=Full-Count |date=2017-04-28 |accessdate=2017-04-30}}</ref>。8月27日のマリナーズ戦で同年シーズン10勝目を挙げ、日本人メジャー初のデビューから4年連続2桁勝利を記録した<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/mlb/20170828-OHT1T50149.html |title=田中将大、完全復活の154キロ　4年連続2ケタ勝利 |website=スポーツ報知 |date=2017-08-29 |accessdate=2017-09-02 |archiveurl=https://web.archive.org/web/20170902004218/https://www.hochi.co.jp/baseball/mlb/20170828-OHT1T50149.html |archivedate=2017-09-02}}</ref>。9月2日のレッドソックス戦ではMLB通算50勝目を記録。101試合目での到達は日本人投手史上最速記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1882700.html |title=日本人最速50勝到達のマー君、26敗で達成も最少 |website=日刊スポーツ |date=2017-09-04 |accessdate=2017-09-04}}</ref>。14日の[[ボルチモア・オリオールズ]]戦ではNPB/MLB通算150勝を記録した<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/mlb/20170915-OHT1T50064.html |title=田中将大、７回8安打2失点の好投、日米通算150勝達成！ |website=スポーツ報知 |date=2017-09-15 |accessdate=2017-09-16 |archiveurl=https://web.archive.org/web/20170915081710/https://www.hochi.co.jp/baseball/mlb/20170915-OHT1T50064.html |archivedate=2017-09-15}}</ref>。シーズン成績は13勝12敗、防御率4.74だったが、ポストシーズンでは2勝1敗、防御率0.90を記録した{{R|full-count20171108}}。オフの11月3日にオプトアウト権を行使せずヤンキースに残留することを発表<ref name="full-count20171108">{{Cite web ja |url=https://full-count.jp/2017/11/08/post92074/ |title=田中将大のヤンキース残留決断で米識者討論「驚いた」「いや、驚かない」 |website=Full-Count |date=2017-11-08 |accessdate=2017-11-22}}</ref>。
+
+'''{{by|2018年}}'''は3月31日の開幕2戦目にシーズン登板。6回3安打1失点8奪三振という好投し、ルーキーイヤーから実に4年ぶりとなる白星スタートを飾る<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/04/01/kiji/20180331s00001007478000c.html |title=マー 4年ぶりシーズン初登板白星「粘れた」序盤苦闘から修正 |website=スポーツニッポン |date=2018-04-01 |accessdate=2021-05-13}}</ref>。シーズン中盤、4週間の故障者リスト入りをするものの、最終的に「5年連続12勝」を達成した。NPB時代から含めると「10年連続2桁勝利」を達成しており<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXLSSXK00139_02092018000000 |title=田中が5年連続10勝　前田8勝目、平野は3者連続三振 |website=日本経済新聞 |date=2018-09-02 |accessdate=2021-09-17}}</ref>、「NPBとMLBに跨っての10年連続2桁勝利」は史上初の快挙である。この年は3年ぶりに[[規定投球回]]未達に終わったが、12勝6敗、防御率3.75、WHIP1.13という成績を記録した<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/87255/ |title=今オフFAの田中将大、名門ヤンキースでの7年間　メジャー通算78勝、ルーキーイヤーから6年連続2桁勝利 |website=ベースボールチャンネル |date=2020-10-20 |accessdate=2021-09-17}}</ref>。この年は、故障者リスト入りするまではイマイチだったが、復帰後に調子を上げた<ref name="MLB選手名鑑2019">{{Cite book ja |author1=村上雅則 |authorlink1=村上雅則 |author2=友成那智 |authorlink2=友成那智 |year=2019 |title=メジャーリーグ・完全データ選手名鑑2019 |publisher=廣済堂出版 |page=47 |id=ISBN 978-4-331-52217-2}}</ref>。また、[[メジャーリーグベースボールのポストシーズン|ポストシーズン]]では[[ボストン・レッドソックス]]との[[2018年のアメリカンリーグディビジョンシリーズ|ALDS]]で、チーム唯一の勝ち星を挙げた{{R|MLB選手名鑑2019}}。
+
+[[File:Masahiro Tanaka (46815355714).jpg|thumb|ニューヨーク・ヤンキース時代<br />（2019年4月4日）]]
+'''{{by|2019年}}'''3月28日のオリオールズとの開幕戦で日本出身の投手として最多となる4度目の開幕投手を務め、5回2/3を6安打2失点（自責1）無四球5奪三振の好投で、念願の開幕戦初勝利を飾った<ref>{{Cite web ja |url=https://www.sanspo.com/article/20190329-HXTKGSGFFRN7BHXT7OQYUDJAIQ/ |title=マー君、念願の開幕戦初勝利にNY紙「主導権を握っていた」 |website=サンスポ |date=2019-03-29 |accessdate=2019-03-29}}</ref>。6月17日の対レイズ戦（ヤンキースタジアム）に先発し、9回2安打10奪三振1四球の快投でMLBでは自身4度目・1年ぶりの同年初完封{{Efn2|本拠地では自身初。}}。二塁を踏ませない快投だった。これでMLB通算69勝となり、[[王建民]]を抜きアジア出身の投手では単独4位<ref>[[朴賛浩]]（124勝）、[[野茂英雄]]（123勝）、[[黒田博樹]]（79勝）</ref> となった<ref>{{Cite web ja |url=https://hochi.news/articles/20190618-OHT1T50069.html?page=1 |title=マー君メジャー6年目で本拠地初完封 |website=スポーツ報知 |date=2019-06-18 |accessdate=2021-09-17 |archiveurl=https://web.archive.org/web/20190618035610/https://hochi.news/articles/20190618-OHT1T50069.html?page=1 |archivedate=2019-06-18}}</ref>。また、ヤンキースで被安打2以下、10奪三振以上の完封劇は、[[2002年のメジャーリーグベースボール|2002年]]の[[マイク・ムッシーナ]]以来17年ぶり<ref>{{Cite web ja |url=https://full-count.jp/2019/06/18/post412397/ |title=田中将大、被安打2以下＆10K以上の完封はヤ軍17年ぶり 殿堂入り右腕以来の快挙 |website=Full-Count |date=2019-06-18 |accessdate=2021-08-15}}</ref>。10奪三振＆完封勝利は日本人ではダルビッシュ有、黒田博樹、[[野茂英雄]]（5度）に次いで4人目となった<ref>{{Cite web ja |url=https://full-count.jp/2019/06/18/post412901/ |title=田中将大が“偉業”日本人4人目の「10奪三振＆完封」達成 野茂英雄は5度記録 |website=Full-Count |date=2019-06-18 |accessdate=2019-06-20}}</ref>。6月29日と6月30日に{{仮リンク|ヤンキースとレッドソックスのライバル関係|label=ライバルのレッドソックス|en|Yankees–Red Sox rivalry}}とMLB史上初となる[[ヨーロッパ]]での公式戦となった[[ロンドン]]の[[ロンドン・スタジアム]]での「{{仮リンク|2019年のロンドンシリーズ|label=ロンドンシリーズ|en|2019 MLB London Series}}」にヤンキースの一員として帯同。6月29日の試合に先発登板。しかし、両先発が1回持たずに降板（田中は2/3回、[[リック・ポーセロ]]は1/3回）というMLB史上初となる珍事となった。試合は17対13でヤンキースが勝利<ref>[https://web.archive.org/web/20190630035837/https://www.mlb.com/gameday/yankees-vs-red-sox/2019/06/29/565067#game_state=final,game_tab=,game=565067 Yankees vs. Redsox Video 06/30] MLB.com</ref>。[[2019年のMLBオールスターゲーム|MLBオールスターゲーム]]に代替選手として選出された。7月9日に開催されたMLBオールスターゲームでは、2回から2番手で登板して日本人史上3人目の登板を果たした。1回を1安打無失点に抑えると直後に味方が得点し、MLBオールスターゲーム初出場で日本人史上初の勝利投手となった<ref>{{Cite web ja |url=https://full-count.jp/2019/07/10/post435710/ |title=田中将大、球宴初登板で日本人初勝利投手！ 1回無失点、ア・リーグが7年連続勝利 |website=Full-Count |date=2019-07-10 |accessdate=2019-07-10}}</ref>。また、ヤンキースの投手がオールスターゲームで勝利投手となったのは71年ぶり5人目である<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201907100000480.html |title=マー君歴史に刻んだ球宴勝利投手 球団71年ぶり |website=日刊スポーツ |date=2019-07-10 |accessdate=2019-07-10}}</ref>。7月14日のブルージェイズ戦で、6回2失点で同年6勝目を挙げ、野茂英雄（123勝109敗）、黒田博樹（79勝79敗）に次いで日本人選手3人目となるMLB通算70勝（39敗）を記録した<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/67973/ |title=田中将大、日本選手3人目のMLB通算70勝 2被弾も6回79球粘投で4戦ぶり白星6勝目 |website=ベースボールチャンネル |date=2019-07-15 |accessdate=2019-08-02}}</ref>。8月11日のブルージェイズ戦（[[ロジャーズ・センター]]）で、9回途中3安打無失点で同年8勝目を挙げ、NPB/MLB通算171勝目（NPB99勝、MLB72勝）。現役日本選手の勝利数で松坂大輔、岩隈久志の各170勝を抜き単独トップに立った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201908120000334.html |title=マー君日米171勝 松坂、岩隈抜き現役単独トップ |website=日刊スポーツ |date=2019-08-12 |accessdate=2019-08-13}}</ref>。8月27日の対マリナーズ戦（[[T-モバイル・パーク]]）で7回を投げ3安打無失点、1四球7奪三振の力投でシーズン10勝目（7敗）を挙げ、日本人投手初となる6年連続2桁勝利を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/08/28/kiji/20190828s00001007155000c.html |title=マー君　菊池に投げ勝ち日本人投手初の6年連続2桁勝利！黒田博樹、野茂英雄“超えた” |website=スポーツニッポン |date=2019-08-28 |accessdate=2021-04-17}}</ref>。NPB時代から含めると'''11年連続での2桁勝利'''となった。9月19日、マジック「1」で迎えたエンゼルス戦で先発登板。7回4安打1失点と好投し、ヤンキースの7年ぶり19回目のア・リーグ東地区優勝に貢献した。また、この試合で日本人投手5人目のMLB通算1,000投球回となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201909210000094.html |title=マー君通算1000投球回、野茂ら日本人投手5人目 |website=日刊スポーツ |date=2019-09-21 |accessdate=2019-09-22}}</ref>。同29日のテキサス・レンジャーズ戦でMLBでは初のリリーフを経験。2回から2番手として登板したが、3回5安打2失点で敗戦投手となった<ref>{{Cite web ja |url=https://news.jsports.co.jp/baseball/article/20190310217564/ |title=田中将大、MLBで初のリリーフ登板。ポストシーズンへ向けた試験運用 |website=J SPORTSコラム＆ニュース |date=2019-09-30 |accessdate=2019-11-17}}</ref>。最終成績は11勝9敗・防御率4.45で、対レッドソックス戦を除く29登板での防御率は3.52だったのに対し、対レッドソックス戦では3先発で防御率24.75を記録した<ref>{{Cite web ja |url=https://www.baseball-reference.com/players/gl.fcgi?id=tanakma01&t=p&year=2019 |title=Masahiro Tanaka 2019 Pitching Game Logs |website=BaseballReference.com |date= |accessdate=2020-01-02 |language=en}}</ref>。ポストシーズン、まず[[2019年のアメリカンリーグディビジョンシリーズ|ディビジョンシリーズ]]第2戦の先発で5回1失点に抑えてチームの全勝に貢献した。続く[[2019年のアメリカンリーグチャンピオンシップシリーズ|リーグチャンピオンシップシリーズ]]第1戦を6回無失点に抑え、デビュー以来PS7試合連続で2失点に封じたMLB史上初の先発投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201910130000371.html |title=マー君ポストシーズン男 史上初７戦連続2失点以内 |website=日刊スポーツ |date=2019-10-13 |accessdate=2019-11-17}}</ref>。しかし第4戦では5回3失点で敗戦投手になり、その後チームもこのシリーズで敗退した。オフに右肘のクリーニング手術を受けた<ref>{{Cite web ja |url=https://full-count.jp/2019/10/25/post584951/ |title=田中将大、右肘のクリーニング手術を報告　「万全の状態でスプリングトレーニングに」 |website=Full-Count |date=2019-10-25 |accessdate=2021-08-15}}</ref>。
+
+'''{{by|2020年}}'''は開幕2戦目の登板が有力視されていた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200305-EINBH2RQ6ZISVKBIF5LFXNNDCE/ |title=マー君、開幕2戦目に先発 |website=日刊スポーツ |date=2020-03-05 |accessdate=2020-04-03}}</ref> が、[[新型コロナウイルス感染症の世界的流行 (2019年-)|新型コロナウイルス感染症の流行]]の影響で、シーズン開幕が不透明となった。[[アメリカ合衆国における2019年コロナウイルス感染症の流行状況|アメリカでの感染拡大]]は終息の兆しが見えず、3月下旬にキャンプ地のフロリダから家族と共に日本に一時帰国した。アメリカではアジア人への差別や暴力なども発生する状況となっており、田中は球団広報を通じて「感染以外でも身の危険を感じさせられる出来事があり、十分に注意をしながら一時帰国する決断をしました」とコメントを出した。帰国後は日本政府の要請に従い、2週間の自宅待機となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/04/03/kiji/20200403s00001007004000c.html |title=マー君　米から退避「コロナ以外でも身の危険感じ…」3月下旬に家族と帰国、現在は2週間自宅待機中 |website=Sponichi Annex |date=2020-04-03 |accessdate=2020-04-03}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2020/04/02/post739596/ |title=「コロナ以外でも身の危険を」帰国の田中将大がコメント発表、複雑な想い明かす |website=Full-Count |date=2020-04-02 |accessdate=2020-04-03}}</ref>。その後、7月4日から夏季キャンプが始まるのに合わせ、再度ニューヨークへ渡った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202007020000184.html |title=マー君コロナ検査、開幕へ「準備できている」と監督 |website=日刊スポーツ |date=2020-07-02 |accessdate=2020-07-02}}</ref>。夏季キャンプ1日目の7月4日、練習中にチームメイトの[[ジャンカルロ・スタントン]]の打った打球が頭部を直撃。約5分倒れ込むも、トレーナーに支えられ自力で歩行し病院に搬送された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202007050000052.html |title=マー君倒れる、右後頭部付近に打球直撃 病院直行 |website=日刊スポーツ |date=2020-07-05 |accessdate=2020-07-05}}</ref>。その後復帰し、シーズンでは3勝3敗、防御率3.56の成績を記録した。新型コロナウイルス感染拡大によるレギュラーシーズンの試合数大幅削減により60試合制だったことで日本時代の2009年から続けてきた連続2桁勝利は11年でストップした。ポストシーズンではワイルドカードラウンド第2戦で先発したが、5回途中6失点で降板。その後[[2020年のアメリカンリーグディビジョンシリーズ|地区シリーズ]]第3戦にも先発したが、5回途中5失点で敗戦投手となり、チームもこのシリーズで敗退した。オフの10月28日に[[フリーエージェント (プロスポーツ)#メジャーリーグベースボール|FA]]となった<ref>{{Cite web ja |url=https://www.mlbplayers.com/post/147-players-become-xx-b-free-agents |title=147 Players Become XX(B) Free Agents |website=mlbplayers.com |language=en |date=2020-10-28 |accessdate=2022-11-14}}</ref>。
+
+=== 楽天復帰 ===
+[[File:Masahiro-Tanaka-20240306-Koshien.jpg|thumb|第二次楽天時代<br />（2024年3月6日）]]
+'''{{by|2021年}}'''1月28日に東北楽天ゴールデンイーグルスが獲得を発表した。2年契約で推定年俸は9億円＋出来高払いとなり、日本人史上最高年俸となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202101280000769.html |title=9億マー君が8億菅野抜き１位に／日本人年俸ランク |website=日刊スポーツ |date=2021-01-28 |accessdate=2024-01-21}}</ref>。背番号は'''18'''<ref name="rakuteneagles20210128">{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/00003518.html |title=田中 将大選手 入団基本合意に関して |website=東北楽天ゴールデンイーグルス |date=2021-01-28 |accessdate=2021-01-30}}</ref>。開幕第2戦（3月27日・対日本ハム・楽天生命パーク）に先発を予定していたが、3月25日に右ヒラメ筋損傷と診断されたため登板を回避した<ref>{{Cite web ja |title=楽天マー君が「右ヒラメ筋損傷」試合復帰まで3週間 |website=日刊スポーツ |date=2021-03-26 |accessdate=2021-03-27 |url=https://www.nikkansports.com/baseball/news/202103260000726.html}}</ref>。4月17日の日本ハム戦（[[東京ドーム]]）で日本球界復帰後初登板初先発を果たしたが、初回に[[中田翔]]に先制2点本塁打を打たれると2回には[[石井一成]]にソロ本塁打を打たれ2回までに3失点を喫する。3回以降は無失点に抑えたが5回で降板し、5回3失点で敗戦投手となった。日本でのレギュラーシーズンで敗戦投手となったのは{{by|2012年}}8月19日の西武戦以来3163日ぶりだった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/04/17/kiji/20210417s00001173460000c.html |title=楽天・田中将大　国内3163日ぶり黒星に「シーズン入れば勝った、負けた、そこが一番重要」 |website=スポーツニッポン |date=2021-04-17 |accessdate=2021-04-17}}</ref>。4月24日の西武戦（楽天生命パーク宮城では6回1失点でNPB復帰後初勝利を挙げると同時に史上139人目のNPB通算100勝を達成した。177試合の登板での達成は史上2番目の早さで、楽天のみでの100勝は田中が史上初だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202104240001094.html |title=「ただいま！」楽天マー君が日本100勝「東北、日本を盛り上げたい」 |website=日刊スポーツ |date=2021-04-24 |accessdate=2021-04-24}}</ref>。9月10日のロッテ戦（ZOZOマリンスタジアム）では[[佐々木朗希]]と初対決。田中は8回120球2失点、佐々木は8回99球2失点とお互い勝ち負けは付かなかった<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/328164 |title=日米通算181勝の田中将大も驚がく 佐々木朗希の資質に「まだ19歳ということですけど、恐ろしいですね、この先…」 |website=中日スポーツ |date=2021-09-10 |accessdate=2021-09-11}}</ref>。結局レギュラーシーズンでは規定投球回に到達し、防御率はリーグ5位となる3.01を記録したが、4勝9敗と負け越した<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/693130bcbf6343c1dc9b7775a440d7417ad62615 |title=「規定投球回以上で５勝未満」に、昨年の田中将大より防御率が低い投手はいるのか（宇根夏樹） |website=Yahoo!ニュース |date=2022-02-23 |accessdate=2022-07-28}}</ref>。オフに、現状維持となる推定年俸9億円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112300000347.html |title=楽天マー君 現状維持の9億円で契約更改 来季は2年契約2年目 |website=日刊スポーツ |date=2021-12-30 |accessdate=2024-01-21}}</ref>。
+
+'''{{by|2022年}}'''は開幕から[[先発ローテーション]]入りし、5月3日の日本ハム戦で史上181人目のNPB通算1500投球回を達成<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/05/03/0015270948.shtml |title=首位楽天が今季初５連勝　田中将が８回無失点で３勝目　通算１５００投球回達成の記念試合飾る |website=デイリースポーツ online |date=2022-05-03 |accessdate=2022-05-03}}</ref>。5月10日、ロッテ戦で9年ぶりの完封勝利を挙げる<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/05/10/0015290042.shtml |title=楽天で９年ぶり完封の田中将「初完投を涌井さんにとられたので初完封とれて良かった」 |website=デイリースポーツ online |date=2022-05-10 |accessdate=2022-05-10}}</ref>。8月30日に登録日数が9年に達したため、自身初めて海外FA権を取得した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208300000743.html |title=【楽天】田中将大が海外FA権を初取得「長くプレーすることができて取れた権利だと思います」 |website=日刊スポーツ |date=2022-08-30 |accessdate=2022-11-14}}</ref>。最終戦の10月2日のオリックス戦で5回2失点でパ・リーグ単独最多の12敗目を喫し、9勝で2桁勝利に届かず<ref>{{Cite web ja |url=https://www.sanspo.com/article/20221002-CSBMVNCNOFPUVC6QGEYDHYWJH4/ |title=楽天・田中将大、リーグ最多１２敗目「期待に応えることができなかった」 |website=サンケイスポーツ |date=2022-10-02 |accessdate=2022-11-12}}</ref>。25登板で9勝12敗、防御率3.31に終わった<ref>{{Cite web ja |url=https://hochi.news/articles/20221109-OHT1T51137.html?page=1 |title=【楽天】田中将大、昨季年俸９億から３億円以上の減額で残留…球団史上最大 |website=スポーツ報知 |date=2022-11-10 |accessdate=2022-11-12}}</ref>。オフの11月9日に取得した海外FA権を行使せずに楽天と再契約を結んだことを発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202211090000379.html |title=【楽天】田中将大　海外FA権行使せず残留発表「リーグ優勝・日本一に全身全霊懸けていきたい」 |website=日刊スポーツ |date=2022-11-09 |accessdate=2022-11-15}}</ref>。推定年俸は、4億2500万円減となる4億7500万円となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202301070000515.html |title=【楽天】田中将大4億2500万円ダウン、4億7500万円更改 史上2位大幅減「ふがいないシーズン」 |website=日刊スポーツ |date=2023-01-07 |accessdate=2024-01-21}}</ref>。
+
+'''{{by|2023年}}'''、NPBでは自身11年ぶりとなる開幕投手となる<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/03/30/0016196086.shtml |title=楽天・田中将大　１１年ぶり開幕投手で六回途中１失点の好投　新球場で初勝利の権利つかむ |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2023-03-30 |accessdate=2023-03-30}}</ref>。7月19日、オールスターゲーム第1戦で、3回に3番手で登板し、10年ぶりに日本の球宴で登板した<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/732082 |title=楽天・田中将大「全球種を投げた」10年ぶり球宴で3人斬り |website=中日新聞Web |date=2023-07-19 |access-date=2023-07-19}}</ref>。最終成績は7勝11敗とし、2年連続のリーグ最多敗戦（[[福原忍]]（阪神）以来18年ぶり）、及び2年連続のリーグ最多失点となった。10月下旬、神奈川県内の病院で「右肘関節鏡視下クリーニング術」を受けたと発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202311010000247.html |title=【楽天】田中将大、右肘関節鏡視下クリーニング術「慌てず、じっくり」試合復帰へ4カ月の見込み |website=日刊スポーツ |date=2023-11-01 |accessdate=2024-01-21}}</ref>。オフに、2億1500万円減となる推定年俸2億6000万円＋出来高払いで契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202401210000213.html |title=【楽天】田中将大45％減の2・6億円「ファンの方々には心配かけ申し訳ない」2年連続越年更改 |website=日刊スポーツ |date=2024-01-21 |accessdate=2024-01-21}}</ref>。
+
+'''{{by|2024年}}'''は、オープン戦で登板をしていたが手術の影響で状態が上がらず二軍調整となる<ref>{{Cite web ja |url=https://www3.nhk.or.jp/news/html/20240927/k10014593831000.html |title=楽天 田中将大 あす今季初先発「積み重ねてきたものを結果で」 |website=NHK |date=2024-09-27 |accessdate=2024-11-25}}</ref>。3月20日のイースタン・リーグのDeNA戦を最後に実戦から離れていたが、8月7日、二軍の練習試合で復帰し調整登板を続ける<ref>{{Cite web ja |url=https://hochi.news/articles/20240807-OHT1T51108.html?page=1 |title=【楽天】田中将大が富士大戦で実戦復帰　１回２失点で最速は１４６キロ |website=スポーツ報知 |date=2024-08-07 |accessdate=2024-11-25}}</ref>。9月28日のオリックス戦（楽天モバイルパーク）で一軍初登板となるが、5回4失点で敗戦投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409280001120.html |title=【楽天】田中将大「今季初登板とか関係ない」CS進出へ362日ぶり１軍登板も４失点悔しい黒星 |website=日刊スポーツ |date=2024-09-29 |accessdate=2024-11-25}}</ref>。30日に出場選手登録を外れ、1試合のみの登板に終わり、プロ18年目で初のシーズン未勝利となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409300000802.html |title=【楽天】田中将大が抹消、今江監督「総合的に判断」プロ18年目で初のシーズン未勝利の見通し |website=日刊スポーツ |date=2024-09-30 |accessdate=2024-11-25}}</ref>。オフの契約交渉では減額制限を超える減額提示を受けていたが、田中はこれを拒否して自由契約となることを選択<ref>[https://hochi.news/articles/20241124-OHT1T51199.html?page=1 【楽天】田中将大が退団を電撃表明　球団から減額制限を超える提示受け交渉まとまらず] 2024年12月3日閲覧</ref>。日米通算200勝まで残り3勝だったが、契約保留選手名簿に載らない形で12月2日に自由契約となった。
+
+=== 巨人時代 ===
+2024年12月24日、[[読売ジャイアンツ]]との契約合意が発表された<ref>{{Cite web ja |url=https://www.giants.jp/news/25057/ |title=田中将大投手との契約合意について |website=読売ジャイアンツ |date=2024-12-24 |access-date=2024-12-24}}</ref>。同年12月25日に入団会見を行い、背番号は'''11'''に決まった<ref name="nikkansports20241225">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412250000407.html |title=【巨人】田中将大が入団会見、背番号はかつて斎藤雅樹氏や上原浩治氏が背負った「11」に決定 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2024-12-25 |accessdate=2024-12-25}}</ref>。推定年俸は1億6000万円＋出来高払い<ref>{{Cite web ja |url=https://hochi.news/articles/20241225-OHT1T51133.html?page=1 |title=【巨人】田中将大は単年契約 推定年俸1・6億円プラス出来高 吉村編成本部長「うれしい限り」 |website=スポーツ報知 |date=2024-12-25 |accessdate=2025-01-10}}</ref>。
+
+'''{{by|2025年}}'''、4月3日の対[[中日ドラゴンズ]]戦（[[ナゴヤドーム|バンテリンドーム]]）で移籍後初登板・初先発登板を果たし、5回1失点1奪三振で勝利投手となり、586日ぶりの白星および日米通算198勝目を挙げた<ref>{{Cite web ja |url=https://www.tv-tokyo.co.jp/sports/articles/2025/04/037554.html |title=田中将大 586日振りの白星＆日米通算198勝！移籍後初登板で初勝利 同級生・坂本勇人の先制犠飛に「2人で存在感を出せてよかった」 |website=テレ東スポーツ：テレ東 |date=2025-04-03 |access-date=2025-04-03}}</ref>。8月21日の対[[東京ヤクルトスワローズ]]戦（[[明治神宮野球場|神宮]]）で5回1失点4奪三振の内容で日米通算199勝目を挙げた<ref>{{Cite web ja |url=https://news.web.nhk/newsweb/na/na-k10014900251000 |title=巨人 田中将大 日米通算199勝目をあげる 節目まであと1勝 |website= NHK #プロ野球 |date=2025-08-21 |access-date=2025-08-21}}</ref>。そして9月30日の対中日戦（[[東京ドーム]]）で1学年下の[[小林誠司]]と一軍では初のバッテリーを組み、6回2失点4奪三振で勝利投手となり、野茂英雄・黒田博樹・ダルビッシュ有に次いで史上4人目となる'''日米通算200勝'''を達成した{{R|daily20250930}}<ref>{{Cite web ja |url=https://hochi.news/articles/20250930-OHT1T51274.html?page=1 |title=マー君が小林誠司を指名！今季１軍初の「マーコバ」で田中将大が日米通算200勝の偉業達成 |website= スポーツ報知 |date=2025-09-30 |access-date=2025-09-30}}</ref>{{Efn2|なお、夏の甲子園の優勝投手で200勝を達成したのは、田中より前では戦前に優勝した[[野口二郎]]だけであり（春の優勝経験投手では[[平松政次]]が達成している）野口は生年月日の都合上で名球会入りはその後もしていないため、田中が夏の甲子園優勝と名球会入りの両方を成し遂げた初の投手ということになる<ref>{{Cite web ja |url=https://www.sankei.com/article/20230916-XAVU6FTJWVMM3J3M3OYJHUSC4M/ |title=日米200勝まであと3勝の田中将大 ハードル高くなった記録達成、来季ダルで見納めか |website=産経ニュース |date=2023-09-16 |accessdate=2026-04-20}}</ref>。}}。最終成績は45回を投げ、3勝4敗、勝率.429、防御率5.00、29奪三振だった<ref>[https://npb.jp/bis/players/11215114.html 田中　将大（読売ジャイアンツ） {{!}} 個人年度別成績 日本野球機構]</ref>。チームは3位でポストシーズンに進出したが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202509300001750.html |title=【巨人】阿部監督が明言「もちろん投げてもらいます」田中将大をCS起用「時間かかりましたけど…」 |website= 日刊スポーツ |date=2025-09-30 |access-date=2025-09-30}}</ref>、[[2025年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズファーストステージ]]で敗退。自身のポストシーズンでの登板は無かった<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/1147636 |title=巨人・阿部監督、延長11回の総力戦実らずCS敗退も来季の糧に「みんな必死にやったし、来年にぶつけてほしい」 |website= 中日スポーツ |date=2025-10-12 |access-date=2025-10-12}}</ref>。11月25日、6000万円減となる推定年俸1億円で契約を更改した<ref>{{Cite web ja |url=https://news.web.nhk/newsweb/na/na-k10014985551000 |title=巨人 田中将大 6000万円ダウンの推定年俸1億円で更改 |website= NHKニュース |date=2025-11-25 |access-date=2025-11-25}}</ref>。
+
+'''{{by|2026年}}'''の春季キャンプでは巡回投手コーチの[[久保康生]]とのフォーム修正に取り組み、オープン戦3登板で無失点と春先から安定していた<ref name="daily20260402">{{Cite web ja |url=https://www.daily.co.jp/baseball/2026/04/02/0020196340.shtml |title=【解説】復活の巨人・田中将大　昨季と何が違うのか－　評論家「若い打者を手玉に取っていた」中日戦で今季初勝利 |website=デイリースポーツ online |date=2026-04-02 |accessdate=2026-04-03}}</ref>。前年とは一転、先発ローテーション投手の一人として出場した。しかし、6月11日の古巣である楽天戦では2回を6安打5失点（自責点5）と打たれ、翌12日に登録抹消になった<ref>https://www.baseballchannel.jp/npb/269082/</ref>。その後、8月29日に昇格になったが<ref>https://news.ntv.co.jp/category/sports/aa2a0807f94942e3a9e6b28b69a25285</ref>、9月6日に再び降格になった<ref>https://hochi.news/articles/20260906-OHT1T51148.html</ref>。9月19日に昇格し<ref>https://hochi.news/articles/20260919-OHT1T51086.html?page=1</ref>、その日の中日戦で7回1失点と好投して勝利投手になった<ref name="baseballchannel20211130">https://www.sponichi.co.jp/baseball/news/2026/09/19/articles/20260919s00001173223000c.html</ref>。翌日の20日に登録抹消されてそのままリーグ戦では出番を終え、CSでも登板はしていない。また、この年は日米通算記録では4月16日の阪神戦では202勝目を挙げ野茂の日米通算201勝を<ref>https://www.sponichi.co.jp/baseball/news/2026/04/17/articles/20260417s00001173017000c.html</ref>、前述の9月19日の中日戦では日米通算204勝目を挙げ黒田の日米通算203勝を超えて日米通算勝利数では歴代単独2位となっている<ref name="baseballchannel20211130"/><ref>https://www.sanspo.com/article/20260919-AI2N5AIY7JPG5EUKV6OUQFWWHE/?outputType=theme_giants</ref>。
+
+== 代表経歴 ==
+[[ファイル:Masahiro Tanaka on March 8, 2013.jpg|right|thumb|200px|2013年3月8日、WBC日本代表出場時]]
+[[2008年北京オリンピック|北京オリンピック]]（北京五輪）の[[2008年北京オリンピックの野球競技・日本代表|野球日本代表]]に選出され、背番号は15<ref>{{Cite web ja |url=http://www.japan-baseball.jp/nationalteam/2008/olympic/player.html |title=北京五輪 日本代表チーム |website=全日本野球会議 |date= |accessdate=2016-11-07 |archiveurl=https://web.archive.org/web/20080718184300/http://www.japan-baseball.jp/nationalteam/2008/olympic/player.html |archivedate=2008-07-18}}</ref>。大会を通じ3試合に登板、7イニング無失点だった<ref>{{Cite web ja |url=http://www.japan-baseball.jp/nationalteam/2008/olympic/player_result.html |title=北京五輪 日本代表選手成績 |website=全日本野球会議 |date= |accessdate=2016-11-04 |archiveurl=https://web.archive.org/web/20080901195153/http://www.japan-baseball.jp/nationalteam/2008/olympic/player_result.html |archivedate=2008-09-01}}</ref>。
+
+2009年開幕前の3月に開催された[[2009 ワールド・ベースボール・クラシック|第2回ワールド・ベースボール・クラシック]]（WBC）の[[2009 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された。同大会では日本の2大会連続2度目の世界一を経験している。
+
+2012年オフの12月4日に[[2013 ワールド・ベースボール・クラシック|第3回WBC]]の[[2013 ワールド・ベースボール・クラシック日本代表|日本代表]]候補選手34人に選出された<ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_c.html |title=2013 WORLD BASEBALL CLASSIC　日本代表候補選手 |website=NPB.jp 日本野球機構 |date=2012-12-04 |accessdate=2015-04-03}}</ref>。
+
+2013年2月20日に第3回WBC日本代表選手28人に選出された<ref>{{Cite web ja |url=http://web.worldbaseballclassic.com/wbc/2013/rosters/index.jsp?team=usa&season=2013 |title=2013 Tournament Roster |website=WBC公式サイト |language=en |date= |accessdate=2015-04-02}}</ref><ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_pix.html |title=2013 WORLD BASEBALL CLASSIC　日本代表メンバー |website=NPB.jp 日本野球機構 |date=2013-02-20 |accessdate=2015-04-02}}</ref>。同大会では先発として起用されていたが、中継ぎに配置転換され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/03/05/kiji/K20130305005327730.html |title=上原、マー君の“降格報道”に激怒「中継ぎをバカにするなよ」 |website=スポニチ Sponichi Annex |date=2013-03-05 |accessdate=2017-08-27}}</ref>、4試合に登板。7イニングで防御率2.57の成績だった。
+
+[[2023 ワールド・ベースボール・クラシック|第5回WBC]]では、登板はなかったものの[[2023 ワールド・ベースボール・クラシック 日本代表#指名投手枠（入れ替え可能投手）|日本代表]]の予備登録投手として選出された<ref>{{Cite web |title=侍ジャパン 田中将大、平野佳寿、清水昇ら入れ替え可能な予備登録投手８人が判明 |url=https://www.daily.co.jp/baseball/2023/02/21/0016070529.shtml |website=デイリースポーツ online |date=2026-02-27 |access-date=2026-02-26 |language=ja}}</ref>。
+
+== 選手としての特徴 ==
+{| class="wikitable floatleft" style="text-align:center;"
+|+ 2020年の投球データ<ref>{{Cite web ja |url=https://baseballsavant.mlb.com/savant-player/masahiro-tanaka-547888 |title=Masahiro Tanaka |website=savant |date= |accessdate=2021-09-17}}</ref>
+! rowspan="2"| 球種 !! 配分 !! colspan="2" |平均球速
+|-
+! [[百分率|%]] !! [[マイル毎時|mph]] !! [[キロメートル毎時|km/h]]
+|-
+! [[スライダー (球種)|スライダー]]
+| 37.7 || 84.0 || 135.2
+|-
+! [[速球#フォーシーム・ファストボール|フォーシーム]]
+| 24.8 || 92.3 || 148.5
+|-
+! [[フォークボール|スプリット]]
+| 24.1 || 87.1 || 140.2
+|-
+! [[速球#ツーシーム・ファストボール|シンキング・ファストボール]]
+| 7.5 || 91.5 || 147.3
+|-
+! [[カーブ (球種)|カーブ]]
+| 5.9 || 75.0 || 120.7
+|}
+
+投球モーションは高めの[[スリークォーター]]<ref>{{Cite web ja |url=http://www.baseballamerica.com/majors/world-baseball-classic-top-10-prospects-2/ |title=World Baseball Classic:Top 10 Prospects |website=Baseball America |date=2013-04-02 |accessdate=2015-03-28}}</ref>。MLB移籍後は、平均91.5mph<ref name="fangraphs">{{Cite web ja |url=http://www.fangraphs.com/statss.aspx?playerid=15764&position=P#pitchtype |title=FanGraphs Pitch Type |website=FanGraphs |date= |accessdate=2017-08-28}}</ref>（約147.3km/h）・最速98mph<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/05/04/kiji/20170504s00001007155000c.html |title=スピードマニアにはたまらないマー君の自己最速 |website=スポニチ Sponichi Annex |date=2017-05-04 |accessdate=2021-08-15}}</ref>（約157.7km/h）の速球（[[速球#ツーシーム・ファストボール|シンキング・ファストボール]]、[[速球#フォーシーム・ファストボール|フォーシーム]]）と、平均87[[マイル毎時|mph]]（約140km/h）{{R|fangraphs}}前後の[[スプリット・フィンガード・ファストボール|スプリット]]<ref name="spd">{{Cite journal |和書 |journal=週刊プロ野球データファイル |issue=39 |year=2011 |publisher=ベースボール・マガジン社 |page=5 |id=雑誌27742-1/11・18}}</ref>、平均83-84mph（約134-135km/h）{{R|fangraphs}}で大きく変化する[[スライダー (球種)|スライダー]]が全投球の8割超を占め、その他に平均88-89mph（約142-143km/h）の[[カット・ファスト・ボール|カットボール]]{{R|fangraphs}}、平均75-76mph（約121-122km/h）の[[カーブ (球種)|カーブ]]{{R|fangraphs}}を投げ分ける{{R|spd}}。田中自身がシンキング・ファストボールのことをツーシームと呼んでいる<ref>{{Cite web ja |url=https://full-count.jp/2017/03/18/post61806/ |title=田中将大、OP戦快投に収穫「ツーシーム、スプリットは効果的に投げられた」 |website=Full-Count |date=2017-03-18 |accessdate=2021-09-17}}</ref>。
+
+『[[週刊ベースボール]]』に掲載されていた変化球特集記事で[[ブライアン・ファルケンボーグ]]（当時[[福岡ソフトバンクホークス]]）のワンシームの握りのスプリットを見かけて真似<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=001-20140428-03 |title=田中将大が学んだファルケンボーグのスプリット |website=週刊ベースボールONLINE |date=2015-04-18 |accessdate=2019-05-21}}</ref>、ワンシームの握りのスプリットを習得する。それ以降、フォークを封印してスプリットを投げるようになったという<ref>{{Cite journal |和書 |title=変化球ラーニング スプリット・フィンガード・ファストボール編 田中将大 |journal=週刊ベースボール |year=2011 |issue=2011年26号 |publisher=ベースボール・マガジン社 |pages=16 - 17 |id=雑誌20441-6/20}}</ref>。
+
+2018年オフ、従来のカーブよりも約7mph（約11km/h）速い[[ナックルカーブ]]を開拓する<ref>{{Cite web ja |url=https://hochi.news/articles/20190304-OHT1T50041.html?page=1 |title=ヤンキース・田中、ナックルカーブで完璧 オープン戦初登板 |website=スポーツ報知 |date=2019-03-09 |accessdate=2021-09-17 |archiveurl=https://web.archive.org/web/20231009154112/https://hochi.news/articles/20190304-OHT1T50041.html?page=1 |archivedate=2023-10-09}}</ref>。
+
+プロ1年目、縦のスライダーを軸にした投球スタイルで奪三振率は9.46を記録。2年目からは変化の小さい球種を使った打たせて取る投球をするようになり、奪三振率8.30を下回り奪三振が減少傾向にあったが、5年目の2011年には前年の2倍以上となる241奪三振を記録し、奪三振の半数近くをスプリットで奪った<ref>{{Cite journal |和書 |title=時代を駆ける無敵のスーパーエース ダルビッシュ有 |journal=週刊ベースボール |date=2011-11-07 |publisher=ベースボール・マガジン社 |page=23 |id=雑誌20441-11/7}}</ref>。
+
+2026年現在の速球の最速は148km/hまで下がっているものの、100km/hに満たないカーブも投じるなど、緩急を使って打者のタイミングを外している{{R|daily20260402}}。
+
+守備に関しては[[ゴールデングラブ賞]]を3度受賞。[[守備防御点]]は2016年にア・リーグの投手では1位タイとなる数値を記録し<ref>{{Cite web ja |url=https://full-count.jp/2016/10/28/post49516/ |title=ゴールドグラブ賞候補選手発表　米紙で「最有力」の田中将大は選出されず |website=Full-Count |date=2016-10-28 |accessdate=2016-11-10}}</ref>、MLB通算で+22を記録している（2019年シーズン終了時点）<ref name="fangraphs.com">{{Cite web ja |url=http://www.fangraphs.com/statss.aspx?playerid=15764&position=P |title=Masahiro Tanaka |website=FanGraphs Baseball |date= |accessdate=2020-05-06}}</ref>。[[牽制球|牽制]]も素早い<ref>{{Cite video |date=2012-04-06 |url=https://www.youtube.com/watch?v=d4TNnECVv9o |title=牽制も上手いぞ 田中将大が片岡をストップ 8月29日 西武-楽天 |publisher=PacificLeagueMovie |accessdate=2013-08-18}}</ref>。かつては[[クイックモーション]]に課題があり、1年目のシーズン許[[盗塁]]数28は12球団ワーストだったが、翌年の春季キャンプまでに練習で克服している<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/p-bb-tp0-20080218-323098.html |title=マー君、高速クイック完成3回無失点 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |author=小松正明 |date=2008-02-18 |accessdate=2016-11-05}}</ref><ref>{{Cite web ja |author=阿部珠樹 |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2013/09/07/202013/?page=3 |title=無傷の20連勝。恩師と同僚とライバルが見た「2013年の田中将大」 |website=web Sportiva |publisher=集英社 |date=2013-09-07 |accessdate=2016-11-05}}</ref>。
+
+NPB時代、メンタル面についても高く評価されていた<ref>{{Cite web ja |url=http://jp.wsj.com/article/SB10001424052702303709304579528934246549024.html |title=早くも偉大な才能を見せつけた田中将大 |website=ウォール・ストリート・ジャーナル |date=2014-04-28 |accessdate=2014-04-29 |author=DANIEL BARBARISI}}</ref>。
+
+=== 記録 ===
+シーズンによっては防御率もすこぶるよく、防御率1.50以下を2シーズン記録した<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/06/16/0015392232.shtml |title=阪神・青柳　「防御率０点台」なら村山実以来５２年ぶり　１７日からリーグ戦再開 |website=デイリースポーツ online |date=2022-06-16 |accessdate=2022-06-16}}</ref>。
+
+制球力を示す指標である奪三振を与四球で割るK/BBでは、生涯1000イニング以上投げた投手の中では日本プロ野球歴代3位となる通算4.50を記録している<ref name="baseballchannel20141212">{{Cite web ja |url=https://www.baseballchannel.jp/mlb/2079/2/ |title=NPB史上最も制球力がいい投手は上原浩治！　SO/BBから見えてくる投手の進化 |website=ベースボールチャンネル |date=2014-12-12 |accessdate=2017-05-09}}</ref>。NPBでの通算の与四球率は1.9、メジャー通算は1.8<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/player.fcgi?id=tanaka003mas |title=Masahiro Tanaka Japanese & Minor Leagues Statistics & History |website=Baseball-Reference.com |date= |accessdate=2021-09-17}}</ref>。
+
+福岡ソフトバンクホークスと北海道日本ハムファイターズに対して相性が良く、2013年までの通算成績は対ソフトバンク16勝3敗、対日本ハムは23勝6敗と勝ち越している。一方、埼玉西武ライオンズとの相性は悪く、パ・リーグでは唯一通算で負け越している<ref>{{Cite web ja |url=http://mainichi.jp/sports/news/20130626k0000m050106000c.html |title=止まらぬ田中10連勝…相性の悪さ問題にせず |website=毎日jp |publisher=毎日新聞社 |author=冨重圭以子 |date=2013-06-25 |accessdate=2013-06-26 |archiveurl=https://web.archive.org/web/20130630015910/http://mainichi.jp/sports/news/20130626k0000m050106000c.html? |archivedate=2013-06-30}}</ref>。
+
+=== 引退についての発言 ===
+2025年12月に「自分の中でどこまでと具体的に決めていない。投げられる限り投げたい。あがけるだけあがきたい」と引退についての心境を語っている<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2025/12/07/0019789562.shtml |title=巨人・田中将 自身の引き際の美学明かす 「投げられる限り投げたい。あがけるだけあがきたい」 |website=デイリースポーツ |date=2025-12-07 |accessdate=2026-04-20}}</ref>。
+
+== 人物 ==
+日本での[[愛称]]は「'''マー君'''」。2006年8月27日の練習後の田中と[[斎藤佑樹]]の会見で互いに「マー君」「佑ちゃん」と呼び合っていることを明かし、両者の愛称が広まっていった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20140225-6A3WR7KL2NIWZLG2M6SVJI3ETA/3/ |title=マー君、ヤ軍レジェンド・ジーターから絶叫サプライズ「マークン！」 |website=サンケイスポーツ |page=3 |date=2014-02-25 |accessdate=2017-08-06}}</ref>。ヤンキース移籍後は「'''マサ'''」の他<ref>{{Cite web ja |url=http://m.yankees.mlb.com/news/article/250356714/yankees-players-weekend-nicknames/ |title=Yanks Players Weekend nicknames explained |website=MLB.com |date=2017-08-24 |accessdate=2017-08-27 |language=en}}</ref>、メディアでは「'''タナカ・タイム'''（TANAKA TIME）」と呼ばれ、田中本人を表す[[ハッシュタグ]]にも使用される<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=3667 |title=田中将大が強力アストロズ打線を6回0封で「#TanakaTime」がトレンド入り。“伝説左腕”コーファックスの記録も更新！ |website=THE DIGEST |date=2019-10-13 |accessdate=2020-08-19}}</ref>。
+
+幼少期は巨人ファンで[[斎藤雅樹]]に憧れていた<ref>{{Cite web|title=幼少時から「大ファン」巨人のユニホームで…田中将大が史上4人目の日米通算200勝！8回途中からマルティネス投入の執念も実る（CoCoKARAnext）|url=https://news.yahoo.co.jp/articles/b596ea2fe61ea06e57587dbea2c0a283132f78db|website=Yahoo!ニュース|access-date=2026-03-28|language=ja|archiveurl=https://web.archive.org/web/20250930130227/https://news.yahoo.co.jp/articles/b596ea2fe61ea06e57587dbea2c0a283132f78db|archivedate=2025-09-30}}</ref><ref>{{Cite web|title=巨人のマー君誕生！背番「11」 憧れ斎藤雅の系譜「巨人ファンで凄く好きだった」 阿部監督の誠意に感謝 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2024/12/26/kiji/20241226s00001173005000c.html|website=スポニチ Sponichi Annex|access-date=2026-03-28|language=ja}}</ref><ref>{{Cite web ja |url=https://www.sankei.com/article/20241225-WJLM72CQZZKU5L3OWO7CNXMCJI/ |title=背番号11に「斎藤雅樹さんがすごく好きな投手だった」　巨人入団の田中将大一問一答 |website=産経新聞 |date=2024-12-25 |accessdate=2024-12-25}}</ref>。
+
+1988年生まれのプロ野球選手（[[ハンカチ世代]]）を集めた「88年会」の発起人であり、[[前田健太]]、[[坂本勇人]]らとともに子供達を対象にした野球教室などを行っている<ref>{{Cite web ja |url=http://www.inlifeweb.com/reports/report_4098.html |title=男の履歴書　田中将大編 |website=インライフ |date= |accessdate=2016-11-05}}</ref>。
+
+父親は2010年に「[[ベスト・ファーザー賞 in 関西]]」一般部門を受賞している<ref>{{Cite web ja |url=https://jlca.jp/best_father/winner/ |title=これまでの受賞者一覧 |website=一般社団法人 日本生活文化推進協議会（JLCA）公式ページ |date= |accessdate=2022-04-11}}</ref>。2学年下の弟の田中雄士はトレーナー。2019年シーズン終了後、[[広島東洋カープ]]の秋季キャンプの臨時トレーナーを務めたことがある<ref>{{Cite web ja |url=https://hochi.news/articles/20191022-OHT1T50138.html?page=1 |title=【広島】ヤンキース田中が広島に！？　そっくりさん実は… |website=スポーツ報知 |date=2019-10-22 |accessdate=2019-10-23 |archiveurl=https://web.archive.org/web/20231010100407/https://hochi.news/articles/20191022-OHT1T50138.html?page=1 |archivedate=2023-10-10}}</ref>。兄・将大の影響で野球を始め、大学時代まで16年間プレーを続けていた<ref>{{Cite web ja |url=https://hochi.news/articles/20210424-OHT1T51095.html?page=1 |title=【楽天】田中将大の弟・雄士さん感激「兄が認めてくれた瞬間」…ちょっといい話 |website=スポーツ報知 |date=2021-04-25 |accessdate=2022-03-15}}</ref><ref>{{Cite web ja |url=http://qoo-life.com/スタッフ紹介/田中%E3%80%80雄士/ |title=田中　雄士 {{!}} スタッフ紹介 |website=QOOL仙川マッサージルーム |date= |accessdate=2022-03-15}}</ref>。
+
+[[2020年東京オリンピックの野球競技|東京オリンピック 野球]][[2020年東京オリンピックの野球競技・日本代表|日本代表]]（[[野球日本代表|侍ジャパン]]）として金メダルを獲得した栄誉をたたえ、2022年2月7日、宮城県仙台市の[[宮城野原公園総合運動場]]・宮城球場（楽天生命パーク宮城）入口前に記念のゴールドポスト（第65号）が設置された（[[ゴールドポストプロジェクト]]<ref>{{Cite web ja |url=https://www.cas.go.jp/jp/seisakukaigi/tokyo2020_suishin_honbu/gold_post_project/index.html |title=ゴールドポストプロジェクト |website=内閣官房 オリンピック・パラリンピックレガシー推進室 |date= |accessdate=2022-06-09}}</ref>）。
+
+=== 趣味・好物 ===
+女性アイドルに造詣が深く、最初は現在の妻、里田まいや[[モーニング娘。]]等が所属している[[ハロー!プロジェクト]]のファンだった。その後、[[ももいろクローバーZ]]のライブへ足を運ぶようになり<ref>{{Cite web ja |url=https://ameblo.jp/tanaka-masahiro/entry-11712191686.html |title=「ももいろクローバーZ JAPAN TOUR 2013 “GOUNN"」 |website=田中将大オフィシャルブログ |author=田中将大 |date=2013-11-25 |accessdate=2013-11-27}}</ref>、メンバー全員が好きな状態である「箱推し」を公言している<ref>{{Cite tweet |user=t_masahiro18 |author=田中将大/MASAHIRO TANAKA |number=271943870386933760 |title=箱推しです。RT |date=2012-11-23 |accessdate=2021-01-30}}</ref>。テレビ番組や自身の冠番組（田中将大のオールナイトニッポンNYなど）で数多く共演。楽天イーグルス、ニューヨーク・ヤンキース、読売ジャイアンツ在籍時ともに、同グループの楽曲を登場曲として使用している（2010年・2011年の登場曲は[[FUNKY MONKEY BABYS]]の「[[あとひとつ]]」であったが、2012年以降は9回登板時のみに流れるようになった）。2014年以降は、田中への応援メッセージが詞に込められたオリジナル曲を毎年提供されてきており、2021年にはそれらを収録した、ももいろクローバーZのアルバム『[[田中将大 (アルバム)|田中将大]]』がリリースされた<ref>{{Cite web ja |url=https://www.momoclo.net/pub/pc/information/?id=6063 |title=メジャーリーグ・ニューヨーク・ヤンキースの田中将大投手へ贈った歴代応援歌を収録したNEW ALBUM『田中将大』が2021年2月24日（水）に発売決定！ |website=週末ヒロイン ももいろクローバーZ オフィシャルサイト |date=2020-12-22 |accessdate=2021-09-17}}</ref>。2026年の登場曲は、ももいろクローバーZの「SECOND ROUTE」<ref>{{Cite web|title=週末ヒロイン ももいろクローバーZ オフィシャルサイト|url=https://www.momoclo.net/|website=週末ヒロイン ももいろクローバーZ オフィシャルサイト|date=2026-05-28|access-date=2026-05-28|language=ja}}</ref> と発表され、ももいろクローバーZの登場曲採用は、楽天イーグルス時代の「走れ！」以来、通算16曲となる。
+
+[[ボウリング]]は平均スコア170、ベストスコアは216（2007年当時）。楽天時代、球団からは「故障防止のためプレーはシーズンオフに限ること」と言い渡されていた。楽天の公式サイトでは[[釣り]]も趣味となっており、[[テレビ東京]]系列の釣りに関連したテレビ番組に出演するほどである。[[ゴルフ]]も「趣味以上」と語っている。
+
+[[競馬]]ファンでもあり、2014年以降春・秋のGIシーズンになると、『[[東京スポーツ]]』紙上で[[日本中央競馬会|JRA]]のGIレースの予想を行うのが恒例となっている。2014年12月の[[第59回有馬記念]]では、同レース史上初となる公開枠順抽選会のスペシャルゲストに選ばれた<ref>{{Cite web ja |url=https://mdpr.jp/news/detail/1455968 |title=田中将大投手にどよめき 安田美沙子と一緒に歓喜 |website=モデルプレス |date=2014-12-25 |accessdate=2016-11-05}}</ref>。そこで知り合った[[武豊]]や[[北島三郎]]、[[ミルコ・デムーロ]]、[[藤田菜七子]]らとは親交があり、2016年6月には[[ベルモントステークス]]騎乗のため渡米していた武をヤンキースタジアムに招待している<ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/20160611/mlb16061105010001-n1.html |title=マー君、武豊と共闘誓った!ヤンキースタジアムで豪華2ショット |website=SANSPO.COM |publisher=産経デジタル |date=2016-06-11 |accessdate=2016-11-05 |archiveurl=https://web.archive.org/web/20160828161540/https://www.sanspo.com/baseball/news/20160611/mlb16061105010001-n1.html |archivedate=2016-08-28}}</ref>。また、ゲーム『[[ウマ娘 プリティーダービー]]』もサービス開始当初からプレイしており、自身のTwitterなどでその進捗を報告している<ref>{{Cite web ja |url=https://twitter.com/t_masahiro18/status/1383956771983609858 |title=2021年4月19日 10:33のツイート |website=Twitter |date= |accessdate=2021-09-17}}</ref><ref>{{Cite web ja |url=https://www.oricon.co.jp/news/2190921/full/ |title=田中将大『ウマ娘』熱中で話題、育成15人お披露目　Aランクだらけで「ウマーくん」「馬主」 |website=ORICON NEWS |date=2021-04-19 |accessdate=2021-09-17}}</ref>。
+
+好きな食べ物には[[桜えび]]がかかった[[たこ焼き]]・焼肉などがあるが、一番好きなのは「[[デミグラスソース]]の[[オムライス]]」だという。オムライスに関するエピソードとしては、2017年最初にインスタグラムに投稿した料理がオムライスであったこと、[[宮城球場|Kスタ]]でナイターに登板する際は、必ず昼食に妻・里田まいの作ったオムライスを食べてから球場入りしていたこと<ref name="sponichi20131212">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/12/12/kiji/K20131212007190750.html |title=マー君「食わず嫌い」でももクロと対決、無敗男の苦手な味は… |website=Sponichi Annex |publisher=スポーツニッポン |date=2013-12-12 |accessdate=2016-11-05}}</ref> などがあげられる。一方で嫌いな食べ物は[[ガスパチョ]]<ref>田中将大のオールナイトニッポンNY ～オールナイトニッポンPremium スペシャル ニューヨーク生活6年目の真実～ ニッポン放送 2019年1月3日</ref>。苦手な食べ物は生の[[トマト]]<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2018/12/08/0011887893.shtml |title=マー君はトマトが苦手？少年野球イベントに登場 |website=デイリースポーツ |date=2018-12-08 |accessdate=2021-04-17}}</ref><ref>{{Cite web ja |url=https://ameblo.jp/satodamai/entry-11347821079.html |title=ご飯 |website=里田まいオフィシャルブログ |date=2012-09-06 |accessdate=2021-04-17}}</ref>、[[カキフライ]]{{R|sponichi20131212}}。
+
+=== 野球以外の活動 ===
+[[2016年]]には、[[楽天]]本社で[[三木谷浩史]]と面会し、対談した。同年12月18日には、『[[サンデースポーツ]]』で[[浅田舞]]、[[一橋忠之]]、[[杉浦友紀]]らと共演。同年の大晦日には、[[TBS]]系列の番組『[[KYOKUGEN]]2016』に出演し、[[爆笑問題]]、前田健太らと共演した。
+
+[[2017年]]には、2月11日、18日に[[テレビ東京]]系列で放送された『[[THE フィッシング]]』で[[バスフィッシング・プロフェッショナル|バスプロ]]の[[清水盛三]]と共演した。その後、プライベートでも一緒に釣りをするほど仲良くなった。
+
+同年2月17日に[[TBSテレビ|TBS]]系列で放送された『[[A-Studio+|A-Studio]]』に出演し、[[笑福亭鶴瓶]]らと共演した。
+
+=== 他選手との親交 ===
+[[松井裕樹]]とは仲が良く、ファンから「兄弟」と呼ばれるほどである。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績}}
+|-
+|style="text-align:center;"|{{by2|2007}}
+|rowspan="7" style="text-align:center; white-space:nowrap;"|[[東北楽天ゴールデンイーグルス|楽天]]
+|28||'''28'''||4||1||0||11||7||0||0||.611||800||186.1||183||17||'''68'''||2||7||196||10||1||83||'''79'''||3.82||1.35
+|-
+|style="text-align:center;"|{{by2|2008}}
+|25||24||5||2||1||9||7||1||0||.563||726||172.2||171||9||54||3||2||159||6||0||71||67||3.49||1.30
+|-
+|style="text-align:center;"|{{by2|2009}}
+|25||24||6||3||0||15||6||1||0||.714||771||189.2||170||13||43||0||7||171||3||0||51||49||2.33||1.12
+|-
+|style="text-align:center;"|{{by2|2010}}
+|20||20||8||1||2||11||6||0||0||.647||643||155.0||159||9||32||1||5||119||1||0||47||43||2.50||1.23
+|-
+|style="text-align:center;"|{{by2|2011}}
+|27||27||'''14'''||'''6'''||'''4'''||'''19'''||5||0||0||'''.792'''||866||226.1||171||8||27||0||5||241||7||0||35||32||'''1.27'''||0.87
+|-
+|style="text-align:center;"|{{by2|2012}}
+|22||22||'''8'''||'''3'''||'''4'''||10||4||0||0||.714||696||173.0||160||4||19||0||2||'''169'''||4||0||45||36||1.87||1.03
+|-
+|style="text-align:center;"|{{by2|2013}}
+|28||27||8||2||1||'''24'''||0||1||0||{{Color|red|'''1.000'''}}||822||212.0||168||6||32||0||3||183||9||0||35||30||'''1.27'''||'''0.94'''
+|-
+|style="text-align:center;"|{{by2|2014}}
+|rowspan="7" style="text-align:center; white-space:nowrap;"|[[ニューヨーク・ヤンキース|NYY]]
+|20||20||3||1||1||13||5||0||0||.722||542||136.1||123||15||21||0||4||141||4||0||47||42||2.77||1.06
+|-
+|style="text-align:center;"|{{by2|2015}}
+|24||24||1||0||0||12||7||0||0||.632||609||154.0||126||25||27||0||1||139||4||0||66||60||3.51||0.99
+|-
+|style="text-align:center;"|{{by2|2016}}
+|31||31||0||0||0||14||4||0||0||.778||805||199.2||179||22||36||0||3||165||7||0||75||68||3.07||1.08
+|-
+|style="text-align:center;"|{{by2|2017}}
+|30||30||1||1||1||13||12||0||0||.520||752||178.1||180||35||41||1||7||194||7||0||100||94||4.74||1.24
+|-
+|style="text-align:center;"|{{by2|2018}}
+|27||27||1||'''1'''||0||12||6||0||0||.667||635||156.0||141||25||35||0||7||159||3||0||68||65||3.75||1.13
+|-
+|style="text-align:center;"|{{by2|2019}}
+|32||31||1||1||0||11||9||0||0||.550||759||182.0||186||28||40||0||2||149||7||0||95||90||4.45||1.24
+|-
+|style="text-align:center;"|{{by2|2020}}
+|10||10||0||0||0||3||3||0||0||.500||197||48.0||48||9||8||0||2||44||0||0||25||19||3.56||1.17
+|-
+|style="text-align:center;"|{{by2|2021}}
+|rowspan="4" style="text-align:center; white-space:nowrap;"|楽天
+|23||23||1||0||0||4||9||0||0||.308||624||155.2||131||17||29||0||5||126||6||1||54||52||3.01||1.03
+|-
+|style="text-align:center;"|{{by2|2022}}
+|25||25||1||1||0||9||'''12'''||0||0||.429||668||163.0||'''160'''||16||30||0||4||126||4||0||'''65'''||'''60'''||3.31||1.17
+|-
+|style="text-align:center;"|{{by2|2023}}
+|24||24||0||0||0||7||'''11'''||0||0||.389||600||139.1||156||'''15'''||38||0||5||81||5||0||'''79'''||'''76'''||4.91||1.39
+|-
+|style="text-align:center;"|{{by2|2024}}
+||1||1||0||0||0||0||1||0||0||.000||23||5.0||6||1||2||0||0||1||0||0||4||4||7.20||1.60
+|-
+|style="text-align:center;"|{{By2|2025}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[読売ジャイアンツ|巨人]]
+|10||10||0||0||0||3||4||0||0||.429||209||45.0||53||4||21||2||1||29||1||0||30||25||5.00||1.64
+|-
+|style="text-align:center;"|{{by2|2026}}
+||13||13||0||0||0||4||4||0||0||.500||295||68.1||74||3||23||4||0||49||0||0||32||26||3.42||1.42
+|-
+!colspan="2"|[[日本野球機構|NPB]]：13年
+|271||268||55||19||12||126||76||3||0||.624||7743||1891.1||1762||122||418||12||46||1650||56||2||631||579||2.76||1.15
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：7年
+|174||173||7||4||2||78||46||0||0||.629||4299||1054.1||983||159||208||1||26||991||32||0||476||438||3.74||1.13
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高、{{Color|red|'''赤太字'''}}は日本プロ野球における歴代最高
+
+=== 年度別投手（先発）成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!機<br /><br />構!!リ<br />｜<br />グ!!投手<br />タイトル数<br /><small>(※注1)</small> !!完<br /><br />投!!完<br /><br />封!!勝<br /><br />利!!勝<br /><br />率!!投<br />球<br />回!!奪<br />三<br />振!!防<br />御<br />率
+|-
+|style="text-align:center;"|'''2007'''||19||style="text-align:center; white-space:nowrap;" rowspan="7"|NPB||style="text-align:center; white-space:nowrap;" rowspan="7"|[[パシフィック・リーグ|パ・リーグ]]||0||6位||5位||6位||7位||4位||style="background:silver;"|2位
+| - 
+|-
+|style="text-align:center;"|'''2008'''||20||0
+||5位||style="background:silver;"|2位
+|8位|| - ||4位||style="background: #c96;"|3位
+| - 
+|-
+|style="text-align:center;"|'''2009'''||21||0||style="background: #c96;"|3位
+|style="background:silver;"|2位
+|style="background:silver;"|2位
+|style="background: #c96;"|3位
+|style="background:silver;"|2位
+|style="background: #c96;"|3位
+|style="background: #c96;"|3位
+|-
+|style="text-align:center;"|'''2010'''||22||0||style="background:silver;"|2位
+|4位||6位||4位|| -||9位
+|style="background: #c96;"|3位
+|-
+|style="text-align:center;"|'''2011'''||style="background:gold;"|23||style="background:gold;"|3||style="background:gold;"|1位
+|style="background:gold;"|1位
+|style="background:gold;"|1位
+|style="background:gold;"|1位
+|style="background:silver;"|2位
+|style="background:silver;"|2位
+|style="background:gold;"|1位
+|-
+|style="text-align:center;"|'''2012'''||24||style="background:gold;"|1||style="background:gold;"|1位
+|style="background:gold;"|1位
+|6位||style="background: #c96;"|3位
+|6位| 10位
+|style="background:gold;"|1位
+|style="background:silver;"|2位
+|-
+|style="background:gold;"|'''2013'''||style="background:gold;"|25||style="background:gold;"|3||style="background:silver;"|2位
+|style="background:silver;"|2位
+|style="background:gold;"|1位
+|style="background:gold;"|1位
+|style="background:silver;"|2位
+|style="background:silver;"|2位
+|style="background:gold;"|1位
+|-
+|style="text-align:center;"|2014||26||style="text-align:center; white-space:nowrap;" rowspan="7"|MLB||style="text-align:center; white-space:nowrap;" rowspan="7"|[[アメリカン・リーグ|ア・リーグ]]||0||style="background:silver;"|2位||style="background: #c96;"|3位
+| - || - || -|| - || - 
+|-
+|style="text-align:center;"|2015||27||0||4位|| - ||8位|| - || - || - || - |-
+|-
+|style="text-align:center;"|'''2016'''||28||0|| - || - ||7位|| - ||10位|| - |-
+|style="background: #c96;"|3位
+|-
+|style="text-align:center;"|'''2017'''||29||0||style="background: #c96;"|3位
+|style="background:silver;"|2位
+|6位|| 7位 || 10位 ||8位||-
+|-
+|style="text-align:center;"|2018||30||0||style="background:silver;"|2位
+|style="background:gold;"|1位
+| 7位 || 6位 || - || - || - |-
+|-
+|style="text-align:center;"|'''2019'''||31||0||style="background: #c96;"|3位
+|style="background:silver;"|2位
+| 9位 || - || 9位 || - || - |-
+|-
+|style="text-align:center;"|2020||32||0|| - || - || - || - || - || - || - |-
+|-
+|style="text-align:center;"|'''2021'''||33||style="text-align:center; white-space:nowrap;" rowspan="6"|NPB||rowspan="4"|パ・リーグ||0||6位|| - || - || - ||6位|| - ||5位
+|-
+|style="text-align:center;"|'''2022'''||34||0||10位||5位|| - ||8位||style="background: #c96;"|3位||7位||8位
+|-
+|style="text-align:center;"|2023||35||0|| - || - || - || - ||10位|| - || - 
+|-
+|style="text-align:center;"|2024||36||0|| - || - || - || - || - || - || -
+|-
+| style="text-align: center;" |2025||37||style="text-align:center; white-space:nowrap;" rowspan="4"|[[セ・リーグ]]||0|| - || - || - || - || - || - || -
+|-
+|style="text-align:center;"|2026||38||0|| - || - || - || - || - || - || -
+|}
+* - は10位未満（防御率における規定投球回未達も - と表記）
+* '''太字'''は規定投球回到達年度、年度背景色金色は[[最優秀選手 (日本プロ野球)|最優秀選手賞（MVP）]]受賞年度、年齢背景色金色は[[沢村栄治賞]]受賞年齢
+* [[セントラル・リーグ個人タイトル獲得者一覧|タイトル]]数の背景色金色はタイトル獲得、（注1）[[日本野球機構|NPB]]で[[投手]][[パシフィック・リーグ個人タイトル獲得者一覧|タイトル]]として個人表彰の対象となるのは、[[最多勝利 (日本プロ野球)|最多勝利]]、[[最優秀防御率 (日本プロ野球)|最優秀防御率]]、[[最多奪三振 (日本プロ野球)|最多奪三振]]、[[勝率第一位投手|最高勝率]]の4つである。
+
+=== オリンピックでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!代<br /><br />表!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center; white-space:nowrap;"|[[2008年北京オリンピック|2008]]
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||0||0||0||0||27||7.0||3||0||3||0||0||9||0||0||0||0||0.00
+|-
+|style="text-align:center; white-space:nowrap;"|[[2020年東京オリンピック|2021]]
+|1||1||0||0||0||18||3.2||6||0||1||0||1||6||0||0||3||3||7.36
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center; white-space:nowrap;"|[[2009 ワールド・ベースボール・クラシック|2009]]
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|4||0||0||0||0||11||2.1||3||1||0||0||0||5||0||0||1||1||3.86
+|-
+|style="text-align:center;"|[[2013 ワールド・ベースボール・クラシック|2013]]
+|4||1||0||0||0||29||7.0||10||0||0||0||0||12||0||0||3||2||2.57
+|}
+
+=== MLBポストシーズン投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!球<br /><br />団!!style="width:6%;"|[[ポストシーズン|シ<br />リ<br />｜<br />ズ]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!ホ<br />｜<br />ル<br />ド!!勝<br /><br />率!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率!!W<br />H<br />I<br />P
+|-
+|rowspan="1" style="text-align:center;"|{{by2|2015}}
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[ニューヨーク・ヤンキース|NYY]]
+|style="text-align:center;"|[[:en:2015 American League Wild Card Game|ALWC]]
+|1||1||0||1||0||0||.000||21||5.0||4||2||3||0||0||3||0||0||2||2||3.60||1.40
+|-
+|rowspan="2" style="text-align:center;"|{{by2|2017}}
+|style="text-align:center;"|[[:en:2017 American League Division Series|ALDS]]
+|1||1||1||0||0||0||1.000||23||7.0||3||0||1||0||0||7||0||0||0||0||0.00||0.57
+|-
+|style="text-align:center;"|[[2017年のアメリカンリーグチャンピオンシップシリーズ|ALCS]]
+|2||2||1||1||0||0||.500||49||13.0||7||0||2||0||0||11||2||0||2||2||1.38||0.69
+|-
+|rowspan="1" style="text-align:center;"|{{by2|2018}}
+|style="text-align:center;"|[[2018年のアメリカンリーグディビジョンシリーズ|ALDS]]
+|1||1||1||0||0||0||1.000||19||5.0||3||1||1||0||0||4||0||0||1||1||1.80||0.80
+|-
+|rowspan="2" style="text-align:center;"|{{by2|2019}}
+|style="text-align:center;"|[[2019年のアメリカンリーグディビジョンシリーズ|ALDS]]
+|1||1||1||0||0||0||1.000||19||5.0||3||0||1||0||1||7||0||0||1||1||1.80||0.80
+|-
+|style="text-align:center;"|[[2019年のアメリカンリーグチャンピオンシップシリーズ|ALCS]]
+|2||2||1||1||0||0||.500||40||11.0||5||1||3||0||0||5||0||0||4||3||2.45||0.73
+|-
+|rowspan="2" style="text-align:center;"|{{by2|2020}}
+|style="text-align:center;"|[[:en:2020 American League Wild Card Game|ALWC]]
+|1||1||0||0||0||0||.000||20||4.0||5||0||3||0||0||3||0||0||6||6||13.50||2.00
+|-
+|style="text-align:center;"|[[2020年のアメリカンリーグディビジョンシリーズ|ALDS]]
+|1||1||0||1||0||0||.000||21||4.0||8||2||1||0||0||4||0||0||5||5||11.25||2.25
+|-
+!colspan="3"|出場：5回
+|10||10||5||4||0||0||.556||212||54.0||38||6||15||0||1||44||2||0||21||20||3.33||0.98
+|}
+* 2026年度シーズン終了時
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手|投手（P）]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2007
+|rowspan="7" style="text-align:center; white-space:nowrap;"|楽天
+|28||5||32||1||1||.974
+|-
+|style="text-align:center;"|2008
+|25||5||28||2||2||.943
+|-
+|style="text-align:center;"|2009
+|25||9||31||2||0||.952
+|-
+|style="text-align:center;"|2010
+|20||6||28||0||2||'''1.000'''
+|-
+|style="text-align:center;"|'''2011'''
+|27||16||43||2||2||.967
+|-
+|style="text-align:center;"|'''2012'''
+|22||13||41||1||4||.982
+|-
+|style="text-align:center;"|'''2013'''
+|28||14||40||0||4||'''1.000'''
+|-
+|style="text-align:center;"|2014
+|rowspan="7" style="text-align:center; white-space:nowrap;"|NYY
+|20||12||14||0||1||1.000
+|-
+|style="text-align:center;"|2015
+|24||11||19||0||2||1.000
+|-
+|style="text-align:center;"|2016
+|31||11||30||1||1||.975
+|-
+|style="text-align:center;"|2017
+|30||8||22||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2018
+|27||14||24||1||4||.974
+|-
+|style="text-align:center;"|2019
+|32||9||18||2||3||.931
+|-
+|style="text-align:center;"|2020
+|10||3||7||0||0||1.000
+|-
+|style="text-align:center;"|2021
+|rowspan="4" style="text-align:center; white-space:nowrap;"|楽天
+|23||17||27||1||1||.978
+|-
+|style="text-align:center;"|2022
+|25||5||24||0||2||'''1.000'''
+|-
+|style="text-align:center;"|2023
+|24||6||22||0||4||1.000
+|-
+|style="text-align:center;"|2024
+|1||1||1||0||0||1.000
+|-
+| style="text-align: center;" |2025
+|rowspan="2" style="text-align: center;" |巨人
+|10||1||5||0||0||1.000
+|-
+|style="text-align:center;"|2026
+|13||0||9||1||0||.900
+|-
+!colspan="2"|NPB
+|271||98||331||10||22||.977
+|-
+!colspan="2"|MLB
+|174||85||134||4||12||.981
+|}
+* 2026年度シーズン終了時
+* NPB時代の'''太字年'''は[[ゴールデングラブ賞]]受賞
+
+=== タイトル ===
+; NPB
+* [[最多勝利 (日本プロ野球)|最多勝利]]：2回（2011年、2013年）
+* [[最優秀防御率 (日本プロ野球)|最優秀防御率]]：2回（2011年、2013年）
+* [[最多奪三振 (日本プロ野球)|最多奪三振]]：1回（2012年）
+* [[勝率第一位投手|最高勝率]]：2回（2011年、2013年）{{refnest|group=注|2011年は最優秀投手として表彰}}
+
+=== 表彰 ===
+; NPB
+* [[沢村栄治賞]]：2回（2011年、2013年）
+* [[最優秀選手 (日本プロ野球)|最優秀選手]]：1回（2013年）
+* [[最優秀新人 (日本プロ野球)|新人王]]（2007年）
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（投手部門：2011年、2013年）
+* [[ゴールデングラブ賞]]：3回（投手部門：2011年 - 2013年）
+* コミッショナー特別表彰（2013年）{{refnest|group=注|シーズン24連勝のプロ野球記録}}
+* [[正力松太郎賞]]：1回（2013年）{{refnest|group=注|特別賞、選手として表彰}}
+* [[月間MVP (日本プロ野球)|月間MVP]]：12回（投手部門：2009年4月・8月、2010年5月、2011年6月・7月・10月、2012年6月、2013年5月・6月・7月・8月・9月） ※歴代最多
+* [[クライマックスシリーズ]]MVP（2013年）
+* [[最優秀バッテリー賞]]：2回（2011年 捕手：[[嶋基宏]]、2013年 捕手：嶋基宏）
+* [[最優秀新人 (日本プロ野球)|2007ゴールデン・ルーキー賞]]（2007年）
+* [[最優秀投手]]：1回（2011年）
+* [[日本選手権シリーズ|日本シリーズ]]優秀選手賞（2013年）
+* 日本シリーズ みんなで選ぶコナミ賞（2013年）
+* [[セ・パ交流戦]] 日本生命賞：1回（2013年）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞（{{NPBオールスター|2013年}}第1戦）
+* [[「ジョージア魂」賞]]年間大賞：2回（2011年、2013年）
+* 「ジョージア魂」賞：3回（2011年度第11回、2012年度第11回、2013年度第9回）
+; MLB
+* [[ピッチャー・オブ・ザ・マンス|月間MVP]]：1回（投手部門：2014年5月）
+* {{仮リンク|Topps ルーキーオールスターチーム|en|Topps All-Star Rookie Team}}（右投手部門：2014年）{{refnest|group=注|通称「新人ベストナイン」。選出対象となる新人扱い選手を両リーグ統一した中で、各守備位置ごとに各球団監督の投票により選出される（例えば[[シルバースラッガー賞]]のように各リーグごとに選出されるのではない）。[[投手]]部門には2009年まで「右投手」「左投手」の2部門があり、2010年以降は「リリーフ投手」が追加されて基本3部門がある。}}
+; その他
+* [[宮城県]]民栄誉賞（2013年）
+* [[兵庫県]]スポーツ優秀選手特別賞：1回（2013年）<ref>{{Cite web ja |url=https://web.pref.hyogo.lg.jp/kk02/documents/sports.pdf |title=スポーツ優秀選手特別賞 受賞者一覧 |format=PDF |website=「誉」賞・スポーツ優秀選手特別賞 |publisher=兵庫県 |date= |accessdate=2017-12-04}}</ref>
+* [[伊丹市]]民栄誉賞（2013年、2021年）<ref>{{Cite web ja |url=http://www.asahi.com/articles/TKY201311240036.html |title=楽天・田中投手に市民栄誉賞　出身地の兵庫県伊丹市 |website=朝日新聞デジタル |publisher=朝日新聞社 |date=2013-11-24 |accessdate=2017-12-04 |archiveurl=https://web.archive.org/web/20131124113105/http://www.asahi.com/articles/TKY201311240036.html |archivedate=2013-11-24}}</ref>
+* [[毎日スポーツ人賞]]グランプリ（2013年）
+* [[報知プロスポーツ大賞]]（2013年）
+* 眠り of the year（2013年）
+* [[日本プロスポーツ大賞]]
+** 大賞（2013年）
+** 功労賞（2013年）
+** 新人賞（2007年）
+* [[ベストジーニスト]] グローバル特別敢闘賞（2014年）
+* [[幸手市#町おこし|ハッピーハンド]]（2013年）<ref>{{Cite web ja |url=https://www.satte-k.com/kanko/happy/ |title=歴史と観光「ハッピーハンド」 |website=幸手市観光協会 |date= |accessdate=2017-09-13}}</ref>
+* 日本自然保護大賞（2020年）
+
+=== 記録 ===
+{{スポーツ選手の出典明記|記録|date=2013-08-12|section=1}}
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発：2007年3月29日、対[[福岡ソフトバンクホークス]]3回戦（[[福岡ドーム|福岡Yahoo! JAPANドーム]]）、1回2/3を6失点{{R|nikkansports20120630}}<ref>{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/2381.html |title=田中将大選手【1000投球回】連盟表彰式 |website=東北楽天ゴールデンイーグルス |date=2012-07-28 |accessdate=2022-05-03}}</ref>
+* 初奪三振：同上、1回裏に[[多村仁志|多村仁]]から空振り三振{{R|nikkansports20120819}}
+* 初勝利・初完投勝利：2007年4月18日、対福岡ソフトバンクホークス5回戦（[[宮城球場|フルキャストスタジアム宮城]]）、9回2失点
+* 初完封勝利：2007年6月13日、対[[中日ドラゴンズ]]3回戦（フルキャストスタジアム宮城） ※高卒新人史上15人目
+* 初セーブ：2008年6月22日、対[[広島東洋カープ]]3回戦（[[広島市民球場 (初代)|広島市民球場]]）、7回裏に2番手で救援登板・完了、3回無失点
+;; 打撃記録
+* 初打席：2007年5月30日、対[[中日ドラゴンズ]]1回戦（[[浜松球場]]）、2回表に[[朝倉健太]]から投前犠打
+* 初打点：2008年5月25日、対[[東京ヤクルトスワローズ]]1回戦（[[明治神宮野球場]]）、6回表に[[鎌田祐哉]]から遊撃ゴロの間に記録
+* 初安打：2009年6月18日、対広島東洋カープ4回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、3回表に[[大竹寛]]から中前安打
+; 節目の記録
+* 1000投球回：2012年6月29日、対福岡ソフトバンクホークス9回戦（日本製紙クリネックススタジアム宮城）、4回表に[[ウィリー・モー・ペーニャ]]を三振 ※史上327人目<ref name="nikkansports20120630">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120630-975332.html |title=マー君復活今季初完封！もう70勝 |website=日刊スポーツ |date=2012-06-30 |accessdate=2022-05-03}}</ref>
+* 1000奪三振：2012年8月19日、対[[埼玉西武ライオンズ]]16回戦（[[西武ドーム]]）、5回裏に[[栗山巧]]から空振り三振で達成 ※史上131人目<ref name="nikkansports20120819">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20120819-1003290.html |title=【楽天】マー1000奪三振！史上６番目 |website=日刊スポーツ |date=2012-08-19 |accessdate=2022-05-03}}</ref>
+* 100勝：2021年4月24日、対埼玉西武ライオンズ5回戦（[[宮城球場|楽天生命パーク宮城]]）、6回1失点 ※史上139人目、177試合での到達は歴代2位の早さ<ref>{{Cite web ja |url=https://npb.jp/history/alltime/milestones_win_100.html |title=100勝利 |website=NPB.jp 日本野球機構 |date= |accessdate=2021-04-26}}</ref>
+* 1500投球回：2022年5月3日、対[[北海道日本ハムファイターズ]]7回戦（[[札幌ドーム]]）、1回裏に[[中島卓也 (野球)|中島卓也]]を二ゴロ ※史上181人目、球団史上初<ref>{{Cite web ja |url=https://hochi.news/articles/20220503-OHT1T51066.html?page=1 |title=【楽天】田中将大、球団史上初通算１５００投球回達成 |website=スポーツ報知 |date=2022-05-03 |accessdate=2022-05-03}}</ref>
+* 1500奪三振：2023年4月6日、対埼玉西武ライオンズ3回戦（楽天モバイルパーク宮城）、6回表に[[山川穂高]]から空振り三振 ※史上59人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/06/kiji/20230406s00001173374000c.html |title=田中将大がNPB1500奪三振達成　6回に西武・山川から　NPB1位は金田正一、日米1位は野茂英雄 |website=スポーツニッポン |date=2023-04-06 |accessdate=2023-04-06}}</ref>
+; その他の記録
+* 1試合18奪三振：2011年8月27日、対福岡ソフトバンクホークス20回戦（日本製紙クリネックススタジアム宮城） ※歴代3位タイ<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2022/04/17/19_1/ |title=なぜ佐々木朗希は「投げづらい」球場で完全試合をできたのか。19奪三振記録保持者の野田浩司が解説 |website=web Sportiva |date=2022-04-17 |accessdate=2022-05-03}}</ref>
+* シーズン2度の1試合15奪三振以上：2011年 ※史上3人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/08/28/kiji/K20110828001500050.html |title=凄すぎ！マー様　１８Ｋで軽～く首位完封　楽天７連勝 |website=スポーツニッポン |date=2011-08-28 |accessdate=2022-05-03}}</ref>
+* 延長戦無四球完封勝利：2012年8月26日、対北海道日本ハムファイターズ21回戦（延長10回 日本製紙クリネックススタジアム宮城） ※パ・リーグでは1971年6月24日の[[高橋直樹 (野球)|高橋直樹]]（[[北海道日本ハムファイターズ|東映]]）以来41年ぶり<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120827-1007034.html |title=マー君待ってました！完封で44日ぶり７勝 |website=日刊スポーツ |date=2012-08-27 |accessdate=2022-05-03}}</ref>
+* 高卒1年目から7年連続完封勝利 ※史上5人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/06/17/kiji/K20130617006029780.html |title=マー君７年連続完封勝利　甲子園Ｖ腕との投げ合いは７勝目 |website=スポーツニッポン |date=2013-06-17 |accessdate=2022-05-03}}</ref>
+* 28連勝：2012年8月26日 - 2013年10月8日 ※史上最長、ギネス世界記録認定<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202204030000082.html |title=【データ】山本由伸17連勝　最長記録は田中将大の28連勝 |website=日刊スポーツ |date=2022-04-03 |accessdate=2022-05-03}}</ref>
+* 開幕から24連勝：2013年4月2日 - 2013年10月8日 ※史上最長、ギネス世界記録認定<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202101290000073.html |title=13年にプロ野球新記録の開幕24連勝／マー君メモ |website=日刊スポーツ |date=2021-01-29 |accessdate=2022-05-03}}</ref>
+* シーズン24連勝：同上 ※史上最長
+* 先発登板機会17連勝：2013年6月9日 - 2013年10月8日 ※日本プロ野球記録
+* 登板機会15連勝：2013年6月9日 - 2013年9月21日 ※日本プロ野球タイ記録
+* シーズン勝率1.000：2013年 ※史上4人目、2リーグ制以降では[[間柴茂有]]以来2人目、20勝以上を挙げての記録は史上初<ref>{{Cite web ja |url=https://www.rakuteneagles.jp/news/detail/3570.html |title=田中将大が「24勝0敗」の「無敗神話」で今季フィニッシュ！ |website=東北楽天ゴールデンイーグルス |date=2013-10-08 |accessdate=2022-05-03}}</ref>
+* シーズン無敗での最多勝：2013年 ※史上初<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131014-1203938.html |title=マー君投手３冠、史上初の最多勝無敗 |website=日刊スポーツ |date=2013-10-14 |accessdate=2022-05-03}}</ref>
+* シーズン24勝：2013年 ※楽天球団記録
+* クライマックスシリーズ3連勝（2013年現在） ※CSタイ記録{{R|sponichi20131018}}
+* クライマックスシリーズ3試合連続完投勝利（2013年現在、CS初登板から） ※CS記録{{R|sponichi20131018}}
+* 日本シリーズ楽天球団初勝利：2013年第2戦、対[[読売ジャイアンツ]]戦（Kスタ宮城）、9回1失点で完投勝利{{R|npb20131027}}
+* 日本シリーズ毎回奪三振：同上、12奪三振、史上3人目
+* 日本シリーズ2桁奪三振：同上、史上18人目20度目
+* 通算[[K/BB]]：4.50（生涯1000イニング以上投げた投手の中では日本プロ野球歴代3位）{{R|baseballchannel20141212}}
+* ポストシーズンを含め30連勝：2012年8月26日 - 2013年10月27日（シーズン公式戦:28、CS:1、日本シリーズ:1） ※ギネス世界記録認定
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：7回（{{NPBオールスター|2007年|2008年|2009年|2011年|2012年|2013年|2023年}}）※{{NPBオールスター|2021年}}も選出されたが、体調不良のため欠場<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107170000413.html |title=楽天田中将大と浅村栄斗がオールスター第２戦を欠場　日本ハム近藤健介も |website=日刊スポーツ |date=2021-07-17 |accessdate=2023-11-10}}</ref>
+* [[開幕投手]]：2回（2012年、2023年）
+
+==== MLB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板・初勝利・初先発勝利：2014年4月4日、対[[トロント・ブルージェイズ]]戦（[[ロジャースセンター]]）、7回3失点（自責点2）
+* 初奪三振：同上、1回裏に[[ホセ・バティスタ (外野手)|ホセ・バティスタ]]から見逃し三振
+* 初完投・初完封勝利：2014年5月14日、対[[ニューヨーク・メッツ]]戦（[[シティ・フィールド]]） ※日本人投手として史上7人目
+;; 打撃記録
+* 初安打：同上、9回表に[[ホセ・バルベルデ]]から中前安打
+; 節目の記録
+* 1000投球回：2019年9月19日、対[[ロサンゼルス・エンゼルス]]戦（[[ヤンキー・スタジアム]]） ※日本人投手5人目<ref>{{Cite web ja |url=https://web.archive.org/web/20220503081341/https://www.sanspo.com/article/20190921-AJMMSIWRQBIUZFSO5PHE75AOVM/link-39Y84Z8XPH75D9MMAT67W11N8C/ |title=マー君、日本投手５人目１０００投球回 |website=サンケイスポーツ |date=2019-09-21 |accessdate=2022-05-03}}</ref>
+; その他の記録
+* 6年連続2桁勝利：2014年 - 2019年 ※日本人投手史上初
+* [[開幕投手]]：4回（2015 - 2017年、2019年） ※日本人投手最多、3年連続は日本人初
+* [[MLBオールスターゲーム]]選出：2回（{{MLBオールスター|2014年|2019年}}）
+
+==== NPB/MLB通算 ====
+; 節目の記録
+* 100勝：2014年4月4日、対[[トロント・ブルージェイズ]]戦（NPB:99、MLB:1）
+* 1500奪三振：2015年9月8日、対ボルチモア・オリオールズ戦、5回表に[[ジミー・パラデス]]から空振り三振（NPB:1238、MLB:262）
+* 150勝：2017年9月14日、対[[ボルチモア・オリオールズ]]戦（NPB:99、MLB:51）
+* 2000奪三振：2018年8月28日、対[[シカゴ・ホワイトソックス]]戦、1回表に[[アビサイル・ガルシア]]から空振り三振（NPB:1238、MLB:762）
+* 2500投球回：2021年10月3日、対[[千葉ロッテマリーンズ]]23回戦（楽天生命パーク宮城）、4回表二死目に[[アデイニー・エチェバリア]]から二直（NPB:1445.2、MLB:1054.1）<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/10/03/kiji/20211003s00001173283000c.html |title=楽天・田中将　日米通算2500回投球回達成 |website=スポーツニッポン |date=2021-10-03 |accessdate=2021-10-03}}</ref>
+* 2500奪三振：2023年4月21日、対北海道日本ハムファイターズ4回戦（楽天モバイルパーク宮城）、4回表二死目に[[アリスメンディ・アルカンタラ]]から空振り三振（NPB：1509、MLB：991）<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/676668 |title=田中将大が日米通算2500奪三振を達成　2007年からNPBで1509、メジャーで991【楽天】 |website=中日スポーツ |date=2023-04-21 |accessdate=2023-04-21}}</ref>
+* 200勝：2025年9月30日、対中日ドラゴンズ24回戦（東京ドーム、NPB:122、MLB:78）※史上4人目{{Efn2|[[野茂英雄]]、[[黒田博樹]]、[[ダルビッシュ有]]が達成している。}}、432試合登板での達成は史上最速<ref>{{Cite news ja |title=巨人・田中将大、日米通算200勝達成！　〝あとひとつ〟から4度目の正直…今季ラストチャンスでついに！ |newspaper=サンケイスポーツ |date=2025-10-01 |url=https://www.sanspo.com/article/20251001-A4SMHGOISZPSPANCH3UEALNYVY/ |accessdate=2025-10-01}}</ref><ref>{{Cite web |title=希少化する200勝投手「達成は難しくなっている」 分業制とデータ化が変えたエース像 |url=https://www.sankei.com/article/20251001-MHWGTRLWOZIMVGXQEJKZNWGBSU/ |website=産経新聞：産経ニュース |date=2025-10-01 |access-date=2025-10-04 |language=ja |first=川峯 |last=千尋}}</ref>
+; その他の記録
+* レギュラーシーズン34連勝：2012年8月26日 - 2014年5月20日（NPB:28、MLB:6）<ref>{{Cite web ja |url=https://www.sanspo.com/article/20140522-QVUEJOABSVJQLORBYZVY6FJFKM/ |title=マー君、４４試合ぶり負けた…日米３４連勝でストップ |website=サンケイスポーツ |date=2014-05-22 |accessdate=2022-05-03}}</ref>
+
+=== 背番号 ===
+* '''18'''（2007年{{R|rakuteneagles20061102}} - 2013年、2021年{{R|rakuteneagles20210128}} - 2024年、[[2020年東京オリンピックの野球競技|2020年東京オリンピック]]）
+* '''19'''（2014年{{R|sponichi20140125}} - 2020年）
+* '''15'''（[[2008年北京オリンピックの野球競技|2008年北京オリンピック]]、[[2009 ワールド・ベースボール・クラシック|2009年WBC]]）
+* '''17'''（[[2013 ワールド・ベースボール・クラシック|2013年WBC]]）
+* '''11'''（2025年{{R|nikkansports20241225}} - ）
+
+=== 代表歴 ===
+* [[第6回AAAアジア野球選手権大会日本代表|2005年AAAアジア野球選手権大会日本代表]]
+* [[日米親善高校野球大会#2006年（3勝1敗1分）|2006年日米親善高校野球大会]]
+* [[2008年北京オリンピックの野球競技・日本代表|2008年オリンピック野球日本代表]]
+* [[2009 ワールド・ベースボール・クラシック 日本代表]]
+* [[2013 ワールド・ベースボール・クラシック 日本代表]]
+* [[2020年東京オリンピックの野球競技・日本代表|2020年オリンピック野球日本代表]]
+
+== 関連情報 ==
+<!--「関連情報」節は、「プロジェクト:野球選手/テンプレート」に基づき作成した節です。-->
+=== 出演 ===
+==== テレビ番組 ====
+<!-- 単発のゲスト出演は原則不要。極力本人を主題とした番組またはレギュラー番組のみ記述をお願いします。芸能人とは異なる人物ですが、「プロジェクト:芸能人」も参考にしていただくようお願いします。 -->
+* [[スポーツ大陸]]（2008年4月11日、[[NHK衛星第1テレビジョン|NHK BS1]]） - 「進化する歳〜楽天イーグルス 田中将大」
+* [[バース・デイ]]（[[TBSテレビ|TBS]]）
+** 2008年5月8日 - 「田中将大19歳の素顔・そして2年目の進化」
+** 2008年11月27日 - 「田中将大 2年目の進化」
+** 2013年11月2日 - 「VOL.397STORY 負けない男…田中将大25歳〜日本シリーズ激闘大偉業の真実」
+* [[情熱大陸]]（2009年2月15日、TBS） - [[MBS|毎日放送]]制作の人間密着ドキュメンタリー番組。
+* 田中将大の一本道 〜熱きアスリートたちの想い〜（2010年1月31日、[[東北放送]]） - [[上田桃子]]との対談がメインのドキュメンタリー番組。
+* おしえて田中将大選手!（2013年1月1日、[[NHK総合テレビジョン|NHK総合]]） - 一流アスリートがビデオレターで送られてきた子どもたちの質問に答える「おしえて」シリーズ。
+* [[アスリートの魂]]（2013年11月13日、[[NHK BS1]]） - 「日本一への3419球 楽天 田中将大」 スポーツドキュメンタリー番組。
+* 今夜解禁!石橋貴明のスポーツ伝説…光と影（2014年4月6日、TBS） - [[石橋貴明]]がスポーツ史に隠された真実を自ら取材するスポーツドキュメンタリー番組。
+* “試練” 田中将大 大リーグ挑戦の軌跡（2014年12月27日、NHK BS1）
+* [[ボクらの時代]]（2013年1月27日、[[フジテレビジョン|フジテレビ]]） -'''田中将大'''×[[坂本勇人]]×[[澤村拓一]]対談。
+* [[報道ステーション]]（2014年12月23日・24日、[[テレビ朝日]]） - 「[[ダルビッシュ有|ダルビッシュ]]×'''田中将大'''×[[工藤公康]]スペシャル対談」
+* [[S☆1]]（TBS）
+** 2013年7月15日 - 田中将大特集。（開幕12連勝、田中将大が勝ち続けられる理由と究極の目標）
+** 2013年12月22日 - 田中将大 緊急生出演!
+** 2014年10月12日 - 超独占!田中将大生出演SP!
+** 2014年11月12日 - [[田中裕二 (お笑い芸人)|田中裕二]]とともに、GI予想対決10番勝負。
+** 2015年12月20日 - 田中将大の2015年を振り返る。
+** 2016年9月19日 - 同学年ライバル 豪華競演 シーズン中に秘話連発SP（[[前田健太]]と対談）
+** 2016年10月3日 - 第2弾 田中将大×前田健太 同学年対談
+* [[NHK紅白歌合戦]]（NHK総合・[[NHKラジオ第1放送|ラジオ第1]]）
+** [[第61回NHK紅白歌合戦|第61回]]（2010年12月31日） - [[北島三郎]]とともに白組[[FUNKY MONKEY BΛBY'S|FUNKY MONKEY BABYS]]の応援。
+** [[第62回NHK紅白歌合戦|第62回]]（2011年12月31日） - ゲスト審査員。
+** [[第64回NHK紅白歌合戦|第64回]]（2013年12月31日） - ゲスト審査員。
+** [[第65回NHK紅白歌合戦|第65回]]（2014年12月31日） - [[ももいろクローバーZ]]の応援。
+* [[僕らの音楽 Our Music]]（2013年11月29日、フジテレビ）ももいろクローバーZ対談コーナーでゲスト出演。
+* [[メレンゲの気持ち]]（2009年1月24日、[[日本テレビ放送網|日本テレビ]]） - [[岩隈久志]]とともに出演。楽天のエース岩隈久志&田中将大の私生活を見せちゃいます。
+* 性格ミエル研究所【絶対結婚したくない男と女は誰だ!?】（2014年12月26日、フジテレビ） - メジャーリーガー 田中将大 ディグラム診断
+* [[World Baseballエンタテイメント たまッチ!#2014年|たまッチ!PRESENTS プロ野球珍プレー好プレー大賞2014 みの復活!対決“伝説珍vs最新珍”32年間の珍TOP20一挙公開SP]]（2014年12月31日、フジテレビ）
+* ちえゴルフ!（2011年1月2日、[[テレビ東京]]） - [[有村智恵]]がマー君軍団とガチンコゴルフ対決
+* 石川遼への挑戦状 2013新春ゴルフSP（2013年1月1日、[[テレビ東京]]） - [[石川遼]]とゴルフ対決。
+* [[夢対決!とんねるずのスポーツ王は俺だ!スペシャル]]（テレビ朝日）
+** 2014年12月27日 - リアル野球BANに出演。
+** 2015年1月2日 - リアル野球BANに出演。
+* [[炎の体育会TV]]（TBS）
+** 2012年12月8日 - ストラックアウトのコーナーに出演。
+** 2013年2月9日 - 総勢20名の日本代表が大集結SP（ストラックアウトのコーナーに出演）
+** 2013年2月24日 - 侍ジャパン 3連覇へ!WBC直前 ストラックアウトSP
+** 2013年8月31日 - 楽天・田中将大&元巨人・桑田真澄★参戦SP（ストラックアウトのコーナーに出演）
+** 2015年1月17日 - ゴルフ対決のコーナーに出演。
+** 2019年12月21日 - ゴルフ対決のコーナーに出演。
+** 2021年2月20日 - ゴルフ対決のコーナーに出演。
+** 2021年6月26日 - [[フワちゃん]]とスポーツ名門校でサプライズエール。
+* [[KYOKUGEN]]（TBS）
+** 2012年12月31日 - 楽天の田中将大が「銭形平次」のように悪党の腕にボールを当てて、悪党を懲らしめる挑戦。
+** 2013年12月31日 - ストラックアウトのコーナーに出演。コーナーサプライズ企画で「日本最後の1球」を投げた。受けたのは恩師・[[野村克也]]。
+** 2014年12月31日 - ストラックアウトのコーナーに出演。[[前田健太]]とストラックアウトでコントロール対決。
+** 2015年12月31日 - ゲスト出演。
+** 2016年12月31日 - 田中将大 VS 前田健太 ストラックアウトとオセロを融合したゲームでコントロール対決
+* [[プロ野球オールスタースポーツフェスティバル]]（[[読売テレビ放送|読売テレビ]]）
+** 2008年1月5日 - [[山﨑武司]]、[[草野大輔]]とともに出演。
+** 2009年1月4日 - 番組内企画で田中が伊丹市の母校（小学校）を訪問。小学校時の恩師と再会。
+** 2010年1月10日 - [[岩隈久志]]、[[永井怜]]とともに出演。
+** 2011年1月9日 - [[鉄平 (野球)|鉄平]]、[[聖澤諒]]とともに出演。
+** 2012年1月8日 - [[塩見貴洋]]、[[嶋基宏]]とともに出演。
+** 2013年1月6日 - [[釜田佳直]]、嶋基宏とともに出演。優勝し賞金100万円を獲得した。
+* [[A-Studio]]（2017年2月17日、TBS）
+* [[プロフェッショナル 仕事の流儀]]（NHK）
+** 2017年5月1日 -「一死の意味 メジャーリーガー・田中将大」
+** 2021年12月6日 -「田中将大スペシャル2021」
+* [[グッと!スポーツ|グッと！スポーツ]]（2019年1月8日、NHK） -「NYヤンキース 田中将大がやってくる！」
+* [[有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない?#有吉弘行&田中将大のドリィィeeeeeームマッチ|有吉弘行&田中将大のドリィィeeeeeームマッチ]]（2020年12月27日・2021年12月19日、2022年12月25日、2023年12月17日、テレビ東京） - [[有吉弘行]]とのダブルMC。
+* [[サンデーLIVE!!]]（テレビ朝日）
+** 2022年5月29日 - 田中将大×[[古田敦也]]対談。
+** 2023年10月8日 - 田中将大×[[佐々木朗希]]対談。
+* [[有吉ぃぃeeeee!そうだ!今からお前んチでゲームしない?|有吉ぃぃeeeee！]]（2024年1月7日、テレビ東京） - 田中将大＆超豪華メンバー総勢29名でAmongUsスペシャル。
+* [[テレポートプラス]]（2024年11月21日、福島テレビ） - 番組内企画で[[伊藤茉央]]と森合小学校を訪問。
+
+==== テレビドラマ ====
+* [[下剋上球児]] 第9話（2023年12月10日、TBS） - 野球解説者 役<ref>{{Cite web ja |url=https://news.mynavi.jp/article/20231210-2838008/ |title=田中将大、野球解説者役で『下剋上球児』にサプライズ出演! 視聴者驚き「豪華」「すごい」 |website=マイナビニュース |publisher=マイナビ |date=2023-12-10 |accessdate=2023-12-11}}</ref>
+
+==== CM ====
+* [[大塚製薬]]「[[オロナミンCドリンク]]」
+* [[富士通]]「[[FMV]]」 - [[木村拓哉]]・野村克也と共演
+* [[国民健康保険団体連合会|北海道国民健康保険団体連合会]]（北海道限定）
+* [[日本赤十字社]]「2009年はたちの献血」キャンペーン
+* [[ハウス食品]]「めざめるカラダ朝カレー」（2009年）
+* [[麒麟麦酒|キリンビール]]「ブランドCM第4弾「親、子。人はつづく。キリンビール」
+* ミズノ『企業』（2013年）
+* 大正製薬『リポビタンD』（2014年）
+* [[麒麟麦酒|キリンビール]]「[[麒麟淡麗〈生〉]]」（2014年）
+* スカパーJSAT『スカパー!』（2014年）
+* [[アニマックス]]、2011年8月3日放送開始の『[[キャプテン (漫画)#アニメ|キャプテン]]』宣伝
+* [[アサヒ飲料]]「[[三ツ矢サイダー]][[三ツ矢サイダー#歴史|オールゼロ]]」
+* [[西川産業|東京西川]]「エアーSI・マットレス」
+* コナミデジタルエンタテインメント「実況パワフルプロ野球」（2015年）
+* アルペン「キャンペーン」（2016年）
+* [[任天堂]]「[[ポケットモンスター サン・ムーン]] 「ポケモントレーナー・田中将大」篇」（2016年）<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/11/17/kiji/K20161117013735850.html |title=やっぱり怪物だ～！？マー君トレーナー　ポケモンCM“登板” |website=スポニチアネックス |date=2016-11-17 |accessdate=2016-11-17}}</ref>
+* ドリコム「ダービースタリオン マスターズ」（2017年）
+* [[サッポロビール]]
+** 「[[サッポロ生ビール黒ラベル|生ビール 黒ラベル]]」
+*** 大人エレベーター 30歳編 - [[妻夫木聡]]と共演（2019年）
+** サッポロビール「企業」（2019年）
+* ジェネシスヘルスケア「ジーンライフ ジェネシス2.0」（2018年）
+* KIRIN 本麒麟（2020年）
+* DAZN（2021年）
+* フジ・コーポレーション「タイヤ&ホイール専門店Fuji」（2021年 - 2024年）
+* [[リポビタンD]]「今、やり切るチカラを。」（2021年）
+* [[楽天グループ]] [[楽天モバイル]]「Rakuten UN-LIMIT VI 挑戦の炎篇」（2022年）<ref>{{Cite web ja |url=https://prtimes.jp/main/html/rd/p/000001638.000005889.html |title=楽天モバイル、楽天イーグルスの田中将大選手を起用した新テレビCM「Rakuten UN-LIMIT VI 挑戦の炎篇」を、2月8日（火）より全国で放送開始 |website=PR TIMES |date=2022-02-08 |accessdate=2022-02-08}}</ref>
+* リポビタン未来応援プロジェクト（2022年）
+* DAZN Japan Investment「DAZN」（2023年）
+
+==== ラジオ番組 ====
+* [[オールナイトニッポン]]シリーズ（[[ニッポン放送]]）
+** 田中将大の[[オールナイトニッポンGOLD#2014年|オールナイトニッポンGOLD]] NY Special（2014年12月9日）
+** 田中将大の[[オールナイトニッポンのパーソナリティ一覧#スペシャルのみ|オールナイトニッポン]]NY（2015年1月2日）
+** 田中将大の[[オールナイトニッポンのパーソナリティ一覧#スペシャルのみ|オールナイトニッポン]]NY（2016年2月20日）
+** ニッポン放送 新春スペシャル「田中将大のオールナイトニッポンNY」（2017年1月3日）
+** 田中将大のオールナイトニッポンNY～[[オールナイトニッポンPremium]] Special（2018年1月1日）
+** 田中将大のオールナイトニッポンNY～オールナイトニッポンPremium Special（2019年1月3日）
+** 田中将大の[[オールナイトニッポン MUSIC10#2020年|オールナイトニッポンNY]]（2020年1月2日）
+** 田中将大の[[オールナイトニッポンPremium#2020年度|オールナイトニッポンNY]]（2021年1月1日）
+** 田中将大の[[オールナイトニッポンGOLD#2021年|オールナイトニッポンGOLD]]（2021年12月30日）
+** 田中将大のオールナイトニッポンPremium（2023年1月7日）
+
+==== PV ====
+* [[FUNKY MONKEY BΛBY'S|FUNKY MONKEY BABYS]]「[[あとひとつ]]」
+
+==== ゲーム ====
+* [[八月のシンデレラナイン]]（2019年）<ref>{{Cite web ja |url=https://app.famitsu.com/20190401_1436220/ |title=『ハチナイ』に田中将大選手が参戦!?　4/1限定で『八月のシンデレラナイン』のログイン会話劇にマー君登場【エイプリルフール】 |website=ファミ通App |date=2019-04-01 |accessdate=2019-08-14}}</ref>
+
+=== 書籍 ===
+* 田中将大 ヒーローのすべて（[[北海道新聞社]]、黒田伸・著、2008年1月、ISBN 978-4-89453-440-7）
+* 田中将大 夢への扉を開け! スポーツスーパースター伝（[[ベースボール・マガジン社]]、2011年3月、ISBN 978-4583103358）
+* 田中将大 若きエース4年間の成長（[[小学館]]、[[TBSテレビ|TBS]]『[[S☆1]]』田中将大取材班・著、2011年3月、ISBN 978-4093881814）
+* NHKスポーツ大陸 松坂大輔・金本知憲・田中将大（[[金の星社]]、[[NHK]]『[[スポーツ大陸]]』制作班・編、2010年12月、ISBN 978-4323071930）
+
+=== デザイン ===
+* ゲームアプリ『[[八月のシンデレラナイン]]』 - アメリア・サンダースのデザインプロデュース<ref>{{Cite press release |和書 |title=『八月のシンデレラナイン』 最大89+1回ガチャ無料の八夏祭を開催中！田中将大選手がプロデュースした新キャラクターも登場！ |publisher=アカツキ |url=https://prtimes.jp/main/html/rd/p/000000242.000019676.html |date=2019-08-09 |accessdate=2019-08-14}}</ref>
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|3}}
+
+== 関連項目 ==
+* [[兵庫県出身の人物一覧]]
+* [[ハンカチ世代]]
+* [[東北楽天ゴールデンイーグルスの選手一覧]]
+* [[読売ジャイアンツの選手一覧]]
+* [[スポーツ無敗記録一覧]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[日本人のメジャーリーグベースボール選手が獲得したタイトル・表彰一覧]]
+
+== 外部リンク ==
+{{Commonscat|Masahiro Tanaka}}
+{{NPB|11215114}}
+{{MLBstats |mlb=547888 |espn=33150 |br=t/tanakma01 |fangraphs=15764 |cube=181951 |brm=tanaka003mas}}
+* [https://www.giants.jp/players/detail/2007060/ 選手プロフィール] - 読売ジャイアンツ公式サイト
+* [https://web.archive.org/web/20240620212551/https://www.rakuteneagles.jp/team/player/detail/2024_00001016.html 選手名鑑] - 東北楽天ゴールデンイーグルス公式サイト
+* [https://sp.baseball.findfriends.jp/player/19880067/ 選手情報] - 週刊ベースボールONLINE
+* {{Ameba ブログ|tanaka-masahiro|田中将大オフィシャルブログ「気持ち」}}（2010年8月4日 - 2015年3月31日）
+* [https://masahiro-tanaka.jp/ 田中将大OFFICIAL WEBSITE]（2015年3月31日 - ）
+* {{Twitter|t_masahiro18|田中将大/MASAHIRO TANAKA}}
+* {{Instagram|masahiro_tanaka.official|Masahiro Tanaka}}
+* {{YouTube|c=UCeN36Ng05GquETw5HkPJP6g|マー君チャンネル 田中将大}}
+* [https://www.oricon.co.jp/prof/604445/ オリコン芸能人事典のプロフィール] - 出演テレビ番組・CMリストなどへのリンクあり。
+
+{{読売ジャイアンツの選手・スタッフ}}
+{{Navboxes|title=業績
+|list1=
+{{名球会}}
+{{日本プロスポーツ大賞}}
+{{報知プロスポーツ大賞受賞者-パ・リーグ}}
+{{正力松太郎賞}}
+{{沢村栄治賞}}
+{{日本シリーズ優秀選手}}
+{{日本プロ野球交流戦優秀選手}}
+{{パシフィック・リーグMVP}}
+{{パシフィック・リーグ新人王}}
+{{パシフィック・リーグ・クライマックスシリーズMVP}}
+{{パシフィック・リーグ最多勝投手}}
+{{パシフィック・リーグ最優秀防御率}}
+{{パシフィック・リーグ最優秀勝率投手}}
+{{パシフィック・リーグ最多奪三振}}
+{{パシフィック・リーグ最優秀投手}}
+{{パシフィック・リーグ ベストナイン (投手)}}
+{{パシフィック・リーグ ベストナイン|2011|2013}}
+{{パシフィック・リーグ ゴールデングラブ (投手)}}
+{{パシフィック・リーグ ゴールデングラブ|2011|2012|2013}}
+{{パシフィック・リーグ 最優秀バッテリー賞}}
+{{東北楽天ゴールデンイーグルス開幕投手}}
+{{ニューヨーク・ヤンキース開幕投手}}
+}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#006; color:#fff;
+|list1=
+{{2005 AAAアジア野球選手権大会日本代表}}
+{{2006年日米親善高校野球大会日本代表}}
+{{北京オリンピック野球日本代表}}
+{{2009 ワールド・ベースボール・クラシック 日本代表}}
+{{2013 ワールド・ベースボール・クラシック 日本代表}}
+{{2020年東京オリンピック野球日本代表}}
+}}
+{{東北楽天ゴールデンイーグルス2006年ドラフト指名選手}}
+{{NHK紅白歌合戦審査員}}
+{{Normdaten}}
+{{リダイレクトの所属カテゴリ
+|redirect1= タナカ・タイム
+|1-1= 人物の愛称
+|1-2= 野球の愛称
+}}
+
+{{デフォルトソート:たなか まさひろ}}
+[[Category:田中将大|*]]
+[[Category:日本の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:駒澤大学附属苫小牧高等学校出身の野球選手]]
+[[Category:東北楽天ゴールデンイーグルスの選手]]
+[[Category:ニューヨーク・ヤンキースの選手]]
+[[Category:読売ジャイアンツ及び東京巨人軍の選手]]
+[[Category:最優秀選手 (NPB)]]
+[[Category:パシフィック・リーグ最優秀新人 (NPB)]]
+[[Category:最多勝利 (NPB)]]
+[[Category:最優秀防御率 (NPB)]]
+[[Category:最多奪三振 (NPB)]]
+[[Category:勝率第一位投手]]
+[[Category:沢村栄治賞]]
+[[Category:名球会]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:MLBオールスターゲーム選出選手]]
+[[Category:アジアシリーズ選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2009 ワールド・ベースボール・クラシック選手]]
+[[Category:2013 ワールド・ベースボール・クラシック選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:日本のオリンピック金メダリスト]]
+[[Category:野球のオリンピックメダリスト]]
+[[Category:2020年東京オリンピックのメダリスト]]
+[[Category:スポーツに関する日本のギネス世界記録保持者]]
+[[Category:野球に関するギネス世界記録保持者]]
+[[Category:日本の男性YouTuber]]
+[[Category:NHK紅白歌合戦審査員]]
+[[Category:過去のホリプロ所属者]]
+[[Category:日本の競馬に関する人物]]
+[[Category:兵庫県出身のスポーツ選手]]
+[[Category:伊丹市出身の人物]]
+[[Category:1988年生]]
+[[Category:存命人物]]

@@ -1,0 +1,422 @@
+{{別人|岡本一真}}
+{{画像改訂依頼|ヘッダ画像|[[トロント・ブルージェイズ]]時代 (2026-)|date=2026年9月|cat=野球選手}}
+{{Infobox baseball player
+| 選手名 = 岡本 和真
+| 所属球団 =トロント・ブルージェイズ
+| 背番号 = 7
+| 画像 = Gk_ryoDSC_97122.jpg
+| 画像説明 = [[読売ジャイアンツ]]時代<br>（2018年4月7日 [[明治神宮野球場]]）
+| 国籍 = {{JPN}}
+| 出身地 = [[奈良県]][[五條市]]<ref name="hochi20141025">{{Cite web ja |url=https://www.hochi.co.jp/giants/serial/20141025-OHT1T50081.html |title=【4番サードを継ぐ男・岡本和真】(上)小1で160センチ 小3で最速100キロ 小4で4番 |accessdate=2015-09-27 |author=花住宏一 |date=2014-10-25 |website=スポーツ報知 |archiveurl=https://web.archive.org/web/20150928155731/https://www.hochi.co.jp/giants/serial/20141025-OHT1T50081.html |archivedate=2015-09-28}}</ref>
+| 生年月日 = {{生年月日と年齢|1996|6|30}}<ref name="prof">{{Cite web ja |url=https://npb.jp/bis/players/11515130.html |title=岡本　和真（読売ジャイアンツ） {{!}} 個人年度別成績 |website=NPB.jp 日本野球機構 |date= |accessdate=2022-02-26}}</ref>
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|6|1}}
+| 体重 = {{ポンドとkg (体重用変換)|220}}
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[三塁手]]、[[一塁手]]、[[左翼手]]、[[指名打者]]
+| プロ入り年度 = {{NPBドラフト|2014}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = NPB / 2015年8月28日<br />MLB / 2026年3月27日
+| 最終出場 = 
+| 年俸 = $8,250,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/101014|title=Kazuma Okamoto &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[智辯学園中学校・高等学校|智辯学園高等学校]]
+* [[読売ジャイアンツ]] (2015 - 2025)
+* [[トロント・ブルージェイズ]] (2026 - )
+| 派遣歴 = 
+* [[ヒガンテス・デ・カロリーナ]] (2016)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2023 ワールド・ベースボール・クラシック|2023年]]・[[2026 ワールド・ベースボール・クラシック|2026年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalBottom}}
+'''岡本 和真'''（おかもと かずま、[[1996年]][[6月30日]] - ）は、[[奈良県]][[五條市]]出身の[[プロ野球選手]]（[[内野手]]、[[外野手]]）。右投右打。[[メジャーリーグベースボール|MLB]]の[[トロント・ブルージェイズ]]所属。
+
+[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]前は{{by|2015年}}から{{by|2025年}}までの11年間、[[日本野球機構|NPB]]の[[読売ジャイアンツ]]（巨人）でプレーし、通算248[[本塁打]]、717[[打点]]を記録。[[セントラル・リーグ]]の[[最多本塁打 (日本プロ野球)|本塁打王]]を3回、[[最多打点 (日本プロ野球)|打点王]]を2回獲得、球団史上第20代[[主将|キャプテン]]を務めた。{{by|2018年}}シーズンにはNPB史上最年少となる22歳での'''[[打率]]3割・30本塁打・100[[打点]]'''を達成<ref name="sanspo181009">{{Cite web ja |url=https://www.sanspo.com/article/20181009-UWVECALY4NIZBCP65PRGJXG5ZE/ |title=巨人・岡本、史上初２２歳シーズンでの３割＆３０発＆１００打点 |website=サンケイスポーツ |date=2018-10-09 |accessdate=2018-10-09}}</ref>、同年から{{by|2023年}}にかけて6年連続シーズン30本塁打も達成している<ref>{{Cite web ja |url=https://hochi.news/articles/20220924-OHT1T51115.html?page=1 |title=【巨人】岡本和真が5年連続30本塁打　王貞治、松井秀喜に次ぐ球団3人目、右打者では初の達成 |website=スポーツ報知 |date=2022-09-24 |accessdate=2022-09-24}}</ref><ref name="nikkansports20230806">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202308060001239.html |title=【巨人】岡本和真、初の１試合３発で史上９人目６年連続30本塁打！球団で王貞治、松井秀喜以来 |website=日刊スポーツ |date=2023-08-06 |accessdate=2023-08-06}}</ref>。[[読売ジャイアンツ歴代4番打者一覧|巨人球団史上89代目の4番打者]]である。
+
+== 経歴 ==
+=== プロ入り前 ===
+3歳の時から兄との[[キャッチボール]]で野球に親しみ<ref name="hb20140319">{{Cite web ja |url=https://www.hb-nippon.com/2014/03/20140322no182/ |title=智辯学園高等学校 岡本 和真選手 - 2014年インタビュー |website=高校野球ドットコム |date=2014-03-19 |accessdate=2015-09-27}}</ref>、五條市立北宇智小学校1年生で[[軟式野球]]チーム「カインド」に入り、[[投手]]兼[[内野手]]として野球を始める{{R|hochi20141025}}<ref name="sponichi_draft">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/npb/2014/draft/profile/okamoto-kazuma.html |title=2014年プロ野球ドラフト ◇巨人1位指名 岡本和真 |website=スポニチアネックス |date= |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20141025201718/https://www.sponichi.co.jp/baseball/npb/2014/draft/profile/okamoto-kazuma.html |archivedate=2014-10-25}}</ref><ref name="nikkansports20141023">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2014/news/p-bb-tp0-20141023-1385799.html |title=智弁学園・岡本「どこでも何位でも」 |website=日刊スポーツ |date=2014-10-23 |accessdate=2015-09-27}}</ref>。[[野手]]としては3年生から[[クリーンナップ]]、4年生からは4番を打ち、投手としては3年生時に最速100km/hを記録{{R|hochi20141025}}。この頃から、[[智辯学園中学校・高等学校|智辯学園高等学校]]への入学と、[[天理高等学校]]に勝利し[[全国高等学校野球選手権大会]]へ出場・優勝することを目標に掲げていた{{R|hochi20141025}}。
+
+[[五條市立五條東中学校|五條東中学校]]へ進学する<ref>{{Cite web ja |url=https://www.nara-np.co.jp/news/20140730101519.html |title=夏の夢、市民も熱闘甲子園 - 智弁出場に沸く地元・五條 |website=奈良新聞社 |date=2014-07-30 |accessdate=2015-09-27}}</ref>と「橿原磯城リトルシニア」で投手兼[[三塁手]]を務め、2年生時に主軸として出場した[[全日本中学野球選手権大会 ジャイアンツカップ]]でベスト4に進出{{R|hochi20141025|sponichi_draft|nikkansports20141023}}。同チームの1学年上には後に巨人で同僚となる[[鍬原拓也]]がいた<ref>{{Cite web ja |url=https://www.netto.jp/shiki/course.php |title=橿原磯城リトルシニア 卒団生の進路 |website=橿原磯城リトルシニア |date= |accessdate=2021-05-18}}</ref>。3年生時には右肘を剥離骨折している中シニアリーグ日本代表の4番として全米選手権に出場し、[[打率]]5割超えの活躍により優勝に貢献{{R|sponichi_draft}}<ref name="hochi20141026">{{Cite web ja |url=https://www.hochi.co.jp/giants/serial/20141026-OHT1T50016.html |title=【4番サードを継ぐ男・岡本和真】(中)中学で毎日500スイング 和室の畳は擦り切れボロボロ |website=スポーツ報知 |date=2014-10-26 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150928164337/https://www.hochi.co.jp/giants/serial/20141026-OHT1T50016.html |archivedate=2015-09-28}}</ref>。中学生時は投手を主としたが、骨折の影響で高校進学時は投手ができない状態だった{{R|hb20140319}}。
+
+2012年、強豪校約20校からスカウトされる中、地元に近く憧れでもあった[[智辯学園中学校・高等学校|智辯学園高等学校]]に入学{{R|hochi20141026}}、1年生の春からベンチ入りし、秋から4番となる{{R|sponichi_draft}}。1年生時の年間[[本塁打]]は8本、2年生時は48本<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/serial/20141027-OHT1T50001.html |title=【4番サードを継ぐ男・岡本和真】(下)敬遠攻めにも「堂々と」ゴジラ映像で覚醒 |website=スポーツ報知 |date=2014-10-27 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150928174421/https://www.hochi.co.jp/giants/serial/20141027-OHT1T50001.html |archivedate=2015-09-28}}</ref>。3年生時の[[第86回選抜高等学校野球大会]]1回戦三重高校戦では、大会史上19人目かつ大会タイ記録である1試合2本塁打を打った{{R|nikkansports_20141002-1376010}}。[[第96回全国高等学校野球選手権大会|第96回全国高等学校野球選手権]]では、1回戦で当時エースであった[[岸潤一郎]]を擁する[[明徳義塾]]と対戦し4-10で初戦敗退を喫した<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/hs/20140815-OHT1T50367.html |title=“奈良の怪童”智弁学園・岡本、初戦で散る！2安打1打点も不発「悔いしかない」 |website=スポーツ報知 |date=2014-08-16 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20140818052602/https://www.hochi.co.jp/baseball/hs/20140815-OHT1T50367.html |archivedate=2014-08-18}}</ref>。高校通算73本塁打{{R|hochi20141025}}<ref name="sponichi20141023">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/10/23/kiji/K20141023009148660.html |title=【巨人1位】岡本和真 高校生ナンバーワン長距離砲 木製バットもOK |website=スポニチアネックス |date=2014-10-23 |accessdate=2015-09-27}}</ref>。大会後は[[第10回18Uアジア野球選手権大会]]の日本代表に選出され、4番打者として打率.437、5打点を記録し準優勝に貢献した{{R|hochi20141025|sponichi_draft}}<ref name="nikkansports_20141002-1376010">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20141002-1376010.html |title=甲子園デビュー2発/岡本アラカルト |website=日刊スポーツ |date=2014-10-02 |accessdate=2015-09-27}}</ref>{{R|sponichi20141023}}。野球部には2学年先輩に[[青山大紀]]が、1学年後輩に[[廣岡大志]]が、2学年後輩に[[村上頌樹]]がいる。[[第10回18Uアジア野球選手権大会|18Uアジア野球選手権大会]]では後に巨人でチームメイトとなる[[岸田行倫]]、[[香月一也]]、[[森田駿哉]]と共に戦った。
+
+[[2014年度新人選手選択会議 (日本プロ野球)|2014年度プロ野球ドラフト会議]]にて[[読売ジャイアンツ]]から1巡目で単独指名を受けた{{R|hochi20141025}}<ref name="hochi20141024">{{Cite web ja |url=https://www.hochi.co.jp/giants/20141024-OHT1T50014.html |title=ドラ1智弁学園・岡本に原監督「大型三塁手として育てる」 |website=スポーツ報知 |date=2014-10-24 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20141024232532/https://www.hochi.co.jp/giants/20141024-OHT1T50014.html |archivedate=2014-10-24}}</ref>{{Efn2|巨人による高校生野手の1巡目指名は{{by|2008年}}の[[大田泰示]]以来6年ぶり{{R|hochi20141024}}。}}。指名後は、契約金8000万円、年俸1200万円という条件<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/11/19/kiji/K20141119009313220.html |title=巨人 ドラ1岡本が仮契約「長打力をもっと伸ばしたい」 |website=スポニチアネックス |date=2014-11-19 |accessdate=2015-09-27}}</ref>で入団契約を結んだ<ref>{{Cite web ja |url=https://www.giants.jp/news/16329/ |title=「球界を代表する打者に」岡本ら新人8選手が入団発表で決意表明 |website=読売巨人軍 |date=2014-11-23 |accessdate=2015-09-27}}</ref>。当時の一軍監督だった[[原辰徳]]からの提案で、'''38'''を着用することになった<ref name="hochi20141028">{{Cite web ja |url=https://www.hochi.co.jp/giants/20141028-OHT1T50210.html |title=岡本、背番38！長嶋背番+原背番、指揮官異例のリクエスト |website=スポーツ報知 |date=2014-10-29 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20141103130431/https://www.hochi.co.jp/giants/20141028-OHT1T50210.html |archivedate=2014-11-03}}</ref>。担当スカウトは[[渡辺政仁]]<ref>{{Cite web ja |url=https://www.hb-nippon.com/articles/1437 |title=元巨人スカウト部長が語るドラフト会議の裏側「坂本勇人を最初から1位指名するのは不安だった」 |website=高校野球ドットコム |date=2024-10-23 |accessdate=2025-02-09}}</ref>。
+
+=== 巨人時代 ===
+[[画像:Giants_okamoto38.JPG|thumb|right|2015年]]
+'''{{by|2015年}}'''は春季[[キャンプ (日本プロ野球)|キャンプ]]を[[二軍]]で迎える<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20150119-OHT1T50240.html |title=長野、ドラ1岡本は2軍スタート…宮崎キャンプ振り分け決定 |website=スポーツ報知 |date=2015-01-20 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150121032210/https://www.hochi.co.jp/giants/20150119-OHT1T50240.html |archivedate=2015-01-21}}</ref>と、キャンプ終了後の3月に腰、公式戦開幕後の5月に下半身の不調で2度にわたって約1か月、戦線を離脱した<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20150706-OHT1T50206.html |title=岡本、1軍練習参加！原監督1軍デビューへ猛ハッパ「1日でも早く！」 |website=スポーツ報知 |date=2015-07-07 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150707065106/https://www.hochi.co.jp/giants/20150706-OHT1T50206.html |archivedate=2015-07-07}}</ref>。2度目の戦線離脱から復帰した後は、6月29日に[[明治神宮野球場]]で開催された「侍ジャパン大学日本代表 対 NPB選抜」でNPB選抜<ref name="npb20150428">{{Cite web ja |url=https://npb.jp/news/detail/20150428_01.html |title=侍J大学代表vsNPB選抜 メンバー発表 |website=NPB.jp 日本野球機構 |date=2015-04-28 |accessdate=2015-09-27}}</ref>の「7番・[[三塁手]]」として先発に起用され、3打数1安打、2三振を記録した<ref name="japan-baseball_20150629">{{Cite web ja |url=https://www.japan-baseball.jp/jp/team/univ/score/20150629_1/table.html |title=試合速報 ユニバーシアード日本代表壮行試合「侍ジャパン大学日本代表 対 NPB選抜」 |website=野球日本代表侍ジャパン |date=2015-06-29 |accessdate=2015-09-27}}</ref>。8月27日に入団後初の[[出場選手登録]]<ref name="hochi_20150827-OHT1T50015">{{Cite web ja |url=https://www.hochi.co.jp/giants/20150827-OHT1T50015.html |title=岡本、27日初1軍昇格！貧打原巨人の起爆剤！降格井端に代わり即スタメンも |website=スポーツ報知 |date=2015-08-27 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150827051207/https://www.hochi.co.jp/giants/20150827-OHT1T50015.html |archivedate=2015-08-27}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1529096.html |title=巨人ドラ1岡本が初1軍「緊張してないですよ」 |website=日刊スポーツ |date=2015-08-27 |accessdate=2015-09-27}}</ref>を果たすと、8月28日の対[[中日ドラゴンズ]]戦（[[東京ドーム]]）で7回裏に[[高木勇人]]の[[代打]]として[[公式戦]]デビュー<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20150828-OHT1T50160.html |title=岡本、1軍デビュー初打席は二塁内野フライ！ |website=スポーツ報知 |date=2015-08-28 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150829234046/https://www.hochi.co.jp/giants/20150828-OHT1T50160.html |archivedate=2015-08-29}}</ref><ref>{{Cite web ja |url=https://www.giants.jp/G/museum/2015/result/201508281index.html |title=8月28日 対中日21回戦・東京ドーム ダイジェスト |website=読売巨人軍 |date=2015-08-28 |accessdate=2021-05-18}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/08/28/kiji/K20150828011023200.html |title=“ドラ1”岡本「ファンの声がうれしかった」初打席で二塁フライ&三塁守備も |website=スポニチアネックス |date=2015-08-28 |accessdate=2015-09-27}}</ref>。9月5日の対[[横浜DeNAベイスターズ]]戦（[[横浜スタジアム]]）で5回表に再び坂本の代打に起用され、公式戦通算3打席目にして[[砂田毅樹]]から左翼ポール際へ2点本塁打を放ち公式戦初安打・初打点・初本塁打を記録した<ref name="fullcount20150905">{{Cite web ja |url=https://full-count.jp/2015/09/05/post17173/ |title=巨人ドラ1ルーキー岡本がプロ1号！ 初安打が初本塁打に |website=Full-Count |date=2015-09-05 |accessdate=2015-09-27}}</ref>{{Efn2|巨人の高卒新人野手が公式戦で本塁打を記録した事例は、{{by|1993年}}の[[松井秀喜]]以来22年ぶりで、代打による本塁打としては球団史上最年少（19歳2か月）の記録である<ref name="daily_20150905">{{Cite web ja |url=https://www.daily.co.jp/newsflash/baseball/2015/09/05/0008369714.shtml |title=巨人高卒ドラ1岡本が初安打初本塁打！ |website=デイリースポーツ |date=2015-09-05 |accessdate=2015-09-20}}</ref><ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20150905-OHT1T50265.html |title=【巨人】岡本1号！阿部バットで松井より速い3打席目「忘れられない感触」 |website=スポーツ報知 |date=2015-09-05 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150906071824/https://www.hochi.co.jp/giants/20150905-OHT1T50265.html |archivedate=2015-09-06}}</ref>。}}。レギュラー三塁手の[[村田修一]]が故障で出場選手登録を抹消された9月19日には、対[[東京ヤクルトスワローズ]]戦（神宮）で「7番・三塁手」として公式戦で初めて先発に起用され<ref name="hochi_20150919-OHT1T50148">{{Cite web ja |url=https://www.hochi.co.jp/giants/20150919-OHT1T50148.html |title=【巨人】岡本、初スタメン！初盗塁！貴重なタイムリー |website=スポーツ報知 |date=2015-09-19 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150920084641/https://www.hochi.co.jp/giants/20150919-OHT1T50148.html |archivedate=2015-09-20}}</ref><ref name="hochi_20150919-OHT1T50299">{{Cite web ja |url=https://www.hochi.co.jp/giants/20150919-OHT1T50299.html |title=【巨人】初スタメン岡本は爆発だ！芸術的適時打に二盗も決めた |website=スポーツ報知 |date=2015-09-20 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150920085053/https://www.hochi.co.jp/giants/20150919-OHT1T50299.html |archivedate=2015-09-20}}</ref>、5回表の出塁後に公式戦初盗塁を記録した{{R|hochi_20150919-OHT1T50148|hochi_20150919-OHT1T50299}}<ref name="giants_201509191">{{Cite web ja |url=https://www.giants.jp/G/result/201509191/bis/ScoreBook.html |title=9月19日 対ヤクルト22回戦・神宮 スコアブック |website=読売巨人軍 |date=2015-09-19 |accessdate=2015-09-27 |archiveurl=https://web.archive.org/web/20150923000128/https://www.giants.jp/G/result/201509191/bis/ScoreBook.html |archivedate=2015-09-23}}</ref>。一軍公式戦では17試合に出場し、打率.214、1本塁打、4打点を記録した。なお二軍では69試合に出場し、打率.258、1本塁打、16打点であった。レギュラーシーズンの終了後には[[台湾]]で開催された[[ウインターリーグ]]に参加し、19試合の出場で打率.383、3本塁打、20打点という好成績を残し打点王のタイトルを獲得<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1582131.html |title=巨人岡本「実戦でいろいろ試せた」台湾ウインターリーグから帰国 |website=日刊スポーツ |date=2015-12-21 |accessdate=2017-03-08}}</ref>。12月22日、200万円増となる推定年俸1400万円で契約を更改<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/143460 |title=巨人・岡本は200万円増「守備をレベルアップしたい」 |website=東京スポーツ |date=2015-12-22 |accessdate=2021-03-21|archiveurl=https://web.archive.org/web/20230407021001/https://www.tokyo-sports.co.jp/articles/-/143460|archivedate=2023-04-07}}</ref>。
+
+'''{{by|2016年}}'''も公式戦の開幕を二軍で迎え、[[イースタン・リーグ]]では[[二軍監督]]の[[斎藤雅樹]]の方針で4番打者に固定される<ref name="nikkansports20161002">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1718555.html |title=巨人二軍が21年ぶり日本一　岡本豪快弾でMVP |website=日刊スポーツ |date=2016-10-02 |accessdate=2017-03-08}}</ref>。この年より就任した二軍打撃コーチの[[二岡智宏]]の進言で、打席が終わるごとにメモを取る習慣を身につけ、毎日二岡に提出していた<ref>{{Cite web ja |url=https://hochi.news/special/2018/giants-okamoto/index.html?p=8 |title=【巨人】岡本の４番としての覚醒に迫るスペシャルコンテンツ　四番覚醒～22歳の3割30本100打点～岡本和真 |website=スポーツ報知 |date= |accessdate=2021-05-18 |archiveurl=https://web.archive.org/web/20181126092852/https://hochi.news/special/2018/giants-okamoto/index.html?p=8 |archivedate=2018-11-26}}</ref>。公式戦（一軍）では、5月27日の対[[阪神タイガース]]戦（[[東京ドーム]]）に、「6番・三塁手」として先発でシーズン初出場を果たした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1654168.html |title=巨人岡本は無安打…起爆剤としてスタメンもブレーキ |website=日刊スポーツ |date=2016-05-28 |accessdate=2017-03-08}}</ref>。7月14日の[[フレッシュオールスターゲーム]]（[[倉敷マスカットスタジアム]]）では、イースタン・リーグ選抜の「4番・[[一塁手]]」としてフル出場。4打数2安打、3打点を記録したほか、チーム唯一の本塁打を打って<ref>{{Cite web ja |url=https://npb.jp/bis/scores/freshallstargame/boxscore2016.html |title=2016年度フレッシュオールスター・ゲーム　試合結果 |website=NPB.jp 日本野球機構 |date=2016-07-14 |accessdate=2017-03-08}}</ref>勝利に貢献したことから、[[最優秀選手 (日本プロ野球)|MVP]]に選ばれた<ref>{{Cite web ja |url=https://npb.jp/freshas/2016/award.html |title=2016年度フレッシュオールスター・ゲーム　表彰選手 |website=NPB.jp 日本野球機構 |date=2016-07-14 |accessdate=2017-03-08}}</ref>。二軍のイースタン・リーグ優勝で迎えた[[福岡ソフトバンクホークス]]との[[ファーム日本選手権]]（10月1日・[[宮崎県総合運動公園硬式野球場|KIRISHIMAサンマリンスタジアム宮崎]]）でも、4番打者として4打数2安打、1本塁打、3打点を挙げて、MVPに選ばれている{{R|nikkansports20161002}}。最終的に二軍で打率.261、18本塁打、74打点を記録し、打点王のタイトルを獲得したが、レギュラーシーズン全体では3試合の出場にとどまった。シーズン終了後には、チームメイトの高木・[[平良拳太郎]]と共に、[[プエルトリコ]]のウインターリーグへ派遣された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1729582.html |title=巨人岡本、高木らプエルトリコ派遣　12月帰国予定 |website=日刊スポーツ |date=2016-10-26 |accessdate=2017-03-08}}</ref>。帰国後の12月25日に、2歳年上の女性と結婚<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1759781.html |title=巨人岡本が結婚　2歳年上一般女性「より野球集中」 |website=日刊スポーツ |date=2017-01-01 |accessdate=2018-06-05}}</ref>。12月26日には、200万円減となる推定年俸1200万円で契約を更改した<ref name="sanada">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1756939.html |title=巨人岡本200万円減、来季は「真田幸村の心で」 |website=日刊スポーツ |date=2016-12-26 |accessdate=2017-03-08}}</ref>。
+
+'''{{by|2017年}}'''は内野の守備に課題があることや、球団が[[ケーシー・マギー]]を獲得したことを背景に、首脳陣が岡本を[[左翼手]]の守備に取り組ませた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1748876.html |title=高橋由伸監督「やらせる」岡本のレフト挑戦本格化 |website=日刊スポーツ |date=2016-12-08 |accessdate=2017-03-08}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1750278.html |title=巨人岡本の決意、左翼転向案よりも「打席立ちたい」 |website=日刊スポーツ |date=2016-12-11 |accessdate=2017-03-08}}</ref>。同年シーズンは自身初の開幕一軍登録を果たし、「7番・左翼手」として先発に起用された4月7日の対阪神戦（甲子園）では、1回表二死満塁で迎えた打席で2点適時打を打ち、公式戦559日ぶりの打点を記録し、5回表の第3打席でも安打を打ったことによって、自身初の公式戦マルチ安打（2安打）を達成した<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20170407-OHT1T50244.html |title=【巨人】岡本「1本出て良かった」打点挙げた第1打席振り返る |website=スポーツ報知 |date=2017-04-09 |accessdate=2017-04-07 |archiveurl=https://web.archive.org/web/20170408155525/https://www.hochi.co.jp/giants/20170407-OHT1T50244.html |archivedate=2017-04-08}}</ref>。しかし、その後はシーズンのほとんどを二軍で過ごし打率.270、10本塁打、55打点を記録し、一軍成績は15試合出場、打率.194、0本塁打、2打点であった。11月28日、現状維持となる推定年俸1200万円で契約を更改し、同年で退団した村田の背番号'''25'''に変更されることになった<ref name="nikkansports20171128">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201711280000321.html |title=巨人岡本は現状維持1200万「全試合先発出場を」 |website=日刊スポーツ |date=2017-11-28 |accessdate=2021-03-21}}</ref>。
+
+'''{{by|2018年}}'''は春季キャンプで打撃コーチの二岡の助言によりグリップ位置を下げバットを立てるフォームに矯正<ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/20171111-OHT1T50259.html |title=【巨人】岡本、二岡打法で３安打猛打賞　前日の実演つき指導実った |website=スポーツ報知 |date=2017-11-12 |accessdate=2018-10-10 |archiveurl=https://web.archive.org/web/20171112001802/https://www.hochi.co.jp/giants/20171111-OHT1T50259.html |archivedate=2017-11-12}}</ref><ref>{{Cite web ja |url=https://www.hochi.co.jp/giants/column/20180502-OHT1T50082.html |title=「ぼくのシルエットは打ちそうな雰囲気をしてますか？」開花した巨人・岡本を支えているもの |website=スポーツ報知 |date=2018-05-02 |accessdate=2018-10-10 |archiveurl=https://web.archive.org/web/20180502105515/https://www.hochi.co.jp/giants/column/20180502-OHT1T50082.html |archivedate=2018-05-02}}</ref>。オープン戦で結果を残すと<ref>{{Cite web ja |url=https://www.sanspo.com/article/20180326-RCP2EGXCEZNO5NCID5P5JF4QM4/ |title=阿部から奪った！巨人・岡本、オープン戦打点王で開幕一塁ほぼ『確』 |website=サンケイスポーツ |date=2018-03-26 |accessdate=2018-10-10}}</ref>、前年まで正一塁手だった[[阿部慎之助]]からレギュラーの座を引き継ぎ<ref>{{Cite web ja |url=https://mainichi.jp/articles/20180327/ddm/035/050/067000c |title=プロ野球：開幕スタメン　阿部外し岡本　巨人が発表 |website=毎日新聞 |date=2018-03-27 |accessdate=2018-04-02|archiveurl=https://web.archive.org/web/20180402101536/https://mainichi.jp/articles/20180327/ddm/035/050/067000c|archivedate=2018-04-02}}</ref>、3月30日の対阪神戦で「6番・一塁手」として2年連続で開幕スタメンで起用された。3月31日の開幕第2戦では4打数4安打、（1本塁打）5打点でプロ初の猛打賞を記録。翌4月1日の試合でも逆転となる3点本塁打を打った<ref>{{Cite web ja |url=https://www.yomiuri.co.jp/sports/npb/20180401-OYT1T50061.html |title=Ｇ岡本、２試合連発の逆転３ラン…阪神に連勝 |website=YOMIURI ONLINE |date=2018-04-01 |accessdate=2018-04-02 |archiveurl=https://web.archive.org/web/20180402101327/https://www.yomiuri.co.jp/sports/npb/20180401-OYT1T50061.html |archivedate=2018-04-02}}</ref>。6月2日の[[オリックス・バファローズ]]戦で[[読売ジャイアンツ歴代4番打者一覧|第89代目の4番打者]]として出場、第1打席で初の2桁本塁打となる左越ソロ本塁打を放った<ref>{{Cite web ja |url=https://full-count.jp/2018/06/04/post135298/ |title=巨人、第89代「4番」に座り一発の岡本　大打者の仲間入りなるか？ |website=Full-Count |date=2018-06-04 |accessdate=2018-06-05}}</ref>。しかし6月下旬から、7月5日のDeNA戦で[[今永昇太]]から二塁打を放つまでは32打席連続無安打を記録するなど苦しんだ<ref>{{Cite web ja |url=https://www.daily.co.jp/opinion-d/2021/08/30/0014636706.shtml |title=【野球】不振に苦しむ阪神・佐藤輝　３年前に３２打席無安打の巨人・岡本和はどう乗り越えたのか |website=デイリースポーツ |date=2021-08-30 |accessdate=2022-01-15}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201807050000767.html |title=巨人岡本、ゴジラと同じ33打席ぶりトンネル脱出打 |website=日刊スポーツ |date=2018-07-05 |accessdate=2022-01-15}}</ref>が、その後はシーズン終了まで4番として定着した。最終的に全試合に出場し、打率.309、33本塁打、100打点と、日本プロ野球史上最年少となる22歳シーズンでの「3割・30本塁打・100打点」を記録した<ref name="sanspo181009" />{{Efn2|シーズン30本塁打を超えたのは、巨人では2013年の阿部以来5年ぶり19人目、また巨人の右打者としては2010年の[[アレックス・ラミレス]]と[[坂本勇人]]以来8年ぶりとなった<ref>{{Cite web ja |url=https://full-count.jp/2018/09/09/post199707/ |title=巨人・岡本が球団史上2位の若さで30本塁打記録 通算1本から覚醒した和製大砲(1/2) |website=Full-Count |date=2018-09-09 |accessdate=2018-10-10}}</ref>。巨人の選手として25歳以下でシーズン30本塁打を打った選手は岡本で15人目だが、坂本の21歳に次ぎ2番目に若い記録達成者となった<ref>{{Cite web ja |url=https://full-count.jp/2018/09/09/post199707/2/ |title=巨人・岡本が球団史上2位の若さで30本塁打記録 通算1本から覚醒した和製大砲(2/2) |website=Full-Count |date=2018-09-09 |accessdate=2018-10-10}}</ref>。}}{{Efn2|満22歳シーズンでの100打点も満23歳で達成した[[松井秀喜]]を抜き、最年少記録だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201810090000760.html |title=巨人岡本、史上最年少で3割30本塁打100打点 |website=日刊スポーツ |date=2018-10-09 |accessdate=2018-10-09}}</ref>。}}{{Efn2|前年の打点が1桁（2打点）の選手が翌年に100打点以上を記録するのは日本人選手で初であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201810100000049.html |title=巨人岡本、史上最大の成長　前年１桁から100打点 |website=日刊スポーツ |date=2018-10-10 |accessdate=2018-10-10}}</ref>。}}。オフの[[ベストナイン (日本プロ野球)|ベストナイン]]投票では、一塁手部門で174票の[[ダヤン・ビシエド]]に次ぐ95票で2位、三塁手部門で250票の[[宮﨑敏郎]]に次ぐ23票で2位となり、受賞を逃した<ref>{{Cite web ja |url=https://hochi.news/articles/20181126-OHT1T50087.html?page=1 |title=岡本、ベストナイン受賞ならず　最年少3割30発100打点も…筒香、バレンティンも届かず |website=スポーツ報知 |date=2018-11-26 |accessdate=2021-03-21}}</ref>。11月に行われた[[2018日米野球]]では球団から唯一代表に選出され、14日の第5戦で[[ジュニオール・ゲラ|ジュニオル・ゲラ]]からソロ本塁打を放った<ref>{{Cite web ja |url=https://full-count.jp/2018/11/14/post249027/ |title=【日米野球】侍J岡本、日米13打席目にバックスクリーン弾「力負けせず打ち返せて良かった」 |website=Full-Count |date=2018-11-14 |accessdate=2022-08-08}}</ref>。12月19日、6800万円増となる推定年俸8000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201812190000385.html |title=巨人岡本567％増は6番目　2位イチロー1位は… |website=日刊スポーツ |date=2018-12-19 |accessdate=2021-03-21}}</ref>。
+
+[[ファイル:Kazuma Okamoto 201904a.jpg|200px|right|thumb|ヤクルト3回戦 1回裏第5号2点本塁打（2019年4月14日撮影）]]
+'''{{by|2019年}}'''、「4番・一塁手」として初めて開幕4番を任される。前半戦は打率が.250前後で推移するなど調子が上がらず、監督の原から「ビッグベイビー」と揶揄され4番を外される試合もあった<ref>{{Cite web ja |url=https://www.zakzak.co.jp/article/20190608-E2QQDEHDJZMXXPJ7SGPBOGNGQU/ |title=４番復帰の巨人・岡本、復調のカギは“こっそり初球打ち”だった 「もう書いていいですよ」 |website=zakzak |date=2019-06-08 |accessdate=2019-06-08}}</ref>。8月6日の対中日戦の試合前、アドバイザーとしてチームに帯同していた[[ウォーレン・クロマティ]]の助言により、脚部の使い方と打球方向の意識を再確認<ref>{{Cite web ja |url=https://www.dailyshincho.jp/article/2019/10191103/?all=1 |title=巨人4番「岡本和真」、クロマティのおかげで“復活” 巨人OB篠塚和典が指摘 |website=デイリー新潮 |date=2019-10-19 |accessdate=2021-03-21}}</ref>、これがきっかけとなり8月は打率.301、9本塁打、26打点を記録するなど復調した。9月20日のDeNA戦では目標としていた30本塁打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201909200001139.html |title=巨人岡本「目標」２年連続30号で自身初Ｖ前祝い |website=日刊スポーツ |date=2019-09-20 |accessdate=2019-10-12}}</ref>{{Efn2|巨人の生え抜き右打者で、2年連続30本塁打は[[原辰徳]]以来33年ぶりだった<ref>{{Cite web ja |url=https://love-spo.com/sports-column/giants20190923.html |title=原監督以来の2年連続30本塁打達成の岡本和真！ |website=ラブすぽ |date=2019-09-23 |accessdate=2019-11-08}}</ref>。}}。最終的には打率.265、チーム2位の31本塁打、チームトップタイの94打点を記録し、2年連続での全試合出場も達成した。また、この年先発した守備位置は、一塁69試合、三塁56試合、左翼17試合と、4番打者でありながらチーム事情に合わせてユーティリティさも見せ<ref>{{Cite web ja |url=https://www.zakzak.co.jp/article/20190930-4KMEI7NKTZIDXPKUGUWTTRZYYA/ |title=巨人・岡本は無冠か５３年ぶり“快挙”か… 記者を悩ませるベストナイン投票 |website=zakzak |date=2019-09-30 |accessdate=2019-11-07}}</ref>、一塁の守備では無失策と、自身初のリーグ優勝に貢献した。[[2019年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズ]]では前年の成績（18打数1安打、1打点）を大きく上回る15打数8安打、3本塁打、7打点の活躍でCSファイナルシリーズのMVPを受賞。23歳での受賞は、当時24歳で受賞した菅野を抜き、セ・リーグでの最年少記録となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201910140000137.html |title=巨人岡本セＣＳ最年少の23歳ＭＶＰ 菅野抜いた |website=日刊スポーツ |date=2019-10-14 |accessdate=2019-11-07}}</ref>。しかし、ソフトバンクとの[[2020年の日本シリーズ|日本シリーズ]]では低調になり、第4戦で[[ロベルト・スアレス]]から2点本塁打を打つも逆転はできず、チームも4連敗を喫し日本一を逃した。またシーズン中に複数のポジションをこなしたため、オフのベストナイン投票では一塁手部門で48票、三塁手部門で101票、外野手部門で1票と得票が分散する形となり、受賞を逃した<ref>{{Cite web ja |url=https://hochi.news/articles/20191125-OHT1T50139.html?page=1 |title=巨人・岡本、万能性ゆえのベストナイン落選…三塁、一塁、外野で票が分散 |website=スポーツ報知 |date=2019-11-25 |accessdate=2021-03-21}}</ref>。12月3日、6000万円増となる推定年俸1億4000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201912030000739.html |title=巨人岡本1・4億円　松井、坂本に次ぐ24歳大台 |website=日刊スポーツ |date=2019-12-03 |accessdate=2021-03-21}}</ref>。
+
+'''{{by|2020年}}'''、開幕直後は好調の滑り出しをするも、8月以降は徐々に調子が下降し始め、9月16日の対阪神戦で腰痛のためスタメンから外れ（代わって[[丸佳浩]]が[[読売ジャイアンツ歴代4番打者一覧|巨人軍第90代4番打者]]として先発出場）、この試合では坂本とともにベンチからも外れて途中出場もなかったため、2017年10月3日の対ヤクルト戦から続いていた連続試合出場が359試合でストップした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202009160001300.html |title=原監督「おちおち休めない」岡本、坂本17日復帰か |website=日刊スポーツ |date=2020-09-16 |accessdate=2020-11-20}}</ref>。2020年11月7日、ヤクルト戦で3回裏に本塁打を放ち、3年連続となる30本塁打を記録。3年以上連続30本塁打は2007-2010年の[[小笠原道大]]（4年連続）、2008-2010年の[[アレックス・ラミレス]]以来で、球団生え抜きでは1996-2002年の[[松井秀喜]]（7年連続）以来となった<ref>{{Cite web|title=岡本３年連続30号 巨人日本人では02年松井以来 - プロ野球 : 日刊スポーツ|url=https://www.nikkansports.com/baseball/news/202011070001016.html|website=nikkansports.com|access-date=2026-09-15|language=ja}}</ref>。シーズン終盤には[[大山悠輔]]と本塁打数を争い、一時トップの座を奪われたものの逆転。最終的に打率.275、31本塁打、97打点を記録し{{Efn2|巨人の生え抜き選手による3年連続30本塁打は[[王貞治]]、[[原辰徳]]、[[松井秀喜]]に続いて4人目となった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20201108-4FHYPKHTVZMWHNA2XQSIBA3EAY/ |title=巨人・岡本が3年連続30本塁打到達！球団の生え抜きでは王、原、松井に続く快挙 |website=サンケイスポーツ |date=2020-11-08 |accessdate=2021-05-18}}</ref>。}}、自身初の打撃タイトルとなる[[最多本塁打 (日本プロ野球)|本塁打王]]<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/89388/ |title=投手2冠のエース・菅野智之、打撃2冠の4番・岡本和真…2020年シーズンのセ・リーグMVPは？ |website=ベースボールチャンネル |date=2020-12-01 |accessdate=2021-08-29}}</ref>と[[最多打点 (日本プロ野球)|打点王]]の二冠を獲得{{Efn2|巨人の選手による本塁打王は2010年の[[アレックス・ラミレス]]以来10年ぶりで、日本人では2002年の松井秀喜以来18年ぶり、日本人右打者に限ると1961年の長嶋茂雄以来59年ぶりとなる記録だった。また打点王に関しても巨人の選手では2012年の阿部慎之助以来8年ぶり、日本人右打者としては1983年の原辰徳以来37年ぶりの獲得となった。}}。この年は腰痛で欠場した2試合を除いて全ての試合で4番を務め、前年まで複数のポジションで起用されていた守備位置もシーズンを通して三塁に固定された。オフにはセ・リーグの三塁手部門で自身初となる[[ベストナイン (日本プロ野球)|ベストナイン]]に選出された。12月16日、7000万円増となる推定年俸2億1000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012160000352.html |title=巨人岡本2・1億円「感謝の気持ちでいっぱいです」 |website=日刊スポーツ |date=2020-12-16 |accessdate=2021-03-21}}</ref>。
+
+'''{{by|2021年}}'''も開幕から4番を務めるが、5月終了時点で打率.249と調子が上がらず、6月16日に発表された[[2020年東京オリンピックの野球競技・日本代表|東京オリンピック野球日本代表]]にも選出されなかった。7月・8月は月間打率3割台と復調したものの、9月は再び2割台に低迷。優勝争いが佳境を迎えた10月に至っては打率.207と絶不調に陥り、リーグトップをひた走っていた本塁打も10月は15日の対ヤクルト戦で放った1本のみと当たりが止まり終盤になって[[村上宗隆]]に並ばれ、打点も1点差まで詰め寄られた。[[クライマックスシリーズ]]は開幕直前に左脇腹を痛め、1stステージ・ファイナルステージともに出番はなかった。結果的に打率こそ.265と低調だったものの、いずれも自身最多となる39本塁打、113打点を記録し、2年連続で本塁打と打点の二冠に輝いた。巨人における2年連続での本塁打・打点の二冠は1977年の[[王貞治]]以来44年ぶり、右打者では史上初の記録であった{{Efn2|右打者の打撃二冠自体は1963年の[[長嶋茂雄]]（首位打者・打点王）以来58年ぶり。}}。この年は公式戦143試合すべてに「4番・三塁手」として先発出場し、自身初となる「全試合4番先発出場」も達成し<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/01/19/0014996689.shtml |title=巨人の岡本和、新バット試す２年連続２冠でも向上心 |website=デイリースポーツ |date=2022-01-19 |accessdate=2022-01-19}}</ref>、[[ゴールデングラブ賞]]を受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112020001025.html |title=巨人岡本和真“攻守3冠” 松井秀喜以来19年ぶり2冠王がGG賞を獲得 |website=日刊スポーツ |date=2021-12-03 |accessdate=2022-02-06}}</ref>。オフに、9000万円増となる推定年俸3億円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112200000836.html |title=2冠王巨人岡本和真が3億円で1発サイン 巨人野手は松井秀喜以来 |website=日刊スポーツ |date=2021-12-20 |accessdate=2022-02-06}}</ref>。
+
+'''{{by|2022年}}'''、オープン戦では3月18日の[[千葉ロッテマリーンズ]]戦で[[佐々木朗希]]から[[満塁本塁打]]を放つ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202203180001210.html |title=巨人岡本和真“令和の怪物”佐々木朗希から5号満塁弾「見応えある本当にプロらしい勝負」原監督 |website=日刊スポーツ |date=2022-03-18 |accessdate=2022-04-30}}</ref>など、12球団トップの7本塁打を記録。開幕後も本塁打と打点を量産し、4月29日の阪神戦では12球団最速の10号本塁打を放った。巨人の選手が12球団最速の10号本塁打を放つのは2004年の[[阿部慎之助]]以来18年ぶり、右打者に限定すると1982年の原辰徳以来40年ぶりであった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202204290001315.html |title=【データ】岡本和真、初の両リーグ最速10号　巨人右打者では82年の原監督以来40年ぶり |website=日刊スポーツ |date=2022-04-29 |accessdate=2022-04-30}}</ref>。更に5月29日の[[北海道日本ハムファイターズ]]戦では通算150号本塁打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202205290001341.html |title=【巨人】岡本和真がゴジラ超え通算150号　プロ野球歴代10位の年少記録 |website=日刊スポーツ |date=2022-05-29 |accessdate=2023-12-19}}</ref>。25歳10か月での通算150本塁打は巨人の右打者としては最年少記録であった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/05/30/0015343940.shtml |title=主砲の自覚促した巨人・岡本和への“放任主義” |website=デイリースポーツ |date=2022-05-30 |accessdate=2022-06-29}}</ref>。夏場からは不調に陥り、8月11日の中日戦からは[[中田翔]]に4番を譲り、2019年9月27日以来3年ぶりに4番以外の打順に座ることとなった<ref>{{Cite web ja |url=https://hochi.news/articles/20220811-OHT1T51095.html?page=1 |title=【巨人】打線組み替えで中田翔が第91代4番…岡本和真は6番で1050日ぶりの4番以外での先発 |website=スポーツ報知 |date=2022-08-11 |accessdate=2022-08-11}}</ref>が、9月24日の同カードでは、球団史上3人目で右打者では球団史上初の5年連続30本塁打を記録した<ref>{{Cite web ja |url=https://hochi.news/articles/20220924-OHT1T51115.html?page=1 |title=【巨人】岡本和真が5年連続30本塁打　王貞治、松井秀喜に次ぐ球団3人目、右打者では初の達成 |website=スポーツ報知 |date=2022-09-24 |accessdate=2022-09-24}}</ref>。しかし夏場以降の不振が長引き打率、本塁打数、打点、OPSいずれもレギュラー定着後のシーズンでは最低の数値を記録しチームも自身のレギュラー定着以後ではCS出場を初めて逃すこととなった。また、連続本塁打王も村上が56本塁打を放ち実に26本差をつけられて逃すこととなった。11月14日、2年連続となるゴールデングラブ賞を受賞した<ref>{{Cite web ja |url=https://mgg.mitsuipr.com/ |title=第51回三井ゴールデン・グラブ賞 |website=三井広報委員会 |date=2022-11-14 |accessdate=2022-11-14}}</ref>。11月23日に行われたファンフェスタの中で、原監督より翌年から[[坂本勇人]]に代わり[[主将]]を務めることが発表された<ref>{{Cite web ja |url=https://hochi.news/articles/20221123-OHT1T51082.html?page=1 |title=【巨人】岡本和真が第20代主将、吉川尚輝が副主将に就任　新たな時代へ |website=スポーツ報知 |date=2022-11-23 |accessdate=2022-11-23}}</ref>。12月6日、3000万円減となる推定年俸2億7000万円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/12/06/0015869885.shtml |title=巨人の岡本和真、３千万減で更改 |website=デイリースポーツ |date=2022-12-06 |accessdate=2022-12-06}}</ref>。
+
+'''{{by|2023年}}'''は開幕を4番で迎えた。打順変動が多かったチーム状況下で3割を前後する程の成績で変わらず4番を打ち続け本塁打も量産した。[[セ・パ交流戦]]では打率.383、8本塁打、19打点の成績で自身初の交流戦MVPを受賞した<ref name="sponichi20230623">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/06/23/kiji/20230622s00001173642000c.html |title=巨人・岡本和、交流戦MVP　本塁打＆打点2冠、打率2位で文句なし　会見場到着即「よっしゃ！」 |website=スポーツニッポン |date=2023-06-23 |accessdate=2024-12-08}}</ref>。7月5日の対中日戦（バンテリンドーム ナゴヤ）では1回無死満塁の打席で[[髙橋宏斗]]から球団で{{by|1992年}}の原辰徳以来となる4番打者の初回満塁本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202307050001020.html |title=【巨人】岡本和真19号「最悪、犠牲フライが打てるように」初回４番満塁弾は92年原辰徳以来 |website=日刊スポーツ |date=2023-07-05 |accessdate=2024-12-08}}</ref>。8月29日に発熱のため特例2023で登録を抹消されたが<ref>{{Cite web ja |url=https://hochi.news/articles/20230829-OHT1T51109.html?page=1 |title=【巨人】岡本和真と梶谷隆幸が発熱のため登録抹消…特例２０２３対象選手 |website=スポーツ報知 |date=2023-08-29 |accessdate=2024-08-01}}</ref>、9月1日に一軍復帰すると同日の対DeNA戦で[[東克樹]]から通算200本塁打となる35号本塁打を記録した<ref>{{Cite web ja |url=https://hochi.news/articles/20230901-OHT1T51150.html?page=1 |title=【巨人】岡本和真、通算２００号　特例２０２３から復帰即メモリアル弾 |website=スポーツ報知 |date=2023-09-01 |accessdate=2024-08-01}}</ref>。9月15日の対中日戦では自己最多を更新する40号本塁打を放った<ref>{{Cite web ja |url=https://hochi.news/articles/20230915-OHT1T51239.html?page=1 |title=【巨人記録室】岡本和真４０号、球団右打者で２７歳は最年少到達 |website=スポーツ報知 |date=2023-09-15 |accessdate=2024-08-01}}</ref>。27歳での40号到達は球団の右打者史上最年少で、生え抜き右打者では2019年の坂本以来2人目、本塁打王経験者の球団生え抜き右打者に限れば岡本が初となった。守備においては開幕からしばらくは三塁手として起用されたが、中田の離脱以降は三塁手としての動きについて原監督から苦言を呈され、新人の[[門脇誠]]が三塁で起用されるようになると4年ぶりに一塁手や左翼手を守った<ref>{{Cite web ja |url=https://hochi.news/articles/20230619-OHT1T51207.html?page=1 |title=【巨人】原辰徳監督が明かす岡本和真の一塁＆左翼起用の裏側　三塁復帰後は守備でも躍動し「良くなったでしょ」 |website=スポーツ報知 |date=2023-06-19 |accessdate=2023-11-24}}</ref>。中田が復帰してからもその傾向は続き、9月に坂本が三塁へコンバートされて以降はもっぱら一塁手として出場した。最終的に欠場した3試合以外の140試合全てで4番として先発出場し、打率.278、41本塁打、93打点で2年ぶり3度目の本塁打王を獲得<ref>{{Cite web ja |url=https://hochi.news/articles/20231004-OHT1T51234.html?page=1 |title=【巨人】岡本和真が２年ぶり３度目の本塁打王獲得　自己最多４１発 |website=スポーツ報知 |date=2023-10-04 |accessdate=2024-08-01}}</ref>{{Efn2|この年、両リーグで30本塁打以上を記録したのは岡本と[[村上宗隆]]（31本塁打）の2人のみである（パ・リーグでは[[グレゴリー・ポランコ]]、[[近藤健介]]、[[浅村栄斗]]が記録した26本が最多）。また、41本塁打は2004年に[[小久保裕紀]]が記録した球団の日本人右打者シーズン最多本塁打記録に並ぶものでもあった。}}。2018年から2023年にかけて6年連続30本塁打を記録した。この数字はNPB史上9人目の快挙であり、巨人軍においては王貞治、松井秀喜に次いで球団史上3人目、松井以来19年ぶりの達成となった。<ref>{{Cite web|title=岡本和真選手の「6年連続30本塁打」記念グッズを発売|url=https://sports.yahoo.co.jp/official/detail/2023081600059-spnaviow|website=スポーツナビ|access-date=2026-09-06|language=ja}}</ref><ref>{{Cite web|title=岡本和真、自身初の1試合3発 原監督もビックリ…6年連続30本塁打到達、5戦8発の大暴れ|url=https://full-count.jp/2023/08/06/post1423563/|website=Full-Count（フルカウント） ― 野球ニュース・速報・コラム ―|date=2023-08-06|access-date=2026-09-06|language=ja}}</ref>また、12球団全体としても小笠原道大以来15年ぶりの栄誉であった。OPS.958はリーグ1位でキャリアハイの数値を記録し、同年のベストナインの投票は、一塁手部門で50票、三塁手部門で131票、外野手部門で2票と票が割れて受賞を逃し、最も票を得た三塁手部門は9票差で同年首位打者の[[宮﨑敏郎]]が選出された<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/813202 |title=ベストナイン、最激戦区はセの三塁手 9票差で2位の巨人・岡本和真は一塁手で50票、外野手でも2票 |website=中日スポーツ |date=2023-11-27 |accessdate=2023-11-27}}</ref>。12月6日、1億5000万円増となる推定年俸4億2000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202312060000691.html |title=【巨人】岡本和真１億5000万円増の４.２億円「やるべきことたくさん」主将２年目へ誓い |website=日刊スポーツ |date=2023-12-06 |accessdate=2023-12-16}}</ref>。
+
+'''{{by|2024年}}'''は坂本の三塁手転向に伴い一塁手に回ることになったが、143試合全て4番打者で先発出場した<ref name="nikkansports20241203">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412030000665.html |title=【巨人】岡本和真「１億の24年契約。24年後ってかなりおっちゃんだけど評価を」実際は？ |website=日刊スポーツ |date=2024-12-03 |accessdate=2024-12-08}}</ref>。3月30日の対阪神戦（東京ドーム）で両者無得点で迎えた6回無死一塁の打席で[[大竹耕太郎]]からシーズン初本塁打となる先制2点本塁打を放ち、12年連続の開幕カード勝ち越しを決める勝利に貢献した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/03/30/kiji/20240330s00001173602000c.html |title=巨人・岡本和が超美技に決勝2ラン「最高です！」　今季初勝利グリフィンも「サイコーデ～ス！」 |website=スポーツニッポン |date=2024-03-30 |accessdate=2024-12-08}}</ref>。6月27日の対DeNA戦（横浜）では8回無死一塁の打席で[[ローワン・ウィック]]から2点本塁打を放ち、巨人の4番打者として史上4人目となる通算200本塁打を達成。27歳11か月での達成は[[長嶋茂雄]]の32歳5か月を更新する球団最年少記録となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/27/kiji/20240627s00001173224000c.html |title=岡本和真が8回に同点2ラン！球団最年少で4番200本塁打に到達　長嶋茂雄の32歳5カ月を大幅更新 |website=スポーツニッポン |date=2024-06-27 |accessdate=2024-12-08}}</ref>。8月21日の対[[広島東洋カープ]]戦（東京ドーム）では1-1の同点で迎えた8回無死二・三塁の打席で[[テイラー・ハーン]]から決勝3点本塁打を放ち、球団で阿部慎之助と並ぶ7年連続20本塁打を記録した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240822-7LPZCUEYANK7TOFNQVBI36ZEK4/ |title=巨人・岡本和真がＶ20号　ミスター超え！7年連続20本塁打　首位・広島の今カードＭ点灯阻止 |website=サンケイスポーツ |date=2024-08-22 |accessdate=2024-12-08}}</ref>。9・10月は、9月5日の対ヤクルト戦（[[長良川球場]]）で5回二死一・三塁の打席で[[山野太一]]から決勝3点本塁打<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/06/kiji/20240906s00001173059000c.html |title=巨人・岡本和真が奪首弾！苦手の地方球場で岐阜城より輝く? 22号V3ラン　68打点はリーグ単独トップ |website=スポーツニッポン |date=2024-09-06 |accessdate=2024-12-08}}</ref>。同月26日の対DeNA戦（横浜）では2回に一塁走者・[[長野久義]]との重盗に成功し、プロ入り10年目で初の本盗に成功<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/26/kiji/20240926s00001173219000c.html |title=巨人・岡本和真が4回に5戦ぶり27号ソロ　7年連続30発にあと3本　2回にはプロ10年目で初の本盗も |website=スポーツニッポン |date=2024-09-26 |accessdate=2024-12-08}}</ref>。同月28日の対広島戦（[[MAZDA Zoom-Zoom スタジアム広島]]）では6回無死一塁の打席で[[森下暢仁]]から巨人のリーグ優勝を決める決勝適時二塁打を含む4安打で3打点を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202409280001960.html |title=【巨人】全試合４番の重圧「それが普通」岡本和真「やるべきことやってきた」Ｖ導く４安打３打点 |website=日刊スポーツ |date=2024-09-28 |accessdate=2024-12-08}}</ref>など、月間打率.351、6本塁打、18打点の成績で自身3度目の月間MVPを受賞した<ref name="nikkansports20241022">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202410140001228.html |title=【巨人】岡本和真９、10月度月間MVP受賞「集中して１打席１打席入れたんじゃないかな」 |website=日刊スポーツ |date=2024-10-22 |accessdate=2024-12-08}}</ref>。最終的に7年連続30本塁打に届かなかったが、打率.280、27本塁打、83打点を記録した{{R|nikkansports20241203}}。10月9日に[[2024 WBSCプレミア12|第3回プレミア12]]の[[2024 WBSCプレミア12 日本代表|日本代表]]に選出されたが、左第五腰椎分離症による腰痛のため出場を辞退した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202410240001664.html |title=【侍ジャパン】岡本和真と吉川尚輝が「プレミア12」辞退　ヤクルト村上に続き４番候補がまた… |website=日刊スポーツ |date=2024-10-25 |accessdate=2024-12-08}}</ref><ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/9eb99006acc14d7488d5f22592534dc0 |title=巨人・岡本和真 侍ジャパン辞退で「左第五腰椎分離症」と判明 “腰椎に亀裂が入るケガ” |website=日テレNEWS NNN |date=2024-10-28 |accessdate=2025-01-24}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202501140000987.html |title=【巨人】岡本和真、腸活意識「経過良好」腐らずリハビリ、自炊で気分転換も「試合後くらい疲れる」 |website=日刊スポーツ |date=2025-01-14 |accessdate=2025-01-24}}</ref>。シーズンの終了後にはセ・リーグの一塁手部門でベストナインとゴールデングラブ賞を初めて受賞<ref name="sponichi20241112">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/11/12/kiji/20241112s00001173188000c.html |title=【GG賞】巨人・岡本和真　一塁手として初受賞「また選んでいただけるよう頑張ります」　過去2度は三塁手 |website=スポーツニッポン |date=2024-11-12 |accessdate=2024-12-08}}</ref>。巨人における一塁手としてのベストナイン受賞は1979年の王貞治以来45年ぶりとなった<ref name="hochi20241125">{{Cite web ja |url=https://hochi.news/articles/20241125-OHT1T51126.html?page=1 |title=【巨人】岡本和真が一塁手部門でベストナイン初選出　巨人のファーストでは１９７９年の王貞治以来 |website=スポーツ報知 |date=2024-11-25 |accessdate=2024-12-08}}</ref>。オフの12月3日に1億2000万円増となる推定年俸5億4000万円で、球団と単年契約を結んだ{{R|nikkansports20241203}}。
+
+'''{{by|2025年}}'''は開幕から全32試合で4番打者として先発出場し、打率.308、8本塁打、25打点を記録していたが、5月6日の阪神戦の一塁守備時に走者[[中野拓夢]]と交錯し、左肘を痛めて途中交代<ref>{{Cite web ja |url=https://www.sanspo.com/article/20250506-EPWPFMHRXNERVKXPVP43LARJDY/ |title=巨人・阿部監督、岡本和真の長期離脱を示唆「時間はかかるだろう」 |website=サンケイスポーツ |date=2025-05-06 |accessdate=2025-05-06}}</ref>。同日に「左肘の筋損傷」と診断されていたが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/05/06/kiji/20250506s00001173296000c.html |title=巨人・岡本和真が気丈にコメント「一日でも早く戻れるように頑張ります」 左肘の筋損傷で7日から故障班へ |website=スポーツニッポン |date=2025-05-06 |accessdate=2025-05-06}}</ref>、翌7日に精密検査を受け「左肘の靱帯損傷」と診断された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202505070001743.html |title=【巨人】岡本和真は「左肘の靱帯損傷」全治3カ月程度で前半戦絶望 チームに大きな痛手 |website=日刊スポーツ |date=2025-05-08 |accessdate=2025-05-08}}</ref>。8月16日に一軍復帰し、4番サードで先発出場。以降は試合に出場し続け、9月14日には国内FA権を取得。最終的に69試合の出場で打率.327、15本塁打、49打点の成績を残すも、チームは3位に終わり、クライマックスシリーズもDeNAに敗北。シーズン終了後の10月22日に巨人は岡本のMLB挑戦の意志を受け入れ、ポスティングシステムによるMLB移籍交渉を認めたことを発表した<ref>{{Cite web |url=https://www.giants.jp/news/27723/ |title=岡本和真選手のポスティング申請について |website=読売ジャイアンツ |date=2025-10-22 |accessdate=2025-10-22 |language=ja-JP}}</ref>。
+
+=== ブルージェイズ時代 ===
+{{by|2026年}}1月4日、[[トロント・ブルージェイズ]]と4年6000万ドル（93億円）の契約を締結。背番号は'''7'''<ref>{{Cite web |author=Keegan Matheson |url=https://www.mlb.com/bluejays/news/kazuma-okamoto-blue-jays-deal |title= Japanese star Okamoto agrees to 4-year deal with Blue Jays |website= NEWS |publisher= Toronto Blue Jays |language=en-US |date= 2025-01-04 |accessdate=2026-01-05}}</ref>。1月6日に入団会見が行われ、[[2026 ワールド・ベースボール・クラシック|第6回WBC]]にも出場したいと表明した<ref>{{Cite web ja |url=https://www.mlb.com/ja/news/kazuma-okamoto-discusses-press-conference |title=【一問一答】岡本、ブルージェイズのユニホーム「世界一似合っている」 |website=MLB.com.jp |date=2026-01-07 |accessdate=2026-01-07}}</ref><ref>{{Cite web ja |url=https://www.mlb.com/ja/news/kazuma-okamoto-expresses-participate-in-the-world-baseball-classic |title=岡本、ワールドベースボールクラシック参加希望 |website=MLB.com.jp |date=2026-01-07 |accessdate=2026-01-07}}</ref>。
+
+3月27日、開幕戦の[[アスレチックス (MLB)|アスレチックス]]戦で「7番・三塁手」で先発出場し、2回裏のMLB初打席では三振であったが、登場時は巨人時代と同じくサザンオールスターズの「希望の轍」が流された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202603280000305.html |title=「希望の轍キタアアアアアア」ブルージェイズ岡本和真の登場曲に感動の嵐「号泣してる」「感動」 |publisher=日刊スポーツ |date=2026-03-28 |accessdate=2026-03-28}}</ref>。5回裏の第2打席で四球を選び初出塁、その後の[[アンドレス・ヒメネス]]の三塁打で生還しMLB初得点を記録、7回裏の第3打席で左前安打でMLB初安打となり、記念球は[[ブラディミール・ゲレーロ・ジュニア]]が受け取った<ref name="daily20260328">{{Cite web ja |url=https://www.daily.co.jp/mlb/2026/03/28/0020176447.shtml |title=岡本和真が開幕サヨナラ勝利に大貢献！九回２死からの右前打→サヨナラホームを踏む　デビュー戦はマルチ安打＆初得点　劇勝に仲間がウォーターシャワー「いいチームに来た」 |publisher=デイリースポーツ |date=2026-03-28 |accessdate=2026-03-28}}</ref>。9回裏の第4打席では右前安打を放ち、再びヒメネスの中前安打でサヨナラ勝利の本塁を踏んだ{{R|daily20260328}}。メジャー3試合目には[[ルイス・モラレス]]からメジャー初ホームランを放つ。6月12日、対[[ニューヨーク・ヤンキース]]戦初回に、[[ライアン・ウェザース]]から[[ロジャーズ・センター]]左翼最上階の5階席、通称「500レベル」に飛び込む「500レベル・ホームラン」を放つ。ブルージェイズの選手が最上階に届く本塁打を放つのは、2017年5月30日の[[ジョシュ・ドナルドソン]]以来約9年ぶり10人目、対戦相手を含めても2024年7月25日の[[ブランドン・ロウ|ブランドン・ラウ]]以来となる規格外の一打となった<ref>{{Cite tweet|date=2026-06-12|author=MLB Stats|user= mlbstats|number=2065588213649928643|title= Kazuma Okamoto homered into the THIRD DECK 😳He's first @BlueJays hitter to reach the third deck at Rogers Centre since Josh Donaldson (5/30/17)!|accessdate=2026-06-12}}</ref><ref>{{Cite news2|df=ja|date=2026-06-13|url= https://hochi.news/articles/20260613-OHT1T51059.html|title= ブルージェイズ岡本和真　５階席への驚弾は球団史上１０人目「５００レベルクラブ」入会決定|newspaper=スポーツ報知|accessdate=2026-06-14}}</ref>。7月3日には6月の[[ルーキー・オブ・ザ・マンス]]に選出された。前月の[[シカゴ・ホワイトソックス]]の[[村上宗隆]]に続いての受賞となり、史上初めて同一シーズンに複数の日本人選手が受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202607040000049.html |title=岡本和真、ア・リーグの6月月間最優秀新人に選出 5月村上宗隆と日本人同年選出は初 |website=日刊スポーツ |date=2026-07-04 |accessdate=2026-07-04}}</ref>。8月18日、[[タンパベイ・レイズ]]戦で25号本塁打を放ち、2002年に[[エリック・ヒンスキー]]が記録した球団の新人最多本塁打記録24本を更新した<ref>{{Cite web|title=岡本和真がブルージェイズ新人記録更新の25号ソロ、チームは17安打猛攻で快勝 - ＭＬＢ|url=https://www.nikkansports.com/baseball/mlb/news/202608190000207.html|website=日刊スポーツ|access-date=2026-09-15|language=ja|last=水次祥子}}</ref>。9月8日、[[アスレチックス (MLB)|アスレチックス]]戦で30本塁打を記録。同5日の村上宗隆に続き日本選手5人目で、MLB1年目としては2人目の30本塁打達成となった<ref>{{Cite web|title=ブルージェイズ・岡本 2試合連続弾で30号！大谷＆村上と日本選手3人30本塁打到達 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/09/10/articles/20260909s00001007501000c.html|website=スポニチ Sponichi Annex|access-date=2026-09-14|language=ja}}</ref>。9月13日、[[ボルチモア・オリオールズ]]戦で32号本塁打を放ち、読売ジャイアンツ4番打者としての先輩・松井秀喜のシーズン最多本塁打31本を抜いた。また2002年にエリック・ヒンスキーが記録した球団の新人最多記録84打点を更新する85打点にも到達した<ref>{{Cite web|title=岡本和真“ゴジラ超え”豪快3者連続弾32号！ 村上宗隆抜き日本人単独トップ 球団新人最多打点記録 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/09/14/articles/20260912s00001007087000c.html|website=スポニチ Sponichi Annex|access-date=2026-09-15|language=ja}}</ref>。続く9月14日、[[デトロイト・タイガース]]戦で2試合連続となる33号本塁打を放ち、昨季[[シカゴ・カブス]]の[[鈴木誠也]]が樹立した日本人右打者のシーズン最多本塁打記録を更新した<ref>{{Cite web|title=岡本和真、日本人右打者の歴代単独最多３３号 ２試合連発の逆転３ランに本拠地お祭り騒ぎ 直近７戦５発の量産で歴史に名を刻む|url=https://hochi.news/articles/20260915-OHT1T51011.html|website=スポーツ報知|date=2026-09-15|access-date=2026-09-15|language=ja}}</ref>。
+
+== 代表経歴 ==
+2023年1月26日、[[2023 ワールド・ベースボール・クラシック|第5回ワールド・ベースボール・クラシック（WBC）]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.giants.jp/news/6754/ |title=侍ジャパンに戸郷、大勢、大城、岡本の4選手 |website=読売ジャイアンツ |date=2023-01-26 |accessdate=2023-01-26}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20230126-OHT1T51076.html?page=1 |title=【侍ジャパン】ＷＢＣメンバー３０人を正式発表　岡本和真、大勢、山田哲人、ヌートバーら１８人追加 |website=スポーツ報知 |date=2023-01-26 |accessdate=2023-01-26}}</ref>。背番号は'''25'''<ref>{{Cite web|title=25 岡本 和真 {{!}} 日本 {{!}} 2023 WORLD BASEBALL CLASSIC™|url=https://www.wbc2023.jp/teams/360/1400101.html|website=www.wbc2023.jp|access-date=2023-03-25}}</ref>。三塁の守備は[[村上宗隆]]が務めたが、主に正一塁手として<ref>{{Cite web ja |url=https://baseballking.jp/ns/361427/ |title=攻守で光る岡本和真の“ファースト守備”を支える「WBCレジェンド」の存在 |website=BASEBALL KING |date=2023-03-17 |accessdate=2023-12-16}}</ref>、全7試合に出場し、打率.333、6安打、2本塁打、7打点、9四死球、出塁率.566と活躍<ref>{{Cite web ja |url=https://web.archive.org/web/20230323050152/https://www.tokyo-sports.co.jp/list/baseball/wbc/teams?bw_pageId=player01&id=1400101 |title=WBC2023選手詳細 |website=東スポWEB |date=2023-03-22 |accessdate=2023-03-22}}</ref><ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20230529-10 |title=巨人・岡本和真がWBCの活躍で覚醒？ 「昨年の村上宗隆のように三冠王狙える」と期待の声が |website=週刊ベースボールONLINE |date=2023-05-29 |accessdate=2023-12-16}}</ref>。[[2023 ワールド・ベースボール・クラシック・イタリア代表|イタリア]]との準々決勝戦では、3点本塁打含む5打点、[[2023 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ合衆国]]との決勝戦では4回裏に追加点となる本塁打を打つなど、日本の3大会ぶりのWBC優勝に貢献した<ref>{{Cite web ja |url=https://www.fnn.jp/articles/-/503321 |title=「いっぱいご飯食べて挑んだ」岡本和真選手　“決勝3点目”HRについて語る【WBC日本優勝】 |website=FNNプライムオンライン |date=2023-03-22 |accessdate=2023-03-22}}</ref>。
+
+2026年1月26日、[[2026 ワールド・ベースボール・クラシック|第6回ワールド・ベースボール・クラシック（WBC）]]の日本代表に2大会連続で選出された<ref>{{Cite web|title=WBC日本代表、大谷翔平・山本由伸・鈴木誠也ら29人を選出|url=https://www.nikkei.com/article/DGXZQODH264O90W6A120C2000000/|website=日本経済新聞|date=2026-01-26|access-date=2026-01-28|language=ja|first=Nikkei|last=Inc}}</ref><ref>{{Cite web|title=日本のWBC代表最終ロースター30名が決定！大谷翔平はDHで正式登録【26年WBC代表一覧】｜記事一覧｜高校野球ドットコム|url=https://www.hb-nippon.com/articles/11072|website=高校野球ドットコム|access-date=2026-02-28|language=ja}}</ref>。背番号は前回大会と同様に'''25'''<ref>{{Cite web|title=岡本 和真｜トップチーム|url=https://www.japan-baseball.jp/jp/profile/201405008.html|website=野球日本代表 侍ジャパンオフィシャルサイト|access-date=2026-02-03|language=ja|last=NPBエンタープライズ}}</ref>'''。'''主に正三塁手として全試合に出場し、東京ドームで行われたPOOL C（一次ラウンド）では韓国戦で中前適時打を放った<ref>{{Cite web|title=【WBC】岡本和真、古巣本拠地東京Ｄで初安打初打点「ホッとした」笑顔で「お茶たてポーズ」 - WBC2026 : 日刊スポーツ|url=https://www.nikkansports.com/baseball/samurai/wbc2026/news/202603060002054.html|website=nikkansports.com|access-date=2026-03-09|language=ja|last=山本佳央}}</ref>。アメリカに舞台を移したベネズエラ戦では適時打を放つ5打数2安打の活躍を見せたもののチームは敗戦<ref>{{Cite web|title=侍ジャパン連覇ならず ベネズエラに逆転負け WBCワースト8失点…初めて4強入りを逃す - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/03/15/kiji/20260315s00001004179000c.html|website=スポニチ Sponichi Annex|access-date=2026-04-03|language=ja}}</ref>。最終成績は全5試合に出場し、打率.219、4安打、1打点、3四死球という結果に終わった<ref>{{Cite web|title=岡本和真　代表成績 ｜ 日本野球道|url=https://japanbaseball.web.fc2.com/japanstatsb/okamotokazuma.html|website=japanbaseball.web.fc2.com|access-date=2026-04-01}}</ref>。
+
+== 選手としての特徴 ==
+全方向へアーチを打ち分ける卓越した打撃技術を誇り、2年連続となる本塁打王&打点王の二冠を達成<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/275103/2 |title=広島誠也vs巨人岡本 両4番の三冠王争いに名伯楽が太鼓判 |website=日刊ゲンダイ |date=2020-06-25 |accessdate=2021-03-21}}</ref>。50メートル走6秒5<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/02/09/kiji/20200209s00001173085000c.html |title=巨人・岡本　走り込み成果出た！好走塁＆プロ5年で“初”三塁打　体重5キロ減で体キレキレ |website=スポニチアネックス |date=2020-02-09 |accessdate=2021-03-21}}</ref>。遠投100メートル<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2014/news/p-bb-tp0-20141023-1385799.html |title=智弁学園・岡本「どこでも何位でも」 |website=日刊スポーツ |date=2014-10-23 |accessdate=2021-03-21}}</ref>。
+
+守備力に関しては、野球解説者の[[宮本慎也]]から「（[[三塁手]]として）俊敏性はやや欠けるものの、強い打球に対して球との距離の取り方がうまい、イージーミスが少ない」と評された。スローイングは「抜くような投げ方ではあるものの、悪送球はあまりなく、安定感のある肩」と評される<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/npb/2021/03/23/post_52/ |title=宮本慎也が選ぶ現役最強サード。気になるのは「村上宗隆の起用法」 |website=集英社 Web Sportiva |date=2021-03-23 |accessdate=2022-09-14}}</ref>。
+
+本職である三塁手のほか、[[一塁手]]や[[左翼手]]を守る<ref>{{Cite web ja |url=https://hochi.news/articles/20230224-OHT1T51172.html?page=1 |title=【侍ジャパン】巨人・岡本和真、初実戦「７番」の真意は…複数守備位置テストのため「代えない打順」に |website=スポーツ報知 |date=2023-02-25 |accessdate=2023-07-14}}</ref>。
+
+== 人物 ==
+和真という名前は、「人との'''和'''を大切に、その'''真'''ん中にいる人物になってほしい」との両親からの思いを込められて名付けられた<ref>{{Cite web|和書 |url=https://web.archive.org/web/20230925194838/https://hochi.news/articles/20200511-OHT1T50009.html?page=1 |title=【巨人】岡本和真、開幕遅れるも感謝弾届ける…両親の思い胸に爆発的活躍で恩返しへ |publisher=スポーツ報知 |date=2020-05-11 |accessdate=2026-03-20}}（2020年5月25日時点のアーカイブ）</ref>。かつては前述のように、原辰徳から「ビッグベイビー」と呼ばれていたが、2020年からは、原の愛称であった「若大将」を原から継承された<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200222-J2T6P2VVTJKUNL3FDNJTY5MPGU/ |title=巨人・原監督、自らの愛称を岡本へ！若大将の心得「『将』という言葉をしっかり守って」 |website=サンケイスポーツ |date=2020-02-22 |accessdate=2021-06-29}}</ref>。またメジャーリーグ挑戦後は、「ビッグ・オーク（Big Oak：大きなナラの木）」という愛称で呼ばれている<ref>{{Cite web ja |url=https://hochi.news/articles/20260213-OHT1T51043.html?page=1 |title=ブルージェイズ監督、新入団の岡本和真を愛称「ビッグ・オーク」と呼び期待を語る |website=スポーツ報知 |date=2026-02-13 |accessdate=2026-04-20}}</ref>。
+
+[[バット (野球)|バット]]は[[エスエスケイ|SSK]]（2020年からアドバイザリースタッフ）<ref>{{Cite web ja |url=https://prtimes.jp/main/html/rd/p/000000036.000051499.html |title=＜エスエスケイ＞2020シーズン、新たに読売ジャイアンツの2選手とアドバイザリー契約を締結 |website=PR TIMES |date=2020-03-23 |accessdate=2022-01-22}}</ref>、[[グラブ (野球)|グラブ]]は[[ローリングス]]製品（2020年からアドバイザリースタッフ）<ref>{{Cite web ja |url=https://www.rawlings.co.jp/advisory/npb-okamoto/ |title=岡本 和真 ADVISORY STAFF |website=ローリングスジャパン |date= |accessdate=2022-01-22}}</ref>を使用している。ローリングスのグラブはメジャーでは[[ゴールドグラブ賞]]を受賞した選手のみがゴールドラベルを着けることができ、2021年に岡本がゴールデングラブ賞を受賞したことから、ローリングスと契約している日本のプロ野球選手初のゴールドラベル入りグローブがローリングスから贈呈された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112210000738.html |title=巨人岡本和真「ゴールドラベル」グラブに感激　新相棒と守備でも引っ張る |website=日刊スポーツ |date=2021-12-22 |accessdate=2022-01-22}}</ref>。
+
+結婚前から妻が[[サザンオールスターズ]]のファンだという影響もあり、岡本自身もサザンオールスターズのファンであるという<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/842494 |title=巨人・岡本和真が語ったサザン愛。「ベストの1曲は選べない」 |website=Number Web |date=2020-02-13 |accessdate=2021-05-18}}</ref>。そのため、登場曲にもサザンオールスターズや[[桑田佳祐]]の楽曲を使用しており、時には妻の選曲アドバイスを受けたり、打席登場時の尺を考えてなくなく諦めた楽曲もあるという。特に、2019年に使用した「[[希望の轍]]」はその後も使用し続けており、岡本のメジャー移籍に際して巨人公式YouTubeが公開した動画は、この曲にかけた「希望の轍に幸あれ」という文章で締めくくられている<ref>{{Cite web |title=「希望の轍に幸あれ」旅立つ岡本和真に巨人が粋なメッセージ動画2分59秒 伝説のジョニー・デップ発言も |url=https://www.sponichi.co.jp/baseball/news/2026/01/06/articles/20260106s00001173185000c.html |website=スポニチ Sponichi Annex |access-date=2026-03-28 |language=ja}}</ref>。メジャー移籍後も、登場曲の使用は続ける見込みで「変えるつもりはないです」と発言している<ref>{{Cite web |title=岡本和真が新天地のキャンプ地で自主トレ 施設で流された「希望の轍」に感謝も「あまり集中できなかった」 |url=https://hochi.news/articles/20260215-OHT1T51023.html?page=1 |website=スポーツ報知 |date=2026-02-15 |access-date=2026-03-28 |language=ja}}</ref>。
+
+また、K-POPも好んでおり、登場曲にも何度か[[TWICE]]を使用していた。TWICEでは[[ジョンヨン]]を推している<ref>{{Cite web ja |url=https://bb-news.jp/news/身辺警護のtwice-岡本和真らも愛聴.html |title=身辺警護のTWICE 岡本和真らも愛聴 |website=BBNews |date=2019-12-20 |accessdate=2021-06-27}}</ref>。
+
+韓流ドラマも好きで、キャンプに取材しにきた記者に「韓国ドラマを観るコツを教えましょうか？」と独演会を披露してしまうほど熱く語ったこともある<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/222547 |title=巨人・岡本和が〝大脱線〟独演会「韓国ドラマを見るコツを教えましょうか？」 |website=東スポWeb |date=2021-02-09 |accessdate=2021-06-27}}</ref>。
+
+[[メロン]]が好物で、2019年の契約更改では球団に「（東京ドームの選手）食堂のメロンが硬いので、熟したものを」と要望。翌2020年2月に、その要望を知った浜松市のメロン農家から高級メロン24玉が球団に差し入れられた<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/30217 |title=巨人・岡本和真がうっとり舌鼓…「食堂のメロンを熟したものに」と契約更改で珍要求し、浜松市の生産者が差し入れ |website=東京中日スポーツ |date=2020-02-29 |accessdate=2021-06-30}}</ref>。
+
+プロ入り前までは[[阪神タイガース]]ファンであった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/01/09/0014972014.shtml |title=巨人・岡本、阪神戦「一番」燃える！「もともと阪神ファンなので」会場大爆笑 |website=デイリースポーツ |date=2022-01-09 |accessdate=2022-02-06}}</ref>。ただしプロ入り後も阪神の選手との交流はあり、オールスターゲームのホームランダービーに出場した際には[[中野拓夢]]に打撃投手を依頼した。
+
+2022年の契約更改時に大使について冗談を交えつつアピールし、翌2023年には[[奈良県]][[五條市]]の観光大使に就任し、4月11日の試合前に就任式に出席した。地元特産の柿や梨を紹介したり、若い世代の流出などについてもコメントをした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304110000432.html |title=【巨人】岡本和真「柿ヘルメット」で奈良・五條市観光大使就任　きっかけは冗談交えた逆オファー |website=日刊スポーツ |date=2023-04-11 |accessdate=2023-04-17}}</ref>。今後の活動内容は観光地の紹介や、少年野球教室の開催などを予定している<ref>{{Cite web ja |url=https://web.archive.org/web/20230417103457/https://www3.nhk.or.jp/lnews/nara/20230417/2050013260.html |title=巨人 岡本和真選手 地元五條市の観光大使に就任 |website=NHKニュース |date=2023-04-17 |accessdate=2023-04-17}}</ref><ref>{{YouTube|AixqioEkAjE|【五條市の観光大使に】岡本和真「柿ヘルメット」にノリノリ！ - 日テレsports}}</ref>。
+
+ブルージェイズでの背番号7を「プロに入って付けたかった番号」と語っており<ref>{{Cite web|title=ブルージェイズ・岡本和真 初の一桁背番「7」を選んだワケ「ずっとプロに入って付けたかった背番号」 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/01/07/articles/20260106s00001007322000c.html|website=スポニチ Sponichi Annex|access-date=2026-04-29|language=ja}}</ref>、中学シニア時代<ref>{{Cite web|title=岡本和真が中学シニア時代以来の背番号「７」メジャーでは通算５００本塁打や３０００安打の強打者番号|url=https://hochi.news/articles/20260106-OHT1T51213.html|website=スポーツ報知|date=2026-01-07|access-date=2026-04-29|language=ja}}</ref>や[[第10回18Uアジア野球選手権大会|18Uアジア野球選手権大会]]以来に付ける事となった。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{|{{年度別打撃成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{npby|2015}}
+|rowspan="11" style="text-align:center; white-space:nowrap;"|[[読売ジャイアンツ|巨人]]
+|17||31||28||2||6||0||0||1||9||4||2||0||0||0||2||0||1||4||3||.214||.290||.321||.612
+|-
+|style="text-align:center;"|{{npby|2016}}
+|3||10||10||0||1||1||0||0||2||0||0||0||0||0||0||0||0||2||2||.100||.100||.200||.300
+|-
+|style="text-align:center;"|{{npby|2017}}
+|15||35||31||2||6||1||0||0||7||2||0||0||0||0||4||0||0||10||0||.194||.286||.226||.512
+|-
+|style="text-align:center;"|{{npby|2018}}
+|'''143'''||616||540||82||167||26||0||33||292||100||2||1||0||0||72||1||4||120||11||.309||.394||.541||.935
+|-
+|style="text-align:center;"|{{npby|2019}}
+|'''143'''||628||555||84||147||29||0||31||269||94||3||0||2||3||62||3||6||132||15||.265||.343||.485||.828
+|-
+|style="text-align:center;"|{{npby|2020}}
+|118||500||440||79||121||26||0||'''31'''||240||'''97'''||2||0||0||0||55||2||5||85||10||.275||.362||.545||.907
+|-
+|style="text-align:center;"|{{npby|2021}}
+|'''143'''||592||521||71||138||19||1||'''39'''||276||'''113'''||1||1||0||'''7'''||57||4||7||108||16||.265||.341||.530||.871
+|-
+|style="text-align:center;"|{{npby|2022}}
+|140||589||520||63||131||21||1||30||244||82||1||1||0||2||58||7||9||94||11||.252||.336||.469||.805
+|-
+|style="text-align:center;"|{{npby|2023}}
+|140||589||503||'''83'''||140||31||0||'''41'''||294||93||0||1||0||6||72||10||8||111||10||.278||.374||'''.584'''||'''.958'''
+|-
+|style="text-align:center;"|{{npby|2024}}
+|'''143'''||611||535||70||150||'''37'''||0||27||'''268'''||83||1||1||0||5||66||10||5||97||5||.280||.362||.501||.863
+|-
+|style="text-align:center;"|{{npby|2025}}
+|69||293||251||38||82||21||1||15||150||49||1||1||0||2||33||2||7||33||5||.327||.416||.598||1.014
+|-
+|style="text-align:center;"|{{mlby|2026}}
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[トロント・ブルージェイズ|TOR]]
+|156||636||568||81||132||26||0||33||257||92||1||1||0||3||59||0||6||183||15||.232||.310||.452||.762
+|-
+!colspan="2"|[[日本野球機構|NPB]]：11年
+|1074||4494||3934||574||1089||212||3||248||2051||717||13||6||2||25||481||39||52||796||88||.277||.361||.521||.882
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：1年
+|156||636||568||81||132||26||0||33||257||92||1||1||0||3||59||0||6||183||15||.232||.310||.452||.762
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!打<br /><br />率!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!打<br /><br />点!!盗<br /><br />塁!!出<br />塁<br />率!!四<br /><br />球
+|-
+|2015
+|19||rowspan="11"|[[セントラル・リーグ|セ・リーグ]]|| - || - || - || - || - || - || - || - || -
+|-
+|2016
+|20|| - || - || - || - || - || - || - || - || -
+|-
+|2017
+|21|| - || - || - || - || - || - || - || - || -
+|-
+|'''2018'''
+|22|| - ||style="background:#cc9966;"|3位|| - || - ||6位||style="background:silver;"|2位|| - ||10位|| -
+|-
+|'''2019'''
+|23|| - ||8位||7位|| - ||6位||4位|| - || - ||7位
+|-
+|'''2020'''
+|24|| - ||9位||7位|| - ||style="background:gold;"|1位||style="background:gold;"|1位|| - || - ||7位
+|-
+|'''2021'''
+|25|| - ||9位|| - || - ||style="background:gold;"|1位||style="background:gold;"|1位|| - || - ||9位
+|-
+|'''2022'''
+|26|| - || - || - || - ||style="background:silver;"|2位||5位|| - || - ||5位
+|-
+|'''2023'''
+|27|| - || 7位 || 3位 || - ||style="background:gold;"|1位||style="background:silver;"|2位|| - || 5位 ||style="background:#cc9966;"|3位
+|-
+|'''2024'''
+|28|| 10位 || 8位 ||style="background:gold;"|1位|| - ||style="background:silver;"|2位||style="background:silver;"|2位|| - || 8位 ||style="background:#cc9966;"|3位
+|-
+|2025
+|29|| - || - || - || - ||10位|| - || - || - || - 
+|-
+|2026
+|30
+|[[アメリカン・リーグ|ア・リーグ]]
+| -
+| -
+| -
+| -
+|6位
+|9位
+| -
+| -
+| -
+|}
+* '''太字年度'''は規定打席到達年度
+* -は10位未満（打率、OPSは規定打席未到達の場合も-と表記）
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2023 ワールド・ベースボール・クラシック|2023]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan/2023?position=1B |title=2023 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-18 |language=en}}</ref>
+| rowspan="2" style="text-align:center;" |[[野球日本代表|日本]]
+|'''7'''||27||18||5||6||1||0||2||13||7||0||1||0||0||8||1||1||4||1||.333||.556||.722
+|-
+|style="text-align:center;"|[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan?position=3B |title=2026 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-20 |language=en}}</ref>
+|5||22||19||1||4||2||0||0||6||1||0||0||0||0||3||0||0||3||0||.211||.318||.316
+|}
+* '''太字'''は大会最高
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[一塁手|一塁]]!!colspan="6"|[[三塁手|三塁]]!!colspan="6"|[[外野手|外野]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2015
+|rowspan="11" style="text-align:center; white-space:nowrap;" |巨人
+|colspan="6" style="text-align:center;"|-||12||8||15||0||1||1.000||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2016
+|3||23||0||0||4||1.000||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2017
+|1||14||0||0||2||1.000||colspan="6" style="text-align:center;"|-||9||6||0||0||0||1.000
+|-
+|style="text-align:center;"|2018
+|126||1011||52||6||88||.994||19||9||21||0||1||1.000||23||23||3||1||1||.963
+|-
+|style="text-align:center;"|2019
+|116||689||31||0||64||'''1.000'''||65||22||79||4||5||.962||21||24||0||0||0||1.000
+|-
+|style="text-align:center;"|2020
+|colspan="6" style="text-align:center;"|-||'''118'''||'''77'''||192||8||12||.971||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2021'''
+|colspan="6" style="text-align:center;"|-||'''143'''||87||236||4||26||'''.988'''||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2022'''
+|colspan="6" style="text-align:center;"|-||140||80||'''238'''||8||'''20'''||'''.975'''||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2023
+|75||469||26||1||37||.998||84||51||118||5||8||.971||9||7||0||0||0||1.000
+|-
+|style="text-align:center;"|'''2024'''
+|130||997||65||4||74||'''.996'''||29||14||45||2||4||.967||15||9||3||0||0||1.000
+|-
+|style="text-align:center;"|2025
+|27||179||20||3||13||.985||52||27||102||2||11||.985||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2026
+|rowspan="1" style="text-align: center; white-space:nowrap;"|TOR
+|14||91||9||1||5||.990||143||89||201||'''20'''||14||.935||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2"|NPB
+|478||3382||194||14||282||.996||662||375||1046||33||88||.977||77||69||6||1||1||.987
+|-
+!colspan="2"|MLB
+|14||91||9||1||5||.990||143||89||201||'''20'''||14||.935||colspan="6" style="text-align:center;"|-
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* '''太字年'''はゴールデングラブ賞受賞
+
+=== タイトル ===
+* [[最多本塁打 (日本プロ野球)|本塁打王]]：3回（2020年、2021年、2023年）
+* [[最多打点 (日本プロ野球)|打点王]]：2回（2020年、2021年）
+
+=== 表彰 ===
+==== NPB ====
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（三塁手部門：2020年、一塁手部門：2024年{{R|hochi20241125}}）
+* [[ゴールデングラブ賞]]：3回（三塁手部門：2021年、2022年、一塁手部門：2024年{{R|sponichi20241112}}）
+* [[月間MVP (日本プロ野球)|月間MVP]]：5回（打者部門：2022年3・4月<ref name="npb_award_202204">{{Cite web ja |url=https://npb.jp/award/2022/month/win_cl4.html |title=2022年3、4月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ） |website=NPB.jp 日本野球機構 |date=2022-05-13 |accessdate=2024-10-22}}</ref>、2023年6月<ref name="npb_award_202306">{{Cite web ja |url=https://npb.jp/award/2023/month/win_cl6.html |title=2023年6月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ） |website=NPB.jp 日本野球機構 |date=2023-07-11 |accessdate=2024-10-22}}</ref>、2024年9・10月{{R|nikkansports20241022}}<ref name="npb_award_202409">{{Cite web ja |url=https://npb.jp/award/2024/month/win_cl9.html |title=2024年9、10月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ） |website=NPB.jp 日本野球機構 |date=2024-10-22 |accessdate=2024-10-22}}</ref>、2025年3・4月<ref>{{Cite web ja |url=https://npb.jp/award/2025/month/win_cl4.html |title=2025年3、4月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） |website=NPB.jp 日本野球機構 |date=2025-05-09 |accessdate=2025-05-09}}</ref>、2025年9・10月）
+* [[クライマックスシリーズ]]MVP：1回（[[2019年のセントラル・リーグクライマックスシリーズ|2019年]]）
+* [[セ・パ交流戦]] 最優秀選手賞（MVP）：1回（2023年{{R|sponichi20230623}}）
+* [[JERAセ・リーグAWARD|月間JERAセ・リーグAWARD]]：1回（2023年8月）
+* [[スカパー! ドラマティック・サヨナラ賞|スカパー! サヨナラ賞]]：1回（2021年5月<ref>{{Cite web ja |url=https://npb.jp/award/2021/sayonara/win_5.html |title=2021年5月度「スカパー！サヨナラ賞」受賞選手 {{!}} 2021年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-07-26}}</ref>）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞：1回（{{NPBオールスター|2023年}}第2戦）
+* [[本塁打競争#ホームランダービー（NPBオールスター）|ホームランダービー]]優勝：1回（{{NPBオールスター|2023年}}）
+* [[フレッシュオールスターゲーム]]MVP：1回（2016年）
+* [[ファーム日本選手権]]MVP：1回（2016年）
+* [[東京ドーム#東京ドームMVP賞|東京ドームMVP]]：2回（2021年、2023年）
+* [[東京ドーム#東京ドームMVP賞|東京ドームMVP特別賞]]：1回（2018年）
+* [[報知プロスポーツ大賞]]フレッシュ賞：1回（2018年）
+==== MLB ====
+* [[ルーキー・オブ・ザ・マンス]]：1回（2026年6月）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初出場・初打席：2015年8月28日、対[[中日ドラゴンズ]]21回戦（[[東京ドーム]]）、7回裏に[[高木勇人]]の代打で出場、[[祖父江大輔]]から二飛<ref name="giants_profile">{{Cite web ja |url=https://www.giants.jp/players/detail/2015020/ |title=岡本 和真のプロフィール |website=読売巨人軍 |date= |accessdate=2024-07-26}}</ref>
+* 初安打・初本塁打・初打点：2015年9月5日、対[[横浜DeNAベイスターズ]]21回戦（[[横浜スタジアム]]）、5回表に[[砂田毅樹]]から左越2ラン{{R|giants_profile|fullcount20150905|daily_20150905}}
+* 初先発出場：2015年9月19日、対[[東京ヤクルトスワローズ]]22回戦（[[明治神宮野球場]]）、「7番・三塁手」で先発出場
+* 初盗塁：同上、5回表に二盗（投手：[[オーランド・ロマン]]、捕手：[[中村悠平]]）{{R|giants_profile}}
+; 節目の記録
+* 100本塁打：2021年4月27日、対東京ヤクルトスワローズ4回戦（明治神宮野球場）、9回表に[[梅野雄吾]]から右中間越2ラン ※史上300人目、24歳9か月での到達は球団歴代3位の年少記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/04/27/kiji/20210422s00001173364000c.html |title=【巨人】岡本和真が史上３００人目の通算１００本塁打を達成　岡本らしく右中間へ豪快弾 |website=スポニチアネックス |date=2021-04-27 |accessdate=2021-04-27}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20210427-OHT1T51144.html?page=1 |title=巨人・岡本和　出た通算100号!24歳9カ月での到達はチーム歴代3位の年少記録 |website=スポーツ報知 |date=2021-04-27 |accessdate=2021-04-27}}</ref>
+* 150本塁打：2022年5月29日、対[[北海道日本ハムファイターズ]]3回戦（[[札幌ドーム]]）、2回表に[[根本悠楓]]から右越ソロ ※史上178人目、25歳10か月での到達は歴代10位、球団歴代3位の年少記録<ref name="nikkansports20220529">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202205290000930.html |title=【データ】巨人岡本和真178人目150号　25歳10カ月は10位の年少記録、634試合は日本人選手７位 |website=日刊スポーツ |date=2022-05-29 |accessdate=2022-05-30}}</ref>
+* 200本塁打：2023年9月1日、対横浜DeNAベイスターズ19回戦（横浜スタジアム）、2回表に[[東克樹]]から右越ソロ ※史上114人目、27歳2か月での到達は歴代6位、球団歴代3位の年少記録<ref name="nikkansports20230901">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202309010000733.html |title=【巨人】岡本和真が通算200号、史上６番目の若さ　生え抜きでは19年の坂本勇人以来 |website=日刊スポーツ |date=2023-09-01 |accessdate=2023-09-01}}</ref>
+* 1000試合出場：2024年9月25日、対横浜DeNAベイスターズ23回戦（横浜スタジアム）、「4番・一塁手」で先発出場 ※史上536人目<ref>{{Cite web ja |url=https://hochi.news/articles/20240925-OHT1T51181.html?page=1 |title=【巨人】 岡本和真が１０００試合出場達成 プロ１０年目で節目に到達 |website=スポーツ報知 |date=2024-09-25 |accessdate=2024-09-25}}</ref>
+* 1000安打：2024年9月27日、対中日ドラゴンズ25回戦（東京ドーム）、6回裏に[[梅津晃大]]から中前適時打 ※史上321人目<ref>{{Cite web ja |url=https://hochi.news/articles/20240927-OHT1T51162.html?page=1 |title=【巨人】岡本和真、先制タイムリーが通算１０００本安打 入団１０年目、１００２試合で達成 |website=スポーツ報知 |date=2024-09-27 |accessdate=2024-09-27}}</ref>
+; その他の記録
+* 初回4番打者の満塁本塁打：2023年7月5日、対[[中日ドラゴンズ]]13回戦（バンテリンドームナゴヤ）、1回表に[[髙橋宏斗]]から ※セ・リーグでは史上12人目13度目
+* 6年連続シーズン30本塁打以上（2018年 - 2023年） ※歴代9位<ref name="nikkansports20230806">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202308060001239.html |title=【巨人】岡本和真、初の１試合３発で史上９人目６年連続30本塁打！球団で王貞治、松井秀喜以来 |website=日刊スポーツ |date=2023-08-06 |accessdate=2023-08-06}}</ref>
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2018年|2019年|2021年|2023年|2024年}}）※{{NPBオールスター|2022年}}も選出されたが、新型コロナウイルス感染のため出場辞退<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202207220001050.html |title=【球宴】巨人岡本和真、坂本勇人ら６人が出場辞退　戸郷翔征と小林誠司は出場予定 |website=日刊スポーツ |date=2022-07-22 |accessdate=2022-07-25}}</ref>
+* 東京ドーム通算100本塁打：2023年9月17日、対ヤクルトスワローズ23回戦（東京ドーム）、6回裏に[[小澤怜史]]から左越ソロ ※史上8人目、395試合での達成は史上最速<ref name="hochi20230917">{{Cite web ja |url=https://hochi.news/articles/20230917-OHT1T51078.html?page=1 |title=【巨人】岡本和真、勝ち越しの４１号　東京ドーム通算１００号＆球団の日本選手最多タイ |website=スポーツ報知 |date=2023-09-17 |accessdate=2023-09-17}}</ref><ref name="nikkansports20230917">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202309170001388.html |title=【巨人】岡本和真が球団最速で東京ドーム100号　守備では左翼で先発「こんなしんどいんだな」 |website=日刊スポーツ |date=2023-09-17 |accessdate=2023-09-18}}</ref>
+
+==== MLB ====
+
+; 初記録
+* 初出場・初先発出場：2026年3月27日、対[[アスレチックス (MLB)|アスレチックス]]1回戦（[[ロジャーズ・センター]]）、「7番・三塁手」で先発出場<ref name="hochi20260328">{{Cite web |title=岡本和真、注目の初打席は空振り三振 「７番・三塁」でメジャーデビュー 登場曲は「希望の轍」 |url=https://hochi.news/articles/20260328-OHT1T51041.html?page=1 |website=スポーツ報知 |date=2026-03-28 |access-date=2026-03-28 |language=ja}}</ref>
+* 初打席：同上、2回裏に[[ルイス・セベリーノ]]から空振り三振{{R|hochi20260328}}
+* 初安打：同上、7回裏に[[スコット・バーロウ (野球)|スコット・バーロウ]]から左前安打<ref>{{Cite web |title=【動画】岡本和真メジャー初ヒット！泳ぎながらも変化球をうまくさばいた！ |url=https://www.nikkansports.com/baseball/mlb/news/202603280000353.html |website=日刊スポーツ |access-date=2026-03-28 |language=ja |last=日刊スポーツ}}</ref>
+* 初本塁打・初打点：2026年3月29日、対アスレチックス3回戦（ロジャース・センター）、4回裏に[[ルイス・モラレス]]から右中間越ソロ<ref>{{Cite web ja |url=https://hochi.news/articles/20260330-OHT1T51012.html?page=1 |title=岡本和真がメジャー初アーチ ３戦目で待望の一撃飛び出す ４回先頭で衝撃の一発に球場騒然 右中間へ１２８メートル弾 |website=スポーツ報知 |date=2026-03-30 |accessdate=2026-04-20}}</ref>
+* 初盗塁：2026年7月27日、対[[ワシントン・ナショナルズ]]1回戦（[[ナショナルズ・パーク]]）、4回表に二盗（投手：{{仮リンク|アンドリュー・アルバレス|en|Andrew Alvarez}}、捕手：[[キーバート・ルイーズ]]）<ref>{{Cite news2|df=ja|date=2026-07-28|url= https://hochi.news/articles/20260728-OHT1T51053.html |title= メジャー初盗塁の岡本和真「嬉しかったです。セーフになって良かった」節目の先発１００試合目で見せた激走で勝利に貢献|newspaper=スポーツ報知|accessdate=2026-07-28}}</ref>
+
+==== NPB/MLB通算 ====
+
+* 250本塁打：2026年3月30日、対[[コロラド・ロッキーズ]]1回戦（ロジャース・センター）、9回裏に[[チェイス・ドーランダー|チェース・ドーランダー]]から中越ソロ（NPB：248、MLB：2）<ref>{{Cite web |title=大谷翔平超え！岡本和真、出場１０７８試合で日米通算２５０号 リプレー検証の末２戦連発 「すごく楽しみだった」ｖｓ菅野は三振＆四球 |url=https://hochi.news/articles/20260331-OHT1T51410.html?page=1 |website=スポーツ報知 |date=2026-04-01 |access-date=2026-04-04 |language=ja}}</ref>
+
+==== 背番号 ====
+* '''38'''（2015年{{R|hochi20141028}} - 2017年）
+* '''25'''（2018年{{R|nikkansports20171128}} - 2025年、侍ジャパンシリーズ2019）
+* '''8'''（[[2018日米野球]]）
+* '''7'''（2026年<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/01/06/articles/20260106s00001007066000c.html |title=岡本和真　ブルージェイズ背番号は「7」に決定！プロ入り初の1桁台　巨人では38→25 |website=スポーツニッポン |date=2026-01-06 |accessdate=2026-01-06}}</ref> - ）
+
+=== 代表歴 ===
+; 国際試合
+* [[第10回18Uアジア野球選手権大会]] U-18日本代表（2014年9月1日～9月6日）
+* [[2018日米野球]]
+* [[2019年の野球日本代表#ENEOS_侍ジャパンシリーズ2019|ENEOS 侍ジャパンシリーズ2019「日本 vs メキシコ」]]<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20190218_1.html |title=ENEOS 侍ジャパンシリーズ2019「日本 vs メキシコ」に出場するメンバー28名が決定 |website=野球日本代表侍ジャパン |date=2019-02-18 |accessdate=2022-11-05}}</ref>
+* [[2023 ワールド・ベースボール・クラシック 日本代表]]
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+; 国内試合
+* ユニバーシアード日本代表壮行試合「[[2015年夏季ユニバーシアード野球日本代表#侍ジャパン大学日本代表_対_NPB選抜|侍ジャパン大学日本代表 対 NPB選抜]]」（2015年6月29日）{{R|npb20150428|japan-baseball_20150629}}
+* 侍ジャパン強化試合2022（2022年11月5日～11月6日）<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/match2022/player.html |title=侍ジャパン強化試合2022 出場選手 |website=野球日本代表侍ジャパン |date=2022-10-19 |accessdate=2022-11-05}}</ref>、侍ジャパンシリーズ2022「日本 vs オーストラリア」（2022年11月9日～11月10日）<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/jpnaus2022/player.html |title=侍ジャパンシリーズ2022「日本 vs オーストラリア」出場選手 |website=野球日本代表侍ジャパン |date=2022-10-19 |accessdate=2022-11-05}}</ref>
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|3}}
+
+== 関連項目 ==
+* [[奈良県出身の人物一覧]]
+* [[読売ジャイアンツの選手一覧]]
+* [[読売ジャイアンツ歴代4番打者一覧]]
+* [[メジャーリーグベースボールの選手一覧 O]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Kazuma Okamoto}}
+{{BASEBALLstats |brjpn=okamot002kaz |cube=199899 |mlb=672960}}
+{{NPB|11515130}}
+* [https://sp.baseball.findfriends.jp/player/19960020/ 選手情報] - 週刊ベースボールONLINE
+* [https://kazuma-okamoto.net/ 岡本和真公式ホームページ] - 岡本和真公式ホームページ
+* {{Twitter|okamoto__kazuma}}
+* {{Instagram|kazuma.okamoto25}}
+
+{{トロント・ブルージェイズ}}
+{{Navboxes|title=業績
+|list1=
+{{セントラル・リーグ・クライマックスシリーズMVP}}
+{{セントラル・リーグ本塁打王}}
+{{セントラル・リーグ打点王}}
+{{セントラル・リーグ ベストナイン|ポジ1=一塁手|ポジ2=三塁手|2020|2024}}
+{{セントラル・リーグ ゴールデングラブ (一塁手)}}
+{{セントラル・リーグ ゴールデングラブ (三塁手)}}
+{{セントラル・リーグ ゴールデングラブ|2021|2022|2024}}
+{{日本プロ野球交流戦MVP}}
+{{報知プロスポーツ大賞受賞者-フレッシュ賞}}
+}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表
+|titlestyle =background:#003; color:#fff
+|list1=
+{{2014 BFA U18アジア選手権 日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{読売ジャイアンツ2014年ドラフト指名選手}}
+
+{{デフォルトソート:おかもと かすま}}
+[[Category:日本の野球選手]]
+[[Category:智辯学園高等学校出身の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:在カナダ外国人の野球選手]]
+[[Category:読売ジャイアンツ及び東京巨人軍の選手]]
+[[Category:トロント・ブルージェイズの選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:本塁打王 (NPB)]]
+[[Category:打点王 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:奈良県出身のスポーツ選手]]
+[[Category:五條市出身の人物]]
+[[Category:1996年生]]
+[[Category:存命人物]]

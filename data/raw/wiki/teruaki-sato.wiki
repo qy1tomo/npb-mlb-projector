@@ -1,0 +1,354 @@
+{{pp-vandalism|small=yes}} 
+{{current sports transaction}} 
+{{notice|正式な契約が球団及びクラブから正式発表されるまで、移籍に関する編集を行わないでください。}}
+{{Infobox baseball player
+| 選手名 = 佐藤 輝明
+| 所属球団 = 阪神タイガース
+| 背番号 = 8
+| 画像 = Teruaki-Sato-20240310-Koshien.jpg
+| 画像サイズ = 220px
+| 画像説明 = 2024年3月10日
+| 国籍 = {{JPN}}
+| 出身地 = [[兵庫県]][[西宮市]]
+| 生年月日 = {{生年月日と年齢|1999|3|13}}
+| 没年月日 = 
+| 身長 = 187
+| 体重 = 96
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[三塁手]]、[[外野手]]
+| プロ入り年度 = {{NPBドラフト|2020}}
+| ドラフト順位 = ドラフト1位
+| 初出場 = 2021年3月26日
+| 最終出場 = 
+| 年俸 = 4億5000万円{{Efn2|[[出来高払い]]を含めると、総額5億円。}}（2026年）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/team/koukai-tigers.html |title=阪神 - 契約更改 - プロ野球 |website=日刊スポーツ |date= |accessdate=2024-12-23}}</ref>
+| 経歴 = 
+* [[仁川学院中学校・高等学校|仁川学院高等学校]]
+* [[近畿大学体育会硬式野球部|近畿大学]]
+* [[阪神タイガース]] (2021 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2026 ワールド・ベースボール・クラシック|2026年]]
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[アジアプロ野球チャンピオンシップ]]}}
+{{MedalGold|[[2023 アジアプロ野球チャンピオンシップ|2023]]|}}
+{{MedalBottom}}
+'''佐藤 輝明'''（さとう てるあき、[[1999年]][[3月13日]]<ref>{{Cite book ja |date=2023-11-12 |title=阪神タイガース リーグ優勝！プロ野球2023シーズン総括BOOK |publisher=コスミック出版 |page=47 |isbn=978-4-7747-4319-6}}</ref> - ）は、[[兵庫県]][[西宮市]]出身の[[プロ野球選手]]（[[内野手]]、[[外野手]]）。右投左打。[[阪神タイガース]]所属。
+
+[[日本野球機構|NPB]]における新人左打者の最多[[本塁打]]記録保持者（24本）で<ref name="sponichi20210818">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/08/18/kiji/20210818s00001173022000c.html |title=阪神・佐藤輝　自身初の2打席連発　21号＆22号で猛虎新人史上最強アーチストが偉大な先人に肩を並べた |website=スポニチ |date=2020-08-18 |accessdate=2021-08-24}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/01/19/0014995172.shtml |title=阪神・佐藤輝　指揮官の４番候補指名に発奮　確実性向上へ新フォームで「レベルアップ」 |website=デイリースポーツ online |date=2022-01-19 |accessdate=2022-01-19}}</ref>、左打者としてはNPB史上初となる新人年から3年連続の20本塁打を達成しており<ref>『[[サンケイスポーツ]]』[[産業経済新聞社]]、2023年9月14日配信「[https://www.sanspo.com/article/20230914-FCELSEG6RZGB7G5OGN5UDBRQ5E/?outputType=amp 阪神・佐藤輝明が２０号２ラン　左打者の新人から３年連続２０本塁打はプロ野球初]」</ref>、{{by|2026年}}時点でNPBを代表する強打者と評されている<ref>『サンケイスポーツ』産業経済新聞社、2026年7月16日配信「[https://www.sanspo.com/article/20260716-NO2OWBQW2JKCBMEZLY7VBJPUQA/?outputType=amp 阪神・嶋村麟士朗、〝サトテル塾〟でアドバイス受けるも内容は「内緒ですね」11打席連続無安打…]」</ref>。{{by|2025年}}には[[セントラル・リーグ]]の[[最多本塁打 (日本プロ野球)|本塁打王]]と[[最多打点 (日本プロ野球)|打点王]]を獲得したが、阪神の選手による本塁打王獲得は{{by|1986年}}の[[ランディ・バース]]以来39年ぶり、生え抜き選手に限れば{{by|1984年}}の[[掛布雅之]]以来41年ぶりであった<ref>『サンケイスポーツ』産経新聞東京本社、2025年10月4日配信「[https://www.sanspo.com/article/20251004-PEOKGEA2JVPZ3BC7EJIGONR4UE/?outputType=theme_tigers 【データBOX】阪神、個人タイトル12部門のうち7部門を獲得]」</ref>。また{{by|2026年}}には阪神の球団史上初となるセ・リーグ連覇に貢献、自身も球団では1986年のバース以来、NPBでは{{by|2022年}}の[[村上宗隆]]以来となる[[三冠 (野球)|三冠王]]（[[首位打者 (日本プロ野球)|首位打者]]、本塁打王、打点王）を達成し、[[長嶋茂雄賞]]の初代受賞者になった<ref>{{Cite web|和書|title=【長嶋茂雄賞】第１回受賞者は阪神・佐藤輝明 史上９人目の３冠王 全会一致 王貞治選考委員長「誰を選んだら長嶋さんが一番喜ぶかなと思って、選考してみました」|url=https://hochi.news/articles/20261111-OHT1T51375.html|website=スポーツ報知|date=2026-11-12|access-date=2026-11-12|language=ja}}</ref>。
+
+[[愛称]]は「'''テル'''」<ref>{{Cite web ja |url=https://www.sanspo.com/article/20251022-22JT36VT4RO4XIN7O2IX54V3CI/ |title=阪神・佐藤輝明、ひと振りでタカ投仕留める　テルの1球を見逃すな |website=サンスポ |date=2025-10-22 |accessdate=2026-02-01}}</ref>、「'''サトテル'''」<ref>{{Cite web ja |url=https://full-count.jp/2023/04/13/post1365110/ |title=先発外れた「サトテル」が即トレンド入り　打率.152…「当たり前かな」厳しい声も |website=Full-Count |date=2023-04-13 |accessdate=2024-04-19}}</ref>。父は[[関西学院大学]][[社会福祉学部|人間福祉学部]]准教授の[[佐藤博信 (柔道)|佐藤博信]]<ref>{{Cite web ja |url=https://www.kobe-np.co.jp/news/sports/202010/0013817171.shtml |title=無名の高校時代からドラ１位　近大・佐藤のルーツ |website=神戸新聞NEXT |date=2020-10-27 |accessdate=2021-06-02}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202010290000371.html |title=阪神１位佐藤輝明に帰省時も指導…熱血祖父・勲さん |website=日刊スポーツ |date=2020-10-30 |accessdate=2021-06-02}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105240001003.html |title=サード佐藤輝明、名内野手数多く輩出の近大ＯＢも「ベタボレ」／寺尾で候 |website=日刊スポーツ |date=2021-05-24 |accessdate=2021-05-25}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[西宮市立甲東小学校]]1年で「甲東ブルーサンダース」に入団して野球を始める<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2020/12/12/0013933353.shtml |title=阪神ドラ１佐藤輝明が出身の甲東ブルーサンダースに入団報告「目標にされる選手に」 |website=デイリースポーツ online |date=2020-12-12 |accessdate=2021-06-02}}</ref>。6年時には[[NPB12球団ジュニアトーナメント|阪神タイガースジュニア]]に選抜された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/10/26/kiji/20201026s00001728546000c.html |title=近大・佐藤の阪神指名に地元沸いた　佐藤も所属した甲東ブルーサンダース歓喜 |website=Sponichi Annex |date=2020-10-26 |accessdate=2021-06-02}}</ref>。[[西宮市立甲陵中学校]]時代は同校の軟式野球部に所属<ref name="nikkansports20201026">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202010260000548.html |title=近大・佐藤輝明は阪神１位「地元の球団で良かった」 |website=日刊スポーツ |date=2020-10-26 |accessdate=2021-06-02}}</ref>。主に[[投手]]や[[捕手]]を務めていた<ref>{{Cite web ja |url=https://hochi.news/articles/20201028-OHT1T50276.html?page=1 |title=阪神ドラフト１位・佐藤輝明の軌跡＜３＞　タイガースジュニア選出も右肘痛で１年間プレーできず |website=スポーツ報知 |date=2020-10-29 |accessdate=2021-06-02}}</ref>。
+
+[[仁川学院中学校・高等学校|仁川学院高等学校]]では、2年夏の[[全国高等学校野球選手権兵庫大会|兵庫県大会]]4回戦が最高成績で、[[阪神甲子園球場|甲子園]]への出場はなし<ref name="shincho201021">{{Cite web ja |url=https://www.dailyshincho.jp/article/2020/10211500/?all=1 |title=近大「佐藤輝明」、野球エリートではない巨人のドラ1位候補、“糸井2世”と呼ばれるまで |website=デイリー新潮 |date=2020-10-21 |accessdate=2021-06-02}}</ref>。3年夏は県大会初戦でコールド負けを喫した<ref name="sanspo20201029">{{Cite web ja |url=https://www.sanspo.com/article/20201029-O2PGY52XFFPZHALEYDVQ2K3V4A/ |title=【近大・佐藤輝の輝く黄金伝説】（２）マイペースな性格心配も成功信じる近大・田中監督 |website=SANSPO.COM |date=2020-10-29 |accessdate=2021-06-02}}</ref>。その一方で、2年秋頃より本格的に始めた[[ウエイトトレーニング]]により長打力を身につけ<ref name="hochi20201030">{{Cite web ja |url=https://hochi.news/articles/20201028-OHT1T50277.html?page=1 |title=阪神ドラフト１位・佐藤輝明の軌跡＜４＞　高校２年で開始ウェートトレで巨大化　本塁打量産で校舎の窓ガラス破壊 |website=スポーツ報知 |date=2020-10-30 |accessdate=2021-06-02}}</ref>、3年春から引退までの4か月の間に高校通算20本塁打のうち15本を打つなど急成長{{R|hochi20201030}}。スカウトの目に留まることはなかったが、3年の夏前頃に馬場弘行元監督の紹介で参加した[[近畿大学体育会硬式野球部|近畿大学]]の練習で[[田中秀昌 (野球)|田中秀昌]]監督から高評価を受け<ref name="hochi20201031">{{Cite web ja |url=https://hochi.news/articles/20201030-OHT1T50238.html?page=1 |title=阪神ドラフト１位・佐藤輝明の軌跡＜５＞　「恋をした」近大・田中監督がワンスイングで一目ぼれ |website=スポーツ報知 |date=2020-10-31 |accessdate=2021-06-02}}</ref>、同学の[[近畿大学短期大学部|短期大学部]]への進学を決める{{R|sanspo20201029|hochi20201031}}<ref>{{Cite web ja |url=https://www.kindai.ac.jp/jc/news/topics/2018/12/015232.html |title=近大野球部の4番は短大生！ 来年は「化」けて関西リーグを背負う選手へ！ |website=近畿大学 短期大学部 |date=2018-12-18 |accessdate=2021-06-02}}</ref>{{Efn2|その時点で既にスポーツ推薦枠が埋まっていたことによる、3年次での編入を前提とした措置。}}。
+
+近畿大学経営学部に進学後、1年春の開幕戦で「5番・[[左翼手]]」として先発出場するなど中軸に定着{{R|hochi20201031}}。1年秋から本塁打を量産し始めると2年春からは外野手に加え[[三塁手]]としての出場機会も得て{{R|hochi20201031}}、3季連続のベストナインを受賞{{R|nikkansports20201026}}。2年夏には[[日米大学野球選手権大会|第42回日米大学野球選手権]]と[[ハーレムベースボールウィーク]]の[[野球日本代表|日本代表]]に選出され、同秋はリーグMVPを獲得{{R|shincho201021}}<ref name="nikkansports20201019">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202010190000088.html |title=西宮市生まれ仁川学院で20発／近大・佐藤輝明メモ |website=日刊スポーツ |date=2020-10-19 |accessdate=2021-06-02}}</ref>。4年秋にはリーグ戦通算14本目の本塁打を打って[[二岡智宏]]が持つ[[関西学生野球連盟|関西学生野球リーグ]]のリーグ戦通算本塁打記録を更新した他{{Efn2|旧関西学生リーグを含めると、[[西浦敏弘]]（近大）が記録した19本塁打が最高記録。関西学生リーグでは佐藤と西浦の記録の両方を通算最多本塁打として表彰している。}}<ref>{{Cite web ja |url=https://hochi.news/articles/20201018-OHT1T50212.html?page=1 |title=【関西学生】巨人ドラ１候補の近大・佐藤輝明、二岡智宏超えリーグ通算最多１４本塁打「偉大な先輩更新できてうれしい」 |website=スポーツ報知 |date=2020-10-18 |accessdate=2021-06-02}}</ref>、3季ぶりのリーグ優勝に貢献するとともに2度目のリーグMVP を受賞した<ref>{{Cite web ja |url=https://hochi.news/articles/20201025-OHT1T50284.html?page=1 |title=ドラフト注目の近大・佐藤輝明「入ったところで頑張りたい」 |website=スポーツ報知 |date=2020-10-26 |accessdate=2021-06-02}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20201104194945/https://www.jiji.com/jc/article?k=2020102500386&g=spo |title=近大の佐藤輝明がＭＶＰ　関西学生野球 |website=時事ドットコム |date=2020-10-25 |accessdate=2021-06-02}}</ref>。リーグ戦通算81試合出場で、306打数88安打、打率.288、14本塁打、69打点、8盗塁。
+
+{{by|2020年}}10月26日に行われた[[2020年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]にて、[[福岡ソフトバンクホークス]]、[[オリックス・バファローズ]]、[[読売ジャイアンツ]]、[[阪神タイガース]]の4球団から1位指名を受け、抽選の結果地元の阪神が交渉権を獲得{{R|nikkansports20201026}}。契約金1億円＋出来高5000万円、年俸1600万円で仮契約（金額は推定）<ref name="daily20201112">{{Cite web ja |url=https://www.daily.co.jp/tigers/2020/11/12/0013859323.shtml |title=阪神ドラ１佐藤、背番号は８　福留級の球界代表選手へ…「頑張りたい」 |website=デイリースポーツ |date=2020-11-12 |accessdate=2021-06-02}}</ref>。背番号は'''8'''<ref name="nikkansports20201207">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012070000372.html |title=阪神ドラ２伊藤将司は「27」／新人背番号一覧 |website=日刊スポーツ |date=2020-12-07 |accessdate=2021-06-02}}</ref>。
+
+=== 阪神時代 ===
+[[ファイル:20210509 Teruaki Sato player of tigers.jpg|thumb|150px|right|ルーキー時代<br />（2021年5月9日[[横浜スタジアム]]）]]
+'''{{by|2021年}}'''はオープン戦で12球団最多の6本塁打を記録し{{R|nikkansports20210321}}、開幕を一軍で迎える。開幕2戦目となる3月27日の[[東京ヤクルトスワローズ]]戦（[[明治神宮野球場]]）ではプロ初安打を初本塁打で記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202103290001159.html |title=佐藤輝明の本塁打が数値表示「打球速度」大谷超え？ |website=日刊スポーツ |date=2021-03-30 |accessdate=2021-06-02}}</ref>。4月1日の[[広島東洋カープ]]戦（[[MAZDA Zoom-Zoom スタジアム広島]]）では[[セントラル・リーグ|セ・リーグ]]の新人選手で史上初となる開幕2カード連続本塁打を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202104010001305.html |title=阪神１位佐藤輝明がセ初！新人で開幕２カード連続弾 |website=日刊スポーツ |date=2021-04-01 |accessdate=2021-04-10}}</ref>。4月27日の[[中日ドラゴンズ]]戦（[[ナゴヤドーム|バンテリンドーム ナゴヤ]]）では7号ソロを打ち、当時横浜ベイスターズ所属の[[村田修一]]（{{by|2003年}}）と並びドラフト制以降の新人選手による4月末までの最多本塁打タイ記録となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202104270000479.html |title=阪神佐藤輝明、村田修一に並んだ！２戦連発の今季７号で新人本塁打タイ記録 |website=日刊スポーツ |date=2021-04-27 |accessdate=2021-04-27}}</ref>。5月2日の広島戦（[[阪神甲子園球場]]）では休養を取った[[大山悠輔]]に代わって「4番・三塁手」で先発出場し<ref name="sponichi20210502">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/05/02/kiji/20210502s00001173331000c.html |title=阪神・佐藤輝 プロ初の「4番・三塁」 新人4番は球団6人目 大山がスタメン外れる |website=スポニチアネックス |date=2021-05-02 |accessdate=2021-05-02}}</ref>{{Efn2|阪神の新人選手が4番打者として先発出場したのは[[大山悠輔]]（{{by|2017年}}）以来球団史上6人目であり{{R|sponichi20210502}}、2リーグ制以降だと球団史上4人目となる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105020000410.html |title=阪神佐藤輝明がプロ初の「４番三塁」スタメン　大山以来４年ぶり４人目 |website=日刊スポーツ |date=2021-05-02 |accessdate=2021-05-02}}</ref>。}}、プロ入り初の満塁本塁打を含む5打点を記録した<ref name="daily20210502">{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/05/02/0014292815.shtml |title=阪神・ドラ１佐藤輝 ４番デビューでプロ初の満塁弾！「打つことができてよかった」 |website=デイリースポーツ |date=2021-05-02 |accessdate=2021-05-02}}</ref>{{Efn2|阪神の新人選手が4番初試合で本塁打を打ったのは球団史上初である{{R|daily20210502}}。また、新人選手の4番による満塁本塁打はNPBでは1950年の[[南村侑広|南村不可止]]（[[西日本パイレーツ|西日本]]）以来71年ぶり<ref name="nikkansports20210503">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105020001201.html |title=【データ】阪神佐藤輝明が史上初！新人４番初試合での満塁弾 |website=日刊スポーツ |date=2021-05-03 |accessdate=2021-05-03}}</ref>、4番初試合に限るとNPB史上初である{{R|nikkansports20210503}}。}}。5月7日の[[横浜DeNAベイスターズ]]戦（[[横浜スタジアム]]）では10号ソロを打ち、ドラフト制以降の新人選手では史上最速となる33試合目での2桁本塁打を記録した<ref name="nikkansports20210507">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105070000704.html |title=阪神佐藤輝明が新人最速10号、村田上回る33戦　右翼席最上段看板手前へ |website=日刊スポーツ |date=2021-05-07 |accessdate=2021-05-07}}</ref>{{Efn2|阪神の新人左打者による2桁本塁打も球団史上初だった{{R|nikkansports20210507}}。}}。5月28日の対[[埼玉西武ライオンズ]]戦（[[西武ドーム|メットライフドーム]]）では、[[長嶋茂雄]]（巨人）以来63年ぶりとなる新人選手による1試合3本塁打を記録した<ref name="sponichi20210528">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/05/28/kiji/20210528s00001173517000c.html |title=テル、テル、テル　阪神ドラ1佐藤輝がミスター以来、史上3人目の新人1試合3発！　9回に勝ち越し3ラン |website=Sponichi Annex |date=2021-05-28 |accessdate=2021-05-28}}</ref>{{Efn2|新人選手の1試合3本塁打は左打者では史上初。また、阪神の新人選手としても球団史上初{{R|sponichi20210528}}。}}。3本目の本塁打は、同点に追いついた9回二死の場面で抑えの[[リード・ギャレット]]から打った起死回生の勝ち越し打であった<ref>{{Cite web ja |url=https://full-count.jp/2021/05/28/post1091174/ |title=阪神ドラ1佐藤輝、衝撃の1試合3本塁打！　リーグトップタイ起死回生の勝ち越し13号3ラン |website=Full-Count |date=2021-05-28 |accessdate=2021-05-28}}</ref>。5月は打率.301、6本塁打、19打点の活躍により自身初となる[[月間MVP (日本プロ野球)|月間MVP]]に選出された<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/06/09/0014400740.shtml |title=阪神・佐藤輝明が初の月間ＭＶＰ スアレスとＷ受賞、優勝した０５年以来の快挙 |website=デイリースポーツ |date=2021-06-09 |accessdate=2021-06-09}}</ref>{{Efn2|新人野手による月間MVP受賞はセ・リーグでは2003年9月の村田（横浜）以来史上2人目<ref name="nikkansports20210609">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106090000017.html |title=佐藤輝明、５月度ＭＶＰ初受賞「いずれは４番任せてもらえるような打者に」 |website=日刊スポーツ |date=2021-06-09 |accessdate=2021-06-09}}</ref>、球団では史上初だった{{R|nikkansports20210609}}。}}。6月6日の対ソフトバンク戦（甲子園）では交流戦5本目となる本塁打を打ち、交流戦本塁打数の新人最多記録を更新した<ref name="nikkansports20210607">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106060001016.html |title=佐藤輝明、交流戦５号は長野抜く新人最多 今季通算15号到達も新人最速 |website=日刊スポーツ |date=2021-06-07 |accessdate=2021-06-07}}</ref>{{Efn2|54試合目での15本塁打到達は1959年の[[桑田武]]（[[横浜DeNAベイスターズ|大洋]]）に並ぶ新人最速タイ記録である{{R|nikkansports20210607}}。}}{{Efn2|6月11日の[[東北楽天ゴールデンイーグルス]]（[[宮城球場|楽天生命パーク宮城]]）では交流戦6本目となる本塁打を打ち、自身の持つ交流戦本塁打数の新人最多記録をさらに更新した<ref name="nikkansports20210612">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106120000486.html |title=阪神佐藤輝明16号「モノノフ対決」マー君から打ったＺ！新人最多記録更新 |website=日刊スポーツ |date=2021-06-12 |accessdate=2021-06-14}}</ref>。なおこの日の本塁打で交流戦12打点目となり、新人最多タイ記録となった{{R|nikkansports20210612}}。}}。一方で三振も多く、新人野手では史上初となる1試合5[[三振]]を記録（9回でのプロ野球ワーストタイ）するなどし<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/07/04/0014472127.shtml |title=阪神・佐藤輝が屈辱の１試合５三振　９回ではプロ最多タイ記録、新人野手ではセ初 |website=デイリースポーツ |date=2021-07-04 |accessdate=2021-07-04}}</ref>、開幕から84試合目、[[2020年東京オリンピック|東京オリンピック]]による中断前のシーズン最終戦となる7月14日のDeNA戦で3三振を喫した時点でシーズン通算三振数が121となり、1999年に[[福留孝介]]（当時中日）が132試合出場で記録した新人の年間最多三振数に並んだ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/07/14/kiji/20210714s00001173610000c.html |title=阪神・佐藤輝　3三振で福留の新人最多三振記録に並ぶ　通算84試合目での到達 |website=スポニチ |date=2021-07-14 |accessdate=2021-10-27}}</ref>。[[オールスターゲーム (日本プロ野球)|オールスターゲーム]]では、史上初となる新人でのファン投票セ・リーグ最多得票で外野手部門に選出される<ref name="nikkansports20210628">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106280000473.html |title=【球宴】史上初！新人の阪神佐藤輝明がリーグトップ得票、外野手部門で選出 |website=日刊スポーツ |date=2021-06-28 |accessdate=2021-08-31}}</ref>と、7月17日の第2戦（楽天生命パーク宮城）では「6番・右翼手」で先発出場し、1打席目で[[宮城大弥]]からソロ本塁打を打ち敢闘賞を受賞した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/07/17/kiji/20210717s00001173650000c.html |title=阪神・佐藤輝　球宴史上5人目の新人弾「ホームラン狙ってスイングしたので、すごい気持ちよかった」 |website=Sponichi Annex |date=2021-07-17 |accessdate=2021-07-17}}</ref>。オリンピックによる中断明け初戦となる8月13日の対広島戦（[[大阪ドーム|京セラドーム大阪]]）第1打席で三振を喫し、新人の最多三振記録を更新する<ref>{{Cite web ja |url=https://hochi.news/articles/20210814-OHT1T51002.html?page=1 |title=【阪神】佐藤輝明、新人最多１２２三振…３安打の黄金ルーキーと大山以外は低調　１４日にも首位陥落 |website=スポーツ報知 |date=2021-08-14 |accessdate=2021-10-27}}</ref>。8月17日のDeNA戦（[[東京ドーム]]）では21号ソロを打ち、[[大下弘]]（1946年）が保持していた新人左打者の最多本塁打記録を75年ぶりに更新した{{R|sponichi20210818}}、また、この試合では２発の本塁打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/05/15/0015302902.shtml |title=阪神・佐藤輝が今季初の１試合２発「昨日２本打った人がいましたし」 |website=デイリースポーツ online |date=2022-05-15 |accessdate=2022-05-15}}</ref>。8月19日のDeNA戦では2打席連続本塁打となる23号ソロを打ち、[[田淵幸一]]（1969年）が保持していた球団新人の最多本塁打記録を52年ぶりに更新した<ref>{{Cite web ja |url=https://hochi.news/articles/20210819-OHT1T51209.html?page=1 |title=【阪神】佐藤輝明、球団新人最多更新の２３号「もっとホームランを」田淵幸一の記録を52年ぶり更新 |website=スポーツ報知 |date=2021-08-19 |accessdate=2021-08-24}}</ref>。しかし、8月21日の試合を最後に本塁打はおろか安打まで出なくなり、9月10日に二軍降格<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/09/14/0014676643.shtml |title=佐藤輝に厳命、２軍で結果出せ　阪神・井上ヘッドが最短２０日再登録きっぱり否定 |website=デイリースポーツ |date=2021-09-14 |accessdate=2021-09-14}}</ref>。9月23日に一軍に復帰したが、その後も安打は出ず、9月28日に53打席連続無安打となり、[[ケルビン・トーベ]]の持つ野手の同一シーズン連続打席無安打プロ野球記録に並んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202109280000849.html |title=阪神佐藤輝明53打席連続無安打、93年トーベの野手ワースト記録に並ぶ |website=日刊スポーツ |date=2021-09-28 |accessdate=2021-09-28}}</ref>。9月29日の広島戦でレフトフライに倒れ、同一シーズン54打席連続無安打の新記録を樹立。10月3日の中日戦で4打数無安打に終わりロッテの[[岡田幸文]]が記録した野手の連続無安打記録（当時）である59に並んだ<ref>{{Cite web ja |url=https://full-count.jp/2021/10/03/post1141084/ |title=阪神ドラ1佐藤輝、野手ワーストタイの59打席連続無安打 元ロッテ岡田幸文に並ぶ |website=Full-Count |date=2021-10-03 |accessdate=2021-10-06}}</ref>。10月5日のDeNA戦でライト前安打を打ち、記録をストップさせた<ref name="fullcount20211005">{{Cite web ja |url=https://full-count.jp/2021/10/05/post1141914/ |title=阪神・佐藤輝、トンネル抜ける60打席ぶり安打は適時打 野手ワースト記録でストップ |website=Full-Count |date=2021-10-05 |accessdate=2021-10-06}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/02/01/0015026084.shtml |title=阪神・佐藤輝　新打法で高め直球＆チェンジアップ対応だ「いろいろ試してます」 |website=デイリースポーツ online |date=2022-02-01 |accessdate=2022-02-01}}</ref>。10月24日の広島戦（MAZDA Zoom-Zoom スタジアム広島）で2か月ぶりとなる24号3点本塁打を放った<ref>{{Cite web ja |url=https://hochi.news/articles/20211024-OHT1T51094.html?page=1 |title=【阪神】佐藤輝明、やっと出た！ ２か月ぶりの２４号はVへの夢運ぶ先制３ラン |website=スポーツ報知 |date=2021-10-24 |accessdate=2021-12-15}}</ref>。これが通算100安打目となる<ref name="sponichi20211025">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/10/25/kiji/20211025s00001173081000c.html |title=阪神・佐藤輝 92打席ぶり24号で100安打!新人本塁打単独7位 最終戦勝って待つ!最短V29日 |website=スポニチ Sponichi Annex |date=2021-10-25 |access-date=2024-09-10}}</ref>。最終的に規定打席に到達し、チームトップの24本塁打を放ったものの、打率.238、出塁率.284とコンタクトに苦しみ、特に三振数は歴代6位で日本人としては2位タイ記録、また阪神では[[マウロ・ゴメス|ゴメス]]を越え歴代最多となる173を数えた<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20211213-10 |title=阪神 佐藤輝明 本塁打あり三振ありの山あり谷ありの1年／わがチームの◎◎王 |website=週刊ベースボールONLINE |date=2021-12-05 |accessdate=2023-10-05}}</ref>。オフには2600万円増となる推定年俸4200万円で[[契約更改]]した<ref>{{Cite web ja |url=https://www.kobe-np.co.jp/news/sports/202112/0014916053.shtml |title=阪神・佐藤輝、2600万円増の4200万円で更改 「来年は30本を」 |website=神戸新聞 |date=2021-12-14 |accessdate=2023-10-05}}</ref>。12月15日、同じくルーキーの[[伊藤将司]]・[[中野拓夢]]らと共に、チームでは2019年の[[近本光司]]以来となる新人特別賞を受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112150000486.html |title=阪神佐藤輝明、中野拓夢、伊藤将司が「新人特別賞」を受賞 |website=日刊スポーツ |date=2021-12-15 |accessdate=2021-12-15}}</ref>。
+
+'''{{by|2022年}}'''、3月25日のシーズン開幕戦に「4番・右翼手」で先発出場、球団史上最年少での開幕4番出場を果たした<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/03/25/0015164000.shtml |title=阪神　開幕４番・佐藤輝の初打席初安打から先輩・糸井が同点打　近大コンビが躍動 |website=デイリースポーツ online |date=2022-03-25 |accessdate=2022-03-25}}</ref>。5月18日の対ヤクルト戦でシーズン10本塁打を記録、これによりルーキーイヤーから2年連続2桁本塁打を記録したが、これは[[岡田彰布]]が1980年、1981年にルーキーイヤーから2年2桁本塁打を記録して以来の球団記録となった<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/05/18/0015311669.shtml |title=佐藤輝が阪神では岡田以来４１年ぶりの快挙　新人から２年連続２桁本塁打 |website=デイリースポーツ online |date=2022-05-18 |accessdate=2022-05-18}}</ref>。7月13日の[[読売ジャイアンツ]]戦の2回一死一・三塁で戸根から右翼への犠飛を放ち、2年連続で50打点を記録。新人から2年連続で50打点は球団では1949年[[別当薫]]、1981年岡田彰布に続く3人目で、左打者では初<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/13/kiji/20220713s00001173672000c.html |title=阪神・佐藤輝 ルーキーから2年連続50打点到達 球団左打者では初の快挙 |website=スポニチ Sponichi Annex |date=2022-07-13 |access-date=2024-09-10}}</ref>。8月26日、対中日戦で三塁手として先発したが、途中で二塁手としてプレイを続行。佐藤としてはプロ入り初の二塁手を経験した<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/08/26/0015587030.shtml |title=阪神・佐藤輝　プロ初のセカンドで華麗なバックトス披露　敵地も大歓声 |website=デイリースポーツ online |date=2022-08-26 |accessdate=2022-08-26}}</ref>。最終的には全試合出場を果たし、本塁打の数は24から20に減ったものの、打率が.238から.264に上がり、打点は64から84へ、安打数が101から143に増え、三振した数が173から137に減った。12月1日には、4300万円増となる推定年俸8500万円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/12/01/0015855195.shtml |title=阪神・佐藤輝　倍増以上の８５００万円で更改「納得のいく額」　藤浪と並ぶ球団史上最高額 |website=デイリースポーツ |date=2022-12-01 |accessdate=2022-12-01}}</ref>。
+
+'''{{by|2023年}}'''、監督へ復帰した[[岡田彰布]]の意向で開幕から「5番・三塁手」として固定された。序盤こそ打撃不振に至りスタメンから外された試合もあったものの5月14日の対DeNA戦（甲子園）には1回二死一・二塁の打席で[[平良拳太郎]]から3点本塁打、4回二死満塁の打席で[[三嶋一輝]]から満塁本塁打を放ち、自身初の1試合7打点を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/05/15/kiji/20230515s00001173113000c.html |title=阪神・佐藤輝　単独首位導いた“孝行弾”3ラン＆満弾　感謝の7打点「お母さん、いつもありがとう」 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2023-05-15 |accessdate=2023-11-12}}</ref>。同月19日の対広島戦（甲子園）では4回無死無走者の打席で[[玉村昇悟]]から2リーグ制後の球団通算8000本塁打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/05/19/0016373358.shtml |title=阪神・佐藤輝、２リーグ制後の球団８０００号　メモリアル弾に本人もビックリ「マジですか！？」 |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-05-19 |accessdate=2023-11-12}}</ref>。しかし、その後は調子が上がらず6月25日に2021年9月10日以来の二軍降格となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/06/25/kiji/20230625s00001173112000c.html |title=阪神・佐藤輝に大きな試練…2年ぶり2軍降格　ハマスタ12連敗で首位陥落の危機に岡田監督決断 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2023-06-25 |accessdate=2023-11-12}}</ref>。7月5日の一軍昇格後<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/07/05/0016551074.shtml |title=阪神・佐藤輝が１軍昇格　降格後２軍戦５試合打率・４５０の大暴れ　近本離脱受け緊急昇格　小野寺、浜地らも |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-07-05 |accessdate=2023-11-12}}</ref>も不振が続いていたものの、例年苦戦する夏場から調子を上げていった。8月12日の対ヤクルト戦（京セラドーム大阪）では3-3の同点で迎えた延長12回無死満塁の打席で[[田口麗斗]]から自身初の[[サヨナラゲーム|サヨナラ]]打となるサヨナラ犠飛を放った<ref>{{Cite web ja |url=https://hochi.news/articles/20230812-OHT1T51312.html?page=1 |title=【阪神】延長１２回佐藤輝明プロ初サヨナラ打で９連勝！シーズン２度は８６年ぶり！１５日にもマジック点灯や |website=スポーツ報知 |publisher=報知新聞社 |date=2023-08-13 |accessdate=2023-11-12}}</ref>。8月3日、ドラフト制以降では球団初となる3年目での通算200打点を達成<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/08/04/kiji/20230804s00001173094000c.html |title=阪神・佐藤輝が3年目で200打点に到達 岡田監督超えでドラフト制以降球団初 6度目V撃で決めた |website=スポニチ Sponichi Annex |date=2023-08-04 |access-date=2024-09-10}}</ref>。9月は、8日の対広島戦（甲子園）で2回無死無走者の打席で[[床田寛樹]]から本塁打を放ち、阪神生え抜きの左打者では{{by|1985年}}の[[掛布雅之]]（17本）以来となる1シーズンで甲子園で2桁本塁打を記録した。また、この本塁打で入団から3年間での通算本塁打を62本とし、田淵幸一が保持していた球団記録の61本を更新した<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/09/09/0016791416.shtml |title=阪神・佐藤輝　甲子園１０発！生え抜き左打者では掛布以来　中野と新人コンビ３年連続１００安打も |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-09-09 |accessdate=2023-11-12}}</ref>。さらに中野に続いて新人から3年連続100安打にも到達し、「ドラフト同期の2人が1年目からそろって3年連続で100安打に到達」というプロ野球史上初の快挙も達成<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/09/09/kiji/20230909s00001173110000c.html |title=阪神・佐藤輝、レジェンドに並んだ聖地10号！生え抜き左打者では85年掛布以来「いい結果出て良かった」 |website=スポニチ Sponichi Annex |date=2023-09-09 |access-date=2024-08-22}}</ref>。13日の対巨人戦（甲子園）では3回一死満塁の打席で[[松井颯]]からシーズン2本目の満塁本塁打<ref>{{Cite web ja |url=https://hochi.news/articles/20230913-OHT1T51224.html?page=1 |title=【阪神】佐藤輝明がＶ満弾！　球団初シーズン２度目１０連勝　１４日にもV |website=スポーツ報知 |publisher=報知新聞社 |date=2023-09-13 |accessdate=2023-11-12}}</ref>、翌9月14日の対巨人戦（甲子園）でシーズン20本塁打を記録し、これにより新人から3年連続20本塁打達成となりNPBでの新人左打者3年連続20号は史上初（右打者では[[牧秀悟]]など）となった。16日の対広島戦（マツダスタジアム）では自身初の1試合4安打を記録した<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/09/17/0016819349.shtml |title=阪神・佐藤輝　プロ初４安打！自己最多打点あと１　固め打ちも「必死っす、打つのに」 |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-09-17 |accessdate=2023-11-12}}</ref>。シーズン残り2試合で迎えた10月1日の対広島戦（マツダスタジアム）では、23号3点本塁打を含む4打点を挙げ、キャリアハイとなるシーズン90打点を記録した。また、シーズン90打点以上は、球団としては2014年の[[マウロ・ゴメス]]（106打点）以来、生え抜き打者としては2010年の[[鳥谷敬]]（104打点）以来13年ぶり史上9人目の快挙である<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202310020000152.html |title=【阪神】佐藤輝明23号V3ランで自身初90打点、鳥谷以来生え抜き13年ぶり9人目 |website=日刊スポーツ |date=2023-10-02 |accessdate=2023-10-05}}</ref>。9・10月度は月間打率.356、9本塁打、29打点の成績で、10月11日に[[月間JERAセ・リーグAWARD]]<ref name="daily20231011">{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/10/12/0016907591.shtml |title=阪神・佐藤輝「月間ＪＥＲＡセＡＷＡＲＤ」選出　鳥谷氏「試合を決める場面で打っていた」 |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-10-12 |accessdate=2023-11-12}}</ref>、同月16日に9月度の「[[阪神タイガースDIDアワード|阪神タイガース DIDアワード]]」<ref name="fullcount20231016">{{Cite web ja |url=https://full-count.jp/2023/10/16/post1458143/ |title=甲子園熱狂の佐藤輝の3年連続20号が9月度DIDアワード　掛布氏も大絶賛…阪神ファンが投票 |website=Full-Count |publisher=Creative2 |date=2023-10-16 |accessdate=2023-11-12}}</ref>{{Efn2|11月22日にはこの9月度のプレーが同アワードの年間大賞にも選出された<ref name="fullcount20231122">{{Cite web ja |url=https://full-count.jp/2023/11/22/post1475438/ |title=佐藤輝が"大接戦"制す…大竹とわずか2票差決着　「DIDアワード年間大賞」が決定 |website=Full-Count |date=2023-11-22 |accessdate=2023-11-29}}</ref>。}}、同月24日に[[月間MVP (日本プロ野球)|月間MVP]]に選出された<ref name="daily20231024">{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/10/24/0016951830.shtml |title=阪神・佐藤輝明　９、１０月度の月間ＭＶＰ受賞　自身２度目　印象深い本塁打は「巨人戦で打った２本」 |website=デイリースポーツ online |publisher=神戸新聞社 |date=2023-10-24 |accessdate=2023-11-12}}</ref>。12月7日、6500万円増となる推定年俸1億5000万円で契約を更改した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/12/07/articles/20231207s00001173348000c.html |title=阪神・佐藤輝、球団内野手で初の4年目で1億到達 6500万円増の1億5000万円「家でも買おうかな」 |website=スポーツニッポン |date=2023-12-07 |accessdate=2026-05-06}}</ref>。
+
+'''{{by|2024年}}'''、開幕から6試合までは打率.143（21打数3安打）と低迷したが、4月は5日の対ヤクルト戦（明治神宮）で延長10回一死無走者の打席で[[木澤尚文]]からシーズン初本塁打<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/04/06/kiji/20240406s00001173055000c.html |title=阪神・佐藤輝　待望の1号で死闘に終止符!　6―6の延長10回「完璧でした」右中間に消える豪快アーチ |website=スポーツニッポン |date=2024-04-06 |accessdate=2024-12-03}}</ref>、翌6日の同一カードで2-2の同点で迎えた7回無死一塁の打席で[[吉村貢司郎]]から2試合連続で決勝本塁打を放ち、勝利に貢献<ref>{{Cite web ja |url=https://hochi.news/articles/20240406-OHT1T51333.html?page=1 |title=【阪神】佐藤輝明が借りたバットで２試合連続決勝弾「もう最高です」バットを貸してくれた主砲にも感謝 |website=スポーツ報知 |date=2024-04-06 |accessdate=2024-12-03}}</ref>。9日の対広島戦（甲子園）では4回・7回に床田寛樹から2安打を放ち、通算100度目のマルチ安打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202404090001271.html |title=【阪神】佐藤輝明が今季初＆プロ通算100度目のマルチ安打「満員のファンの前で勝てて良かった」 |website=日刊スポーツ |date=2024-04-09 |accessdate=2024-12-03}}</ref>。18日の対巨人戦（甲子園）では1-1の同点で迎えた延長10回無死満塁の打席で[[大勢]]から自身初のサヨナラ適時打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202404190000057.html |title=【阪神】佐藤輝明初サヨナラ打で３連勝　10試合連続２点以内の球団ワーストタイも勝率５割復帰 |website=日刊スポーツ |date=2024-04-19 |accessdate=2024-12-03}}</ref>。5月14日の対中日戦（[[豊橋市民球場]]）では1点リードを迎えた8回裏無死二塁の場面でバント処理の際に逆転負けにつながる失策を喫し、翌15日に出場選手登録を抹消<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/15/kiji/20240515s00001173072000c.html |title=阪神・佐藤輝が痛恨失策　2軍降格決定　代わって渡辺が昇格へ |website=スポーツニッポン |date=2024-05-15 |accessdate=2024-12-03}}</ref>。6月7日に一軍復帰する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202406070001527.html |title=【阪神】再び貯金生活！佐藤輝明１軍復帰でヘッスラ！「開幕」の一戦で打線機能 |website=日刊スポーツ |date=2024-06-07 |accessdate=2024-12-03}}</ref>と、同月11日、オリックス先発の[[曽谷龍平]]から通算500三振を喫した<ref name="sponichi20240611">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/11/kiji/20240611s00001173534000c.html |title=阪神・佐藤輝が通算500三振 曽谷から2打席連続三振で節目の数字にハイペースで到達 |website=スポニチ Sponichi Annex |date=2024-06-11 |access-date=2024-09-10}}</ref>。8月6日の対ヤクルト戦（神宮球場）では3回に2点本塁打を放ち、自身初となる3試合連続本塁打、及び{{by|1986年}}の[[ランディ・バース]]、{{by|2003年}}の[[金本知憲]]に並ぶ球団タイとなる11試合連続得点を記録<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2024/08/06/0017977104.shtml |title=阪神・佐藤輝が自身初３試合連続本塁打＆２試合連続猛打賞　４年連続２桁に王手　８試合連続マルチ安打でイチローに並ぶ　１４試合連続安打の自己新 |website=デイリースポーツ |date=2024-08-06 |accessdate=2024-12-03}}</ref>。同月21日のヤクルト戦で6回に打った10号2点本塁打は、田淵幸一、岡田彰布に続く球団史上3人目となる新人から4年連続2桁本塁打となる<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/08/22/kiji/20240822s00001173038000c.html |title=阪神・佐藤輝 区切りの10号「良いスイングが…」 田淵、岡田に続く球団3人目の新人から4年連続2桁弾 |website=スポニチ Sponichi Annex |date=2024-08-22 |access-date=2024-08-22}}</ref>。9月5日、新人から4年連続で2桁本塁打と100安打を達成し、球団では岡田彰布を超えて史上初となった<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2024/09/05/0018086400.shtml |title=阪神・佐藤輝が岡田超えの球団記録達成 二回の中前打で新人から４年連続２桁本塁打＆１００安打 |website=デイリースポーツ online |date=2024-09-10 |access-date=2024-09-10}}</ref>。9月6日には12号となる満塁本塁打でプロ通算301打点となり、球団史上最速で通算300打点に到達<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2024/09/07/0018091899.shtml |title=阪神・佐藤輝 今季初の満塁弾 球団最速の通算３００打点 チーム１３安打９点爆勝、４連勝で首位２・５差 |website=デイリースポーツ online |date=2024-09-10 |access-date=2024-09-10}}</ref>。12月23日、現状維持となる推定年俸1億5000万円で契約更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412230000594.html |title=【阪神】佐藤輝明が現状維持の1億5000万円で契約更改 来季は優勝＆キャリアハイ目指す |website=日刊スポーツ |date=2024-12-23 |accessdate=2026-05-06}}</ref>。
+
+'''{{by|2025年}}'''、3月28日の広島との開幕戦（マツダ）で「3番・三塁手」として起用されると、第1打席で[[森下暢仁]]から先制となる2点本塁打を放ち、12球団最速での本塁打を記録した<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/7077ddaee70e4ed8bf52af157fcd9105.shtml |title=【阪神】今季12球団最速1号は佐藤輝明　ライトスタンドへ豪快アーチ |website=日テレニュース |date=2025-03-28 |access-date=2025-03-28}}</ref>。その後低迷するも、4月5日の巨人戦（[[東京ドーム]]）で1試合2本塁打を記録<ref name="nikkansports20250405">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202504050001867.html |title=【阪神】佐藤輝明、球団通算8500号含む2発「僕が小さい頃は…」元虎党の少年がつないだ歴史 |website=日刊スポーツ |date=2025-04-05 |access-date=2025-04-05}}</ref>{{Efn2|佐藤はこの試合で球団通算8500号となる本塁打を記録している{{R|nikkansports20250405}}。}}。4月20日の広島戦（[[阪神甲子園球場]]）で第1打席に[[森翔平]]から先制の2点本塁打を放つと、第2打席ではライトへの適時二塁打、第3打席には[[鈴木健矢]]からこの日2本目となる3点本塁打を放つなど4安打2本塁打7打点の活躍で[[伊原陵人]]のプロ初勝利をお膳立てした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202504200001357.html |title=【阪神】頼りになるアニキ、佐藤輝明2発6打点で初先発ドラ1アシスト「やるな、と思っていた」 |website=日刊スポーツ |date=2025-04-20 |access-date=2025-04-20}}</ref>。6月29日のヤクルト戦（神宮）で20号を記録したが、阪神の選手による両リーグで20本塁打一番乗りは2010年の[[クレイグ・ブラゼル]]以来史上6人目となる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202506290000945.html |title=【データ】佐藤輝明が12球団最速20号　阪神選手の10、20号両方一番乗りは初 |website=日刊スポーツ |date=2025-06-29 |access-date=2025-06-29}}</ref>。8月8日の対ヤクルト17回戦（京セラドーム大阪）では自身初かつ同年の12球団で最速となるシーズン30本塁打を達成したが、これは球団では2010年のブラゼル以来、日本人選手としては2007年の金本知憲以来、そして生え抜きとしては1985年の掛布・岡田以来40年ぶりの快挙となった<ref>{{Cite web ja |url=https://www.sanspo.com/article/20250808-NBQ5URAVYVMNLOOB4CSJ7W63G4/ |title=【データBOX】阪神・佐藤輝明、球団の生え抜き選手では1985年の掛布雅之、岡田彰布以来40年ぶりの30本塁打　シーズン42本ペース |website=サンケイスポーツ |date=2025-08-09 |accessdate=2026-05-06}}</ref>。レギュラーシーズン最終戦となった10月2日のヤクルト戦（甲子園）で1回裏に犠飛を記録し、球団では2014年のゴメス以来、生え抜きでは2010年の鳥谷敬以来となる100打点に到達<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202510020001245.html |title=【阪神】佐藤輝明が球団生え抜き15年ぶりのシーズン100打点到達！３番出場の最終戦で決めた |website=日刊スポーツ |date=2025-10-02 |access-date=2025-10-02}}</ref>。同日の5回裏には2010年のブラゼル以来15年ぶり8人目（11度目）で、生え抜き選手では1985年の掛布以来40年ぶり4人目（6度目）となる40号本塁打を記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/10/02/kiji/20251002s00001173341000c.html?page=1 |title=阪神・佐藤輝 最終戦で40号＆100打点W達成！豪快弾に甲子園大喝采 虎の生え抜きでは85年掛布以来 |website=スポニチ Sponichi Annex |date=2025-10-02 |access-date=2025-10-02}}</ref>。同一シーズンの40本塁打・100打点は2022年のヤクルト・[[村上宗隆]]以来3年ぶり。球団では2010年のブラゼル以来で、生え抜き選手では1949年の[[藤村富美男]]、1985年の掛布雅之に次いで40年ぶり3人目の快挙<ref>{{Cite web ja |url=https://www.sanspo.com/article/20251002-X33SXSVK7FP4TBKQIUYD3M63C4/ |title=【データBOX】佐藤輝明、40本塁打＆100打点 阪神ではブラゼル以来15年ぶり |website=サンスポ |date=2025-10-02 |access-date=2025-10-02}}</ref>。さらに、これに2桁盗塁も加えた「40-100-10」は球団生え抜き選手では1949年藤村以来の76年ぶりで、プロ野球全体では2022年のヤクルト・村上以来3年ぶり、NPB史上13人目の記録となり<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2025/09/26/0019516763.shtml |title=佐藤輝 阪神史上２人目の偉業締めへ 藤村富美男以来７６年ぶり４０発１００打点１０盗塁 甲子園で決める |website=デイリースポーツ |date=2025-09-26 |accessdate=2026-05-06}}</ref>、セ・リーグの本塁打王と打点王の2冠タイトルを獲得し、球団では1986年のバース以来、日本人選手では1984年の掛布以来となる本塁打王となった{{Efn2|また、同年は'''死球0'''での本塁打王。死球0での本塁打王は、セ・リーグでは[[青田昇]]、掛布雅之に次ぎ3人目、2リーグ制以降でも史上5人目<ref name="cn1205610">{{Cite web ja |url=https://www.chunichi.co.jp/article/1205610 |title=阪神OBらの共通意見「今季の佐藤輝はそううまくはいかない」徹底的な“内角攻め”に再び死球ゼロでいられるか |website=中日スポーツ |publisher=中日新聞社 |date=2026-02-09 |access-date=2026-02-10}}</ref>。}}。
+
+オフシーズンには、代理人を通じて契約交渉を行っていたが難航。2012年オフの[[久保康友]]以来球団では12年ぶりの越年となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202512260001073.html |title=【阪神】竹内副本部長、佐藤輝明について「越年ということにはなるかなと思います」 |website=日刊スポーツ |date=2025-12-26 |access-date=2026-02-14}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202512290000384.html |title=【阪神】契約残りは超目玉のＭＶＰ佐藤輝明 １・５億円からの昇給幅に注目、メジャーの話題は |website=日刊スポーツ |date=2025-12-29 |access-date=2026-02-14}}</ref>。将来的な[[日本人選手のメジャーリーグ挑戦|メジャーリーグ移籍]]を巡って交渉が難航しているとも報じられていたが<ref>{{Cite web ja |url=https://dot.asahi.com/articles/-/274694 |title=阪神・佐藤輝明が契約未更改でキャンプ突入か ポスティングでのメジャー挑戦に「基準を設けるべき」との声 |website=AERA DIGITAL（アエラデジタル） |date=2026-01-26 |access-date=2026-02-14}}</ref>、{{by|2026年}}春季[[キャンプ (日本プロ野球)|キャンプ]]開始2日前の同年1月30日、3億円増となる推定年俸4億5000万円＋出来高払いの総額5億円で契約更改した<ref>{{Cite web ja |url=https://hochi.news/articles/20260131-OHT1T51303.html?page=1 |title=【阪神】佐藤輝明は自費キャンプ回避 井川慶、久保田智之、越年交渉の猛虎戦士は… |website=スポーツ報知 |date=2026-02-01 |access-date=2026-02-14}}</ref><ref>{{Cite web ja |url=https://www.asahi.com/articles/ASV103HGNV10PQIP006M.html |title=大リーグ挑戦の時期などを巡り交渉長期化 阪神・佐藤輝明の契約更改 |website=朝日新聞 |date=2026-02-01 |access-date=2026-02-14}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202601310001459.html |title=【阪神】さぁ球春到来や！佐藤輝明「僕のことも考えてくれている」球団への恩義持ち爽やか大トリ更改 |website=日刊スポーツ |date=2026-01-31 |access-date=2026-02-14 |author=只松憲}}</ref>。
+
+'''{{by|2026年}}'''には8月21日の対DeNA戦（横浜スタジアム）で8回表に30号本塁打を放ち、2004、2005年の金本知憲以来となる2年連続の30本塁打を達成した<ref>{{Cite web|title=【阪神】森下翔太＆佐藤輝明が同一チームでは初の最速３０号同時到達「目標は達成するためにつくっている」「お互い刺激し合えている」日本一１９８５年以来の複数選手の大台到達|url=https://hochi.news/articles/20260821-OHT1T51370.html|website=スポーツ報知|date=2026-08-22|access-date=2026-09-14|language=ja}}</ref>。同試合の4回表に[[森下翔太]]がリーグ最速の30号本塁打を記録しており、同日に2人の選手がリーグ最速30号を記録したのは18年ぶり4度目で、同一球団で達成したのは初となった<ref>{{Cite web|title=【データBOX】阪神・森下、プロ4年目でのリーグ最速30号到達|url=https://www.sanspo.com/article/20260821-VGQ3CJRQN5LN3I3PMQM4ZPRHVE/|website=サンスポ|publisher=東京サンケイスポーツ|date=2026-08-21|access-date=2026-09-14|language=ja|first=SANKEI DIGITAL|last=INC}}</ref>。9月26日のDeNA戦で2打点を挙げ、[[藤村富美男]]、[[ランディ・バース|バース]]、[[金本知憲]]に次ぐ球団4人目で、生え抜きの左打者では初の2年連続100打点に到達した<ref>{{Cite web|title=阪神・佐藤輝明「大きい1勝」特大37号ソロで藤村、バース、金本に続く球団4人目の2年連続100打点 - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/09/27/articles/20260927s00001173003000c.html|website=スポニチ Sponichi Annex|access-date=2026-09-26|language=ja}}</ref>。シーズンを通して、打率はリーグ1位をキープし続け、シーズン序盤は4割を越える打率をキープしていた時もあった。また、本塁打数は森下と争い続け、森下に1位を譲った時期もあったが、最終的には森下を抜き、打率.306、39本、106打点と、どれもリーグ1位で三冠王となった。三冠王は2022年の村上宗隆以来、球団では1986年のバース以来39年ぶり。
+
+同年シーズン終了後に球団よりポスティングを容認することが発表され、メジャーリーグに挑戦することとなった<ref name=daily20261019>{{cite web ja
+|url=https://www.daily.co.jp/tigers/2026/10/19/0020945504.shtml
+|title=阪神が佐藤輝明のポスティングシステムでの米大リーグへの移籍を容認　嶌村本部長「球団にとっても、非常に重く、かなり難しい決断であった」　佐藤輝には「６年で３度の優勝に貢献した」と感謝
+|website=デイリースポーツ
+|date=2026-10-19
+|accessdate=2026-10-19
+}}</ref>。球団からも6年で3度の優勝に貢献したことが高く評価されている<ref name=daily20261019/>。
+
+== 選手としての特徴 ==
+[[ファイル:Tigers Sato Teruaki 20220327.jpg|サムネイル|佐藤の打撃フォーム（2022年）]]
+身長187cm・体重96kgという体格を誇り、フルスイングから広角に力強い打球を打つ左の長距離砲{{R|shincho201021}}<ref name="digest201026">{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=26712 |title=阪神のドラ１指名・佐藤輝明はどんな選手？ 抜群の飛距離と高い身体能力を持つ“糸井２世” |website=THE DIGEST |date=2020-10-26 |accessdate=2021-06-02}}</ref>。50m走6秒0の俊足・遠投100mの強肩も兼ね備え<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200511-2TEVZ724XZI2RN6HPE67AMK5MY/ |title=【プロ注目上位候補】近大・佐藤輝明、ドラ１確実　ヤクルト・村上級、打って走れる左の大型スラッガー |website=SANSPO.COM |date=2020-05-11 |accessdate=2021-06-02}}</ref>、その高い身体能力を活かしたプレースタイルから、メディアでは「[[糸井嘉男|糸井]]2世」「[[柳田悠岐|柳田]]2世」と称される{{R|shincho201021|digest201026|nikkansports20210607}}。[[掛布雅之]]からも「[[清原和博]]や[[松井秀喜]]のようだ」と絶賛された<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/03/23/0014173183.shtml |title=阪神・掛布ＨＬＴ　佐藤輝は清原、松井級！「修正能力や対応能力感じる」 |website=デイリースポーツ online |date=2021-03-23 |accessdate=2022-02-20}}</ref>。本人も強打者としての自負があり、2021年のシーズンオフに「何らかのタイトルを獲りたい」と述べた<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/12/16/0014918894.shtml |title=阪神・佐藤輝　キング宣言！バース以来の偉業実現だ　将来は「５０発」虎史上初３選手新人特別賞 |website=デイリースポーツ online |date=2021-12-16 |accessdate=2021-12-16}}</ref>。2021年の打撃データの分析では高いゾーンが苦手で特にインハイにその傾向が強いとされ<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/12/05/0014892714.shtml |title=阪神・佐藤輝の強打は戻るのか　高めのゾーンは捨てる？北別府氏の見解は |website=デイリースポーツ online |date=2021-12-05 |accessdate=2021-12-05}}</ref>、上半身主導だったが故に相手バッテリーの配球でフォームを崩されたとも指摘されている<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/02/17/0015069409.shtml |title=【藤田平氏の眼】“２２年型”阪神・佐藤輝を分析　１年通じて崩されないフォーム作り |website=デイリースポーツ online |date=2022-02-17 |accessdate=2022-02-17}}</ref>。また、他の長距離砲の選手と同様に三振数が非常に多く<ref>{{Cite news |url=https://www.nikkansports.com/premium/baseball/news/202401180000355.html |title=【令和の配球考】大城卓三に明確な課題　三振率の高い長距離砲にことごとく…／連載4 |newspaper=[[日刊スポーツ]] |publisher=[[日刊スポーツ新聞東京本社]] |date=2024-01-27 |accessdate=2026-07-26 }}※有料記事</ref>、2026年にはプロ野球2人目となる「新人から6年連続100三振」を記録した<ref name="sn20260725s00001173438000c">{{Cite news |url=https://www.sponichi.co.jp/baseball/news/2026/07/26/articles/20260725s00001173438000c.html |title=687日ぶり死球…阪神・佐藤輝明、やり返せ　3の0、5戦連続打点なし　前半戦ラストで再奪首だ |newspaper=[[スポーツニッポン]] |publisher=スポーツニッポン新聞 |date=2026-07-26 |accessdate=2026-07-26 }}</ref>一方で、[[死球]]の少ない打者でもあり、入団から2024年までの4年間で16個の死球を受けたが2025年は死球0で本塁打王となり<ref name="cn1205610" />、2026年7月25日の試合で687日ぶり、1058打席ぶりに通算17個目の死球を受けた<ref name="sn20260725s00001173438000c" /><ref>{{Cite news |url=https://www.sanspo.com/article/20260725-QG3HHJJRIVH7ZNWUMORTAMNWBE/?outputType=theme_tigers |title=阪神・佐藤輝明が1058打席ぶりに死球受ける　打撃2冠の昨季は無死球　虎党からは怒号 |newspaper=[[サンケイスポーツ]] |publisher=[[産業経済新聞社]] |date=2026-07-25 |accessdate=2026-07-26 }}</ref>。
+
+守備について、大学時代は1年は[[外野手|外野]]、2年からは[[三塁手|三塁]]を主に守った。近大・田中監督からは「フットワーク、グラブさばき、ハンドリング、肩の強さの全てがハイレベル」と評価されている<ref>{{Cite web ja |url=https://full-count.jp/2020/10/27/post945300/ |title=「捕手でも強肩。二塁、遊撃も」　名伯楽が明かす阪神1位・佐藤輝明の超人伝説 |website=Full-Count |date=2020-10-27 |accessdate=2021-06-02}}</ref>。ただし、2022年は三塁手として73試合に出場して9失策を記録したことがあったなど、佐藤自身は「まだまだヘタクソ」と自分を卑下してトレーニングに積極的に打ち込んでいる<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/10/25/0015751288.shtml |title=阪神・佐藤輝　もっと体を大きく使って打つ！三塁固定指令「そうなれるように」 |website=デイリースポーツ online |date=2022-10-25 |accessdate=2022-10-25}}</ref>。プロ入り当初は内野手登録ながら[[右翼手]]としての起用が目立った。2023年からは本格に三塁手を任されるようになる<ref name="sanspo20251113_1">{{Cite web ja |author=須藤佳裕 |url=https://www.sanspo.com/article/20251113-ZZLNYUSL2VJZPMJWNCEPGLJZDM/ |page=1 |title=阪神・佐藤輝明、三井ゴールデン・グラブ賞初受賞　昨季セ・リーグ最多失策から激変 |website=サンスポ |date=2025-11-13 |accessdate=2025-11-13}}</ref>が、同年もシーズン序盤は失策が目立ち、次第に好守を見せるようにもなった<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/06/01/0016422208.shtml |title=阪神・佐藤輝　超美技で伊藤将を救う　三塁守備で横っ飛び好捕 |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2023-06-01 |accessdate=2023-06-01}}</ref>が、ゴロ処理や送球面での不安定な部分を露呈した{{R|sanspo20251113_1}}。2024年にはリーグ最多の23失策を犯し{{R|sanspo20251113_1}}、打球が三塁方向に飛んだだけで阪神ファンから悲鳴が挙がるような屈辱的な場面もあった<ref name="sanspo20251113_2">{{Cite web ja |author=須藤佳裕 |url=https://www.sanspo.com/article/20251113-ZZLNYUSL2VJZPMJWNCEPGLJZDM/2/ |page=2 |title=阪神・佐藤輝明、三井ゴールデン・グラブ賞初受賞　昨季セ・リーグ最多失策から激変 |website=サンスポ |date=2025-11-13 |accessdate=2025-11-13}}</ref>。同年5月には逆転負けにつながる失策を犯したことを理由とした二軍降格も経験{{R|sanspo20251113_1}}。その降格直後から当時二軍内野守備走塁コーチの[[田中秀太]]とマンツーマン指導で特守を行ったほか、秋と翌春もノックに没頭し、守備力改善を図った{{R|sanspo20251113_1}}。すると、2025年は6失策まで減らし、同年の[[ゴールデン・グラブ賞]]を獲得した{{R|sanspo20251113_1}}。3年目から三塁での出場が主体であったが、2025年に阪神一軍監督に就任した[[藤川球児]]は主力も複数ポジションの練習をさせるチーム方針をとらせたため、この年から再度外野でもときおり出場するようになっている<ref>{{Cite web ja |url=https://www.sanspo.com/article/20250131-ESA33AM4TFOCDB4R473J7TBEXA/2/ |title=阪神・佐藤輝明、ノースリーブで3年ぶり外野守備に腕まくり「守れるところ見せられれば」 |website=サンスポ |author=中屋友那 |date=2025-01-31 |accessdate=2026-03-11}}</ref>。強肩かつ脚力も兼ね備えているため、外野守備も高く評価する声もある<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202601310001439.html |title=【阪神】５億円男・佐藤輝明のポジションは…三塁でGG賞も外野能力高く…カギ握る黄金ルーキー |website=日刊スポーツ |date=2026-01-31 |accessdate=2026-03-11}}</ref>。
+
+== 人物 ==
+愛称は「'''テル'''」「'''サトテル'''」<ref>{{Cite web ja |url=https://www.sanspo.com/article/20201027-XP3UC3DH2BJOXA4OFSGCMAPZLM/ |title=阪神Ｄ１位指名の近大・佐藤が「す・またん！」生出演 あだ名は「テル」 |website=SANSPO.COM（サンスポ） |date=2020-10-27 |accessdate=2021-03-14}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/03/24/kiji/20210324s00001173159000c.html |title=「サトテル」と呼びたい 虎党の7割以上が阪神・佐藤輝の愛称を「支持」 SNS連動企画 |website=スポニチ Sponichi Annex |date=2021-03-24 |accessdate=2021-08-31}}</ref>。本人の希望もあり、選手別応援歌のコール部分が本人の愛称に沿う形で「テルアキ」から「テル」に変更になった<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASP3Q5KNGP3QPTQP014.html |title=阪神新人・佐藤の応援歌もう出来た でも「心で叫んで」 |website=朝日新聞デジタル |date=2021-03-23 |accessdate=2021-05-01}}</ref><ref>{{Cite web ja |url=https://tigers-hm.info/ |title=2021年のヒッティングマーチについて |website=阪神タイガース応援団 ヒッティングマーチ委員会 |date=2021-03-23 |accessdate=2021-06-12}}</ref>。
+
+日本プロ野球における「佐藤」姓の選手の中では、一般的にユニフォームの背ネーム表記として「SATO'''H'''」と[[ローマ字#野球選手式長母音|Hが入った表記が多く使われている]]なか、本人はHの入っていない表記の「'''SATO'''」を選択している。大学日本代表に選出された当時からこの表記を使っており、強いこだわりを持っているという<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/02/26/0014107878.shtml |title=阪神ドラ１佐藤輝「ＳＡＴＯ」でセ界席巻や！「Ｈ」の表記修正依頼　父・博信さん証言 |website=デイリースポーツ online |date=2021-02-26 |accessdate=2021-06-02}}</ref>{{Efn2|なお、同期入団の[[佐藤蓮 (野球)|佐藤蓮]]は「SATOH」表記となっている。}}。阪神では同期入団の[[佐藤蓮 (野球)|佐藤蓮]]と区別するため、表記は『'''佐藤<small>輝</small>'''』。ただ、佐藤蓮が2025年限りで退団したため2026年は球団の選手で佐藤姓は1人となったが、本人の意向で従来通り表記は『'''佐藤<small>輝</small>'''』とした<ref>{{Cite web ja |url=https://hochi.news/articles/20260201-OHT1T51280.html?page=1 |title=【阪神】佐藤輝明、今季も登録名は「佐藤輝」の意向「なくなったらさみしい」祖母助言でひげもスッキリ |website=スポーツ報知 |publisher=報知新聞社 |date=2026-02-01 |accessdate=2026-02-01}}</ref>。
+
+柔道家として[[講道館杯全日本柔道体重別選手権大会]]優勝、[[正力松太郎杯国際学生柔道大会]]出場などの経歴を持つ父・博信の下、スポーツ一家の長男として育つ。2人の弟がおり、2歳下の弟・太紀は学生時代には[[関西学院大学硬式野球部|関西学院大学]]に所属していた内野手で<ref>{{Cite web ja |url=https://hochi.news/articles/20200915-OHT1T50231.html?page=1 |title=近大・佐藤輝明の弟・太紀さんが語る「巨人のドラフト１位候補の兄」 |website=スポーツ報知 |date=2020-09-16 |accessdate=2021-06-02}}</ref>、2022年には[[プロ野球志望届]]を提出したが<ref>{{Cite web ja |url=https://full-count.jp/2022/10/04/post1290089/ |title=今年の指名は「無理でしょう」　大学3年間未出場も…佐藤輝の弟が志望届を出したワケ |website=Full-Count |author=喜岡桜 |date=2022-10-04 |accessdate=2022-10-04}}</ref>、[[2022年度新人選手選択会議 (日本プロ野球)|同年のドラフト会議]]ではどの球団からも指名されなかった。その後は[[ベースボール・チャレンジ・リーグ]]（ルートインBCリーグ）の[[福島レッドホープス]]に入団したが2024年のシーズン終了後に退団、オフに[[関西独立リーグ (2代目)|関西独立リーグ]]（さわかみ関西独立リーグ）の[[堺シュライクス]]に入団した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412100001381.html |title=阪神佐藤輝明の弟・太紀が関西独立Ｌ・堺シュライクス入団　今季までBC福島でプレー |website=日刊スポーツ |date=2024-12-10 |accessdate=2024-12-10}}</ref>。2025年には堺で打率.353のリーグ2位でベストナインに選ばれるなど好成績だったため、一部では[[2025年度新人選手選択会議 (日本プロ野球)|同年のドラフト会議]]で指名候補として再び名前が挙がっていたが<ref>{{Cite web ja |url=https://www.sanspo.com/article/20251020-MTIISMMXIFPAREG32TUDUU56G4/ |title=阪神佐藤輝明の弟・太紀「年齢的にも最後のチャンス」　独立L堺シュライクス所属、10・23ドラフト会議待つ |website=サンケイスポーツ |date=2025-10-20 |accessdate=2026-05-06}}</ref>、この年も指名漏れになった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/10/23/articles/20251022s00001173234000c.html |title=【ドラフト会議】阪神・佐藤輝の弟・太紀　育成も指名なし…“ラストチャンス”の年と位置付けたが |website=スポーツニッポン |date=2025-10-23 |accessdate=2026-05-06}}</ref>。シーズン終了後に自由契約で堺を退団し<ref>[https://kandok.jp/archives/9789/ 公示 2025年10月31日] - 関西独立リーグ（2025年10月31日）2025年10月31日閲覧。</ref>、NPBを諦めて引退した<ref>{{Cite web ja|url=https://www.ntv.co.jp/fukaii/articles/346q1l6k18wbz9coo5c.html|title=昨季のMVP怪力男・佐藤輝明の弟を独占取材！プロを諦めた弟との兄弟愛|website=人生が変わる1分間の深イイ話|publisher=日本テレビ|date=2026-03-13|accessdate=2026-05-19}}</ref>。
+12歳年下の三男の悠は、179 cm、80 kgの大型の右投げの[[投手]]で、地元の高校に進んだ兄らとは違い、[[滋賀県|滋賀]]の強豪校[[近江高等学校|近江]]へと進学した。その際、兄の輝明から「覚悟を持って頑張れ」とエールを贈られた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/04/09/articles/20260409s00001002020000c.html |title=阪神・佐藤輝明の弟・悠さん　近江野球部に入部　兄2人がかなえられなかった甲子園出場を目指す |website=スポーツニッポン |date=2026-04-09 |accessdate=2026-05-06}}</ref>。
+
+幼少期はファンクラブに入会して何度も甲子園に通うほどの阪神ファンであった<ref>{{Cite web ja |url=https://www.nikkansports.com/m/baseball/news/202504050001867_m.html?mode=all|title=【阪神】佐藤輝明、球団通算8500号含む２発「僕が小さい頃は…」元虎党の少年がつないだ歴史 |website=日刊スポーツ|date=2025-04-05|accessdate=2026-10-17}}</ref>。
+
+中学卒業の時点では「野球に対する熱が冷めていた」「甲子園に行きたいとかは全くなかった」と振り返っており「家から近いから」という理由で[[仁川学院中学校・高等学校|仁川学院高等学校]]に進学<ref name="nikkansports20201118">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202011180000635.html |title=阪神１位佐藤輝「サッカー部に入ろうか」母校で告白 |website=日刊スポーツ |date=2020-11-18 |accessdate=2021-06-02}}</ref><ref name="gate190429">{{Cite web ja |url=https://baseballgate.jp/dailybg/futurehero/509023/ |title=来秋ドラフト1位との声も挙がる稀代のスラッガー 佐藤輝明（近畿大3年）【Future Heroes vol.10】 |website=BASEBALL GATE |date=2019-04-29 |accessdate=2021-06-02}}</ref>。また、高校入学後もサッカー部への入部を検討するなどしていたが、友人の熱心な誘いを受け野球部への入部を決めたと語っている{{R|nikkansports20201118}}。
+
+学生時代から[[ももいろクローバーZ]]の熱狂的ファン（モノノフ）を公言しており、その理由として「人間性というか、人間的なとこが好きです。見てもらえたら分かると思います」と、ドラフト指名後の会見で語った<ref>{{Cite web ja |url=https://www.daily.co.jp/gossip/2020/10/26/0013814818.shtml |title=阪神ドラ１近大・佐藤はモノノフ　魅力聞かれ「見てもらえたら分かる」 |website=デイリースポーツ |date=2020-10-26 |accessdate=2021-03-27}}</ref>。同じくファンを公言している[[石川柊太]]とは、プロ入り前にライブ会場（「[[ももいろクリスマス2019 〜冬空のミラーボール〜|ももいろクリスマス2019]]」）で遭遇したことがあり「近大で野球をしてます佐藤です」と声をかけ、一緒に写真を撮ってもらったというエピソードがある<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/column/techo/news/202010190001030.html |title=ソフトバンク石川モノノフ同志／近大・佐藤こんな人 - 野球手帳 |website=日刊スポーツ |date=2020-10-19 |accessdate=2021-06-02}}</ref>。
+
+プロ入り後は本塁打を打つと、ベンチで迎え入れられたあとのパフォーマンスとして、カメラに向かってのZポーズ（ももいろクローバーZの決めポーズ）を採用<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/03/27/kiji/20210327s00001173397000c.html |title=高城れにさん見てますか！　阪神ドラ1佐藤輝　ももクロの「Zポーズ」パフォーマンスを初披露 |website=日刊スポーツ |date=2021-03-27 |accessdate=2021-04-14}}</ref>。推しメン（好きなメンバー）は[[高城れに]]<ref name="daily20201027">{{Cite web ja |url=https://www.daily.co.jp/gossip/2020/10/27/0013815806.shtml |title=ももクロ・高城れに　阪神ドラ１・佐藤の登場曲リクエスト快諾　全力バックアップ約束 |website=デイリースポーツ online |date=2020-10-27 |accessdate=2021-06-02}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2021/08/17/0014597754.shtml |title=高城れに　デイリートラ番記者との企画に登場！れにちゃんが選ぶベストＨＲは？また甲子園来場もあるかも！？ |website=デイリースポーツ |date=2021-08-17 |accessdate=2021-08-17}}</ref>{{Efn2|高城によれば、ももクロファンを公言するプロ野球選手では初の高城推しとのこと{{R|daily20201027}}。このことをきっかけに高城は熱烈な阪神ファンとなり<ref>{{Cite web ja |url=https://www.daily.co.jp/gossip/2021/11/06/0014820906.shtml |title=ももクロ・高城れに 生涯虎党！ＣＳ突破へ熱烈エール“輝の女神”「Ｚポーズ見たい」 |website=デイリースポーツ online |date=2021-11-06 |access-date=2022-04-16}}</ref>、プライベートで甲子園球場に観戦に来たり、グッズ収集を始めるようになる<ref>{{Cite web ja |url=https://news.1242.com/article/337281 |title=ももクロ・高城れに、すっかり野球好きに スマホケースは“縦じま”の“8番” |website=ニッポン放送 NEWS ONLINE |date=2022-01-16 |access-date=2022-04-16}}</ref>。その後、始球式に登場したり<ref>{{Cite web ja |url=https://news.1242.com/article/312828 |title=「ライブより緊張しました！」“虎党”ももクロ・高城れに、始球式にソロ初挑戦！ |website=ニッポン放送 NEWS ONLINE |date=2021-09-05 |access-date=2022-04-16}}</ref>、2022年シーズンには[[徳永ゆうき]]とともに大型ビジョン演出「[[阪神タイガースの歌#みんなで六甲おろし|みんなで六甲おろし]]」の3・4月担当に起用されたりした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/23/kiji/20220323s00001173044000c.html |title=輝も燃えるZ～!? 阪神 「みんなで六甲おろし2022」に高城れに&徳永ゆうきが登場 |website=スポニチ Sponichi Annex |date=2022-03-23 |access-date=2022-04-16}}</ref>。}}。高城は2022年末に同じく「推し」を公言していた[[宇佐見真吾]]と結婚したが、ももクロとしての活動を継続することもあり、佐藤は「応援し続けます」とコメントしている<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/11/06/0015785835.shtml |title=阪神・佐藤輝 高城れにの結婚を祝福 今後も「応援し続けます」“推し変”せず |website=デイリースポーツ online |date=2022-11-06 |access-date=2022-11-07}}</ref>（ただし高城は1年後に宇佐見と離婚している）。
+
+横浜DeNAベイスターズ所属の[[牧秀悟]]とは大学3年の日本代表合宿で知り合ってから仲が良く、[[2020年東京オリンピック|東京オリンピック]]開催に伴うシーズン中断期間中の2021年7月20日には2人でインスタライブを行った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107200001192.html |title=阪神佐藤輝明とDeNA牧秀悟がインスタライブ 和気あいあいのやりとり |website=日刊スポーツ |date=2021-07-21 |accessdate=2021-08-26}}</ref>。
+
+中学時代の同級生に[[櫻坂46]]に所属していた[[小池美波]]がいる<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASP7J5CMRP7GPTQP00Y.html |title=櫻坂46・小池美波さんが語る阪神愛 佐藤輝は同級生 |website=朝日新聞デジタル |date=2021-07-18 |accessdate=2021-08-12}}</ref>。小池とは席が隣になったことがあるが、クラスメイトや教師が「テル」と呼ぶ中、小池からは最後まで「佐藤（くん・さん）」と呼ばれていた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20211228-6AOXB7A7EVOHFJESLENS7F3XJA/ |title=櫻坂４６小池美波、中学時代のクラスメイトの阪神・佐藤輝明にラブコール　１年時の秘話明かす |website=サンスポ |date=2021-12-28 |accessdate=2021-12-28}}</ref><ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/contents/entertainment/2022/03/25/46_2/ |title=阪神ファンの櫻坂46小池美波が中学時代の同級生・佐藤輝明にエール。「今年もホームランをいっぱい打って！」 |website=web Sportiva |date=2022-03-25 |accessdate=2022-04-03}}</ref>。
+
+『[[ドカベン]]』のファン。好きなキャラクターは数々の秘打で有名な[[殿馬一人]]<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/01/18/0014992783.shtml |title=阪神・佐藤輝　ドカベンは野球の“教材”　漫画キャラになれるよう「頑張ります」 |website=デイリースポーツ online |date=2022-01-18 |accessdate=2022-01-18}}</ref>。
+
+[[ソクラテス]]の「無知の知」という言葉が好き<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/02/16/0015067322.shtml |title=阪神・佐藤輝がワンデーキャプテン「無知の知」ソクラテスの言葉引用し、あいさつ |website=デイリースポーツ online |date=2022-02-16 |accessdate=2022-02-16}}</ref>。
+
+MLBへの憧れを公言しており、将来的なMLB挑戦の意思のみならず打撃フォームやホームランパフォーマンス、ユニフォームの着こなし、シグネチャーロゴのデザインなどにもその影響を垣間見せている<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112190000472.html |title=阪神佐藤輝明ミズノアンバサダー契約「ラオウさんのようにホームラン王を」 |website=日刊スポーツ |date=2021-12-19 |accessdate=2024-12-03}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20231210-BJBMI4TIKZIK3MFJGSDIFHLNVI/ |title=阪神・佐藤輝明、ファイテン社主催ファンミーティングで目指す選手を「大谷選手」と即答　メジャーへの夢も語り、来季はフルイニング出場でタフさ示す |website=SANSPO.COM（サンスポ） |date=2023-12-10 |accessdate=2024-12-03}}</ref>。影響を受けたメジャーリーガーとして[[ブライス・ハーパー]]、[[フレディ・フリーマン]]、[[フェルナンド・タティス・ジュニア]]、[[マニー・マチャド]]などを挙げている<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/hs_other/2019/06/27/___split_52/ |title=豪快ここに極まれり。近大の和製ハーパーは来秋ドラ１が確実だ |website=web Sportiva |date=2019-06-27 |accessdate=2024-12-03}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/03/18/0015143520.shtml |title=阪神・佐藤輝 タティスに憧れユニの裾キュッ 糸井、坂本も採用 着こなしにリバイバルブーム |website=デイリースポーツ online |date=2022-03-18 |access-date=2022-04-14}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/05/kiji/20220405s00001173635000c.html |title=阪神・佐藤輝「タティス、マチャドのかっこいいなと言っていて」当たりもポーズも“完ぺき”糸井と初披露 |website=スポニチアネックス |date=2022-04-05 |accessdate=2024-12-03}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20240129-OHT1T51229.html?page=1 |title=【阪神】佐藤輝明、本場仕込み「メジャー３００発超え」打法を披露　シアトル自主トレでハーパー、フリーマンを参考に改良 |website=スポーツ報知 |date=2024-01-30 |accessdate=2024-12-03}}</ref>。
+
+== エピソード ==
+2021年4月9日の[[横浜DeNAベイスターズ]]戦（[[横浜スタジアム]]）で6回に[[国吉佑樹]]から打った3号ソロは推定140mの特大弾となり<ref>{{Cite web ja |url=https://www.sanspo.com/article/20210410-PFQSOZC2A5JLZMBKAE6HZ6CPKE/ |title=阪神Ｄ１位・佐藤輝、３号ソロ場外弾！ 規格外の一撃、藤浪が証言「全員ドン引き」 |website=SANSPO.COM（サンスポ） |date=2021-04-10 |accessdate=2021-05-01}}</ref>、右中間スタンドに掲示されている[[鳩サブレー]]の看板を越えて場外に消えた。これを受け、製造元の[[豊島屋 (製菓業)|豊島屋]]は佐藤に敬意を表し、サブレーを贈呈すると発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202104110000313.html |title=阪神佐藤輝明に「鳩サブレー」贈呈　看板越え場外弾に社長感動「天晴れ」 |website=日刊スポーツ |date=2021-04-11 |accessdate=2021-04-11}}</ref>。また、翌日より横浜スタジアムで佐藤が打席に入る際には、球場外の通行人に対して場外弾の警告アナウンスが行われることとなった<ref name="hochi20210507">{{Cite web ja |url=https://hochi.news/articles/20210506-OHT1T51134.html?page=1 |title=【阪神】佐藤輝明　横浜スタジアムで「場外弾警報」…４月９日に鳩サブレー越え３号 |website=スポーツ報知 |date=2021-05-07 |accessdate=2021-05-11}}</ref>。過去には[[ウラディミール・バレンティン]]らにも同様の対策が行われていたが、新人に対して行われるのは極めて異例だった{{R|hochi20210507}}。また、折しも阪神タイガースでは[[阪神タイガース (ファーム)|ファームチーム]]の移転先となる[[日鉄鋼板SGLスタジアム尼崎|新球場]]の設計が進められていたが、この佐藤の一打を踏まえて外野の防球フェンスの高さが引き上げられることとなった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112220000793.html |title=「新虎の穴」に輝ネット誕生！阪神佐藤輝明の打球飛距離に合わせ設計見直し |website=日刊スポーツ |date=2021-12-23 |accessdate=2023-11-25}}</ref>。
+
+2021年5月2日の広島戦（甲子園）で佐藤を4番で起用したことについて、阪神一軍ヘッドコーチの[[井上一樹]]が「テルが4番を打った方が話題になる」と話題性を重視していたことを明かした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105020001226.html |title=阪神４番佐藤輝明の理由「話題になるやろ？」井上ヘッドが“解説” |website=日刊スポーツ |date=2021-05-02 |accessdate=2021-05-03}}</ref>。
+
+2021年シーズンは西武の[[髙橋光成]]に対してめっぽう相性が良かった。所属リーグが異なるため対戦数こそ少なかったものの、[[オープン戦]]・[[セ・パ交流戦|交流戦]]・[[2021プロ野球エキシビションマッチ|エキシビションマッチ]]で計8打席対戦し、7打数で4本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202103120000376.html |title=阪神佐藤輝明２戦連発！ 12球団トップタイの３号 |website=日刊スポーツ |date=2021-03-12 |accessdate=2021-12-12}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105280001204.html |title=阪神佐藤輝明「聖地」で仰天１試合３発！ 新人では巨人長嶋以来の快挙だＺ |website=日刊スポーツ |date=2021-05-28 |accessdate=2021-12-12}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107310000909.html |title=阪神佐藤輝明がエキシビションマッチ５戦５発！ 公式戦にとっといて？ |website=日刊スポーツ |date=2021-07-31 |accessdate=2021-12-12}}</ref>。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{| {{年度別打撃成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{by2|2021}}
+|rowspan="6" style="text-align:center; white-space:nowrap;"|[[阪神タイガース|阪神]]
+|126||455||425||56||101||25||0||24||198||64||6||2||0||2||25||4||3||'''173'''||2||.238||.284||.466||.749
+|-
+|style="text-align:center;"|{{by2|2022}}
+|'''143'''||603||541||70||143||35||8||20||254||84||11||3||0||'''7'''||51||5||4||137||5||.264||.328||.470||.798
+|-
+|style="text-align:center;"|{{by2|2023}}
+|132||548||486||70||128||30||6||24||242||92||7||5||0||4||54||5||4||139||4||.263||.339||.498||.837
+|-
+|style="text-align:center;"|{{by2|2024}}
+|120||496||451||58||121||21||4||16||198||70||0||2||0||4||36||2||5||133||11||.268||.327||.439||.766
+|-
+|style="text-align:center;"|{{by2|2025}}
+|139||597||537||'''83'''||149||'''34'''||4||'''40'''||'''311'''||'''102'''||10||2||0||3||57||9||0||'''163'''||5||.277||.345||'''.579'''||'''.924'''
+|-
+|style="text-align:center;"|{{by2|2026}}
+|'''143'''||614||'''539'''||'''100'''||'''165'''||'''40'''||3||'''39'''||'''328'''||'''106'''||8||3||0||5||68||'''8'''||2||164||7||'''.306'''||.383||'''.609'''||'''.991'''
+|-
+!colspan="2"|通算：6年
+|803||3313||2979||437||807||185||25||163||1531||518||42||17||0||25||291||33||18||909||34||.271||.337||.514||.851
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最多
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!![[ワールド・ベースボール・クラシック|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan |title=2026 WBC Player Hitting Stats |website=MLB.com |date= |accessdate=2026-03-20 |language=en}}</ref>
+|rowspan="1" style="text-align:center;"|[[野球日本代表|日本]]
+|5||12||10||2||3||3||0||0||6||2||0||0||0||0||1||0||1||2||0||.300||.417||.600
+|}
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!打<br /><br />率!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!打<br /><br />点!!盗<br /><br />塁!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|'''2021'''
+|22||rowspan="6"|[[セントラル・リーグ|セ・リーグ]]|| - || - || - || - ||6位|| - || - || - || - || - 
+|-
+|'''2022'''
+|23|| - || 8位 || style="background:silver;" | 2位 || style="background:silver;" | 2位 || - || 4位 || 9位 || - || 6位 || 8位
+|-
+|'''2023'''
+|24|| - || - || 4位 || 4位 || 4位 ||style="background:#c96;" | 3位 || - || - || 6位 || 8位
+|-
+|'''2024'''
+|25|| - || - || | - || 4位 || 8位 || 6位 || - || - || 9位 || 9位
+|-
+|'''2025'''
+|26|| 7位 || 7位 || style="background:gold;"| 1位 || 4位 || style="background:gold;"| 1位 ||style="background:gold;"| 1位 || - || 9位 || style="background:gold;"| 1位 || style="background:gold;"| 1位
+|-
+|'''2026'''
+|27|| style="background:gold;"| 1位 || style="background:gold;"| 1位 || style="background:gold;"| 1位 || 5位 || style="background:gold;"| 1位 ||style="background:gold;"| 1位 || - || style="background:silver;" | 2位 || style="background:gold;"| 1位 || style="background:gold;"| 1位
+|-
+|}
+* '''太字年'''は[[規定打席]]到達年
+* -は10位未満（打率、出塁率、長打率、OPSは規定打席未到達の場合も-と表記）
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[二塁手|二塁]]!!colspan="6"|[[三塁手|三塁]]!!colspan="6"|[[外野手|外野]]
+|-style="line-height:1.25em; text-align:center;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2021
+|rowspan="6" style="text-align:center; white-space:nowrap;"|阪神
+|colspan="6" style="text-align:center;"|-||13||8||23||1||2||.969||102||168||7||3||1||.983
+|-
+|style="text-align:center;"|2022
+|1||1||1||0||0||1.000||73||43||96||9||6||.939||115||144||2||3||0||.980
+|-
+|style="text-align:center;"|2023
+|colspan="6" style="text-align:center;"|-||129||89||'''213'''||20||15||.938||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2024
+|colspan="6" style="text-align:center;"|-||117||77||202||'''23'''||16||.924||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2025'''
+|colspan="6" style="text-align:center;"|-||'''111'''||'''91'''||'''160'''||6||'''15'''||'''.977'''||27||47||0||0||0||1.000
+|-
+|style="text-align:center;"|'''2026'''
+|colspan="6" style="text-align:center;"|-||'''125'''||'''85'''||'''183'''||'''18'''||'''13'''||'''.937'''||18||34||0||2||0||.944
+|-
+!colspan="2"|通算
+|1||1||1||0||0||1.000||568||393||877||77||67||.943||262||393||9||8||1||.980
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最多{{Efn2|ただし、2025年と2026年は三塁手守備の規定試合数到達者が佐藤しかいなかったため、守備率はリーグ最高でもあり最低でもある。}}
+* '''太字年'''は[[ゴールデングラブ賞]]受賞年
+
+=== タイトル ===
+* [[首位打者 (日本プロ野球)|首位打者]]：1回（2026年）
+* [[最多本塁打 (日本プロ野球)|本塁打王]]：2回（2025年、2026年）
+* [[最多打点 (日本プロ野球)|打点王]]：2回（2025年、2026年）
+* [[最多安打 (日本プロ野球)|最多安打]]：1回（2026年）
+
+=== 表彰 ===
+* [[長嶋茂雄賞]]：1回（2026年）<ref>{{Cite web|和書|title=【長嶋茂雄賞】第１回受賞者は阪神・佐藤輝明 史上９人目の３冠王 全会一致 王貞治選考委員長「誰を選んだら長嶋さんが一番喜ぶかなと思って、選考してみました」|url=https://hochi.news/articles/20261111-OHT1T51375.html|website=スポーツ報知|date=2026-11-12|access-date=2026-11-12|language=ja}}</ref>{{Efn2|創設後初受賞者}}
+* [[最優秀選手 (日本プロ野球)|最優秀選手]]：2回（2025年、2026年）
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（三塁手部門：2025年、2026年）
+* [[ゴールデングラブ賞]]：2回（三塁手部門：2025年、2026年）
+* [[セントラル・リーグ|セ・リーグ]] 連盟特別表彰：1回（新人特別賞：2021年）
+* コミッショナー特別表彰（特別賞：2026年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：5回（打者部門：2021年5月<ref>{{Cite web ja |url=https://npb.jp/award/2021/month/win_cl5.html |title=2021年5月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-01}}</ref>、2023年9・10月<ref>{{Cite web ja |url=https://npb.jp/award/2023/month/win_cl9.html |title=2023年9、10月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-01}}</ref>{{R|daily20231024}}、2026年3・4月<ref>{{Cite web ja |url=https://npb.jp/award/2026/month/win_cl4.html|title=2026年3、4月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ）|website=日本野球機構 |date= |accessdate=2026-07-08}}</ref>・5月<ref>{{Cite web ja |url=https://npb.jp/award/2026/month/win_cl5.html |title=2026年5月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ）|website=日本野球機構 |date= |accessdate=2026-07-08}}</ref>・8月<ref>{{Cite web|url=https://npb.jp/award/2026/month/win_cl8.html#bat||title=2026年8月度「大樹生命月間MVP賞」受賞選手　（セントラル・リーグ）|website=日本野球機構 |date=2026-09-09|accessdate=2026-09-09}}</ref>）
+* [[日本選手権シリーズ|日本シリーズ]]敢闘選手賞：1回（[[2025年の日本シリーズ|2025年]]）
+* [[JERAセ・リーグAWARD]]年間大賞：1回（2025年）
+* [[JERAセ・リーグAWARD|月間JERAセ・リーグAWARD]]：3回（2023年9・10月{{R|daily20231011}}、2024年8月、2025年8月）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞：2回（{{NPBオールスター|2021年}}第2戦、{{NPBオールスター|2026年}}第1戦<ref name="NPB20260728">{{Cite web ja|title=「マイナビオールスターゲーム2026」第1戦 表彰選手|url=https://npb.jp/news/detail/20260728_04.html|website=日本野球機構|date=2026-07-28|accessdate=2026-07-28}}</ref>）
+* オールスターゲーム[[マイナビ]]賞：1回（2021年）
+* オールスターゲームマイナビドリーム賞：1回（2026年第1戦{{R|NPB20260728}}）
+* [[若林忠志#若林忠志賞|若林忠志賞]]：第14回、2025年
+* [[阪神タイガースDIDアワード]]
+** 月間賞：4回（2022年3・4月<ref>{{Cite web ja |url=https://hanshintigers.jp/news/topics/info_8029.html |title=阪神タイガースDIDアワード 3･4月度月間賞決定 |website=阪神タイガース |date=2022-05-12 |accessdate=2024-12-03 |archive-url=https://web.archive.org/web/20220516113845/https://hanshintigers.jp/news/topics/info_8029.html |archive-date=2022-05-16}}</ref>、2023年9月{{R|fullcount20231016}}<ref>{{Cite web ja |url=https://full-count.jp/2023/11/27/post1477848/ |title=打ちまくった9月「3年間で一番いい月間」　DIDアワード受賞…優勝導いた佐藤輝の打棒 |website=Full-Count |date=2023-11-27 |accessdate=2023-11-29}}</ref>、2024年4月<ref>{{Cite web ja |url=https://full-count.jp/2024/05/17/post1556724/ |title=佐藤輝明が4月度DIDアワード受賞　今季初サヨナラ勝利呼ぶ安打…掛布氏とファンが評価 |website=Full-Count |date=2024-05-17 |accessdate=2024-12-03}}</ref>、2025年4月<ref>{{Cite web ja |url=https://full-count.jp/2025/05/19/post1756558/ |title=衝撃の2HR＆6打点…掛布氏「本塁打王、打点王に期待」　佐藤輝明が4月度DIDアワード受賞 |website=Full-Count |date=2025-05-19 |accessdate=2025-06-15}}</ref>）
+** 年間大賞：3回（2023年{{R|fullcount20231122}} - 2025年<ref>{{Cite web ja |url=https://full-count.jp/2024/11/20/post1657757/ |title=佐藤輝が「DIDアワード年間大賞」に決定　今季初サヨナラ呼ぶ一打で2年連続受賞 |website=Full-Count |date=2024-11-20 |accessdate=2024-12-03}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2025/11/19/post1866170/2/ |title=阪神・佐藤輝明、自身初の“40号＆100打点”が残した衝撃　3年連続でDIDアワード年間大賞を受賞 |website=Full-Count |date=2025-11-19 |accessdate=2025-11-19}}</ref>）
+* [[アジアプロ野球チャンピオンシップ]]ベストナイン：1回（[[2023 アジアプロ野球チャンピオンシップ|2023年]]）
+
+=== 記録 ===
+; 初記録
+* 初出場・初先発出場：2021年3月26日、対[[東京ヤクルトスワローズ]]1回戦（[[明治神宮野球場]]）、「6番・右翼手」で先発出場
+* 初打席・初打点：同上、2回表に[[小川泰弘]]から左犠飛{{Efn2|開幕戦に先発出場した阪神の新人選手で初打点を初打席で記録したのは2リーグ制以降初<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/03/27/kiji/20210327s00001173045000c.html |title=サトテルから始まるVロード　阪神・佐藤輝が犠飛で21年のチーム初打点　次は初安打、初アーチ！ |website=スポニチ |date=2021-03-27 |accessdate=2021-05-02}}</ref>。}}
+* 初安打・初本塁打：2021年3月27日、対東京ヤクルトスワローズ2回戦（明治神宮野球場）、1回表に[[田口麗斗]]から中越2ラン{{Efn2|新人の開幕2戦目での本塁打は球団最速タイ{{R|nikkansports20210714}}。}}
+* 初盗塁：同上、7回表に二盗（投手：[[寺島成輝]]、捕手：[[中村悠平]]）
+
+; 節目の記録
+* 500三振：2024年6月11日、対[[オリックス・バファローズ]]1回戦（[[大阪ドーム|京セラドーム大阪]]）、4回表に[[曽谷龍平]]から空振り三振{{R|sponichi20240611}}
+* 100本塁打：2025年6月5日、対[[北海道日本ハムファイターズ]]3回戦（[[エスコンフィールドHOKKAIDO]]）、8回表に[[福谷浩司]]から右越ソロ<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2025/06/05/0019071215.shtml |title=阪神 佐藤輝明がプロ通算１００号！球団生え抜き選手で史上３番目のスピード到達 バット掲げる確信弾 拍手の新庄監督に頭を下げるシーンも |website=デイリースポーツ online |date=2025-06-05 |access-date=2025-06-05}}</ref>
+* 150本塁打：2026年8月12日、対[[読売ジャイアンツ]]19回戦（[[東京ドーム]]）、7回表に[[船迫大雅]]から右中間越ソロ ※史上183人目<ref>{{Cite web|title=阪神・佐藤輝明がプロ通算150号本塁打 巨人との首位攻防戦、1試合2発で決めた！ - スポニチ Sponichi Annex 野球|url=https://www.sponichi.co.jp/baseball/news/2026/08/12/kiji/20260809s00001173290000c.html|website=スポニチ Sponichi Annex|access-date=2026-08-12|language=ja}}</ref>
+
+; その他の記録
+* [[三冠 (野球)#NPB|三冠王]]：1回（2026年）※{{By|2022年}}の[[村上宗隆]]以来4年ぶり、史上9人目13度目
+* オープン戦本塁打王：2021年 ※新人での達成は1958年の[[長嶋茂雄]]以来63年ぶり、球団では史上初<ref name="nikkansports20210321">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202103210000720.html |title=阪神佐藤輝明がＯＰ戦本塁打王、新人では長嶋以来 |website=日刊スポーツ |date=2021-03-21 |accessdate=2024-03-04}}</ref>
+* 交流戦6本塁打：2021年 ※新人記録{{R|nikkansports20210612}}
+* 交流戦12打点：同上 ※新人タイ記録{{R|nikkansports20210612}}
+* 4番初試合で満塁本塁打：2021年5月2日、対[[広島東洋カープ]]7回戦（[[阪神甲子園球場]]）、5回裏に[[野村祐輔]]から右越満塁本塁打 ※新人史上初{{R|nikkansports20210714}}
+* 1試合3本塁打：2021年5月28日、対[[埼玉西武ライオンズ]]1回戦（[[西武ドーム|メットライフドーム]]）、[[髙橋光成]]から中越ソロ、髙橋光成から左越ソロ、[[リード・ギャレット]]から右越3ラン。 ※新人での達成は1958年の長嶋茂雄以来63年ぶり、球団では史上初<ref name="nikkansports20210714">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107140001347.html |title=規格外過ぎる阪神佐藤輝明、前半戦だけで三振と左打者本塁打で新人最多タイ |website=日刊スポーツ |date=2021-07-14 |accessdate=2021-07-16}}</ref>
+* 1試合5三振：2021年7月4日、対広島東洋カープ10回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）※史上19人目（セ・リーグ新人野手初）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107040000825.html |title=【データ】阪神佐藤輝明１試合５三振はプロ野球タイ記録　セ新人野手では初 |website=日刊スポーツ |date=2021-07-04 |accessdate=2021-07-04}}</ref>
+* シーズン173三振：2021年 ※ワースト6位タイ、新人記録、球団記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202110260000683.html |title=阪神佐藤輝明、歴代ワースト６位タイ173三振　日本人最多は19年村上 |website=日刊スポーツ |date=2021-10-26 |accessdate=2021-12-15}}</ref>
+* シーズン24本塁打：2021年 ※新人左打者記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108170001124.html |title=【データ】阪神佐藤輝明が新人左打者新記録の22本塁打、46年大下超え |website=日刊スポーツ |date=2021-08-17 |accessdate=2021-12-15}}</ref>、球団新人記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202108190000617.html |title=阪神佐藤輝明が田淵超え23号！　球団新人最多本塁打記録を更新 |website=日刊スポーツ |date=2021-08-19 |accessdate=2021-12-15}}</ref>
+* シーズン20本塁打：3回（2021年 - 2023年） ※新人から3年連続は、史上7人目、左打者では史上初<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230914-E2ZYUHZ6ZZIDLCCCFSI3ZNHVPU/ |title=【データＢＯＸ】阪神・佐藤輝明、プロ１年目から３年連続２０本塁打は左打者ではプロ野球初 |website=サンケイスポーツ |date=2023-09-14 |accessdate=2023-09-14}}</ref>
+* 59打席連続無安打：2021年8月22日 - 同年10月3日 ※[[岡田幸文]]に並び、野手登録選手におけるワースト2位タイ、セ・リーグワースト{{R|fullcount20211005}}<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2023/04/30/0016300767.shtml |title=西武・西川愛也が野手史上最長の６０打席連続無安打　阪神・佐藤輝らのワースト記録を更新　今季初昇格＆スタメンも |website=デイリースポーツ |date=2023-04-30 |accessdate=2023-04-30}}</ref>、1シーズンのものとしては史上ワースト
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2021年|2022年|2023年|2025年|2026年}}） ※2021年は、ファン投票では新人初となるセ・リーグ最多得票での選出{{R|nikkansports20210628}}
+
+=== 背番号 ===
+* '''8'''（2021年{{R|nikkansports20201207}} - 、侍ジャパンシリーズ2025<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/jpnned2025/player_jpn.html |title=ラグザス 侍ジャパンシリーズ2025 日本 vs オランダ 出場選手 |website=野球日本代表 侍ジャパンオフィシャルサイト |date= |access-date=2025-11-12}}</ref>）
+* '''7'''（侍ジャパンシリーズ2022）
+
+=== 登場曲 ===
+* 「[[田中将大 (アルバム)|吼えろ]]」[[ももいろクローバーZ]]（2021年）<ref>{{Cite web ja |url=https://hanshintigers.jp/data/themesong/ |title=選手登場曲 |website=阪神タイガース公式サイト |publisher=阪神タイガース |date= |access-date=2023-03-27 |archive-url=https://web.archive.org/web/20210419110338/https://hanshintigers.jp/data/themesong/ |archive-date=2021-04-19}}</ref>
+* 「[[MOMOIRO CLOVER Z|あんた飛ばしすぎ!!]]」ももいろクローバーZ（2022年）※奇数打席<ref name="登場曲(22/5/20時点)">{{Cite web ja |url=https://hanshintigers.jp/data/themesong/ |title=選手登場曲 |website=阪神タイガース公式サイト |publisher=阪神タイガース |date= |access-date=2023-03-27 |archive-url=https://web.archive.org/web/20220519173717/https://hanshintigers.jp/data/themesong/ |archive-date=2022-05-19}}</ref>
+* 「[[なんでも言っちゃって]] (feat. [[JP THE WAVY]])」[[LEX (ラッパー)|LEX]]（2022年 - 同年途中）※偶数打席{{R|登場曲(22/5/20時点)}}
+* 「With U」LEX（2022年途中 - 同年終了）※偶数打席<ref>{{Cite web ja |url=https://hanshintigers.jp/data/themesong/ |title=2022選手テーマソング |website=阪神タイガース公式サイト |publisher=阪神タイガース |date= |access-date=2023-03-27 |archive-url=https://web.archive.org/web/20220927231708/https://hanshintigers.jp/data/themesong/ |archive-date=2022-09-27}}</ref>
+* 「This is me」LEX（2023年 - ）※奇数打席<ref name="daily20230327">{{Cite web ja |url=https://www.daily.co.jp/tigers/2023/03/27/0016185192.shtml |title=阪神　今季の登場曲決定　佐藤輝はももクロ“卒業”　ドラ1位森下はプエルトリコの歌手 |website=デイリースポーツ online |date=2023-03-27 |access-date=2023-03-27 |archive-url=https://web.archive.org/web/20230327101733/https://www.daily.co.jp/tigers/2023/03/27/0016185192.shtml |archive-date=2023-03-27}}</ref>
+* 「[[マルシェ (曲)|マルシェ]]」[[KICK THE CAN CREW]]（2023年 - ） ※偶数打席{{R|daily20230327}}
+* 「Good Time」{{仮リンク|Niko Moon|en|Niko Moon}}（2023年 - ） ※チャンス時{{R|daily20230327}}
+
+=== 代表歴 ===
+* 2018年[[日米大学野球選手権大会]]日本代表
+* [[2018 ハーレムベースボールウィーク]] 日本代表
+* 2022 侍ジャパンシリーズ
+* [[2023 アジアプロ野球チャンピオンシップ 日本代表]]
+* 2025 侍ジャパンシリーズ
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[兵庫県出身の人物一覧]]
+* [[近畿大学の人物一覧]]
+* [[阪神タイガースの選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Teruaki Sato}}
+{{NPB|41045153}}
+{{BASEBALLstats |brjpn=sato--000ter |cube=239483}}
+* [https://hanshintigers.jp/data/player/2026/8.html 選手プロフィール] - 阪神タイガース公式サイト
+* [https://sp.baseball.findfriends.jp/player/19990126/ 選手情報] - 週刊ベースボールONLINE
+* {{Instagram|teruaki_sato_8|佐藤輝明/TERUAKI SATO}}
+
+{{阪神タイガースの選手・スタッフ}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#006; color:#fff;
+|list1=
+{{2018 ハーレムベースボールウィーク 日本代表}}
+{{2023 アジアプロ野球チャンピオンシップ 日本代表}}
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{Navboxes|title=業績|list1=
+{{日本プロ野球打撃三冠達成者}}
+{{日本シリーズ敢闘賞}}
+{{長嶋茂雄賞}}
+{{セントラル・リーグMVP}}
+{{セントラル・リーグ本塁打王}}
+{{セントラル・リーグ打点王}}
+{{セントラル・リーグ首位打者}}
+{{セントラル・リーグ最多安打}}
+{{セントラル・リーグ ゴールデングラブ (三塁手)}}
+{{セントラル・リーグ ゴールデングラブ|2025|2026}}
+{{セントラル・リーグ ベストナイン (三塁手)}}
+{{セントラル・リーグ ベストナイン|2025}}
+}}
+{{阪神タイガース2020年ドラフト指名選手}}
+
+{{リダイレクトの所属カテゴリ
+|redirect1=サトテル
+|1-1=人物の愛称
+|1-2=野球の愛称
+}}
+
+{{デフォルトソート:さとう てるあき}}
+[[Category:日本の野球選手]]
+[[Category:近畿大学体育会硬式野球部の選手]]
+[[Category:阪神タイガース及びその前身球団の選手]]
+[[Category:首位打者 (NPB)]]
+[[Category:本塁打王 (NPB)]]
+[[Category:打点王 (NPB)]]
+[[Category:野球日本代表選手]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:日米大学野球選手権大会日本代表選手]]
+[[Category:仁川学院高等学校出身の人物]]
+[[Category:近畿大学短期大学部出身の人物]]
+[[Category:兵庫県出身のスポーツ選手]]
+[[Category:西宮市出身の人物]]
+[[Category:1999年生]]
+[[Category:存命人物]]

@@ -1,0 +1,289 @@
+{{画像改訂依頼|ヘッダ画像|[[福岡ソフトバンクホークス]]時代 (2025 - )|cat=人物|date=2026年8月|cat1=野球選手}}
+{{Infobox baseball player
+| 選手名 = 上沢 直之
+| 所属球団 = 福岡ソフトバンクホークス
+| 背番号 = 10
+| 画像 = NF-Naoyuki-Uwasawa20210417.jpg
+| 画像説明 = [[北海道日本ハムファイターズ]]時代<br />（2021年4月17日、[[東京ドーム]]にて）
+| 国籍 = {{JPN}}
+| 出身地 = [[千葉県]][[松戸市]]
+| 生年月日 = {{生年月日と年齢|1994|2|6}}
+| 没年月日 = 
+| 身長 = 188
+| 体重 = 89
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2011}}
+| ドラフト順位 = ドラフト6位
+| 初出場 = NPB /  2014年4月2日<br />MLB / 2024年5月2日
+| 最終出場 = <!--NPB / <br />-->MLB / 2024年5月3日
+| 年俸 = 2億5000万円（2025年）
+| 経歴 = 
+* [[専修大学松戸中学校・高等学校|専修大学松戸高等学校]]
+* [[北海道日本ハムファイターズ]] (2012 - 2023)
+* [[ボストン・レッドソックス]] (2024)
+* [[福岡ソフトバンクホークス]] (2025 - )
+}}
+'''上沢 直之'''（うわさわ なおゆき、[[1994年]][[2月6日]] - ）は、[[千葉県]][[松戸市]]出身の[[プロ野球選手]]（[[投手]]）。右投右打。[[福岡ソフトバンクホークス]]所属 {{R|softbankhawks20241218}}。
+
+== 経歴 ==
+=== プロ入り前 ===
+幼少期は[[サッカー]]に興じていた。[[松戸市立第一中学校]]に入学すると[[野球部]]に入部したが、それほど強いチームではなく、全国的にも無名な選手だった<ref name="高校">{{Cite web ja |url=https://www.hb-nippon.com/2016/05/20160516no15kataruh/ |title=上沢 直之投手（専大松戸－北海道日本ハムファイターズ）【前編】「現在の基礎を作り上げた2つのヒント」 |website=高校野球ドットコム |date=2016-05-16 |accessdate=2021-10-14}}</ref>。
+
+[[専修大学松戸中学校・高等学校|専大松戸高校]]進学後は1年からベンチ入りを果たし、エースとなった2年春の千葉県大会では2回戦で春の[[選抜高等学校野球大会|選抜]]に出場した[[東海大学付属市原望洋高等学校|東海大望洋]]と激突。先発した上沢は7回12奪三振の好投、打線も爆発して[[コールドゲーム|コールド]]勝ちを収め{{R|高校}}、その後チームはベスト8に進出し、投打ともに総合力が高い専大松戸ナインに注目が集まるようになった{{R|高校}}。2年夏は甲子園出場こそ逃すも県ベスト4入り、2年秋の千葉県大会でもベスト4に入った{{R|高校}}。3年春の千葉県大会で準優勝し、同校12年ぶりとなる関東大会に出場<ref name="関東">{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/p-bb-tp3-20110516-776481.html |title=プロ注目の専大松戸完投勝ち／高校野球 |website=日刊スポーツ |date=2011-05-16 |accessdate=2021-10-14}}</ref>。過去は2度とも初戦敗退だったが、初戦の[[群馬県立前橋商業高等学校|前橋商業]]戦に先発し、9回3[[安打]]8[[奪三振]]1[[失点]]の[[完投]]で同校に大会初勝利をもたらした{{R|関東}}。3年夏は[[全国高等学校野球選手権千葉大会|千葉県大会]]2回戦の[[千葉明徳中学校・高等学校|千葉明徳]]戦で[[鈴木康平]]と投げ合い、16奪三振を記録するも大会規定により延長11回で引き分けとなる。翌日の再試合ではリードした6回途中から[[登板]]し、無失点に抑え5-2で勝利した<ref name="chuumoku">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/07/14/kiji/K20110714001203390.html |title=専大松戸“プロ注目”上沢が完ぺき救援!再試合制した |website=スポニチ Sponichi Annex |date=2011-07-14 |accessdate=2014-08-30}}</ref>。しかし、4回戦の[[東京学館浦安中学校・高等学校|東京学館浦安]]戦に先発するも6回3失点で[[敗戦投手]]となり、甲子園出場は果たせなかった{{R|高校}}。高校の2学年後輩に[[高橋礼]]がいる。
+
+{{By|2011年}}10月27日の[[2011年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]で[[北海道日本ハムファイターズ]]から6位指名を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2011/news/f-bb-tp0-20111102-858010.html |title=ハムのドラ６上沢「実感わいてきた」 |website=日刊スポーツ |date=2011-11-02 |accessdate=2021-10-14}}</ref>。
+
+=== 日本ハム時代 ===
+2011年11月9日に契約金2000万円・年俸480万円（金額は共に推定）で北海道日本ハムファイターズと仮契約し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2011/news/f-bb-tp0-20111109-861230.html |title=【日本ハム】６位指名の上沢と仮契約 |website=日刊スポーツ |date=2011-11-09 |accessdate=2023-06-09}}</ref>、12月3日には新入団発表が行われた。背番号は'''63'''<ref name="sponichi20111203">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/12/03/kiji/K20111203002163630.html |title=日本ハムが新入団発表　大嶋「歴史刻める選手に」 |website=Sponichi Annex |date=2011-12-03 |accessdate=2023-06-09}}</ref>。担当スカウトは[[今成泰章]]<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/852269?page=2 |title=《追悼》“12球団初の新卒スカウト”が「マムシの今成」と呼ばれるまで…明かしていた“無名の有望選手を他球団から隠した”話（2／3） |website=Number Web |date=2022-03-04 |accessdate=2024-06-18}}</ref>。
+
+{{By|2012年}}のルーキーイヤーは体作りに専念し<ref name="初勝利">{{Cite web ja |url=https://www.sanspo.com/article/20140403-ALTK5DJ7PFMILF4XWB7CKXVNPU/ |title=上沢、佑以来の初登板初勝利！日本ハム３連勝で単独首位 |website=サンスポ |date=2014-04-03 |accessdate=2021-10-14}}</ref>、[[イースタン・リーグ]]では10試合に登板。27回2/3を投げ、0勝4敗・[[防御率]]5.20を記録した<ref>{{Cite web ja |url=https://npb.jp/bis/2012/stats/idp2_f.html |title=2012年度 北海道日本ハムファイターズ 個人投手成績（イースタン・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-10-14}}</ref>。
+
+[[File:Uwasawa naoyuki.jpg|thumb|180px|right|2013年7月18日、[[秋田県立野球場|こまちスタジアム]]にて]]
+{{By|2013年}}は[[フレッシュオールスターゲーム|フレッシュオールスター]]に選出され、予告先発の[[森雄大]]（[[東北楽天ゴールデンイーグルス|楽天]]）に続く2番手での登板を予定していたが、森が腰を痛めて登板を回避したことを受け、急遽先発に抜擢。[[ウエスタン・リーグ]]選抜打線を2回無安打2奪三振無失点に抑え、優秀選手賞を獲得した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130719-1159721.html |title=日本ハム上沢緊急登板も2回完全／フレッシュ球宴 |website=日刊スポーツ |date=2013-07-19 |accessdate=2014-08-30}}</ref>。この年も一軍登板は無かったが、イースタン・リーグでは18試合に登板。107回1/3を投げ、4勝8敗・防御率4.95を記録した<ref>{{Cite web ja |url=https://npb.jp/bis/2013/stats/idp2_f.html |title=2013年度 北海道日本ハムファイターズ 個人投手成績（イースタン・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-10-14}}</ref>。
+
+{{By|2014年}}は初めて[[春季キャンプ]]を一軍で迎え、2月6日に実戦皮切りの紅白戦に先発起用されると、オープン戦も含めて快投を続け、開幕から先発ローテーション入りした<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20140421-02 |title=上沢直之投手・遅咲きの大器がデビュー戦で快挙の白星 |website=週刊ベースボールONLINE |date=2014-04-10 |accessdate=2021-10-14}}</ref>。公式戦開幕4試合目である4月2日の[[福岡ソフトバンクホークス]]戦でプロ初登板・初先発を果たし、6回3安打7奪三振1失点の好投でプロ初勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140403-1279521.html |title=上沢初登板１勝「松戸のダル」ソフト斬り |website=日刊スポーツ |date=2014-04-03 |accessdate=2021-10-14}}</ref>。北海道日本ハムファイターズ所属の投手による一軍公式戦初登板初勝利は[[斎藤佑樹]]（2011年）以来、高卒投手に限れば[[中村勝]]（2010年）以来であった{{R|初勝利}}。4月9日の[[東北楽天ゴールデンイーグルス]]戦では6回途中2失点で[[札幌ドーム|本拠地]]初勝利となる2勝目を挙げると<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/04/09/kiji/K20140409007943910.html |title=日本ハム５連敗でストップ　上沢２勝目、ミランダ来日１号 |website=Sponichi Annex |date=2014-04-09 |accessdate=2021-10-14}}</ref>、同16日の[[オリックス・バファローズ]]戦では7回3失点で3勝目。日本人投手としては東映フライヤーズ時代の{{By|1962年}}に[[尾崎行雄 (野球)|尾崎行雄]]が達成して以来チーム52年ぶりの「一軍デビューから3戦3勝」を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140417-1286417.html |title=日本ハム上沢デビュー3連勝 日本人52年ぶり |website=日刊スポーツ |date=2014-04-17 |accessdate=2014-08-30}}</ref>。6月以降は勝ち星に見放される試合が多かったが<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=016-20140811-02 |title=後半戦3連敗スタートにも収穫 |website=週刊ベースボールONLINE |date=2014-08-01 |accessdate=2021-10-14}}</ref>、9月15日のオリックス戦では9回3安打2四球6奪三振無失点、127球の熱投でプロ初完投・初完封勝利を挙げた<ref>{{Cite web ja |url=https://full-count.jp/2014/09/15/post4930/ |title=日本ハム・上沢が8勝目で新人王争いでも一歩前進！　プロ初完投・初完封勝利に「疲れました」 |website=Full-Count |date=2014-09-15 |accessdate=2021-10-14}}</ref>。この年は先発ローテーションに定着し、[[規定投球回]]到達こそ逃したが、23試合（22先発）の登板で8勝8敗・防御率3.19と好成績を収め、[[2014年のパシフィック・リーグクライマックスシリーズ|CS]]ではファーストステージ第2戦<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/10/13/kiji/K20141013009091860.html |title=上沢　６回１死まで完全投球も　７回途中３失点降板 |website=Sponichi Annex |date=2014-10-13 |accessdate=2021-10-14}}</ref>とファイナルステージ第6戦に先発した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20141020-1384780.html |title=ハム上沢４回途中降板「任される投手に」 |website=日刊スポーツ |date=2014-10-20 |accessdate=2021-10-14}}</ref>。シーズン終了後の11月、[[第1回21U野球ワールドカップ]]の[[野球日本代表|日本代表]]に選出され、同大会では2試合の先発で計12回9安打21奪三振1失点と好投し、先発投手として大会ベストナインに選出された<ref>{{Cite web ja |url=https://www.fighters.co.jp/news/detail/4992.html |title=「第1回IBAF 21Uワールドカップ」準優勝の中村選手、上沢選手、近藤選手が帰国 |website=北海道日本ハムファイターズ |date=2014-11-17 |accessdate=2021-10-14}}</ref>。契約更改では1800万円増となる推定年俸2300万円でサインをした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20141128-1401958.html |title=ハム上沢1800万円増に「ビックリ」 |website=日刊スポーツ |date=2014-11-28 |accessdate=2021-10-14}}</ref>。
+
+{{By|2015年}}は春季キャンプ中の実戦からオープン戦序盤は苦しみ、チーム戦略もあって開幕7戦目のオリックス戦でシーズン初登板初先発<ref name="完投2015">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1456503.html |title=ハム上沢１点取られ落ち着き「あっぱれ」２安打完投 |website=日刊スポーツ |date=2015-04-04 |accessdate=2021-10-14}}</ref>。9回2安打1失点の完投勝利でシーズンをスタートしたが{{R|完投2015}}、その後は不安定な投球が続き、3度の登録抹消を経験<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1478572.html |title=日本ハムが上沢を抹消 |website=日刊スポーツ |date=2015-05-18 |accessdate=2021-10-14}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1491301.html |title=日本ハムが武田勝、矢野らを１軍登録、上沢らを抹消 |website=日刊スポーツ |date=2015-06-12 |accessdate=2021-10-14}}</ref><ref>{{Cite web ja |url=https://baseballking.jp/ns/40951 |title=DeNA・田中健、ソフトB・バリオスが抹消　16日のプロ野球公示 |website=BASEBALL KING |date=2015-07-16 |accessdate=2021-10-14}}</ref>。7月28日のオリックス戦に先発し<ref name="復帰">{{Cite web ja |url=https://baseballking.jp/ns/111334/ |title=日本ハム・上沢が620日ぶりの復帰！広島はドラ1・加藤が初先発　7日の予告先発 |website=BASEBALL KING |date=2017-04-06 |accessdate=2021-10-14}}</ref>、翌29日に4度目の登録抹消となって以降は右肘の違和感もあり<ref name="再起">{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20170206-01 |title=日本ハム 上沢直之投手・再起を誓う勝負の1年 |website=週刊ベースボールONLINE |date=2017-01-26 |accessdate=2021-10-14}}</ref>、再び一軍に昇格することができずにシーズンを終えた。この年は13試合の先発で5勝6敗・防御率4.18と成績を落としたが、契約更改では球団から「成績は下がったけど、高卒4年目にしては順調に来ている」と評価され、100万円増となる推定年俸2400万円でサインをした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1571982.html |title=日本ハム上沢 想定外のアップ査定に気引き締める |website=日刊スポーツ |date=2015-11-17 |accessdate=2015-11-17}}</ref>。
+
+{{By|2016年}}は3月23日に右肘関節滑膜ヒダ切除術を受け<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1620626.html |title=日本ハム上沢手術終了 術後8週での実戦復帰目指す |website=日刊スポーツ |date=2016-03-23 |accessdate=2016-03-23}}</ref>、6月の実戦復帰を目指したが、再びマウンドに上がれたのは8月{{R|再起}}。3年ぶりに一軍登板ゼロに終わり、契約更改では減額制限（1億円以下は25%）を超える58％ダウン{{R|再起}}、1400万円減の推定年俸1000万円でサインをした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1738500.html |title=日本ハム上沢、制限超える1400万減　復活期す |website=日刊スポーツ |date=2016-11-15 |accessdate=2016-11-15}}</ref>。
+
+{{By|2017年}}は4月7日に620日ぶりとなる一軍復帰を果たし{{R|復帰}}、同日のオリックス戦に先発したが、6回4失点（[[自責点]]3）で敗戦投手となった<ref>{{Cite web ja |url=https://www.fighters.co.jp/gamelive/hero/2017040701/ |title=オリックス vs 北海道日本ハム |website=北海道日本ハムファイターズ公式サイト |date=2017-04-07 |accessdate=2021-09-14}}</ref>。復帰2戦目となった4月21日の[[埼玉西武ライオンズ]]戦では4回途中6安打6四死球6失点と自滅し<ref>{{Cite web ja |url=https://full-count.jp/2017/04/21/post65842/ |title=日本ハム上沢が4回途中6失点KO降板　初勝利目指すも西武打線に捕まる |website=Full-Count |date=2017-04-21 |accessdate=2021-10-14}}</ref>、その後二軍調整を経て、シーズン4試合目の先発登板となった7月2日の[[千葉ロッテマリーンズ]]戦で6回4安打無失点と好投し、726日ぶりの白星を挙げた<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20171204-OHT1T50143.html |title=【日本ハム】上沢が726日ぶり勝利 「ひとつ勝つことがこんなに難しいんだなと」 |website=スポーツ報知 |date=2017-07-02 |accessdate=2017-07-02 |archiveurl=https://web.archive.org/web/20171204085232/https://www.hochi.co.jp/baseball/npb/20171204-OHT1T50143.html |archivedate=2017-12-04}}</ref>。後半戦は先発ローテーションに定着したが、好投しても援護に恵まれない試合が多く<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1871122.html |title=日本ハム栗山監督７回１失点上沢に「よく頑張った」 |website=日刊スポーツ |date=2017-08-12 |accessdate=2021-10-14}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201710010000538.html |title=日本ハム上沢「粘り負け」７回２失点で５勝目ならず |website=日刊スポーツ |date=2017-10-01 |accessdate=2021-10-14}}</ref>、この年は15試合の先発で防御率3.44ながら4勝9敗と大きく負け越した。シーズンオフとなる11月23日、翌年から背番号を'''15'''に変更することが発表された<ref name="fullcount20171123">{{Cite web ja |url=https://full-count.jp/2017/11/23/post94419/ |title=日本ハム上沢直之が背番号「15」に変更「大好きなメンドーサの後に15番」 |website=Full-Count |date=2017-11-23 |accessdate=2023-10-12}}</ref>。12月4日には1400万円増となる推定年俸2400万円で契約を更改<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20171204-OHT1T50143.html |title=【日本ハム】上沢、1400万円増でサイン 昨年の1400万円ダウンを「取り返した感じ」 |website=スポーツ報知 |date=2017-12-04 |accessdate=2017-12-04 |archiveurl=https://web.archive.org/web/20171204085232/https://www.hochi.co.jp/baseball/npb/20171204-OHT1T50143.html |archivedate=2017-12-04}}</ref>。同14日には結婚を発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201712180000313.html |title=日本ハム上沢、新婚&背番号変更で「生まれ変わる」 |website=日刊スポーツ |date=2017-12-18 |accessdate=2017-12-18}}</ref>。
+
+{{By|2018年}}は右肘の故障から2年以上試行錯誤を続けてようやく自分に合う投球フォームに辿り着き、また持ち球に[[カーブ (球種)#ナックルカーブ|ナックルカーブ]]を加えたことで飛躍を遂げる<ref>{{Cite web ja |url=https://full-count.jp/2018/09/23/post211239/ |title=日本ハム上沢が明かす覚醒の瞬間　ケガを経て辿り着いたフォームと新球種 |website=Full-Count |date=2018-09-23 |accessdate=2021-10-14}}</ref>。開幕ローテーション入りを果たし、5月16日の西武戦で自身4年ぶりとなる完封勝利を挙げ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201805160000930.html |title=日本ハム上沢４年ぶり完封勝利「自分でもビックリ」 |website=日刊スポーツ |date=2018-05-16 |accessdate=2018-12-27}}</ref>、同23日のロッテ戦では8回を無失点に抑えると、降雨コールドにより2試合連続となる完封勝利が記録された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/05/23/kiji/20180523s00001173334000c.html |title=日本ハム・上沢、プロ初の２戦連続完封勝利！２２回連続無失点 |website=Sponichi Annex |date=2018-05-23 |accessdate=2021-10-14}}</ref>。6月26日のソフトバンク戦ではこの年3度目の完封勝利を無四球で飾るなど<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2018/06/26/0011390990.shtml |title=日本ハム栗山監督、無四球完封の上沢を絶賛「本当に素晴らしかった」球団4500勝の記念星 |website=デイリースポーツ |date=2018-06-26 |accessdate=2021-10-14}}</ref>、7勝・防御率2.04と抜群の安定感を発揮し、自身初となる[[2018年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に選出された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/07/02/kiji/20180702s00001173185000c.html |title=球宴監督推薦　日本ハムは２人選出　初の上沢「光栄です」、中田は８年連続出場 |website=Sponichi Annex |date=2018-07-02 |accessdate=2021-10-14}}</ref>。この年は25試合に先発して11勝6敗、4完投（パ・リーグ2位タイ）、3完封（同1位）、165回1/3（同3位）、防御率3.16（同3位）を記録<ref>{{Cite web ja |url=https://npb.jp/bis/2018/stats/llp_p.html |title=2018年度 パシフィック・リーグ リーダーズ（投手部門） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-10-14}}</ref>。年間を通して先発ローテーションを守り、周囲からもエースとして認められる1年となった<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20181126-01 |title=日本ハム・上沢直之　大幅アップ確実！若き新エースの評価はいかに!?／どうなる!? 契約更改 |website=週刊ベースボールONLINE |date=2018-11-15 |accessdate=2021-10-14}}</ref>。シーズン終了後には[[2018日米野球|侍ジャパン]]のメンバーにも選ばれ、先発投手として5回6安打1失点と好投した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811100000839.html |title=侍上沢７Ｋ「会沢さんのおかげ」初舞台奪三振ショー |website=日刊スポーツ |date=2018-11-10 |accessdate=2019-11-21}}</ref>。契約更改では4600万円増となる推定年俸7000万円でサインをした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/12/04/kiji/20181204s00001173371000c.html |title=日本ハム・上沢　３倍近くの7000万円でサイン　来季は初の開幕投手に意欲 |website=Sponichi Annex |date=2018-12-04 |accessdate=2021-10-14}}</ref>。
+
+{{By|2019年}}は[[アリゾナ州|アリゾナ]]春季キャンプ最終日となった2月12日に[[栗山英樹]]監督から自身初となる[[開幕投手]]に指名された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/02/12/kiji/20190213s00001173069000c.html |title=日本ハム開幕投手は上沢、栗山監督明かす　２戦目は金子が古巣オリ相手に初登板 |website=Sponichi Annex |date=2019-02-13 |accessdate=2021-10-14}}</ref>。3月29日のオリックスとの開幕戦に先発し、6回3失点で勝敗はつかなかった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201903290001305.html |title=日本ハム上沢、粘投３失点も「もう少し落ち着いて」 |website=日刊スポーツ |date=2019-03-29 |accessdate=2019-11-21}}</ref>。その後も先発ローテーションを守っていたが、交流戦の6月18日の対[[横浜DeNAベイスターズ]]戦で[[ネフタリ・ソト]]の打球を左膝に受け、左[[膝蓋骨]]を骨折。翌19日に整復固定術を受け、全治5か月の見通しとなりシーズン中の復帰は絶望となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201906190000904.html |title=骨折の日本ハム上沢は今季絶望的「必ず優勝すると」 |website=日刊スポーツ |date=2019-06-19 |accessdate=2019-11-21}}</ref>。11試合の先発で5勝3敗・防御率3.15という成績にとどまったが、契約更改では防ぎようのない怪我であったことを考慮され、1000万円減となる推定年俸6000万円プラス出来高という条件でサインをした<ref>{{Cite web ja |url=https://full-count.jp/2019/11/30/post619470/ |title=左膝骨折のハム上沢、現在の状態は…来年6月18日までの復活誓う「一番遅くとも」 |website=Full-Count |date=2019-11-30 |accessdate=2021-10-14}}</ref>。
+
+{{By|2020年}}は[[2019年コロナウイルス感染症によるスポーツへの影響#野球|COVID-19の影響]]で当初の開幕予定だった3月20日から6月19日に開幕が延期され、骨折のリハビリに取り組んでいた上沢も開幕に間に合い<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXLSSXK40770_R20C20A5000000/ |title=日本ハム上沢「試合で投げられる」　左膝骨折から回復 |website=日本経済新聞 |date=2020-05-21 |accessdate=2021-01-31}}</ref>、6月30日のソフトバンク戦で復帰登板を果たし<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200701-MTOQ4KBLLZIKTEG5ARWSTVXENA/ |title=日本ハム・上沢、左膝骨折から復活投！３７８日ぶり登板で６９球、５回１失点 |website=サンケイスポーツ |date=2020-07-01 |accessdate=2021-01-31}}</ref>、7月28日のオリックス戦では自身413日ぶりとなる白星を挙げた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20200729-LBQMMLPQAJM53JI5KVIPIWQ2BE/ |title=日本ハム・上沢、413日ぶり勝った 昨年左ひざ骨折、手術乗り越え復活7回1失点 |website=サンケイスポーツ |date=2020-07-29 |accessdate=2021-01-31}}</ref>。9月1日の楽天戦では自身798日ぶりとなる完投勝利も挙げ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/09/02/kiji/20200902s00001173064000c.html |title=日本ハム・上沢　完全復活！125球の熱投で798日ぶり完投勝利　チームの連敗4で止めた |website=Sponichi Annex |date=2020-09-02 |accessdate=2021-10-14}}</ref>、この年は膝の骨折から復帰し、15試合の先発で8勝6敗・防御率3.06を記録した。オフに2500万円増となる推定年俸8500万円で契約を更改した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/12/11/kiji/20201211s00001173013000c.html |title=日本ハム・上沢は2500万円増　有原の穴“覚悟”　中日・大野雄手本に「最後まで投げ切る」 |website=Sponichi Annex |date=2020-12-11 |accessdate=2021-10-14}}</ref>。
+
+{{By|2021年}}は開幕投手を務めたが<ref>{{Cite web ja |url=https://hochi.news/articles/20210326-OHT1T50360.html?page=1 |title=【日本ハム】上沢直之、絶対エースがまさかの６失点　開幕黒星「同じ失敗を繰り返さない」 |website=スポーツ報知 |date=2021-03-27 |accessdate=2021-09-14}}</ref>、開幕3戦で防御率6.23と白星から遠ざかった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202104100000984.html |title=日本ハム上沢６回２失点に猛省「最低レベルの仕事しか」今季初勝利を逃す |website=日刊スポーツ |date=2021-04-10 |accessdate=2021-09-14}}</ref>。しかし、4月17日の楽天戦で8年ぶりの[[日本野球機構|NPB]]での登板だった[[田中将大]]と投げ合い、田中のNPBでの連勝記録を28で止め、シーズン初勝利を挙げると<ref>{{Cite web ja |title=日本ハム・上沢 マー君に投げ勝った!　開幕投手やっと初勝利「少しホッとしている」 |website=スポニチ |date=2021-04-18 |accessdate=2021-04-18 |url=https://www.sponichi.co.jp/baseball/news/2021/04/18/kiji/20210418s00001173131000c.html}}</ref>、11試合連続で[[クオリティ・スタート|QS]]を記録するなど安定したピッチングを続け<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/27/kiji/20210627s00001173110000c.html |title=日本ハム・上沢　11試合連続QS達成も11試合ぶり黒星「粘り切れず悔しい気持ち」 |website=Sponichi Annex |date=2021-06-27 |accessdate=2021-09-15}}</ref>、2018年以来となる[[2021年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に選出された<ref>{{Cite web ja |url=https://www.hokkaido-np.co.jp/article/563608 |title=日ハムから上沢と近藤　オールスター監督選抜 |website=北海道新聞 |date=2021-07-05 |accessdate=2021-09-14}}</ref>。シーズン終盤は疲労を考慮され登板間隔を空けることが多かったものの<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/09/26/kiji/20210926s00001173118000c.html |title=日本ハム・上沢、抹消　24日に今季10勝到達も栗山監督「無理させすぎている」疲労を考慮 |website=Sponichi Annex |date=2021-09-26 |accessdate=2021-10-31}}</ref>、年間を通してエースの働きを見せ、シーズンおよび[[栗山英樹|栗山]]監督の本拠地最終戦となった10月27日の西武戦では志願して先発マウンドに上がり、7回2/3を無失点に抑える力投<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/10/27/kiji/20211027s00001173116000c.html |title=日本ハム・上沢　志願の先発で7回2/3零封　「少しでも成長した姿を」栗山監督に恩返し |website=Sponichi Annex |date=2021-10-27 |accessdate=2021-10-31}}</ref>。交代の際には栗山監督が10年目で初めて直々にマウンドを訪れ、上沢自身に勝敗は付かなかったがチームはサヨナラ勝ちを収めた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/10/27/kiji/20211027s00001173100000c.html |title=日本ハム・栗山監督10度舞い　本拠ラスト采配で劇的勝利　「誇りを持ってユニホームを脱げる」 |website=Sponichi Annex |date=2021-10-27 |accessdate=2021-10-31}}</ref>。この年は24試合に先発し、12勝・160回1/3・防御率2.81は全てパ・リーグ3位という好成績を残した<ref>{{Cite web ja |url=https://npb.jp/bis/2021/stats/llp_p.html |title=2021年度 パシフィック・リーグ リーダーズ（投手部門） |website=NPB.jp 日本野球機構 |date= |accessdate=2021-10-31}}</ref>。オフに6500万円増となる推定年俸1億5000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112080000660.html |title=日本ハム上沢直之、夢見ていた大台超え１・５億で更改「今年以上の成績を」 |website=日刊スポーツ |date=2021-12-08 |accessdate=2021-12-08}}</ref>。
+
+{{By|2022年}}の開幕カードは新監督の[[新庄剛志|BIGBOSS]]の方針により、投手野手ともに若手への経験および戦力の見極めが行われ<ref>{{Cite web ja |url=https://full-count.jp/2022/03/30/post1199530/ |title=エースとの「心中」に見た本気の新庄采配　チームの核に据えた2011年ドラフト組 |website=Full-Count |date=2022-03-30 |accessdate=2022-06-11}}</ref>、上沢は開幕2カード目の初戦（本拠地開幕戦）でシーズン初登板初先発も8回4失点で敗戦投手<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/30/kiji/20220330s00001173027000c.html |title=日本ハム・上沢　2被弾も8回4失点粘投実らず「8回の一発はかなり、こたえました」 |website=Sponichi Annex |date=2022-03-30 |accessdate=2022-06-11}}</ref>。以降はBIGBOSSの発案で自身初の中4日での先発登板<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/09/kiji/20220409s00001173350000c.html |title=日本ハム・上沢　自身初の中4日であす10日の楽天戦に先発「チャレンジが楽しみ」 |website=Sponichi Annex |date=2022-04-09 |accessdate=2022-06-11}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/04/12/0015212429.shtml |title=新庄ビッグボス“中４日年俸バーン作戦”「球数減らして。勝ち星増やしたら最高だよね」 |website=デイリースポーツ |date=2022-04-12 |accessdate=2022-06-11}}</ref>やパーフェクトピッチングを続ける[[佐々木朗希]]との投げ合いでは好投したものの<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/17/kiji/20220417s00001173540000c.html |title=新庄日本ハム“一本勝ち”　朗希に8回完全許すも延長10回万波が千金Ｖ弾 |website=Sponichi Annex |date=2022-04-17 |accessdate=2022-06-11}}</ref>、打ち込まれる試合も少なくなく<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/04/24/0015244949.shtml |title=日本ハム・新庄ビッグボス「落ち込むのは３０分」７失点ＫＯのエース上沢を気遣う |website=デイリースポーツ |date=2022-04-24 |accessdate=2022-06-11}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/05/01/kiji/20220430s00001173663000c.html |title=日本ハム・上沢　5回5失点で今季勝ち星なしの4敗目「情けなく思う」 |website=Sponichi Annex |date=2022-05-01 |accessdate=2022-06-11}}</ref>、4月終了時点で0勝4敗、リーグワーストの防御率4.91と苦しんだ<ref>{{Cite web ja |url=https://thedigestweb.com/topics_detail_ad_2/id=56761 |title=【５月の投打部門別ベスト３：パ・リーグ】ソフトバンクで２人の“４割打者”が躍動！４月未勝利の上沢も５月に急浮上＜SLUGGER＞ |website=THE DIGEST |date=2022-06-06 |accessdate=2022-06-11}}</ref>。ただ、5月7日の西武戦で7回2失点と好投し、シーズン初勝利を挙げると<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/05/07/0015281673.shtml |title=日本ハムが勝利　連敗は４でストップ　エース上沢が今季初勝利 |website=デイリースポーツ |date=2022-05-07 |accessdate=2022-06-11}}</ref>、「1つ勝ってフォーム的、メカニック的なことが上手くいった感じがあった」と本人が語ったように<ref name="sponichi20220609">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/06/09/kiji/20220609s00001173354000c.html |title=日本ハム・上沢　プロ11年目で初の月間MVP受賞「僕が追い風となって」 |website=Sponichi Annex |date=2022-06-09 |accessdate=2022-06-11}}</ref>、その後は復調を見せ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/05/15/kiji/20220514s00001173658000c.html |title=日本ハム　8カードぶり勝ち越し　上沢8回無失点2連勝 |website=Sponichi Annex |date=2022-05-15 |accessdate=2022-06-11}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/05/21/kiji/20220521s00001173478000c.html |title=日本ハム3連勝!上沢　7回1安打無失点で3勝目　ニューグラブになって無傷の3連勝 |website=Sponichi Annex |date=2022-05-21 |accessdate=2022-06-11}}</ref>、同27日の[[読売ジャイアンツ]]戦では9回2失点（自責点0）の好投でシーズン初の完投勝利<ref>{{Cite web ja |url=https://full-count.jp/2022/05/28/post1227282/ |title=ベンチで涙した後輩を「カバーするのが僕の仕事」　新庄監督も感服した“エースの姿” |website=Full-Count |date=2022-05-28 |accessdate=2022-06-11}}</ref>。5月は4先発で4勝・防御率0.58と好成績を残し、自身初の月間MVPを受賞した{{R|sponichi20220609}}。7月16日の西武戦の7回表、一死二塁の場面で[[ジャンセン・ウィティ|ジャンセン]]の打球を右足つま先に受けながらも続投し、7回1/3を無失点に抑えてシーズン5勝目を挙げたが<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/07/16/0015476151.shtml |title=日本ハム・上沢　骨折の可能性も「やばい、痛い」　右足に打球直撃で降板、病院で精密検査へ |website=デイリースポーツ |date=2022-07-16 |accessdate=2022-07-24}}</ref>、翌17日に登録抹消<ref>{{Cite web ja |url=https://full-count.jp/2022/07/17/post1251367/ |title=日本ハムが打球直撃の上沢直之、コロナ陽性の加藤貴之を抹消　17日の公示 |website=Full-Count |date=2022-07-17 |accessdate=2022-07-24}}</ref>。精密検査の結果、右第3趾[[基節骨]]骨折と診断され<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/234116 |title=【日本ハム】上沢直之が右足中指骨折　ジャンセンの打球直撃で全治８週間 |website=東スポ |date=2022-07-17 |accessdate=2022-07-24}}</ref>、7月19日に骨接合術を受けた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/19/kiji/20220719s00001173644000c.html |title=右足中指骨折の日本ハム・上沢が手術終了　試合復帰まで当初の約8週間から4～6週間に短縮 |website=Sponichi Annex |date=2022-07-19 |accessdate=2022-07-24}}</ref>。8月14日の二軍戦で実戦復帰し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208140001061.html |title=【日本ハム】骨折離脱の上沢直之が復帰戦３回無安打無失点、４者連続含む６三振　２軍DeNA戦 |website=日刊スポーツ |date=2022-08-14 |accessdate=2022-09-03}}</ref>、同20日のソフトバンク戦で一軍復帰となったものの<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220819-JEU45UTSAVOCRBC4OR5ACMYBKU/ |title=日本ハム・上沢直之が２０日のソフトバンク戦に先発　故障から約１カ月ぶり「１日でも早く復帰したかった」 |website=サンスポ |date=2022-08-19 |accessdate=2022-09-03}}</ref>、5回途中8失点で敗戦投手となり<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/08/20/0015571745.shtml |title=日本ハム５連敗で今季最悪借金２１　上沢一挙７失点　新庄監督「現在ドラマを作っている」 |website=デイリースポーツ |date=2022-08-20 |accessdate=2022-10-08}}</ref>、続く8月30日の西武戦では3失点完投負け<ref>{{Cite web ja |url=https://hochi.news/articles/20220830-OHT1T51235.html?page=1 |title=【日本ハム】上沢直之、８回３失点も完投負けで７敗目 |website=スポーツ報知 |date=2022-08-30 |accessdate=2022-10-08}}</ref>。その後は2戦2勝を記録したが<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/540187 |title=2桁勝利へ『あと3勝』上沢直之「首の皮一枚つながった」【日本ハム】 |website=中日スポーツ |date=2022-09-06 |accessdate=2022-10-08}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20220913-OHT1T51261.html?page=1 |title=【日本ハム】連敗２で止める　清宮幸太郎が２発自己最多５打点、上沢直之はロッテ戦３年５か月ぶり白星 |website=スポーツ報知 |date=2022-09-13 |accessdate=2022-10-08}}</ref>、9月20日のソフトバンク戦でも3失点完投負け<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/09/20/0015656422.shtml |title=日本ハム　先発・上沢が３失点完投も　打線つながらず黒星 |website=デイリースポーツ |date=2022-09-20 |accessdate=2022-10-08}}</ref>。続く同28日のロッテ戦は自身のシーズン最終登板かつチームの[[札幌ドーム]]最終戦であったが、4回6失点で敗戦投手となった<ref>{{Cite web ja |url=https://baseballking.jp/ns/341487/ |title=日本ハム“札幌ドーム最終戦”は大敗…上沢4回6失点KO、松本剛が規定打席到達 |website=BASEBALL KING |date=2022-09-28 |accessdate=2022-10-01}}</ref>。この年は骨折による離脱がありながら、2年連続となる規定投球回に到達するも<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20221010-01 |title=日本ハム・上沢直之　「1日でも早く復帰したかった」手術を即断したエースの自覚／復活を遂げた男たち |website=週刊ベースボールONLINE |date=2022-09-29 |accessdate=2022-12-08}}</ref>、リーグ全体の投高打低もあって<ref>{{Cite web ja |url=https://full-count.jp/2022/09/26/post1286719/ |title=パ・リーグで本塁打を“打たれない投手”は？　投高打低が現れる「被本塁打率」 |website=Full-Count |date=2022-09-26 |accessdate=2022-10-08}}</ref>防御率3.38はリーグワースト。23試合の先発登板で8勝9敗という成績にとどまった<ref>{{Cite web ja |url=https://npb.jp/bis/2022/stats/pit_p.html |title=2022年度 パシフィック・リーグ 個人投手成績（規定投球回以上） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-10-08}}</ref>。オフに「ドライブライン」と契約し<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/11/23/0015831679.shtml |title=日本ハム上沢　メジャー流の動作解析を導入へ　「１年間しっかり投げ続ける体が大事」 |website=デイリースポーツ |date=2022-11-23 |accessdate=2022-12-08}}</ref>、[[シアトル]]のトレーニング施設で動作解析を行うため、12月7日に渡米した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202212070000984.html |title=【日本ハム】上沢直之、来季は“PK”決めてメジャーへの道開く「フォークの三振を増やしたい」 |website=日刊スポーツ |date=2022-12-08 |accessdate=2022-12-08}}</ref>。また、契約更改では2000万円増となる推定年俸1億7000万円でサインしたと共に、2023年オフに[[ポスティングシステム]]を利用した[[日本人選手のメジャーリーグ挑戦|MLB挑戦]]を直訴した<ref>{{Cite web ja |url=https://www.fighters.co.jp/news/detail/00004559.html |title=8選手が契約更改 |website=北海道日本ハムファイターズ オフィシャルサイト |date=2022-12-01 |accessdate=2022-12-09}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/12/01/kiji/20221201s00001173599000c.html |title=日本ハム　上沢の来オフメジャー挑戦直訴に結果出せば容認へ　吉村本部長「選手の夢は尊重する」 |website=Sponichi Annex |date=2022-12-01 |accessdate=2022-12-08}}</ref>。
+
+{{By|2023年}}も開幕ローテーション入りしたものの<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=8812 |title=開幕ローテ固まる　３戦目にルーキー金村抜てき　伊藤は５戦目へ |website=道新スポーツ |date=2023-03-24 |accessdate=2023-05-19}}</ref>、投球フォームに試行錯誤しており<ref name="chunichi20230517">{{Cite web ja |url=https://www.chunichi.co.jp/article/691789 |title=弾丸ライナー直撃アクシデントでも完封 ニヤリと新庄監督「言ったでしょ」上沢直之に上機嫌【日本ハム】 |website=中日スポーツ |date=2023-05-17 |accessdate=2023-05-19}}</ref>、開幕から調子が上がらず<ref name="doshin20230518">{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=9792 |title=上沢　５年ぶりの完封でハーラートップタイ４勝目　９回１２０球の熱投 |website=道新スポーツ |date=2023-05-18 |accessdate=2023-05-19}}</ref>、4月15日の西武戦では2者連続の[[押し出し (野球)|押し出し四球]]を含む、6回途中9失点の大乱調で「記憶がある中で、一番状態が良くないかもしれない。こんなにうまくいかないことはあまりない」と本人も落胆の色を隠せなかった<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=9219 |title=上沢　衝撃９失点ＫＯ　連続押し出しの制球難「自分の力で打破するしかない」 |website=道新スポーツ |date=2023-04-15 |accessdate=2023-05-19}}</ref>。ただ、投球フォームの修正に加え<ref>{{Cite web ja |url=https://sp.m.jiji.com/article/show/2936250 |title=日本ハムの上沢、取り戻した安定感＝近藤との対決も制す―プロ野球 |website=時事通信 |date=2023-04-29 |accessdate=2023-05-19}}</ref>、投球データの見直しも行い{{R|chunichi20230517}}、徐々に本来の投球を取り戻していき<ref>{{Cite web ja |url=https://baseballking.jp/ns/369740/ |title=日本ハム・上沢が7回1失点10Kの力投でエスコンF初勝利！解説陣も「これぞ上沢の投球」 |website=BASEBALL KING |date=2023-04-30 |accessdate=2023-05-19}}</ref>、5月17日の西武戦では7回に打球が直撃しながらも続投し{{R|chunichi20230517}}、9回120球4安打2四球9奪三振無失点の熱投{{R|doshin20230518}}。自身5度目（2018年6月26日以来）となる完封勝利を挙げた<ref>{{Cite web ja |url=https://pacificleague.com/news/50698 |title=上沢直之が2018年以来の完封勝利！　北海道日本ハムが連敗脱出 |website=パ・リーグ.com |date=2023-05-17 |accessdate=2023-05-19}}</ref>。4月22日の楽天戦<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=9365 |title=上沢　粘って要所を締めて今季２勝目　コントロール重視で八回途中３失点 |website=道新スポーツ |date=2023-04-22 |accessdate=2023-07-21}}</ref>以降は11試合連続で7イニング以上を投げ<ref>{{Cite web ja |url=https://pacificleague.com/news/52444 |title=代打・石川慎吾の決勝打で千葉ロッテ4連勝　美馬学は7回2失点で今季初勝利 |website=パ・リーグ.com |date=2023-07-08 |accessdate=2023-07-21}}</ref>、7月4日終了時点で13試合に先発して6勝5敗・防御率3.03を記録<ref>{{Cite web ja |url=https://pacificleague.com/news/52422 |title=上沢直之が中5日で先発　美馬学は今季初勝利なるか |website=パ・リーグ.com |date=2023-07-07 |accessdate=2023-07-21}}</ref>。翌5日に監督推薦で自身3度目となる[[2023年のオールスターゲーム (日本プロ野球)|オールスター]]に選出され<ref>{{Cite web ja |url=https://www3.nhk.or.jp/sapporo-news/20230705/7000058913.html |title=プロ野球オールスターゲーム 監督推薦で日本ハムから４人選出 |website=NHKニュース |date=2023-07-05 |accessdate=2023-07-21|archiveurl=https://web.archive.org/web/20230720220213/https://www3.nhk.or.jp/sapporo-news/20230705/7000058913.html|archivedate=2023-07-20}}</ref>、球宴第2戦に2番手として登板し、1イニングを[[三者凡退]]に抑えた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/07/20/kiji/20230720s00001173629000c.html |title=【球宴】新庄監督見てますか？日本ハム勢大暴れ！万波2戦連発＆上沢3人ぴしゃり＆マル2点三塁打 |website=Sponichi Annex |date=2023-07-20 |accessdate=2023-07-21}}</ref>。球宴前の7月16日に出場選手登録を抹消されており、同28日のオリックス戦（球宴から中7日）で後半戦初先発となり<ref>{{Cite web ja |url=https://pacificleague.com/news/53109 |title=北海道日本ハムは上沢直之で3連勝へ　オリックスは山下舜平大に連敗ストップを託す |website=パ・リーグ.com |date=2023-07-27 |accessdate=2023-10-09}}</ref>、8回無失点の好投でシーズン7勝目を挙げた<ref>{{Cite web ja |url=https://baseballking.jp/ns/385029/ |title=日本ハムが首位オリックスに快勝　13連敗のあと3連勝、上沢8回0封で7勝目 |website=BASEBALL KING |date=2023-07-28 |accessdate=2023-10-09}}</ref>。8月18日のオリックス戦でも9回1失点と好投しながら勝敗は付かず<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11467 |title=上沢が９回１失点の熱投　頼れるエースの素顔は子煩悩パパ |website=道新スポーツ |date=2023-08-18 |accessdate=2023-10-09}}</ref>、7勝目を挙げて以降は白星から遠ざかっていたが、9月1日のオリックス戦ではMLB6球団・計10人のスカウトが視察に訪れた中<ref>{{Cite web ja |url=https://hochi.news/articles/20230901-OHT1T51284.html?page=1 |title=【日本ハム】上沢直之、新魔球武器にメジャー６球団スカウトに見せつけた今季２度目の完封 |website=スポーツ報知 |date=2023-09-02 |accessdate=2023-10-09}}</ref>、9回3安打2四死球7奪三振無失点という内容<ref>{{Cite web ja |url=https://npb.jp/bis/2023/games/s2023090101616.html |title=2023年9月1日 【公式戦】 試合結果 （北海道日本ハムvsオリックス） |website=NPB.jp 日本野球機構 |date= |accessdate=2023-10-09}}</ref>でシーズン2度目の完封勝利を挙げた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230901-DM2VTBPH6FNPJD6YK5QMYIDYJQ/ |title=日本ハム・上沢直之、今季２度目の完封で約１カ月ぶりの８勝目「久しぶりだったので喜びもかなり大きい」 |website=サンスポ |date=2023-09-01 |accessdate=2023-10-09}}</ref>。続く同8日の西武戦の7回表に「肩が急に上がりづらくなりました」と異変が生じたこともあり<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=11754 |title=【一問一答】エース上沢　七回に突如乱れ８敗目「あの回にフォームがおかしくなってしまった」 |website=道新スポーツ |date=2023-09-09 |accessdate=2023-10-09}}</ref>、翌日から2週間のリフレッシュ期間があったものの<ref>{{Cite web ja |url=https://hochi.news/articles/20230922-OHT1T51194.html?page=1 |title=【日本ハム】上沢直之、２３日・楽天戦で２週間ぶり先発「リフレッシュできた」浅村栄斗を警戒「打ち取るの大変」 |website=スポーツ報知 |date=2023-09-22 |accessdate=2023-10-09}}</ref>、この年は24試合の先発登板で9勝9敗、防御率2.96、リーグ最多の'''170回'''とエースとしての責務を全うした<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=12137 |title=エース上沢が今オフにメジャーへ　ポスティング申請を決断　球団設定の〝ノルマ〟をクリア |website=道新スポーツ |date=2023-10-02 |accessdate=2023-10-09}}</ref>。オフの11月28日にMLB挑戦を目指した[[ポスティングシステム]]申請が行われた<ref>{{Cite web ja |url=https://hochi.news/articles/20231128-OHT1T51035.html?page=1 |title=【日本ハム】上沢直之のポスティング申請を完了…交渉期限は来年1月11日まで |website=スポーツ報知 |date=2023-11-28 |accessdate=2024-01-06}}</ref>。
+
+=== レイズ時代 ===
+{{By|2024年}}1月11日に[[タンパベイ・レイズ]]とマイナー契約を締結した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/01/12/kiji/20240112s00001007155000c.html |title=上沢直之がレイズと交渉期限ギリギリに“駆け込み”でマイナー契約「レイズの一員になれて興奮」 |date=2024-01-12 |website=スポニチ Sponichi Annex |access-date=2024-01-12}}</ref>。契約金2万5000ドル、譲渡金6250ドル<ref>[https://web.archive.org/web/20240118072933/https://www.sponichi.co.jp/baseball/news/2024/01/18/kiji/20240118s00001007044000c.html 日本ハムへ譲渡金は92万円]</ref>、年俸22万5000ドルで、メジャー契約に切り替わった場合は、年俸が250万ドルとなる契約となった<ref name="hochi20240324">{{Cite web ja |url=https://hochi.news/articles/20240324-OHT1T51324.html?page=1 |title=上沢直之、マイナー契約のレイズ退団へ オプトアウト行使し他球団からのメジャー契約待つ 米メディア報道 |website=スポーツ報知 |date=2024-03-25 |accessdate=2024-03-26}}</ref>。2月から始まる[[スプリングトレーニング]]には招待選手として参加することになった。レイズとの契約を選んだ理由について、「投手育成の成功と豊かな歴史にとても引かれた」と述べ、複数球団からのメジャー契約のオファーを断ったと報じられている<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2024/01/12/0017217286.shtml |title=日本ハム・上沢、他球団のメジャー契約オファー断っていた！レイズとはスプリット契約　メジャー昇格で年俸総額５億円 |website=デイリースポーツ online |date=2024-01-12 |accessdate=2024-01-12}}</ref>。オープン戦では4試合に登板し、0勝1敗、防御率13.03と結果を残せなかった{{R|hochi20240324}}。開幕でのメジャー入りを逃したが、上沢はAAA級への合流を選ばず、オプトアウト（契約破棄条項）を行使して他球団との契約を模索することになった{{R|hochi20240324}}。
+
+=== レッドソックス時代 ===
+3月27日に[[ボストン・レッドソックス]]に金銭トレードで移籍し{{R|hochi20240329}}、翌28日には[[ロースター (MLB)|40人ロースター]]入りしたが<ref>{{Cite web ja |url=https://www.mlb.com/redsox/roster/transactions/2024/03 |title=Transactions |website=MLB.com |date= |access-date=2024-04-02 |language=en}}</ref>{{R|hochi20240329}}、開幕ロースターには入れなかった<ref name="hochi20240329">{{Cite web ja |url=https://hochi.news/articles/20240329-OHT1T51012.html?page=1 |title=レッドソックス加入の上沢直之、メジャー40人枠に入るも開幕26人のロースターには入らず |website=スポーツ報知 |date=2024-03-29 |accessdate=2024-04-02}}</ref>。開幕はAAA級の[[ウースター・レッドソックス]]で迎えた。AAA級のウースターでは3試合に先発し、2勝1敗、防御率4.80を記録{{R|hochi20240429}}。4月28日にメジャー昇格が発表された<ref name="hochi20240429">{{Cite web ja |url=https://hochi.news/articles/20240429-OHT1T51028.html?page=1 |title=レッドソックスの上沢直之が念願のメジャー昇格 背番号39 「やっとスタートラインに立てた」 |website=スポーツ報知 |date=2024-04-29 |accessdate=2024-04-29}}</ref>。背番号は'''39'''{{R|hochi20240429}}。メジャー初登板となった5月2日の[[サンフランシスコ・ジャイアンツ]]戦では2回を無安打無失点、翌3日の[[ミネソタ・ツインズ]]戦は2回2安打1失点と、2試合投げて防御率2.25を記録していたが{{R|sponichi20240508}}、5月8日に[[故障者リスト#MLB|故障者リスト]]から復帰する[[ニック・ピベッタ]]と入れ替えで[[マイナーリーグベースボール|マイナー]]へ降格した<ref name="sponichi20240508">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/08/kiji/20240508s00001007288000c.html |title=レッドソックス・上沢直之がマイナー降格へ 2試合で防御率2・25 米記者報道 |website=スポーツニッポン |date=2024-05-08 |accessdate=2024-05-08}}</ref>。AAA級のウースターでは13試合に登板し、3勝3敗、防御率6.54の成績を残していたが、7月2日の登板を最後に出場機会を与えられず、[[トレイ・ウィンゲンター]]のメジャー昇格に伴って9日に40人ロースターから外された<ref>{{Cite web ja |url=https://hochi.news/articles/20240710-OHT1T51009.html?page=1 |title=レッドソックス・上沢直之　今後は他球団移籍、ＦＡ、日本復帰などが選択肢に…事実上の戦力外 |website=スポーツ報知 |date=2024-07-10 |accessdate=2024-07-10}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2024/07/10/post1581933/ |title=“事実上の戦力外”上沢直之の今後は？　残された選択肢…NPB復帰の可能性は |website=Full-Count |date=2024-07-10 |accessdate=2024-07-10}}</ref>。オフの11月1日にFAとなった<ref>{{Cite web ja |url=https://www.mlbplayers.com/post/144-players-become-xx-b-free-agents-2024 |title=144 Players Become XX(B) Free Agents |website=mlbplayers.com |language=en |date=2024-11-01 |accessdate=2024-11-02}}</ref>。帰国後は日本ハムの球団施設などで練習を続けていた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202412160000719.html |title=【ソフトバンク】上沢直之を獲得、レッドソックス傘下3AウースターからFA 先発陣の再編課題 |website=日刊スポーツ |date=2024-12-16 |access-date=2024-12-16 |author=佐竹英治}}</ref>。
+
+=== ソフトバンク時代 ===
+2024年12月18日、福岡ソフトバンクホークスと契約したことが発表された<ref name="softbankhawks20241218">{{Cite web ja |url=https://www.softbankhawks.co.jp/news/detail/202400686297.html |title=上沢直之投手 入団のお知らせ |website=福岡ソフトバンクホークス |date=2024-12-18 |accessdate=2024-12-18}}</ref>。契約期間は4年{{Efn2|金額は、総額8億円とも総額10億円とも報じられている<ref>{{Cite web ja |url=https://dot.asahi.com/articles/-/244314?page=1 |title=上沢直之がソフトバンク入団も先発入りは「狭き門」　日本ハム戦では「ブーイングの重圧も」 |website=AERA dot. |date=2024-12-19 |accessdate=2025-02-20}}</ref>。}}、背番号は'''10'''<ref name="nikkei20241220">{{Cite web ja |url=https://www.nikkei.com/article/DGXZQOKC18AHT0Y4A211C2000000/ |title=ソフトバンク、上沢直之の獲得発表　4年契約で背番号10 |website=日本経済新聞 |date=2024-12-20 |accessdate=2024-12-18}}</ref>。
+
+{{Anchors|日本球界復帰問題}}NPBで国内FA権を新規取得したことがないままポスティング制度でMLB球団へ移籍し、古巣球団以外でNPB復帰を果たしたのは[[岩村明憲]]{{Efn2|2006年オフにヤクルトからポスティング→アメリカで4年間プレー→2011年シーズンから楽天でプレー<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/201383/6/ |title=波紋を呼ぶ…？ポスティング移籍も古巣以外に復帰した大物6人。メジャー挑戦後の新たな問題に？（6/6ページ） |website=ベースボールチャンネル |date=2025-01-19 |accessdate=2025-02-20}}</ref>。なお、NPBの国内FA権は2011年に新規取得した<ref>{{Cite web ja |url=https://npb.jp/announcement/2011/fa_qualified.html |title=フリーエージェント有資格選手｜2011年度公示 |website=NPB.jp 日本野球機構 |date= |accessdate=2025-02-20}}</ref>。}}・[[井川慶]]{{Efn2|2006年オフに阪神からポスティング→アメリカで5年間プレー→2012年シーズンからオリックスでプレー<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/201383/2/ |title=波紋を呼ぶ…？ポスティング移籍も古巣以外に復帰した大物6人。メジャー挑戦後の新たな問題に？（2/6ページ） |website=ベースボールチャンネル |date=2025-01-19 |accessdate=2025-02-20}}</ref>。なお、NPBの国内FA権は新規取得することなく、2015年シーズン終了後にオリックスから戦力外通告を受けて<ref>{{Cite web ja |url=https://www.daily.co.jp/newsflash/baseball/2015/10/02/0008449377.shtml?pg=2 |title=オリ井川に戦力外通告　現役続行に意欲 |website=デイリースポーツ |date=2015-10-02 |accessdate=2025-02-20}}</ref>以降はNPB球団に所属していない。}}・[[西岡剛 (内野手)|西岡剛]]{{Efn2|2010年オフにロッテからポスティング→アメリカで2年間プレー→2013年シーズンから阪神でプレー<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/201383/5/ |title=波紋を呼ぶ…？ポスティング移籍も古巣以外に復帰した大物6人。メジャー挑戦後の新たな問題に？（5/6ページ） |website=ベースボールチャンネル |date=2025-01-19 |accessdate=2025-02-20}}</ref>。なお、NPBの国内FA権は2014年に新規取得した<ref>{{Cite web ja |url=https://npb.jp/announcement/2014/fa_qualified.html |title=フリーエージェント有資格選手｜2014年度公示 |website=NPB.jp 日本野球機構 |date= |accessdate=2025-02-20}}</ref>。}}・[[松坂大輔]]{{Efn2|2006年オフに西武からポスティング→アメリカで8年間プレー→2015年シーズンからソフトバンクでプレー<ref>{{Cite web ja |url=https://olympics.com/ja/news/フロ野球-10月20日-平成の怪物-松坂大輔か現役引退-日本代表としても世界一に貢献 |title=【プロ野球】10月20日｜平成の怪物・松坂大輔が現役引退…日本代表としても世界一に貢献 |website=Olympics.com |date=2021-10-20 |accessdate=2025-02-20}}</ref>。なお、NPBの国内FA権は2015年に新規取得した<ref>{{Cite web ja |url=https://npb.jp/announcement/2015/fa_qualified.html |title=フリーエージェント有資格選手｜2015年度公示 |website=NPB.jp 日本野球機構 |date= |accessdate=2025-02-20}}</ref>。}}・[[有原航平]]{{Efn2|2020年オフに日本ハムからポスティング→アメリカで2年間プレー→2023年シーズンからソフトバンクでプレー<ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/201383/3/ |title=波紋を呼ぶ…？ポスティング移籍も古巣以外に復帰した大物6人。メジャー挑戦後の新たな問題に？（3/6ページ） |website=ベースボールチャンネル |date=2025-01-19 |accessdate=2025-02-20}}</ref>。なお、NPBの国内FA権は2024年に新規取得した<ref>{{Cite web ja |url=https://npb.jp/announcement/2024/fa_qualified.html |title=フリーエージェント有資格選手｜2024年度公示 |website=NPB.jp 日本野球機構 |date= |accessdate=2025-02-20}}</ref>。}}に次いで史上6人目である。
+
+この移籍を巡っては、制度上の違反や問題が無かったにも関わらず、古巣球団のファンを中心にSNS上で批判や誹謗中傷の声が噴出する事態となった<ref>{{Cite web ja |date=2024-12-16 |title=上沢直之、1年で日本復帰...ソフトバンク入団へ　「FAの抜け道」ルール改正望む声 |url=https://www.j-cast.com/2024/12/16499485.html?p=all |accessdate=2025-01-23 |website=J-CAST ニュース}}</ref><ref>{{Cite web ja |url=https://www.dailyshincho.jp/article/2025/01250900/?all=1 |title=ファンが激怒する「上沢移籍問題」と「不透明な人的保障」　日本球界の“変なルール”は早急に見直すべきだ |website=デイリー新潮 |date=2025-01-25 |accessdate=2025-02-20}}</ref>。2025年1月20日に開催された監督会議では、誹謗中傷の扇動になりかねない新庄監督の発言が疑問視され<ref>{{Cite web ja |url=https://hochi.news/articles/20250120-OHT1T51127.html?page=1 |title=【日本ハム】新庄剛志監督が監督会議でポスティング“上沢問題”に言及「この流れはやめてほしい」 |website=スポーツ報知 |date=2025-01-20 |accessdate=2025-01-23}}</ref>、2月20日のNPBと日本プロ野球選手会との事務折衝にて、同会・[[森忠仁]]事務局長は「影響力のある球界関係者の発言によって誹謗中傷に繋がっている。制度上違反して戻ってきているわけじゃないので、球界としてそのような発言はやめましょう」と要望した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/02/20/kiji/20250220s00001173173000c.html |title=選手会・森事務局長　上沢への誹謗中傷問題受け要望「球界関係者による批判はやめましょう」 |website=Sponichi Annex |date=2025-02-20 |accessdate=2025-02-20}}</ref>。
+
+{{by|2025年}}は8月は4試合に先発登板し防御率1.73、リーグトップの4勝をあげ[[月間MVP (日本プロ野球)|月間MVP]]を受賞した<ref>{{Cite web ja |url=https://npb.jp/award/2025/month/win_pl8.html|title=2025年8月度「大樹生命月間MVP賞」受賞選手（パシフィック・リーグ） |website=NPB |date=2025-09-10 |accessdate=2025-10-04}}</ref>。9月4日のオリックス戦から[[廣岡大志]]から1000奪三振を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202509040001266.html |title=【ソフトバンク】上沢直之が通算1000奪三振　史上159人目　イニングまたぎ４者連続Ｋ |website=日刊スポーツ |date=2025-09-04 |accessdate=2025-10-04}}</ref>。自己最多タイの12勝（6敗）を挙げ、防御率2.78、8月以降は負けなしの6連勝でリーグ連覇に貢献し、規定投球回（143回）をクリアした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202510030001969.html |title=【ソフトバンク】上沢直之が規定投球回をクリア！有原、モイネロ、大関に続きチーム４人目 |website=日刊スポーツ |date=2025-10-03 |accessdate=2025-10-04}}</ref>。自身初出場となった[[2025年の日本シリーズ|日本シリーズ]]では、チームが初戦を落とした後の第2戦（[[福岡ドーム|みずほPayPay]]）先発を任され、初回は1死から3連打で先制を許したものの最少失点で凌ぐと、その裏味方が逆転、2回裏にも追加点で大量リードに守られ、自身も2回以降は2塁を踏ませず6回5安打7奪三振で1失点と好投、同シリーズ初勝利を手にし日本一に貢献した<ref>{{Cite news2|df=ja|date=2025-10-26|url= https://www.sponichi.co.jp/baseball/news/2025/10/26/kiji/20251026s00001173384000c.html|title= ソフトバンク　先発・上沢直之が日本シリーズ初登板で初勝利　「初回から全力でいった」と6回1失点好投 |newspaper=スポニチSponichi Annex|accessdate=2025-10-27}}</ref><ref>{{Cite news2|df=ja|date=2025-12-03|url= https://taka.full-count.jp/2025/12/03/post1288348/|title=上沢直之はなぜ中学から野球を始めた？　“控え時代”の記憶はまさかの「一生草むしり」 |newspaper=鷹フル|accessdate=2025-12-31}}</ref>。
+
+{{by|2026年}}は開幕前から右肘に不安を抱えながらも開幕ローテーション入りし<ref name="otto260518">{{Cite web ja|url=https://nishispo.nishinippon.co.jp/article/1008616|title=出場選手登録抹消のソフトバンク上沢直之　開幕前から右肘不安抱えていた　リハビリ組へ、長期離脱も|website=西スポWEB OTTO!|date=2026-05-18|accessdate=2026-05-18}}</ref>、移籍後初となるシーズン開幕戦先発に起用されたものの、開幕から2試合勝利なし。自身3試合目の先発となった対北海道日本ハムファイターズ4回戦（エスコンフィールドHOKKAIDO）で7回2失点で勝利投手となり、シーズン初勝利を挙げると同時に、NPB史上23人目（交流戦開始以降としては17人目）となる12球団勝利を達成<ref name="12teamswin">{{Cite news2|df=ja|date=2026-04-11|url=https://www.nikkansports.com/baseball/news/202604110001494.html|title= 【ソフトバンク】上沢直之が12球団勝利達成「たくさんの感謝の気持ちを持ちながらマウンドに」 |newspaper=日刊スポーツ|accessdate=2026-04-11}}</ref>。4月18日の対オリックス2回戦（みずほPayPay）では、9回1死まで安打を許さなかったものの、[[西川龍馬]]を4球目のワンバウンドしたカーブで空振りさせ三振かと思われたがバットに当たったとしてファウルとなる微妙な判定の後西川に安打を許し、快挙目前でノーヒットノーランを逃した。試合後上沢は「そういう判定になったりする時も野球だし。で、そのあとヒット打たれるのも流れというのもあるんで」 「あそこで打たれるのが僕らしいなと思いました」 とコメントした<ref>{{Cite news2|df=ja|date=2026-04-18|url= https://nishispo.nishinippon.co.jp/article/1001266|title= 「そういう判定になったりする時も野球」ノーノー未遂のソフトバンク上沢直之　被安打直前の微妙な判定を受け入れる|newspaper=西スポWEB OTTO!|accessdate=2026-04-19}}</ref>。この年、チームの先発陣が不安定な中、ローテーションの柱として登板を続けていたが{{R|otto260518}}、5月15日の楽天戦では3回4失点（自責0）で早期降板し、17日にコンディション不良により登録を抹消された<ref>{{Cite web ja|url=https://www.sponichi.co.jp/baseball/news/2026/05/17/articles/20260517s00001173324000c.html|title=ソフトバンク・上沢直之が登録抹消でリハビリ組へ　小久保監督「すぐには難しいでしょうね」|website=Sponichi Annex|date=2026-05-17|accessdate=2026-05-17}}</ref>。長期の離脱であることが示唆されている{{R|otto260518}}。キャリアを通じてずっと続けてきた投げ方を変えて痛みの出にくい投球を突き詰め、約1カ月で早期復帰した<ref name="「ずっと続けてきた投げ方を変えた」シリーズ第1戦で流れ引き寄せたソフトバンク上沢直之　2年連続日本一に導いた無失点投球">{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/1053107 |title=「ずっと続けてきた投げ方を変えた」シリーズ第1戦で流れ引き寄せたソフトバンク上沢直之　2年連続日本一に導いた無失点投球rct=takaban_otto |website=西スポ |date=2026-10-28 |access-date=2026-11-01}}</ref>。復帰以降は先発ローテーションを守り続け、防御率2.39をマーク、10月のシーズン最終登板で今季10勝目をマークし、自身初の2年連続2桁勝利{{R|「ずっと続けてきた投げ方を変えた」シリーズ第1戦で流れ引き寄せたソフトバンク上沢直之　2年連続日本一に導いた無失点投球}}。日本ハムとの[[2026年のパシフィック・リーグクライマックスシリーズ|CS]]では第2戦で6回2失点、[[横浜DeNAベイスターズ]]との[[2026年の日本シリーズ|日本シリーズ]]で第1戦で先発し7回無失点で抑えチームを2年連続日本一に導いた{{R|「ずっと続けてきた投げ方を変えた」シリーズ第1戦で流れ引き寄せたソフトバンク上沢直之　2年連続日本一に導いた無失点投球}}<ref>{{Cite news2|df=ja|date=2026-10-24|url=https://www.sponichi.co.jp/baseball/news/2026/10/24/articles/20261024s00001173358000c.html |title=【日本シリーズ】ソフトバンク・上沢は7回無失点　7回にまさかのボークも踏ん張る |newspaper=スポニチSponichi Annex|accessdate=2026-11-01}}</ref>。
+
+== 選手としての特徴 ==
+[[投法|投球フォーム]]は[[オーバースロー]]<ref>{{Cite web ja |url=https://baseballking.jp/ns/column/2535 |title=チームの勝ち頭は「野球歴9年目のプロ」　―　上沢直之（日本ハム） |website=BASEBALL KING |date=2014-06-14 |accessdate=2024-03-26}}</ref>。最速154km/h<ref>{{Cite web|title=【1ページ目】【ソフトバンク】プロ１５年目で自己最速マークの上沢直之「この年になって出せるんだなあって」|url=https://www.tokyo-sports.co.jp/articles/-/400107|website=東スポWEB|date=2026-08-19|access-date=2026-08-19|language=ja}}</ref>の[[速球|ストレート]]、[[スライダー (球種)|スライダー]]、[[カット・ファスト・ボール|カットボール]]、[[カーブ (球種)|カーブ]]、[[フォークボール|フォーク]]、[[チェンジアップ]]、[[速球#ツーシーム・ファストボール|ツーシーム]]と多彩な球種を操り、打者に的を絞らせない投球スタイルが特徴<ref>{{Cite web ja |url=https://spaia.jp/column/baseball/npb/15350 |title=【選手分析】日本ハム・上沢直之、持ち球の質向上で後半戦リーグ屈指の投手に変貌 |website=SPAIA |date=2021-11-19 |accessdate=2023-03-11}}</ref>。球数が100球を超えても、1回と9回のピッチングに大きな変化が見られず<ref name="doshin20220920">{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=6097 |title=《岩本勉のガン流Ｆ論》完投へのこだわり　上沢の姿にエース像を見た |website=道新スポーツ |date=2022-09-20 |accessdate=2023-03-11}}</ref>、ブルペンが疲弊していれば、自身が中5日の先発登板であっても志願して完投するなど<ref>{{Cite web ja |url=https://www.sanspo.com/article/20220528-5BVHPGW3AROP5ABNHANU2IB7GM/ |title=日本ハム・上沢、Ｇ倒完投！これぞエース…味方の「ミスもカバーするのが僕の仕事」 |website=サンケイスポーツ |date=2022-05-28 |accessdate=2023-03-11}}</ref>、スキル面でも精神面でも完投能力の高い先発投手{{R|doshin20220920}}。ストレートの回転数がかなり多く、平均2,600[[rpm (単位)|rpm]]台（NPB平均2,200rpm台<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/08/02/kiji/20220802s00001173057000c.html |title=阪神・森木　驚異のストレート 回転数2672はメジャートップ級 斎藤佑樹氏「すごい。本当にすごい」 |website=スポーツニッポン |date=2022-08-02 |accessdate=2024-01-06}}</ref>）・最高2,800rpm超を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202311230000126.html |title=米国では日本ハム上沢直之のある数字に注目 メジャーでも優秀な部類に入るそのデータとは… |website=日刊スポーツ |date=2023-11-23 |accessdate=2024-01-06}}</ref><ref>{{Cite web ja |url=https://wpb.shueisha.co.jp/news/sports/20231127-121420/ |title=プロ野球・メジャー挑戦組＆国内FA組をガチ実力査定。人気銘柄「9＋1」の能力や伸びしろを徹底分析！ |website=週プレNEWS |date=2023-11-27 |accessdate=2024-01-06}}</ref>。
+
+長身の速球派右腕投手であることから、入団当時、日本ハムに在籍していた先輩投手[[ダルビッシュ有]]にちなんで「松戸のダルビッシュ」と呼ばれた<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXZZO72673950T10C14A6000000/ |title=日本ハム・上沢、力感のない剛速球の恐ろしさ |website=日本経済新聞 |date=2014-06-15 |accessdate=2015-01-27}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/20141230/fig14123013000002-n1.html |title=全国に「うわさわ」定着へ…来季２１歳右腕が“ダルばり”目指す |website=SANSPO.COM |date=2014-12-30 |accessdate=2015-01-27 |archiveurl=https://web.archive.org/web/20150101192421/https://www.sanspo.com/baseball/news/20141230/fig14123013000002-n1.html |archivedate=2015-01-01}}</ref>。
+
+[[今浪隆博]]は「プロ入り当初は球速こそ速かったがスタミナが課題だった」「今（2022年シーズン終了時点）はプロ入り当初より球速自体は下がっているが、質の良い直球を維持しながら変化球や制球を向上させている」という趣旨の評価を下している<ref>[https://www.youtube.com/watch?v=dnyXH-UZNCs なんでプロに入ると球速が落ちるピッチャーが多いんですか？] 今浪隆博のスポーツメンタルTV 2022/11/07 (2022年11月11日閲覧)</ref>。
+
+オリックスに相性が良く、2017年までは6勝7敗と負け越していたが<ref>{{Cite web ja |url=https://hochi.news/articles/20210831-OHT1T51234.html?page=1 |title=【オリックス】“天敵”日本ハム上沢直之に７連敗　最下位に痛い黒星 |website=スポーツ報知 |date=2021-09-01 |accessdate=2021-09-01}}</ref>、2018年以降は負けが無く、2022年まで11連勝を記録しており<ref>{{Cite web ja |url=https://www.doshinsports.com/article_detail/id=5841 |title=上沢が力投７回２失点で７勝目！　お得意様オリックス戦１１連勝「たくさん援護してくれたおかげ」 |website=道新スポーツ |date=2022-09-07 |accessdate=2022-09-07}}</ref>、この間、自身が先発し、勝敗が付かなかった試合は2試合あるが、いずれの試合も最終的には勝利し、13連勝している<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/09/07/kiji/20220906s00001173665000c.html |title=今季初の首位奪取どころか…オリックス、まさかの独り負け　上沢の先発試合は13連敗 |website=スポーツニッポン |date=2022-09-07 |accessdate=2022-09-07}}</ref>。初完投・初完封勝利もオリックスが相手である。
+
+== 人物 ==
+愛称は「'''うわっち'''」<ref>{{Cite web ja |url=https://x.com/naoyukiuwasawa/status/1528614605823496193?t=MezbRyygK-wY2G151MpTWA&s=09 |title=上沢直之 公式X 2022年5月23日 |website=X |date= |access-date=2024-05-03}}</ref>、「'''ナオ'''」<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202101190000664.html |title=栗山監督「ヒロミは岡ちゃん」ドラ１伊藤をヒロ呼び |website=日刊スポーツ |date=2021-01-19 |accessdate=2021-09-28}}</ref>。
+
+優しく明るい性格の持ち主で、日本ハム時代は後輩の[[大谷翔平]]らに懐かれ、初めて取材する記者は「上沢選手はいい人だよね」と口を揃えていたという<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202401040001257.html |title=【こんな人】上沢直之は「記者たらし」スタイル抜群、取材対応丁寧 大谷翔平との“再会”楽しみ |website=日刊スポーツ |date=2024-01-04 |access-date=2024-05-03 |author=中島宙恵}}</ref>。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{By2|2014}}
+|rowspan="9" style="text-align:center; white-space:nowrap;"|[[北海道日本ハムファイターズ|日本ハム]]
+|23||22||2||1||0||8||8||0||1||.500||559||135.1||113||14||45||0||7||105||2||2||49||48||3.19||1.17
+|-
+|style="text-align:center;"|{{By2|2015}}
+|13||13||1||0||0||5||6||0||0||.455||335||75.1||75||6||30||0||5||43||1||1||41||35||4.18||1.39
+|-
+|style="text-align:center;"|{{By2|2017}}
+|15||15||0||0||0||4||9||0||0||.308||388||91.2||84||11||32||1||2||74||2||1||39||35||3.44||1.27
+|-
+|style="text-align:center;"|{{By2|2018}}
+|25||25||4||'''3'''||'''1'''||11||6||0||0||.647||670||165.1||146||15||38||1||5||151||3||0||62||58||3.16||1.11
+|-
+|style="text-align:center;"|{{By2|2019}}
+|11||11||0||0||0||5||3||0||0||.625||307||71.1||69||5||27||1||1||64||3||0||34||25||3.15||1.35
+|-
+|style="text-align:center;"|{{By2|2020}}
+|15||15||1||0||0||8||6||0||0||.571||411||97.0||85||6||38||1||1||90||4||0||40||33||3.06||1.27
+|-
+|style="text-align:center;"|{{By2|2021}}
+|24||24||1||0||0||12||6||0||0||.667||643||160.1||119||8||48||1||4||135||5||'''2'''||53||50||2.81||1.04
+|-
+|style="text-align:center;"|{{By2|2022}}
+|23||23||3||0||0||8||9||0||0||.471||631||152.0||129||15||50||0||9||127||2||0||61||57||3.38||1.18
+|-
+|style="text-align:center;"|{{By2|2023}}
+|24||24||2||2||0||9||9||0||0||.500||'''696'''||'''170.0'''||152||14||41||0||5||124||5||1||66||56||2.96||1.14
+|-
+|style="text-align:center;"|{{mlby|2024}}
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[ボストン・レッドソックス|BOS]]
+|2||0||0||0||0||0||0||0||0||----||16||4.0||2||0||2||0||0||3||0||0||1||1||2.25||1.00
+|-
+|style="text-align:center;"|{{By2|2025}}
+|rowspan="1" style="text-align:center; white-space:nowrap;"|[[福岡ソフトバンクホークス|ソフトバンク]]
+|23||23||1||0||0||12||6||0||0||.667||577||144.2||113||12||36||1||5||115||0||0||52||44||2.74||1.03
+|-
+!colspan="2"|[[日本野球機構|NPB]]：10年
+|196||195||15||6||1||82||68||0||1||.547||5217||1263.0||1085||106||385||6||44||1028||27||7||497||441||3.14||1.16
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：1年
+|2||0||0||0||0||0||0||0||0||----||16||4.0||2||0||2||0||0||3||0||0||1||1||2.25||1.00
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em; text-align:center;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2014
+|rowspan="9" style="text-align:center; white-space:nowrap;"|日本ハム
+|23||8||20||1||0||.966
+|-
+|style="text-align:center;"|2015
+|13||5||13||1||1||.947
+|-
+|style="text-align:center;"|2017
+|15||5||17||0||0||1.000
+|-
+|style="text-align:center;"|2018
+|25||12||24||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2019
+|11||2||4||1||0||.857
+|-
+|style="text-align:center;"|2020
+|15||3||16||2||1||.905
+|-
+|style="text-align:center;"|2021
+|24||8||30||1||0||.974
+|-
+|style="text-align:center;"|2022
+|23||8||27||0||'''4'''||'''1.000'''
+|-
+|style="text-align:center;"|2023
+|24||'''14'''||24||'''3'''||1||.927
+|-
+|style="text-align:center;"|2024
+|rowspan="1" style="text-align:center; white-space:nowrap;"|BOS
+|2||1||0||0||0||1.000
+|-
+|style="text-align:center;"|2025
+|rowspan="1" style="text-align:center; white-space:nowrap;"|ソフトバンク
+|23||14||12||'''5'''||1||.839
+|-
+!colspan="2"|NPB：10年
+|196||79||187||14||9||.950
+|-
+!colspan="2"|MLB：1年
+|2||1||0||0||0||1.000
+|}
+* 2025年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 表彰 ===
+* [[月間MVP (日本プロ野球)|月間MVP]]：2回（投手部門：2022年5月<ref>{{Cite web ja |url=https://npb.jp/award/2022/month/win_pl5.html |title=2022年5月度「大樹生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 2022年 表彰選手 |website=NPB.jp 日本野球機構 |date=|accessdate=2025-09-10}}</ref>、2025年8月<ref>{{Cite web ja |url=https://npb.jp/award/2025/month/win_pl8.html |title=2025年8月度「大樹生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 2025年 表彰選手 |website=NPB.jp 日本野球機構 |date=2025-09-10 |accessdate=2025-09-10}}</ref>）
+* [[札幌ドーム#札幌ドームMVP賞|札幌ドームMVP賞]]：2回（野球部門：2018年、2021年）
+* [[フレッシュオールスターゲーム]]優秀選手賞：1回（2013年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板・初勝利・初先発勝利：2014年4月2日、対[[福岡ソフトバンクホークス]]2回戦（[[福岡ドーム|福岡 ヤフオク!ドーム]]）、6回1失点<ref>{{Cite web|和書|url=https://www.fighters.co.jp/gamelive/hero/2014040201/|title=試合戦評 (ゲームレポート)||date=2014-04-02|accessdate=2025-07-23|website=北海道日本ハムファイターズ}}</ref>
+* 初奪三振：同上、1回裏に[[柳田悠岐|李大浩]]から空振り三振<ref name=":0">{{Cite web|title=【ソフトバンク】上沢直之が通算1000奪三振 史上159人目 イニングまたぎ４者連続Ｋ - プロ野球 : 日刊スポーツ|url=https://www.nikkansports.com/baseball/news/202509040001266.html|website=nikkansports.com|access-date=2025-09-04|language=ja|last=}}</ref>
+* 初完投：2014年7月23日、対[[オリックス・バファローズ]]15回戦（[[大阪ドーム|京セラドーム大阪]]）、8回1失点で敗戦投手
+* 初完投勝利・初完封：2014年9月15日、対オリックス・バファローズ23回戦（[[札幌ドーム]]）、9回無失点<ref>{{Cite web|和書|url=https://www.fighters.co.jp/gamelive/hero/2014091501/|title=試合戦評 (ゲームレポート)||date=2014-09-15|accessdate=2025-07-23|website=北海道日本ハムファイターズ}}</ref>
+* 初ホールド：2014年10月5日、対[[東北楽天ゴールデンイーグルス]]24回戦（札幌ドーム）、3回表に2番手で救援登板、3回無失点
+;; 打撃記録
+* 初打席：2014年5月23日、対[[横浜DeNAベイスターズ]]2回戦（札幌ドーム）、3回裏に[[井納翔一]]から見逃し三振
+* 初安打：2018年6月6日、対[[広島東洋カープ]]1回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、2回表に[[岡田明丈]]から中前安打
+* 初打点：2025年6月7日、対[[東京ヤクルトスワローズ]]2回戦（[[明治神宮野球場]]）、6回表に[[清水昇 (野球)|清水昇]]から投ゴロの間
+==== 節目の記録　====
+* 1000投球回：2023年5月24日、対福岡ソフトバンクホークス10回戦（[[エスコンフィールドHOKKAIDO]]）、6回表二死目に[[柳町達]]から空振り三振 ※史上364人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202305240001217.html |title=【日本ハム】上沢直之1000投球回達成　ソフトバンク和田毅の2000回に続きボード掲げる |website=日刊スポーツ |date=2023-05-24 |accessdate=2023-05-24}}</ref>
+* 1000奪三振：2025年9月4日、対オリックス・バファローズ17回戦（みずほPayPayドーム福岡）、3回表に[[廣岡大志]]から見逃し三振※史上159人目<ref name=":0" />
+==== その他の記録 ====
+* [[全球団勝利]]：2026年4月11日、対[[北海道日本ハムファイターズ]]4回戦（エスコンフィールドHOKKAIDO）、7回2失点 ※史上23人目<ref name="12teamswin" />
+* [[開幕投手]]：3回（2019年、2021年、2026年）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：3回（{{NPBオールスター|2018年|2021年|2023年}}）
+
+==== MLB ====
+; 初記録
+* 初登板：2024年5月2日、対[[サンフランシスコ・ジャイアンツ]]3回戦（[[フェンウェイ・パーク]]）、8回表に5番手で救援登板、2回無失点
+* 初奪三振：同上、8回表に[[マイケル・コンフォート]]から空振り三振
+
+=== 背番号 ===
+* '''63'''（2012年{{R|sponichi20111203}} - 2017年）
+* '''15'''（2018年{{R|fullcount20171123}} - 2023年）
+* '''39'''（2024年{{R|hochi20240429}}）
+* '''10'''（2025年{{R|nikkei20241220}} - ）
+
+=== 登場曲 ===
+* 「[[MY HEAVEN]]」[[BIGBANG]]（2014年）
+* 「[[君が好きだと叫びたい]]」[[BAAD]]（2015年）
+* 「Ocean」Mike Perry（2017年）
+* 「[[ザ・グレイテスト・ショー|The Greatest Show]]」[[ヒュー・ジャックマン|Hugh Jackman]]（2018年）
+* 「[[ファンファーレ/春夏秋冬|ファンファーレ]]」[[sumika]]（2019年）
+* 「Instruction」Jax Jones（2020年）
+* 「[[悲しみをやさしさに]]」[[little by little]]（2021年 - ）
+
+== 脚注 ==
+{{脚注ヘルプ}}
+
+=== 注釈 ===
+{{Notelist2}}
+
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[千葉県出身の人物一覧]]
+* [[北海道日本ハムファイターズの選手一覧]]
+* [[福岡ソフトバンクホークスの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 U]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Naoyuki Uwasawa}}
+{{BASEBALLstats |mlb=683822 |brjpn=uwasaw000nao |cube=192696}}
+* [https://www.milb.com/player/naoyuki-uwasawa-683822 Naoyuki Uwasawa stats] MiLB.com {{en icon}}
+{{NPB|51355135}}
+* [https://www.softbankhawks.co.jp/team/player/detail/2025_00001601.html 選手名鑑] - 福岡ソフトバンクホークス公式サイト
+* [https://web.archive.org/web/20240205033921/https://www.fighters.co.jp/team/player/detail/2023_00001554.html 選手名鑑] - 北海道日本ハムファイターズ公式サイト - Internet Archive
+* [https://sp.baseball.findfriends.jp/player/19940013/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|naoyukiuwasawa}}
+* {{Instagram|u.nao15}}
+
+{{福岡ソフトバンクホークスの選手・スタッフ}}
+{{北海道日本ハムファイターズ2011年ドラフト指名選手}}
+{{2014 WBSC U-21ワールドカップ 日本代表}}
+{{北海道日本ハムファイターズ開幕投手|北海道日本ハムファイターズ}}
+{{福岡ソフトバンクホークス開幕投手|福岡ソフトバンクホークス}}
+{{日本シリーズ第1戦先発投手 (パ・リーグ)}}
+
+{{デフォルトソート:うわさわ なおゆき}}
+[[Category:北海道日本ハムファイターズ及びその前身球団の選手]]
+[[Category:福岡ソフトバンクホークス及びその前身球団の選手]]
+[[Category:ボストン・レッドソックス傘下の選手]]
+[[Category:ボストン・レッドソックスの選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:野球の論争]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:専修大学松戸高等学校出身の人物]]
+[[Category:千葉県出身のスポーツ選手]]
+[[Category:松戸市出身の人物]]
+[[Category:1994年生]]
+[[Category:存命人物]]

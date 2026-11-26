@@ -1,0 +1,421 @@
+{{Infobox baseball player
+| 選手名 = 牧田 和久
+| 所属球団 = 福岡ソフトバンクホークス
+| 役職 = ファーム投手コーチ
+| 背番号 = 013
+| 画像 = Kazuhisa_Makita_Padres.jpg
+| 画像サイズ = 300
+| 画像説明 = サンディエゴ・パドレス時代（2018年5月21日）
+| 国籍 = {{JPN}}
+| 出身地 = [[静岡県]][[焼津市]]
+| 生年月日 = {{生年月日と年齢|1984|11|10}}
+| 没年月日 = <!--{{死亡年月日と没年齢|1984|11|10|YYYY|mm|dd}}-->
+| 身長 = 177
+| 体重 = 88
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2010}}
+| ドラフト順位 = ドラフト2位
+| 初出場 = NPB / 2011年4月15日<br />MLB / 2018年3月30日<br />CPBL / 2022年7月12日
+| 最終出場 = MLB / 2018年9月29日<br />NPB / 2021年9月4日<br />CPBL / 2022年8月6日
+| 経歴 = 
+* [[静清高等学校|静清工業高等学校]]
+* [[平成国際大学]]
+* [[日本通運硬式野球部|日本通運]]
+* [[埼玉西武ライオンズ]] (2011 - 2017)
+* [[サンディエゴ・パドレス]] (2018)
+* [[東北楽天ゴールデンイーグルス]] (2020 - 2021)
+* [[中信兄弟]] (2022)
+| 経歴補足題 = コーチ歴
+| 経歴補足 = 
+* [[福岡ソフトバンクホークス]] (2024 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| WBC = [[2013 ワールド・ベースボール・クラシック|2013年]]、[[2017 ワールド・ベースボール・クラシック|2017年]]
+| プレミア12 = [[2015 WBSCプレミア12|2015年]]
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}<!--
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalBronze|[[2013 ワールド・ベースボール・クラシック|2013]]|野球}}
+{{MedalBronze|[[2017 ワールド・ベースボール・クラシック|2017]]|野球}}　WBCに3位はないです-->
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalBronze|[[2015 WBSCプレミア12|2015]]|野球}}
+{{MedalBottom}}
+
+'''牧田 和久'''（まきた かずひさ、[[1984年]][[11月10日]] - ）は、[[静岡県]][[焼津市]]出身の元[[プロ野球選手]]（[[投手]]、右投右打）、[[野球解説者]]、[[プロ野球コーチ|コーチ]]。現在は[[福岡ソフトバンクホークス]]でファーム投手コーチを務める。
+
+現役時代は[[日本野球機構|NPB]]の[[埼玉西武ライオンズ]]や[[メジャーリーグベースボール|MLB]]の[[サンディエゴ・パドレス]]などでプレーし、[[先発投手|先発]]・[[救援投手#中継ぎ|中継ぎ]]・[[抑え投手|抑え]]と幅広い役割をこなす事から「'''困った時の牧田'''」と称されていた<ref>{{Cite web ja |url=https://mainichi.jp/articles/20160412/dde/035/050/046000c |title=HOT!!プロ野球：牧田、淡々と調整弁　西武・中継ぎ、どの回からも「仕事」 |website=[[毎日新聞]] |date=2016-04-12 |accessdate=2019-10-31 |archiveurl=https://web.archive.org/web/20191031134033/https://mainichi.jp/articles/20160412/dde/035/050/046000c |archivedate=2019-10-31}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/02/04/kiji/20170204s00001173080000c.html |title=侍・小久保監督「困った時の牧田」大谷不在で切り札的存在に |website=スポーツニッポン |date=2017-02-04 |accessdate=2021-09-22}}</ref><ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/74081 |title=セットアッパー不在に悩む西武　パドレス・牧田の“買い戻し”を切望 |website=東京スポーツ |date=2018-07-31 |accessdate=2021-09-22|archiveurl=https://web.archive.org/web/20230405164247/https://www.tokyo-sports.co.jp/articles/-/74081|archivedate=2023-04-05}}</ref>。西武時代1年目の{{by|2011年}}には[[パシフィック・リーグ]]の[[最優秀新人 (日本プロ野球)|新人王]]を受賞している<ref>[https://sp.baseball.findfriends.jp/player/19840016/ 牧田和久 | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。
+
+[[愛称]]は"'''マッキー'''"<ref>{{Cite web ja |url=https://sandiegoyuyu.com/index.php/features-2/interviews/13733-kazuhisa-makita180416 |title=ゆうゆうインタビュー　牧田和久 |website=サンディエゴゆうゆう |date=2018-04-28 |accessdate=2022-05-03}}</ref>、"'''牧やん'''"<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20110507-772033.html |title=西武牧田の愛称は「牧やん」／プロフィル |website=日刊スポーツ |date=2011-05-07 |accessdate=2021-09-22}}</ref>。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[焼津市立小川中学校]]から[[静清高等学校|静清工業高等学校]]に進学。1年時の秋に[[アンダースロー]]に[[転向]]した{{Efn2|アンダースロー転向は監督の指示で、本人は「同学年に140キロを投げる投手がいた。うちの高校は毎年、（2番手として）打者の目先を変える技巧派を用意していたので」と考えたが、野球部部長の藪崎雄大は「球の速い子はほかにいたが、野球センスは牧田のほうがあった。下半身もできてきて、下手にしたら伸びしろがある。ブルペンで試しに投げさせると、ソフトボールの投球のようにホップする球筋。高めの直球だけで勝負できるな」と理由を述べている<ref>{{Cite web ja |website=[[日本経済新聞]] |url=https://www.nikkei.com/article/DGXZZO38523970T00C12A2000000/ |title=フォーム、高校で改造・成長 埼玉・牧田和久 |date=2012-02-04 |accessdate=2021-09-22}}</ref>。}}。甲子園出場はない。
+
+[[平成国際大学]]では[[エース]]となり、2年時には[[大学]][[日本代表]]として[[日米大学野球選手権大会]]に出場する。4年秋には最優秀防御率を受賞。
+
+大学卒業後は[[日本通運]]に入社。2年目の{{by|2008年}}に[[社会人野球日本選手権大会|日本選手権]]本大会の1回戦、対[[トヨタ自動車]]戦の試合中に[[荒波翔]]の[[バント]]の打球を処理しようとして転倒、右足[[前十字靱帯]]を断裂し全治1年の大怪我を負う{{Efn2|その後遺症で現在でも正座をする際に足が折り曲げられないという<ref>雑誌「野球小僧　アンダースロー論」の記事より</ref>。}}。{{by|2009年}}の後半に復帰すると、翌2010年の第65回[[JABA東京スポニチ大会]]の対[[明治安田生命硬式野球部|明治安田生命]]戦では7回[[コールドゲーム]]参考ながら[[ノーヒットノーラン]]を達成。同年の[[第81回都市対抗野球大会]]でも1回戦の対[[日本新薬]]戦では4安打[[完封]]勝ち<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/08/31/kiji/K20100831Z00002410.html |title=日本通運・牧田　進化のサブマリン完封発進！ |website=スポーツニッポン |date=2010-08-31 |accessdate=2021-09-22}}</ref>。同期には[[中日ドラゴンズ]]の[[野本圭]]がいる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20110521-778989.html |title=中日野本が元同僚牧田をKO |website=日刊スポーツ |date=2011-05-21 |accessdate=2021-09-22}}</ref>。
+
+{{by|2010年}}10月28日の[[2010年度新人選手選択会議 (日本プロ野球)|プロ野球ドラフト会議]]では[[埼玉西武ライオンズ]]から2位指名を受け<ref>{{Cite press release |和書 |title=2010年 ドラフト会議開催！ |publisher=埼玉西武ライオンズ |date=2010-10-28 |url=https://www.seibulions.jp/news/detail/3616.html |accessdate=2021-09-22}}</ref>、契約金7000万円、年俸1300万円で仮契約を結んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2010/news/p-bb-tp1-20101123-705642.html |title=西武ドラ2牧田が仮契約「開幕1軍目標」 |website=日刊スポーツ |author=柴田猛夫 |date=2010-11-23 |accessdate=2021-09-22}}</ref>。
+
+=== 西武時代 ===
+[[File:Kazuhisa_makita.jpg|thumb|西武時代（2011年）]]
+'''{{by|2011年}}'''は開幕一軍入りし、4月15日の[[福岡ソフトバンクホークス]]戦でプロ初登板・初[[先発投手|先発]]。7回1/3を1失点の投球を見せたが、8回一死から四球を与えたところで右手中指に血マメができたため降板<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/04/16/kiji/K20110416000638150.html |title=惜しいっ！牧田7回1／3を1失点も初勝利逃す |website=スポーツニッポン |date=2011-04-16 |accessdate=2021-09-22}}</ref>。5月6日の[[東北楽天ゴールデンイーグルス]]戦で、この年の新人で1番乗りとなる[[完封]]でのプロ初勝利を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20110507-771919.html |title=牧田4度目登板で初勝利新人完封一番乗り |website=日刊スポーツ |author=亀山泰宏 |date=2011-05-07 |accessdate=2021-09-22}}</ref>。しかし好投しても打線の[[援護]]と噛み合わず、なかなか勝ち星が付かないこともあった。交流戦明けになると中継ぎ陣の絶不調を理由にクローザーへ配置転換され、6月26日の楽天戦でプロ初セーブを挙げた。その後も抑えとして安定した投球を続け22セーブを挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20110626-795947.html |title=【西武】牧田初S「足ブルブルした…」 |website=日刊スポーツ |date=2011-06-26 |accessdate=2021-09-22}}</ref>。7月4日には[[オールスターゲーム (日本プロ野球)|オールスターゲーム]]に監督推薦で選出された。最終的にはチーム最多の55試合に登板し、22セーブに加え5勝を挙げた<ref>{{Cite web ja |url=https://www.seibulions.jp/expansion/history/saitamaseibu/11.html |title=2011年 苦しんだ前半戦、その中でつかんだ若手の成長 |website=埼玉西武ライオンズ オフィシャルサイト |date= |accessdate=2022-03-22}}</ref>。チームとしては{{by|1999年}}の[[松坂大輔]]以来となる[[最優秀新人 (日本プロ野球)|新人王]]を受賞した。チームは終盤の快進撃で3位となり、[[2011年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]進出を果たした。ファーストステージでは2位の[[北海道日本ハムファイターズ]]をストレートの2連勝で退け、ファイナルステージに進出。ファイナルステージでは第2戦と第3戦に登板したが、第2戦は8回の途中から登板し[[松中信彦]]に試合を決める満塁本塁打を打たれる。第3戦では延長12回表でチームは勝ち越せず、ソフトバンクはアドバンテージの1勝を含めて3勝しているため、引き分けがある場合は1位のチームはアドバンテージを含めた3勝でも日本シリーズ進出が決まるため、チームは延長12回表終了でCS敗退が決まった。そしてその裏に10回に同点適時打を打っている[[長谷川勇也]]にサヨナラ適時打を打たれ、ストレートの3連敗を喫した。
+
+'''{{by|2012年}}'''は再び先発としてシーズンを迎えた。9月6日のソフトバンク戦で初の2桁勝利を達成、その後も勝利を重ねてチーム最多となる13勝を挙げた。このシーズン中で1度も出場選手登録を抹消されておらず、西武においては[[中島裕之]]と[[エステバン・ヘルマン]]に次ぐ3人目で、投手陣では唯一。オフの12月4日に[[2013 ワールド・ベースボール・クラシック]]（WBC）の[[2013 ワールド・ベースボール・クラシック日本代表|日本代表]]候補選手34人に選出された<ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_c.html |title=日本代表候補選手 |website=2013 WORLD BASEBALL CLASSIC |publisher=日本野球機構 |date=2013-01-30 |accessdate=2021-09-22}}</ref>。
+
+'''{{by|2013年}}'''2月20日に第3回WBC日本代表選手28人に選出された<ref>{{Cite web ja |url=https://npb.jp/wbc/2013/roster_pix.html |title=日本代表メンバー |website=2013 WORLD BASEBALL CLASSIC |publisher=日本野球機構 |date=2013-02-20 |accessdate=2021-09-22}}</ref>。同大会では抑えとして活躍。[[2013 ワールド・ベースボール・クラシック・チャイニーズタイペイ代表|チャイニーズタイペイ]]戦では相手の小フライを[[ダイビングキャッチ]]してチームを盛り立てた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/03/09/kiji/K20130309005354360.html |title=牧田　逆転呼ぶダイビングキャッチ！選手生命脅かすプレーも必死 |website=スポーツニッポン |date=2013-03-09 |accessdate=2021-09-22}}</ref>。シーズンでは、開幕後は先発を任され、4月23日の[[千葉ロッテマリーンズ]]戦で無三振での完封勝利を記録。ライオンズでは{{by|1978年}}の[[石井茂雄]]以来35年ぶりの快挙だった<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20130424/lio13042405040001-n1.html |title=35年ぶり！西武・牧田、奪三振なしで完封 |website=サンケイスポーツ |date=2013-04-24 |accessdate=2013-04-24 |author=高橋かずみ |archiveurl=https://web.archive.org/web/20130710200251/http://www.sanspo.com/baseball/news/20130424/lio13042405040001-n1.html |archivedate=2013-07-10}}</ref>。好投してもなかなか勝ち星に恵まれず、2年連続2桁勝利はならなかったが、リーグ3位の防御率を残し、Aクラス入りに貢献。オフに選手会長に就任した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20131114-1217916.html |title=西武牧田、人間性で新選手会長に内定 |website=日刊スポーツ |date=2013-11-14 |accessdate=2021-09-22}}</ref>。
+
+'''{{by|2014年}}'''5月に1勝も挙げられない<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/06/02/kiji/K20140602008287160.html |title=牧田　4日先発へ汗流す、5月は勝ち星なし「必死にやるしかない」 |website=スポーツニッポン |date=2014-06-02 |accessdate=2021-09-22}}</ref>など勝ち星が中々伸びず、夏場も2か月で2勝と苦しんだ。本拠地最終戦となった10月2日の日本ハム戦で7失点を喫し、プロ入り後最短の2回途中で降板するなど前年と比べて打ちこまれる場面も増え、防御率は一点近く悪化した。オフの10月9日に[[日米野球2014]]の[[野球日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/team/topteam/2014/nichibei/20141009.html |title=2014 SUZUKI 日米野球 選手一覧 |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2014-10-09 |accessdate=2021-09-22}}</ref>。第3戦では1イニングを無失点に抑え、日米野球史上初の[[ノーヒットノーラン]]達成に貢献した<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20141115/npb14111521190013-n1.html |title=「吐きそうだった」4投手のお立ち台が実現！終盤登板の牧田＆西野は冷や汗 |website=サンケイスポーツ |date=2014-11-15 |accessdate=2015-02-17 |archiveurl=https://web.archive.org/web/20181004021521/http://www.sanspo.com/baseball/news/20141115/npb14111521190013-n1.html |archivedate=2018-10-04}}</ref>。
+
+'''{{by|2015年}}'''2月16日に「[[GLOBAL BASEBALL MATCH]] 2015 侍ジャパン 対 欧州代表」の日本代表に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/games/alleuro2015/player.html |title=ひかりTV 4K GLOBAL BASEBALL MATCH 2015 侍ジャパン 対 欧州代表 出場予定選手 |website=野球日本代表 侍ジャパンオフィシャルサイト |date=2015-02-16 |accessdate=2021-09-22}}</ref>。3月10日に行われた第1戦において2番手で登板し、2回を投げ被安打2、与死球1、自責点2の成績だった<ref>{{Cite web ja |url=https://npb.jp/bis/scores/japan/boxscore2015a_1.html |title=GLOBAL BASEBALL MATCH 2015　試合結果（第1戦） |website=日本野球機構 |date= |accessdate=2021-09-22}}</ref>。シーズンでは3月27日の[[オリックス・バファローズ]]との開幕戦（西武プリンスドーム）において先発登板し、自身初めての[[開幕投手]]を務めた<ref>{{Cite web ja |url=https://www.seibulions.jp/gamelive/stats/2015032701/ |title=2015年3月27日（金）埼玉西武 vs オリックス 成績詳細（出場選手成績） |website=埼玉西武ライオンズ |date= |accessdate=2021-09-22}}</ref>。8月、抑えを務めていた[[髙橋朋己]]の不振により先発から抑えに配置転換され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1516031.html |title=西武8年ぶり10連敗、投手陣テコ入れ高橋光成投入へ |website=日刊スポーツ |author=広重竜太郎 |date=2015-08-01 |accessdate=2021-09-22}}</ref>、6日の対楽天戦では2点リードの9回に登板、無失点に抑えて4年ぶりにセーブを挙げた<ref>{{Cite web ja |url=https://www.seibulions.jp/gamelive/stats/2015080601/ |title=2015年8月6日（木）埼玉西武 vs 楽天イーグルス 成績詳細（出場選手成績） |website=埼玉西武ライオンズ |date= |accessdate=2021-09-22}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2015/08/07/kiji/K20150807010888250.html |title=西武・牧田　4年ぶりセーブ　チームは13連敗から2連勝 |website=スポーツニッポン |date=2015-08-07 |accessdate=2021-09-22}}</ref>。その後3セーブを挙げたが、[[郭俊麟]]の不振などにより同月中には再び先発に戻ることが決定的になると<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2015/08/21/kiji/K20150821010977220.html |title=牧田、先発復帰へ…郭俊麟KO　田辺監督「配置転換考えないと」 |website=スポーツニッポン |date=2015-08-21 |accessdate=2021-09-22 |archiveurl=https://web.archive.org/web/20160304091214/http://www.sponichi.co.jp/baseball/news/2015/08/21/kiji/K20150821010977220.html |archivedate=2016-03-04}}</ref>、27日の対日本ハム戦において7月26日以来に先発登板し、6回を投げ無失点で勝利投手になった<ref>{{Cite web ja |url=https://www.seibulions.jp/gamelive/stats/2015082701/ |title=2015年8月27日（木）埼玉西武 vs 北海道日本ハム 成績詳細（出場選手成績） |website=埼玉西武ライオンズ |date= |accessdate=2021-09-22}}</ref>。オフの10月9日に[[2015 WBSCプレミア12|第1回WBSCプレミア12]]の[[2015 WBSCプレミア12 日本代表|日本代表]]最終ロースター28名に選出された<ref>{{Cite press release |和書 |url=https://www.japan-baseball.jp/jp/news/press/20151009_1.html |title=「WBSC プレミア12」侍ジャパントップチーム最終ロースター28名発表！！ |publisher=侍ジャパン |date=2015-10-09 |accessdate=2021-09-22}}</ref>。
+
+'''{{by|2016年}}'''は開幕から中継ぎを担当。勝ちゲームで1回のみ登板するセットアッパーと、先発が早々に崩れた試合で長い回を投げるロングリリーフなど様々な状況で起用され、前半戦終了時点で一軍投手陣トップの6勝を挙げる。球宴ファン投票中継ぎ部門で1位を獲得し、2013年以来3度目のオールスターゲームに選出された。右膝痛で6月16日から出場選手登録を抹消されたが、7月18日に一軍復帰。50試合に登板し7勝25ホールドを挙げ、中継ぎ最多の78 2/3イニングを投げた。オフの12月20日に[[2017 ワールド・ベースボール・クラシック|第4回WBC]]の[[2017 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出され、2大会連続2度目の選出を果たした<ref>{{Cite press release |和書 |url=https://www.japan-baseball.jp/jp/news/press/20161220_1.html |title=2017 WORLD BASEBALL CLASSIC™出場一部メンバー18名を発表 |publisher=侍ジャパン |date=2016-12-20 |accessdate=2021-09-22}}</ref>。
+
+'''{{by|2017年}}'''はシーズン開幕前の3月に選出されていたWBCに参加。シーズンでは中継ぎとして58試合に登板し3勝28ホールドを挙げた。オフの11月23日に[[ポスティングシステム]]での[[日本人選手のメジャーリーグ挑戦|メジャーリーグベースボール(MLB)挑戦]]を表明<ref>{{Cite web ja |url=https://www.sanspo.com/article/20171124-54CVFRDNNJO2FHVPF4OR5HXSBQ/ |title=西武・牧田、メジャー挑戦をファンに報告「内容によっては残留も」 |website=サンケイスポーツ |author=花里雄太 |date=2017-11-24 |accessdate=2021-09-22}}</ref>。12月11日に球団が容認し<ref>{{Cite press release |和書 |title=牧田和久投手のポスティングについて |publisher=埼玉西武ライオンズ |date=2017-12-11 |url=https://www.seibulions.jp/news/detail/00001204.html |accessdate=2021-09-22}}</ref>、[[日本野球機構]]にポスティング申請をした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201712120000423.html |title=西武牧田を30球団に通知　交渉期間1月11日まで |website=日刊スポーツ |date=2017-12-12 |accessdate=2021-09-22}}</ref>。
+
+=== パドレス時代 ===
+'''{{by|2018年}}'''1月6日に[[サンディエゴ・パドレス]]が2年380万ドルの契約で獲得を発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201801070000398.html |title=パドレスが牧田獲得を発表　2年契約4・6億円 |website=日刊スポーツ |date=2018-01-07 |accessdate=2021-09-22}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/01/08/kiji/20180107s00001007248000c.html |title=パ軍入り牧田　背番号は西武時代の“逆”　35→53に |website=スポーツニッポン |date=2018-01-08 |accessdate=2021-09-22}}</ref>。西武へ支払われる譲渡金は西武側のはからいで当初の設定額の半額となる50万ドルに下げられていた<ref name="nikkansports20180108">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201801080000173.html |title=牧田「感謝」パドレスへ　西武が譲渡金半額に値下げ |website=日刊スポーツ |date=2018-01-08 |accessdate=2021-09-22}}</ref>。背番号は西武時代の35が[[ランディ・ジョーンズ]]の永久欠番のため、逆さにした'''53'''となった{{R|nikkansports20180108}}。また翌7日にはパドレスで球団アドバイザーを務める[[斎藤隆 (野球)|斎藤隆]]と同じ[[よしもとクリエイティブ・エージェンシー]]とマネジメント契約を結んだことが発表された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/01/08/kiji/20180107s00001007411000c.html |title=パドレス牧田 吉本とマネジメント契約 斎藤隆氏も所属 |website=スポーツニッポン |date=2018-01-08 |accessdate=2021-09-22}}</ref>。米スポーツ専門局「[[ESPN]]」の救援投手人気ランキングにて第6位に選出された<ref>{{Cite web ja |url=https://full-count.jp/2018/04/12/post120255/ |title=野手より遅いスローボールで米席巻　牧田が米メディア選出人気ランクで6位 |website=Full-Count |date=2018-04-12 |accessdate=2021-09-22}}</ref>。4月11日の[[コロラド・ロッキーズ]]戦に2番手で登板し、3点のリードを守り、メジャー初[[ホールド]]<ref>{{Cite web ja |url=https://full-count.jp/2018/04/11/post120003/ |title=「マキタに出くわしてしまった」牧田和久、完璧火消しでメジャー初ホールド |website=Full-Count |date=2018-04-11 |accessdate=2021-09-22 |page=1}}</ref>。しかし14試合登板で0勝0敗1ホールド・防御率6.75と成績が振るわず、5月7日にマイナー降格、傘下のAAA級[[エルパソ・チワワズ]]へ配属された。5月13日に[[フィル・メイトン]]の故障者リスト入りに伴って再昇格<ref>{{Cite web2 |url=https://www.mlb.com/news/hoffman-preaches-patience-for-padres-fans-c276580000 |title=Hoffman preaches patience for Padres fans |author=AJ Cassavell |website=MLB.com |language=en |date=2018-05-13 |accessdate=2018-05-14}}</ref>。その後もメジャーとマイナーを行ったり来たりが続いた<ref name="MLBstats">[[#MLBstats|MLB公式プロフィール]]参照。2018年9月11日閲覧。</ref>。最終成績は27試合登板で0勝1敗、防御率5.40だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201810010000365.html |title=牧田和久、1年目「レベルの高さを思い知らされた」 |website=日刊スポーツ |date=2018-10-01 |accessdate=2018-10-02 |archiveurl=https://web.archive.org/web/20181002141852/https://www.nikkansports.com/baseball/mlb/news/201810010000365.html |archivedate=2018-10-02}}</ref>。オフの11月2日にメジャー契約40人枠から外された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201811030000050.html |title=パドレス牧田が戦力外、今季27試合登板０勝１敗 |website=日刊スポーツ |date=2018-11-03 |accessdate=2021-09-22 |archiveurl=https://web.archive.org/web/20181103113047/https://www.nikkansports.com/baseball/mlb/news/201811030000050.html |archivedate=2018-11-03}}</ref>。
+
+'''{{by|2019年}}'''はスプリングトレーニングには招待選手として参加。オープン戦3試合登板で防御率13.50の成績に終わり、3月17日にはマイナーキャンプへ送られることが発表されていた。AA級[[アマリロ・ソッドプードルズ]] で開幕を迎えることになった<ref>{{Cite web ja |url=https://full-count.jp/2019/04/02/post334464/ |title=パドレスの牧田和久、2019年は2Aで開幕　球団公式サイトがロースター発表 |website=Full-Count |date=2019-04-02 |accessdate=2021-09-22}}</ref>。6月17日にメジャー契約を結んでアクティブ・ロースター入りしたが出番は無く、翌18日に[[DFA (MLB)|DFA]]となり<ref>{{Cite web ja |url=https://www.iza.ne.jp/article/20190619-6ETTS4PUN5O3FOI2PWH7BZWEVI/ |title=牧田がパドレスから戦力外…ネットでは日本復帰を望む声多数「戻っきてくれ」 |website=[[産経デジタル]] |date=2019-06-19 |accessdate=2021-09-22}}</ref>、25日にマイナー契約で再びAA級アマリロへ配属された{{R|MLBstats}}。7月2日、AAA級エルパソと契約する。ロングリリーフとして、5試合（13回1/3）を投げて3勝0敗、17奪三振、防御率1.35の成績を挙げたが<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/68316/ |title=好調の牧田和久、不振の加藤豪将、北方悠誠は4登板…日本人マイナー選手のここまでは？ |website=ベースボールチャンネル |page=1 |date=2019-07-22 |accessdate=2021-09-22}}</ref>、7月24日に再びAA級アマリロに降格となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201907250000375.html |title=牧田2Aに降格、5番手登板で1回4安打2失点 |website=日刊スポーツ |date=2019-07-25 |accessdate=2021-09-22 |archiveurl=https://web.archive.org/web/20190802070142/https://www.nikkansports.com/baseball/mlb/news/201907250000375.html |archivedate=2019-08-02}}</ref>。
+
+=== 楽天時代 ===
+[[File:Kazuhisa_Makita_200916.jpg|thumb|楽天時代（2020年9月16日、[[神戸総合運動公園野球場|ほっともっとフィールド神戸]]にて）]]
+埼玉西武ライオンズと[[阪神タイガース]]との争奪戦を制し、2019年11月26日に[[東北楽天ゴールデンイーグルス]]への入団に合意し<ref>{{Cite press release |和書 |title=牧田 和久選手 入団基本合意に関して |publisher=東北楽天ゴールデンイーグルス |date=2019-11-26 |url=https://www.rakuteneagles.jp/news/detail/00002622.html |accessdate=2021-09-22}}</ref>、12月11日に入団会見が行われた{{R|rakuteneagles20191211}}。背番号は'''22'''<ref name="rakuteneagles20191211">{{Cite press release |和書 |title=牧田和久選手の入団記者会見を行いました |publisher=東北楽天ゴールデンイーグルス |date=2019-12-11 |url=https://www.rakuteneagles.jp/news/detail/00002650.html |accessdate=2021-09-22}}</ref>。
+
+'''{{by|2020年}}'''1月23日にフラワー空間デザイナー・タレントの[[立木シュウ]]と結婚<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/03/01/kiji/20200301s00001173337000c.html |title=楽天・牧田が結婚発表、お相手はタレント立木シュウ |website=スポーツニッポン |date=2020-03-01 |accessdate=2021-09-22}}</ref>。中継ぎとしてシーズンを通して一軍に帯同し52試合に登板、2勝2敗2セーブ22ホールド・防御率2.16の好成績を残した。
+
+'''{{by|2021年}}'''も中継ぎとして開幕を一軍で迎えた。4月7日の西武戦でシーズン初失点を喫するとその後の3登板でも2試合で失点し、4月18日に登録抹消<ref>{{Cite web ja |url=https://hochi.news/articles/20210418-OHT1T50061.html?page=1 |title=【楽天】牧田和久が加入２年目で初の登録抹消…石井監督「低くキレのある、精度の良い球を今のうちに調整してほしい」 |website=スポーツ報知 |date=2021-04-18 |accessdate=2021-09-22}}</ref>。二軍調整を経て7月5日に一軍登録となったが、8月21日の日本ハム戦では7点リードの7回裏に登板し1回3安打2失点。さらに9月4日の西武戦では、5点リードの9回表に登板するも、一死から[[栗山巧]]に2000本安打となるヒットを打たれると<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/84324 |title=“FA送り人”西武・栗山巧が楽天・牧田から2000安打達成　移籍に寄り添った炭谷、岸らの前で金字塔 |website=東京スポーツ |date=2021-09-05 |accessdate=2021-09-22}}</ref>、続く[[山川穂高]]に2点本塁打、[[呉念庭]]にもヒットを打たれ1イニング持たずに降板。翌9月5日に再び登録抹消となった。10月26日、[[戦力外通告]]を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202110260000822.html |title=楽天牧田和久「連絡を受けてそうだよなと」下水流昂らと来季契約結ばず |website=日刊スポーツ |date=2021-10-26 |accessdate=2021-10-27}}</ref>。
+
+=== 台湾・中信兄弟時代 ===
+'''{{by|2022年}}'''4月19日に[[中華職業棒球大聯盟|台湾プロ野球]]（CPBL）の[[中信兄弟]]と契約合意間近であることが報道され<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/04/19/0015231322.shtml |title=元楽天・牧田　台湾・中信兄弟へ移籍間近　監督は林威助氏　１軍コーチに平野恵一氏 |website=デイリースポーツ |date=2022-04-19 |accessdate=2022-05-03}}</ref>、5月2日に入団が正式に発表された<ref>{{Cite web ja |url=https://full-count.jp/2022/05/02/post1215526/ |title=牧田和久、台湾プロ野球の中信兄弟入り発表　日米通算372登板のサブマリンが新天地に |website=Full-Count |date=2022-05-02 |accessdate=2022-05-03}}</ref>。
+
+7月12日の対[[富邦ガーディアンズ]]戦に3番手として登板し、1イニングを投げて1失点を喫するCPBLデビューとなった<ref>{{Cite web ja |url=https://full-count.jp/2022/07/13/post1249473/ |title=牧田和久が台湾プロ野球デビュー！　中信兄弟で初マウンド、1回2安打1失点 |website=Full-Count |date=2022-07-13 |accessdate=2022-08-09}}</ref>。8月6日までに6試合の登板で5回1/3を投げ、防御率8.44、二軍では3試合で防御率4.50の成績で、8月11日に二軍降格、9月12日、支配下選手登録を抹消された<ref>{{Cite web ja |url=https://full-count.jp/2022/09/12/post1279910/ |title=牧田和久が台湾プロ・中信兄弟を事実上の戦力外　途中加入も外国人枠争いに敗れる |website=Full-Count |date=2022-09-12 |accessdate=2022-09-13}}</ref>。10月25日、現役引退を決断したことが各紙で報じられた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/10/25/kiji/20221025s00001173036000c.html |title=サブマリン牧田和久が引退決断　西武・渡辺GM、そして「携わってくださった方々全てに感謝」 |website=Sponichi Annex |date=2022-10-25 |accessdate=2022-10-25}}</ref>。
+
+=== 引退後 ===
+{{by|2023年}}は[[TBSテレビ]]・[[TBSチャンネル]]・[[J SPORTS]]・[[フジテレビTWO]]の[[野球解説者]]として活動。
+
+2023年10月31日、{{by|2024年}}から監督を務める[[小久保裕紀]]からの要請により<ref>{{cite web|website=Full-Count|title=「今何してる？」新監督からの誘い　牧田和久コーチが縁のなかった福岡を選んだ理由|url=https://full-count.jp/2023/11/01/post1465366/|date=2023-11-01|accessdate=2024-11-27}}</ref>、[[福岡ソフトバンクホークス]]の三軍ファーム投手コーチを務めることが発表された<ref>{{Cite web ja |url=https://www.softbankhawks.co.jp/news/detail/202300438409.html |title=新入団コーチのお知らせ |website=福岡ソフトバンクホークスオフィシャルサイト |date=2023-10-31 |access-date=2023-10-30}}</ref>。背番号は'''97'''。小久保とは2017年の第4回WBCで監督と選手の間柄だった。
+
+{{by|2025年}}は二軍ファーム投手コーチを務めた<ref>{{Cite web ja|url=https://www.softbankhawks.co.jp/news/detail/202400669202.html|title=2025年コーチングスタッフについて（2024年11月8日現在）|publisher=福岡ソフトバンクホークス|date=2024-11-08|accessdate=2025-11-10}}</ref>。
+
+{{by|2026年}}は四軍投手コーチに配置転換され、背番号も'''013'''に変更された<ref>{{Cite web ja|url=https://www.softbankhawks.co.jp/news/detail/202500893657.html|title=2026年コーチングスタッフについて（2025年11月7日現在）|publisher=福岡ソフトバンクホークス|date=2025-11-07|accessdate=2025-11-10}}</ref>。
+
+{{By|2027年}}からはファーム投手コーチに配置転換された<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/1055627?rct=takaban_otto |title=ソフトバンク、来季のコーチングスタッフ総勢３０人を発表　球団史上初のリーグ４連覇へ、コーチ陣の大幅配置転換 |website=西スポWEB OTTO! |date=2026-11-08 |access-date=2026-11-12}}</ref>。
+
+== 選手としての特徴 ==
+{| class="wikitable floatleft" style="text-align:center;"
+|+ 2018年の投球データ{{Efn2|27救援・35.0回。Brooksbaseball.netに基づく（小数点以下四捨五入）<ref name="brooks">{{Cite web ja |url=https://www.brooksbaseball.net/landing.php?player=628318 |title=BrooksBaseball.net Player Card: Kazuhisa Makita |website=www.brooksbaseball.net |date= |accessdate=2020-07-18}}</ref>}}
+! rowspan="2"| 球種 !! 配分 !! colspan="2" |平均球速 !! 水平運動 !! 鉛直運動
+|-
+! [[百分率|%]] !! [[マイル毎時|mph]] !! [[キロメートル毎時|km/h]] !! [[インチ|in]] !! in
+|-
+! [[フォーシーム・ファストボール|フォーシーム]]
+| 65 || 81 || 131 || -6 || 3
+|-
+! [[スライダー (球種)|スライダー]]
+| 17 || 71 || 114 || 4 || 5
+|-
+! [[シンキング・ファストボール|シンカー]]
+| 10 || 80 || 129 || -8 || -3
+|-
+! [[カーブボール|カーブ]]
+| 5 || 60 || 97 || 6 || 6
+|-
+! [[チェンジアップ]]
+| 4 || 73 || 117 || -7 || -4
+|-
+|}
+地面すれすれの位置から[[アンダースロー]]で放たれる平均球速約128km/h<ref name="sb201126">変化球ラーニング シンカー編 牧田和久『週刊ベースボール』2011年26号、ベースボール・マガジン社、雑誌20441-6/20、30-31頁。</ref>、最速137km/h{{R|sb201126}}の[[速球|ストレート]]と[[スライダー (球種)|スライダー]]、[[カーブ (球種)|カーブ]]、[[シンカー・スクリューボール|高速シンカー]]([[シュート (球種)|シュート]])、[[チェンジアップ]]を投げ分ける{{Efn2|ストレートに関して言えば、ソフトボールの「[[ライズボール]]（ホップアップ）」に似る、ストライクから外す高めのボール球に打者は目の錯覚から振ってしまい、結果的に空振りを奪われることが多い<ref>『野球小僧』2010年10月号、白夜書房、雑誌18801-10、172-98-99頁。</ref><ref>『週刊ベースボール』2011年6月20日号、雑誌20443-6/20、30-31p頁。</ref>。}}{{R|sb201126}}。
+
+早い投球テンポで優位に立ち<ref>{{Cite web ja |url=https://toyokeizai.net/articles/-/13129?page=2 |title=守護神・牧田は、球速130kmでなぜ勝てる 強靱なメンタルと巧妙なテクニック |website=[[東洋経済オンライン]] |author=中島大輔 |page=2 |date=2013-03-05 |accessdate=2021-09-22}}</ref>、フォームに強弱をつけることでタイミングをずらすなど<ref>{{Cite web ja |url=https://toyokeizai.net/articles/-/13129?page=3 |title=守護神・牧田は、球速130kmでなぜ勝てる 強靱なメンタルと巧妙なテクニック |website=東洋経済オンライン |author=中島大輔 |date=2013-03-05 |page=3 |accessdate=2021-09-22}}</ref>、打者を幻惑する投球スタイル。その幻惑によって吐き気を催す打者がいるほどである<ref>遊び心で打者をもてあそんだ3つの変化球『週刊ベースボール』2012年7月23日号、ベースボール・マガジン社、雑誌20441-7/23、10-11頁。</ref>。握りを変えるなどして数種類のストレートを投げることを意識しており、「スピードガンの数字以上に見せるキレと技術がアンダースローの面白いところ」だという<ref>ドラフト指名選手の野球人生ドキュメント『野球小僧』2010ドラフト総決算号、白夜書房、雑誌67614-98、176-177頁。</ref>。[[今浪隆博]]は、テンポの速さから剛速球投手のように感じたと語っており、日本ハム時代に牧田の対策をチームのミーティングで話し合った際にも剛速球投手として対策していたと証言している<ref>[https://www.youtube.com/watch?v=WczU9I6ZPrs プロで通用するアンダースローは何が違うの？球速・球種・軌道はアマと大きな差はないはず…] 今浪隆博のスポーツメンタルTV 2024/12/13 (2024年12月13日閲覧)</ref>。アンダースローでありながらクイックも上手く、クイックで緩急もつけている<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=001-20130722-05&page=5 |title=現役最高のワザ師は誰だ!? |website=週刊ベースボールONLINE |date=2013-07-15 |accessdate=2021-12-24}}</ref>。所属チーム・代表を問わず、チームの状況に応じて[[先発投手|先発]]・[[リリーフ#中継ぎ|中継ぎ]]・[[リリーフ#抑え|抑え]]と幅広い役割をこなす姿から「'''困った時の牧田'''」とも称される<ref>{{Cite web ja |url=https://mainichi.jp/articles/20160412/dde/035/050/046000c |title=HOT!!プロ野球：牧田、淡々と調整弁　西武・中継ぎ、どの回からも「仕事」 |website=[[毎日新聞]] |date=2016-04-12 |accessdate=2019-10-31 |archiveurl=https://web.archive.org/web/20191031134033/https://mainichi.jp/articles/20160412/dde/035/050/046000c |archivedate=2019-10-31}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/02/04/kiji/20170204s00001173080000c.html |title=侍・小久保監督「困った時の牧田」大谷不在で切り札的存在に |website=スポーツニッポン |date=2017-02-04 |accessdate=2021-09-22}}</ref><ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/74081 |title=セットアッパー不在に悩む西武　パドレス・牧田の“買い戻し”を切望 |website=東京スポーツ |date=2018-07-31 |accessdate=2021-09-22|archiveurl=https://web.archive.org/web/20230405164247/https://www.tokyo-sports.co.jp/articles/-/74081|archivedate=2023-04-05}}</ref>。
+
+登録は右打ちだが、交流戦では「左の方が（打球が）飛びやすい」という理由から左打席に入ることがあり<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20130516/lio13051605010000-n1.html |title=4勝目の西武・牧田、投球も打撃も変幻自在!? |website=サンケイスポーツ |date=2013-05-16 |accessdate=2021-09-22 |archiveurl=https://web.archive.org/web/20131215190609/http://www.sanspo.com/baseball/news/20130516/lio13051605010000-n1.html |archivedate=2013-12-15}}</ref>、2013年5月15日の[[東京ヤクルトスワローズ|ヤクルト]]戦では実際に左打席に入った<ref>{{Cite web ja |url=https://news.livedoor.com/article/detail/7679913/ |title=左利きの苦労 |website=livedoor ニュース |date=2013-05-16 |accessdate=2021-09-22|archiveurl=https://web.archive.org/web/20150107074956/https://news.livedoor.com/article/detail/7679913/|archivedate=2015-01-07}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/05/16/kiji/K20130516005814010.html |title=牧田　あくなき探求心　打撃で“二刀流”「結構ざわついてましたね」 |website=スポーツニッポン |date=2013-05-16 |accessdate=2021-09-22}}</ref>。高校時代は[[スイッチヒッター]]だった。
+{{-}}
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績}}
+|-
+|style="text-align:center;"|{{by2|2011}}
+|rowspan="7" style="text-align:center; white-space:nowrap;"|[[埼玉西武ライオンズ|西武]]
+|55||10||2||1||0||5||7||22||1||.417||510||127.2||105||5||16||1||9||86||0||1||39||37||2.61||0.95
+|-
+|style="text-align:center;"|{{by2|2012}}
+|27||27||3||1||0||13||9||0||0||.591||739||178.0||175||4||36||0||9||108||0||1||55||48||2.43||1.19
+|-
+|style="text-align:center;"|{{by2|2013}}
+|26||26||3||1||0||8||9||0||0||.471||690||166.0||169||13||39||1||9||87||2||0||54||48||2.60||1.25
+|-
+|style="text-align:center;"|{{by2|2014}}
+|26||26||0||0||0||8||9||0||0||.471||734||170.2||170||10||50||0||'''12'''||89||0||0||74||71||3.74||1.29
+|-
+|style="text-align:center;"|{{by2|2015}}
+|34||21||1||0||0||9||11||3||0||.450||596||137.2||143||7||44||2||11||66||1||0||68||56||3.66||1.36
+|-
+|style="text-align:center;"|{{By2|2016}}
+|50||0||0||0||0||7||1||0||25||.875||312||78.2||54||3||16||2||10||43||0||0||15||14||1.60||0.89
+|-
+|style="text-align:center;"|{{By2|2017}}
+|58||0||0||0||0||3||3||0||28||.500||248||62.2||59||4||5||0||3||35||0||0||18||16||2.30||1.02
+|-
+|style="text-align:center;"|{{by2|2018}}
+|style="text-align:center; white-space:nowrap;"|[[サンディエゴ・パドレス|SD]]
+|27||0||0||0||0||0||1||0||2||.000||149||35.0||32||7||12||2||2||37||0||0||23||21||5.40||1.26
+|-
+|style="text-align:center;"|{{by2|2020}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[東北楽天ゴールデンイーグルス|楽天]]
+|52||0||0||0||0||2||2||2||22||.500||197||50.0||39||5||12||0||0||33||1||0||15||12||2.16||1.02
+|-
+|style="text-align:center;"|{{by2|2021}}
+|17||0||0||0||0||0||0||0||2||----||72||16.1||17||2||3||0||1||5||0||0||10||6||3.31||1.22
+|-
+|style="text-align:center;"|{{by2|2022}}
+|style="text-align:center; white-space:nowrap;"|[[中信兄弟|兄弟]]
+|6||0||0||0||0||0||0||0||0||----||29||5.1||14||1||0||0||0||4||0||0||5||5||8.44||2.63
+|-
+!colspan="2"|[[日本野球機構|NPB]]：9年
+|345||110||9||3||0||55||51||27||78||.519||4098||987.2||931||53||221||6||64||552||4||2||348||308||2.81||1.17
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：1年
+|27||0||0||0||0||0||1||0||2||.000||149||35.0||32||7||12||2||2||37||0||0||23||21||5.40||1.26
+|-
+!colspan="2"|[[中華職業棒球大聯盟|CPBL]]：1年
+|6||0||0||0||0||0||0||0||0||----||29||5.1||14||1||0||0||0||4||0||0||5||5||8.44||2.63
+|}
+* 各年度の'''太字'''はリーグ最多
+
+=== 年度別投手成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!勝<br /><br />利!!セ<br />｜<br />ブ!!ホ<br />｜<br />ル<br />ド!!奪<br />三<br />振!!防<br />御<br />率
+|-
+|2011||27||rowspan="7"|[[パシフィック・リーグ|パ・リーグ]]||-||4位||-||-||-
+|-
+|2012||28||style="background: #c96;"|3位||-||-||8位||7位
+|-
+|2013||29||-||-||-||-||style="background: #c96;"|3位
+|-
+|2014||30||-||-||-||-||9位
+|-
+|2015||31||-||-||-||-||-
+|-
+|2016||32||-||-||4位||-||-
+|-
+|2017||33||-||-||6位||-||-
+|-
+|2018||34||[[ナショナルリーグ|ナ・リーグ]]||-||-||-||-||-
+|-
+|2020||36||rowspan="2"|パ・リーグ||-||-||5位||-||-
+|-
+|2021||37||-||-||-||-||-
+|-
+|2022||38||CPBL||-||-||-||-||-
+|}
+* -は10位未満（防御率は規定投球回到達未満の場合も-と表記）
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:smaller"
+|-style="line-height:1.25em"
+![[年度|年<br /><br />度]]!!style="width:6%"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!![[登板|登<br /><br />板]]!![[先発|先<br /><br />発]]!![[勝利投手|勝<br /><br />利]]!![[敗戦投手|敗<br /><br />戦]]!![[セーブ|セ<br />｜<br />ブ]]!![[打者|打<br /><br />者]]!![[投球回|投<br />球<br />回]]!![[安打|被<br />安<br />打]]!![[本塁打|被<br />本<br />塁<br />打]]!![[四球|与<br />四<br />球]]!![[故意四球|敬<br /><br />遠]]!![[死球|与<br />死<br />球]]!![[三振|奪<br />三<br />振]]!![[暴投|暴<br /><br />投]]!![[ボーク|ボ<br />｜<br />ク]]!![[失点|失<br /><br />点]]!![[自責点|自<br />責<br />点]]!![[防御率|防<br />御<br />率]]
+|-
+|style="text-align:center;"|[[2013 ワールド・ベースボール・クラシック|2013]]
+|rowspan="2" style="text-align:center;"|{{nowrap|[[野球日本代表|日本]]}}
+|3||0||1||0||1||14||3.0||4||0||1||1||0||5||0||0||0||0||0.00
+|-
+|style="text-align:center;"|[[2017 ワールド・ベースボール・クラシック|2017]]
+|5||0||1||0||2||26||6.0||5||0||2||0||0||6||0||0||3||2||3.00
+|}
+
+=== WBSCプレミア12での投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:smaller"
+|-style="line-height:1.25em"
+![[年度|年<br /><br />度]]!!style="width:6%"|[[WBSCプレミア12|代<br /><br />表]]!![[登板|登<br /><br />板]]!![[先発|先<br /><br />発]]!![[勝利投手|勝<br /><br />利]]!![[敗戦投手|敗<br /><br />戦]]!![[セーブ|セ<br />｜<br />ブ]]!![[打者|打<br /><br />者]]!![[投球回|投<br />球<br />回]]!![[安打|被<br />安<br />打]]!![[本塁打|被<br />本<br />塁<br />打]]!![[四球|与<br />四<br />球]]!![[故意四球|敬<br /><br />遠]]!![[死球|与<br />死<br />球]]!![[三振|奪<br />三<br />振]]!![[暴投|暴<br /><br />投]]!![[ボーク|ボ<br />｜<br />ク]]!![[失点|失<br /><br />点]]!![[自責点|自<br />責<br />点]]!![[防御率|防<br />御<br />率]]
+|-
+|style="text-align:center;"|[[2015 WBSCプレミア12|2015]]
+|style="text-align:center;"|{{nowrap|[[野球日本代表|日本]]}}
+|2||0||0||0||0||5||1.1||0||0||1||0||0||1||0||0||0||0||0.00
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2011
+|rowspan="7" style="text-align:center; white-space:nowrap;"|西武
+|55||9||23||1||0||.970
+|-
+|style="text-align:center;"|2012
+|27||7||39||4||0||.920
+|-
+|style="text-align:center;"|2013
+|26||17||44||1||5||.984
+|-
+|style="text-align:center;"|2014
+|26||13||34||0||1||1.000
+|-
+|style="text-align:center;"|2015
+|34||10||36||2||1||.958
+|-
+|style="text-align:center;"|2016
+|50||0||16||0||0||1.000
+|-
+|style="text-align:center;"|2017
+|58||3||17||1||1||.952
+|-
+|style="text-align:center;"|2018
+|style="text-align:center; white-space:nowrap;"|SD
+|27||3||4||0||0||1.000
+|-
+|style="text-align:center;"|2020
+|rowspan="2" style="text-align:center; white-space:nowrap;"|楽天
+|52||4||13||1||1||.944
+|-
+|style="text-align:center;"|2021
+|17||3||1||0||0||1.000
+|-
+|style="text-align:center;"|2022
+|style="text-align:center; white-space:nowrap;"|中信
+|6||0||1||0||0||1.000
+|-
+!colspan="2"|NPB
+|345||66||223||10||9||.967
+|-
+!colspan="2"|MLB
+|27||3||4||0||0||1.000
+|-
+!colspan="2"|CPBL
+|6||0||1||0||0||1.000
+|}
+
+=== 表彰 ===
+; NPB
+* [[最優秀新人 (日本プロ野球)|新人王]]（2011年）
+* [[最優秀新人 (日本プロ野球)|2011ゴールデン・ルーキー賞]]（2011年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：1回（投手部門：2013年3・4月）
+* [[スピードアップ賞]]：3回（パ・リーグ部門：2015年 投手部門：2016年、2017年）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板：2011年4月15日、対[[福岡ソフトバンクホークス]]1回戦（[[福岡ドーム|福岡Yahoo! JAPANドーム]]）、7回1/3を1失点で勝敗つかず
+* 初奪三振：同上、2回裏に[[松田宣浩]]から空振り三振
+* 初完投：2011年4月22日、対[[オリックス・バファローズ]]1回戦（[[大阪ドーム|京セラドーム大阪]]）、8回2失点で敗戦投手
+* 初勝利・初先発勝利・初完投勝利・初完封勝利：2011年5月6日、対[[東北楽天ゴールデンイーグルス]]2回戦（[[宮城球場|日本製紙クリネックススタジアム宮城]]）、9回無失点6奪三振
+* 初セーブ：2011年6月26日、対[[東北楽天ゴールデンイーグルス]]7回戦（[[西武ドーム]]）、9回表に4番手で救援登板・完了、1回無失点
+* 初ホールド：2011年8月6日、対福岡ソフトバンクホークス13回戦（西武ドーム）、10回表に4番手で救援登板、1回無失点
+;; 打撃記録
+* 初打席：2011年5月26日、対[[広島東洋カープ]]2回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、3回表に[[ブライアン・バリントン]]から投ゴロ<ref>{{Cite web|title=一球速報（テキスト速報）|url=https://www.seibulions.jp/gamelive/live/2011052601/|website=埼玉西武ライオンズ|access-date=2026-01-20|language=ja}}</ref>
+; その他の記録
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：4回（{{NPBオールスター|2011年|2013年|2016年|2017年}}）
+* [[開幕投手]]：1回（2015年）
+==== MLB ====
+; 初記録
+;; 投手記録
+* 初登板：2018年3月30日、対[[ミルウォーキー・ブルワーズ]]2回戦（[[ペトコ・パーク]]）、5回表二死に2番手で救援登板、1回1/3無失点
+* 初奪三振：2018年4月3日、対[[コロラド・ロッキーズ]]2回戦（ペトコ・パーク）、9回表に[[カルロス・ゴンザレス (野球)|カルロス・ゴンザレス]]から空振り三振
+* 初ホールド：2018年4月10日、対[[コロラド・ロッキーズ]]6回戦（[[クアーズ・フィールド]]）、7回裏に2番手で救援登板、1回無失点
+;; 打撃記録
+* 初打席：2018年7月7日、対[[アリゾナ・ダイヤモンドバックス]]6回戦（[[チェイス・フィールド]]）、4回表に[[ロビー・レイ]]から空振り三振<ref>{{Cite web|title=Kazuhisa Makita Stats, Age, Position, Height, Weight, Fantasy & News|url=https://www.mlb.com/player/kazuhisa-makita-628318|website=MLB.com|access-date=2026-01-20|language=en}}</ref>
+==== NPB / MLB通算 ====
+* 1000投球回：2020年10月22日、対オリックス・バファローズ21回戦（楽天生命パーク）、9回表一死目に[[スティーブン・モヤ]]から三ゴロで達成（NPB：965、MLB：35）
+==== CPBL ====
+; 初記録
+* 初登板：2022年7月12日、対[[富邦ガーディアンズ]]14回戦（[[新荘体育場野球場]]）、7回裏に3番手で救援登板、1回1失点<ref>{{Cite web ja |url=https://full-count.jp/2022/07/13/post1249473/ |title=牧田和久が台湾プロ野球デビュー！　中信兄弟で初マウンド、1回2安打1失点 |website=Full-Count |date=2022-07-13 |accessdate=2022-07-13}}</ref>
+* 初奪三振：2022年7月17日、対富邦ガーディアンズ15回戦（新荘体育場野球場）、7回裏に[[王詩聰]]から見逃し三振
+
+=== 背番号 ===
+* '''35'''（2011年 - 2017年、2022年）
+* '''53'''（2018年）
+* '''22'''（2020年 - 2021年）
+* '''97'''（2024年 - 2025年）
+* '''013'''（2026年 - ）
+
+=== 登場曲===
+* 「SPEED TK RE-MIX」[[小室哲哉|TETSUYA "TK" KOMURO]]（2011年 ‐ 2015年）
+* 「International Love feat. [[Chris Brown]]」[[ピットブル_(ラッパー)|PitBull]]（2016年 - 2017年）
+* 「Firestone」[[Kygo]]（2020年 - ）
+
+=== 代表歴 ===
+* [[2013 ワールド・ベースボール・クラシック 日本代表]]
+* [[2015 WBSCプレミア12 日本代表]]
+* [[2017 ワールド・ベースボール・クラシック 日本代表]]
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[静岡県出身の人物一覧]]
+* [[平成国際大学の人物一覧]]
+* [[埼玉西武ライオンズの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 M]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[東北楽天ゴールデンイーグルスの選手一覧]]
+
+== 外部リンク ==
+{{Anchors|MLBstats}}
+{{MLBstats|mlb=628318|espn=39849|br=m/makitka01|fangraphs=19757|cube=Kazuhisa-Makita|brm=makita000kaz}}
+* [https://www.milb.com/player/kazuhisa-makita-628318 Kazuhisa Makita Stats] MiLB.com {{en icon}}
+{{BASEBALLstats|cpbl=0000006837}}
+{{NPB|41445133}}
+* [https://www.softbankhawks.co.jp/team/player/detail/2024_00001495.html 97 牧田 和久 選手名鑑2024] - 福岡ソフトバンクホークス オフィシャルサイト
+* [https://sp.baseball.findfriends.jp/player/19840016/ 選手情報] - 週刊ベースボールONLINE
+* [{{吉本プロフィール|6463|スポーツ}} 牧田 和久 プロフィール] - 吉本興業株式会社
+* {{Ameba ブログ|makita-kazuhisa|牧田和久オフィシャルブログ}}
+* {{Instagram|k.makita_53|牧田 和久 Kazuhisa Makita}}
+
+{{福岡ソフトバンクホークスの選手・スタッフ}}
+{{Navboxes|title=業績
+|list1=
+{{パシフィック・リーグ新人王}}
+{{埼玉西武ライオンズ開幕投手|埼玉西武ライオンズ}}
+}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表|titlestyle =background:#003; color:#fff
+|list1=
+{{2004年日米大学野球選手権大会日本代表}}
+{{2013 ワールド・ベースボール・クラシック 日本代表}}
+{{2015 WBSCプレミア12日本代表}}
+{{2017 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{埼玉西武ライオンズ2010年ドラフト指名選手}}
+
+{{リダイレクトの所属カテゴリ
+|redirect1= 困った時の牧田
+|1-1=人物の愛称
+}}
+
+{{デフォルトソート:まきた かすひさ}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:在台外国人の野球選手]]
+[[Category:平成国際大学硬式野球部の選手]]
+[[Category:日本通運硬式野球部の選手]]
+[[Category:埼玉西武ライオンズ及びその前身球団の選手]]
+[[Category:サンディエゴ・パドレスの選手]]
+[[Category:東北楽天ゴールデンイーグルスの選手]]
+[[Category:中信兄弟及びその前身球団の選手]]
+[[Category:福岡ソフトバンクホークス関連人物]]
+[[Category:パシフィック・リーグ最優秀新人 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:野球日本代表選手]]
+[[Category:日米大学野球選手権大会日本代表選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2017 ワールド・ベースボール・クラシック選手]]
+[[Category:2013 ワールド・ベースボール・クラシック選手]]
+[[Category:日本の野球指導者]]
+[[Category:吉本興業の人物]]
+[[Category:在台日本人]]
+[[Category:静清高等学校出身の人物]]
+[[Category:静岡県出身のスポーツ選手]]
+[[Category:焼津市出身の人物]]
+[[Category:1984年生]]
+[[Category:存命人物]]

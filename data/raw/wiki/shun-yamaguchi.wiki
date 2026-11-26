@@ -1,0 +1,420 @@
+{{半保護}}
+{{Infobox baseball player
+| 選手名 = 山口 俊
+| 所属球団 = 
+| 背番号 = 
+| 画像 = Shun_Yamaguchi_of_the_Toronto_Blue_Jays.jpg
+| 画像説明 = トロント・ブルージェイズ時代<br />（2020年）
+| 国籍 = {{JPN}}
+| 出身地 = [[大分県]][[中津市]]
+| 生年月日 = {{生年月日と年齢|1987|7|11}}
+| 没年月日 = 
+| 身長 = 187
+| 体重 = 98
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2005}}
+| ドラフト順位 = 高校生ドラフト1巡目
+| 初出場 = NPB / 2006年6月29日<br />MLB / 2020年7月26日
+| 最終出場 = MLB / 2020年9月28日<br />NPB / 2022年4月8日
+| 年俸 = 
+| 経歴 = 
+* [[柳ヶ浦高等学校]]
+* [[横浜DeNAベイスターズ|横浜ベイスターズ<br />横浜DeNAベイスターズ]] (2006 - 2016)
+* [[読売ジャイアンツ]] (2017 - 2019)
+* [[トロント・ブルージェイズ]] (2020)
+* 読売ジャイアンツ (2021 - 2022)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| プレミア12 = [[2019 WBSCプレミア12|2019年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalGold|[[2019 WBSCプレミア12|2019]]|}}
+{{MedalBottom}}
+'''山口 俊'''（やまぐち しゅん、[[1987年]][[7月11日]] - ）は、[[大分県]][[中津市]]出身の元[[プロ野球選手]]（[[投手]]、右投右打）。
+
+現役時代は{{by|2006年}}から{{by|2022年}}までの17年間にわたり、[[日本野球機構|NPB]]の[[横浜DeNAベイスターズ]]や[[読売ジャイアンツ]]（巨人）、[[メジャーリーグベースボール|MLB]]の[[トロント・ブルージェイズ]]でプレーし、[[先発投手|先発]]・[[救援投手|救援]]の双方で活躍した。巨人時代の{{by|2019年}}には[[セントラル・リーグ]]の[[最多勝利 (日本プロ野球)|最多勝利]]、[[最多奪三振 (日本プロ野球)|最多奪三振]]、[[勝率第一位投手|最高勝率]]を獲得してチームのセ・リーグ優勝に貢献、投手部門で[[ベストナイン (日本プロ野球)|ベストナイン]]に選出されている。NPB/MLB通算成績は460[[登板]]、68[[勝利投手|勝]]70[[敗戦投手|敗]]112[[セーブ]]、1166[[三振|奪三振]]、[[防御率]]3.46<ref>[https://sp.baseball.findfriends.jp/player/19870051/ 山口俊 | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。また{{by|2018年}}にはNPBのレギュラーシーズンにおける[[平成]]最後の[[ノーヒットノーラン]]を達成した<ref name="nikkansports20180728">{{Cite web ja |url=https://www.nikkansports.com/baseball/column/bankisha/news/201807280000117.html |title=巨人山口俊ノーノー、100Ｓ後達成は史上初の快挙 |website=日刊スポーツ |date=2018-07-28 |accessdate=2018-07-28}}</ref>。
+
+父は[[大相撲]]の元[[幕内]][[相撲|力士]]・[[谷嵐久]]<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/special/2010npb/baystars5/KFullNormal20101020055.html |title=横浜・山口の父、元幕内力士の久さん死去 |website=Sponichi Annex |date=2010-10-20 |accessdate=2016-11-09 |archiveurl=https://web.archive.org/web/20161109152815/http://www.sponichi.co.jp/baseball/special/2010npb/baystars5/KFullNormal20101020055.html |archivedate=2016-11-09}}</ref>。[[愛称]]は「'''どすこい'''」。
+
+== 経歴 ==
+=== プロ入り前 ===
+[[柳ヶ浦高等学校]]1年時の{{by|2003年}}に[[第85回全国高等学校野球選手権大会]]へ出場したが、初戦で[[常総学院中学校・高等学校|常総学院高等学校]]に敗れた。
+
+2年時の{{by|2004年}}は秋季九州大会、[[第35回明治神宮野球大会]]で優勝。
+
+3年時の{{by|2005年}}の[[第77回選抜高等学校野球大会]]に出場し、初戦の[[天理高等学校]]戦では、初回に最速151km/hを計測（[[日本放送協会|NHK]]の中継での表示は148km/h）したが、チームは敗退している<ref>{{Cite web ja |url=https://blueskyboy.seesaa.net/article/6965862.html |title=第77回 春の選抜 2日目・第3試合 天理4-0柳ヶ浦 |website=青い空を白いボールが翔けていった… |date=2005-09-15 |accessdate=2021-09-22}}</ref>。同年夏の[[第87回全国高等学校野球選手権大会|第87回全国高等学校野球選手権]][[全国高等学校野球選手権大分大会|大分大会]]では、準決勝の試合中に肘を痛めてしまい、緊急降板。チームも延長11回まで戦った末に敗れた。
+
+同年の[[2005年度新人選手選択会議 (日本プロ野球)|プロ野球高校生ドラフト会議]]にて[[横浜DeNAベイスターズ|横浜ベイスターズ]]から1巡目指名を受け、契約金9000万円、年俸870万円（金額は推定）という条件で入団した。背番号は'''11'''。
+
+=== 横浜・DeNA時代 ===
+[[File:YB-Syun-Yamaguchi.jpg|thumb|2009年4月30日、阪神甲子園球場にて]]
+'''{{by|2006年}}'''は6月23日に一軍へ初昇格すると、同月29日の対[[読売ジャイアンツ]]戦（[[横浜スタジアム]]）で両親も観戦する中、[[公式戦]]初登板初先発。5回表二死まで走者を1人も出さず、6回を投げて被安打2、四死球0、1失点という内容で勝利投手となった。最終的に、5試合に先発し、1勝2敗、防御率6.43という成績でシーズンを終えた。
+
+'''{{by|2007年}}'''は4試合に先発し、0勝3敗、防御率6.30でシーズンを終えた。
+
+'''{{by|2008年}}'''は[[救援投手|救援]]として16試合に登板し、防御率は0.76を記録した。
+
+'''{{by|2009年}}'''は開幕から[[セットアッパー]]として一軍に定着。リリーフで10試合に登板した4月には、投球イニング14回ながら14奪三振、[[防御率]]0.64、2勝5[[ホールド]]を記録した末に、[[セントラル・リーグ]]の[[月間MVP (日本プロ野球)|月間MVP]]を初めて受賞した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/05/09/kiji/K20090509Z00002260.html |title=横浜　山口、中継ぎでは8年ぶりの受賞 |website=スポニチ Sponichi Annex |publisher=スポーツニッポン |date=2009-05-09 |accessdate=2013-08-01}}</ref>。シーズン途中からは[[抑え投手|抑え]]へ転向。通算では、51試合の登板で、5勝4敗18セーブ、防御率3.27という成績を残した。
+
+'''{{by|2010年}}'''は球団が抑え候補として[[クリス・ブーチェック]]を獲得したことから、春季キャンプでは、先発投手への再転向を視野に調整していた。しかし、ブーチェックが[[オープン戦]]で不振だったことから、公式戦の開幕直前で抑えに復帰。セントラル・リーグの監督推薦選手として初めて出場した[[2010年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では、「2試合を通じて最も印象的な活躍を見せた選手」として[[マツダ・プレマシー]]賞を受賞した。後半戦で本来の調子を取り戻すと、自身初の30セーブを記録した。
+
+'''{{by|2011年}}'''は2年連続で[[2011年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に出場。2年連続で30セーブを挙げた。シーズン最終戦となった同年10月22日の対巨人戦（[[東京ドーム]]）で[[長野久義]]に日本プロ野球史上8人目の代打逆転サヨナラ[[満塁本塁打]]を打たれた。球団は同年12月に親会社の変更で『横浜DeNAベイスターズ』へ改称されたため、山口は「'''横浜ベイスターズ最後の敗戦投手'''」となった。山口は現役引退後の2023年7月に[[上原浩治]]の公式[[YouTube]]チャンネルへ出演した際、2011年オフに球団から許可を得て[[ポスティングシステム]]による[[日本人選手のメジャーリーグ挑戦|メジャーリーグベースボール（MLB）への挑戦]]を予定していたが、球団体制変更で立ち消えとなったことを明かしている<ref>[https://www.youtube.com/watch?v=lS8gHmv7sfE 【給料公開】減額査定でフロントと大喧嘩！出てきただけでファンがブーイング… 横浜暗黒時代の山口俊さんがやさぐれすぎだった【中畑監督の表の顔と裏の顔】【②/３】] 上原浩治の雑談魂 2023/07/6 (2023年8月2日閲覧)</ref>。
+
+'''{{by|2012年}}'''は開幕前から金髪にしていたが、シーズンに入ると打ち込まれるケースが目立ち、反省の意味をこめて丸刈りにした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120412-932664.html |title=DeNA山口「更生」金髪→丸刈り |website=日刊スポーツ |date=2012-04-12 |accessdate=2021-06-28}}</ref>。9月4日の対[[東京ヤクルトスワローズ]]戦（横浜）で、[[日本野球機構|NPB]]史上25人目の通算100セーブを達成。25歳と53日での達成は当時史上最年少であった{{Efn2|それまでの最年少記録は[[赤堀元之]]の26歳と55日。{{by|2018年}}に[[松井裕樹]]が22歳10か月で達成し、更新した<ref>{{Cite web ja |url=https://full-count.jp/2018/09/16/post205410/ |title=楽天・松井裕が史上最年少で100セーブ達成　22歳10か月、史上31人目 |website=Full-Count |date=2018-09-13 |accessdate=2023-03-29}}</ref>。}}。防御率も抑え定着後では最も良い1.74を記録したが、同点や敗戦処理での登板機会が多かった影響で、セーブ数は前年から減少した。オフに開催された「[[侍ジャパンマッチ2012「日本代表 VS キューバ代表」]]」の[[野球日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://npb.jp/japan/2012fal/roster_japan.html |title=侍ジャパンマッチ2012 日本代表メンバー |website=NPB.jp 日本野球機構 |date=2012-11-16 |accessdate=2015-04-14}}</ref>。抑えとして全2試合でセーブを記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20121118-1048793.html |title=山口2試合連続S「結果出た」／強化試合 |website=スポーツニッポン |date=2012-11-18 |accessdate=2013-01-05}}</ref>。12月13日の契約交渉では、早ければ翌シーズンの終了後にポスティングシステムによるメジャーリーグベースボール (MLB) への移籍を目指す意向を球団側に伝えた<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2013/01/05/kiji/K20130105004913310.html |title=DeNA山口 ポスティングで13年オフ米移籍目指す |website=スポーツニッポン |date=2013-01-05 |accessdate=2013-01-05 |archiveurl=https://web.archive.org/web/20130106183633/http://www.sponichi.co.jp/baseball/news/2013/01/05/kiji/K20130105004913310.html |archivedate=2013-01-06}}</ref>。
+
+[[File:20130317 Shun Yamaguchi, pitcher of the Yokohama DeNA BayStars, at Yokohama Stadium.JPG|thumb|DeNA時代（2013年3月17日、横浜スタジアム）]]
+'''{{by|2013年}}'''は、5月の時点で4勝を記録。44試合に登板したが、救援失敗を繰り返したため、3回の二軍への降格を経験した。[[ホルヘ・ソーサ]]が抑えに定着したシーズン途中に1勝を上乗せしたが、全体では7セーブ、防御率5.40と低迷した。
+
+'''{{by|2014年}}'''は開幕からソーサにつなぐセットアッパーを任されたが、5月終了時点の防御率が7.62に達したため、再び先発へ転向すべく二軍で調整<ref name="nikkansports20140602">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140602-1310999.html |title=DeNA山口、先発再転向で8年ぶり白星 |website=日刊スポーツ |author=細江純平 |date=2014-06-02 |accessdate=2021-06-25}}</ref>。6月1日の対[[千葉ロッテマリーンズ]]戦（[[千葉マリンスタジアム|QVCマリンフィールド]]）で、2007年9月19日の対[[広島東洋カープ]]戦以来7年ぶりの先発登板を果たすと、6回2被安打無失点の好投でシーズン初勝利を挙げた<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2014/06/01/kiji/K20140601008280200.html |title=先発マウンドで山口汚名返上「ここ2年間ふがいないピッチングで…」 |website=スポーツニッポン |date=2014-06-01 |accessdate=2021-06-28 |archiveurl=https://web.archive.org/web/20140602195032/http://www.sponichi.co.jp/baseball/news/2014/06/01/kiji/K20140601008280200.html |archivedate=2014-06-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/06/01/kiji/K20140601008280090.html |title=山口7年ぶり先発で6回零封DeNA3連勝　ロッテは3連敗 |website=スポーツニッポン |date=2014-06-01 |accessdate=2021-06-25}}</ref>。公式戦での先発登板で勝利投手になったのは、2006年の一軍デビュー戦以来8年ぶりであった{{R|nikkansports20140602}}。この月には先発登板4試合で3勝1敗、防御率0.99という好成績を残し、自身2度目の月間MVPに選ばれた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20140708-1330860.html |title=DeNA山口が月間MVP「うれしい」 |website=日刊スポーツ |date=2014-07-08 |accessdate=2021-06-25}}</ref>。7月1日の対[[中日ドラゴンズ]]戦（[[石川県立野球場]]）では、3回表の第1打席で初本塁打を記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/07/01/kiji/K20140701008485080.html |title=山口　プロ初本塁打も6失点で黒星「粘れなかった」 |website=スポーツニッポン |date=2014-07-01 |accessdate=2021-06-25}}</ref>。9月には、3日の対[[阪神タイガース]]戦（[[阪神甲子園球場]]）に11奪三振の力投で一軍初の完投勝利を果たす<ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/20140903/den14090321250005-n1.html |title=DeNA・山口がプロ初完投勝利！「連敗したらずるずる行くと… |website=サンケイスポーツ |date=2014-09-03 |accessdate=2021-06-28 |archiveurl=https://web.archive.org/web/20140906063746/https://www.sanspo.com/baseball/news/20140903/den14090321250005-n1.html |archivedate=2014-09-06}}</ref>と、さらに9月10日の対[[東京ヤクルトスワローズ]]戦（横浜）では4安打無四球でプロ初完封勝利を挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/09/10/kiji/K20140910008907790.html |title=ＤｅＮＡ　２試合連続完封勝ち！山口　プロ９年目初のシャットアウト |website=スポーツニッポン |date=2014-09-10 |accessdate=2021-06-25}}</ref>。9月は2完封を含む3完投でリーグトップタイの3勝を挙げ、自身3度目の月間MVPに選ばれた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20141007-1378679.html |title=山口、ロサリオ、金子、銀次が月間MVP |website=日刊スポーツ |date=2014-10-07 |accessdate=2021-06-25}}</ref>。シーズン全体では、月間MVPを2度獲得したほか、リーグ最多の3完投を記録。8勝5敗3[[ホールド]]、防御率2.90という好成績を残したことから、12月11日の契約交渉後の記者会見では、翌{{by|2015年}}も先発投手に専念することを明かした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20141211-1407764.html |title=DeNA山口800万増「沢村賞目指す」 |website=日刊スポーツ |date=2014-12-11 |accessdate=2021-06-25}}</ref>。
+
+'''{{by|2015年}}'''は、4月25日の対中日戦（横浜）でチームのシーズン初完投勝利を挙げるなど、先発投手として自身3連勝を記録。ただし、同年は試合途中の6回に失点を重ねる傾向が見られた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1467133.html |title=DeNA山口完投3勝目、嶺井リードに感謝 |website=日刊スポーツ |date=2015-04-25 |accessdate=2015-02-20}}</ref>ほか、好調な打線の援護にも恵まれていた。5月中旬から不調に転じると、7月4日の対阪神戦でシーズン初黒星。7月11日の対[[東京ヤクルトスワローズ]]戦でシーズン3敗目を喫してからは、一軍と二軍を何度も往復した。結局3勝を挙げただけで、7月以降に6連敗を記録。防御率も4.49にとどまった。
+
+'''{{by|2016年}}'''は[[下園辰哉]]に代わり、球団の[[主将#選手会長|選手会長]]に就任。球団の仕事始めであった1月4日には、かつてのチームメイトでもあった新任の[[アレックス・ラミレス]]監督から、公式戦の開幕投手に初めて指名されたが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1589035.html |title=DeNA山口にラミレス監督直電　開幕指名伝える |website=日刊スポーツ |date=2016-01-07 |accessdate=2021-06-25}}</ref>、オープン戦期間中に調整の目的で登板したロッテとのイースタン・リーグ公式戦（3月12日）で、一塁へのベースカバーへ入った際に右足首を[[捻挫]]。この事態を受けて、首脳陣は開幕投手を[[井納翔一]]へ急遽変更した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/03/20/kiji/K20160320012243960.html |title=DeNA山口　開幕回避濃厚　代役候補は井納か久保康 |website=スポーツニッポン |date=2016-03-20 |accessdate=2021-06-25}}</ref>。4月9日の対ヤクルト戦（横浜）でシーズン初登板・初先発を果たすと、自身2年ぶりの本塁打を放つ活躍も見せ、シーズン初勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1629227.html |title=DeNA山口やっと開幕　今季初登板で1号&1勝 |website=日刊スポーツ |date=2016-04-09 |accessdate=2021-06-25}}</ref>。セ・パ交流戦の期間中には、セ・リーグ球団の投手で初めて2試合連続完封勝利を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1662366.html |title=DeNA山口セ初の交流戦連続完封　単独2位浮上 |website=日刊スポーツ |author=為田聡史 |date=2016-06-13 |accessdate=2021-06-25}}</ref>。7月上旬の時点で両リーグ単独トップの3完封勝利を記録する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1673822.html |title=DeNA山口3度目完封、両リーグ単独トップ |website=日刊スポーツ |date=2016-07-05 |accessdate=2021-06-25}}</ref>ほどの好調を背景に、[[2016年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では、セ・リーグの監督推薦選手として第2戦（7月16日・横浜）での先発が内定していた<ref name="refuse">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1676918.html |title=DeNA山口が球宴辞退、井納が補充選手に |website=日刊スポーツ |date=2016-07-11 |accessdate=2021-06-25}}</ref>。しかし、7月9日の投球練習中に左足首を捻挫し、その後の診察で左{{読み仮名|前距腓靱帯|ぜんきょひじんたい}}および{{読み仮名|脛腓靱帯|しょうひじんたい}}の損傷が判明した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1675984.html |title=DeNA山口練習中に足首負傷　球宴にも影響か練習中に足首負傷　球宴にも影響か |website=日刊スポーツ |date=2016-07-09 |accessdate=2021-06-25}}</ref>ため、オールスターゲームへの出場を辞退するとともに、井納が代替選手として出場することになった。山口と共に監督推薦選手へ選ばれていたチームメイトの[[石田健大]]が、第2戦の先発を務めた{{R|refuse}}。8月3日に一軍へ復帰してからも、右のエースとして好調を維持。9月3日の対阪神戦（甲子園）で自身初のシーズン10勝に到達する<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2016/09/03/0009453737.shtml |title=DeNA山口、初の2桁勝利に「先発として憧れだった」 |website=デイリースポーツ |date=2016-09-03 |accessdate=2021-06-25}}</ref>など、チーム史上初の[[クライマックスシリーズ]]進出に大きく貢献した。レギュラーシーズン全体では、[[規定投球回]]には到達できず19試合の登板にとどまりながらも、11勝5敗、防御率2.86を記録。完投試合数（5）と完封試合数（3）はリーグトップであったが、先発で登板した9月10日の対中日戦（ナゴヤドーム）後に右肩痛を発症したため、レギュラーシーズンの残り試合や[[ポストシーズン]]での登板機会はなかった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1717416.html |title=DeNA山口、CS第1ステージは登板回避へ |website=日刊スポーツ |date=2016-09-30 |accessdate=2021-06-25}}</ref>。
+
+; FA宣言
+2016年のレギュラーシーズン中に[[フリーエージェント (日本プロ野球)|国内FA権]]を取得<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/10/15/kiji/K20161015013546460.html |title=DeNA山口、FA権行使も…残留か他球団か、揺れるエース右腕 |website=スポーツニッポン |date=2016-10-16 |accessdate=2021-06-26}}</ref>。ポストシーズン終了後の11月8日には、「選手としてせっかく取れた権利なので、『プロ野球選手としての評価を聞きたい』という気持ちが強くなった」という理由で、権利を行使する意向を涙ながらに表明した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1735344.html |title=DeNA山口が涙のFA表明 |website=日刊スポーツ |date=2016-11-08 |accessdate=2021-06-26}}</ref>。
+
+11月10日付でNPBからフリーエージェント宣言選手として公示される<ref>{{Cite web ja |url=https://npb.jp/announcement/2016/fa_filed.html |title=2016年度フリーエージェント宣言選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2021-06-26}}</ref>と、11日には、巨人が3年契約を条件に山口への入団交渉を開始<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/11/11/kiji/K20161111013706120.html |title=DeNA山口 巨人と初交渉「先発で評価してくれた」 |website=スポーツニッポン |date=2016-11-11 |accessdate=2021-06-26}}</ref>。同年にナゴヤドームでの主催公式戦で山口に2戦全敗を喫した中日も、契約期間5年規模・年俸総額10億円以上という条件で交渉に入った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1745164.html |title=中日5年総額10億円超提示へ、FA山口獲り本気 |website=日刊スポーツ |date=2016-11-30 |accessdate=2021-06-26}}</ref>。FA宣言選手の残留を認めているDeNAでも、契約期間3年・年俸総額5億円以上という条件で残留交渉を続けていたが、自分の評価が低く、自分と球団の互いの思いに温度差のような違いを感じたということで<ref name="fullcount">{{Cite web|和書|url=https://full-count.jp/2024/05/28/post1561697/|title=巨人とFA交渉も「断るつもりだった」　中日に傾いた山口俊の心を射止めた“覚悟の封筒”|work=Full-Count|publisher=[[Creative2|株式会社Creative2]]|date=2024-05-28|accessdate=2025-04-13}}</ref>、同月29日の交渉中に山口が他球団へ移籍する意向を表明<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/11/29/kiji/K20161129013814630.html |title=DeNA山口 他球団移籍伝える　高田GM「うちは無理」 |website=スポーツニッポン |date=2016-11-29 |accessdate=2021-06-26}}</ref>。この2球団と合わせて5、6球団から興味を示されたが、巨人か中日に行くと決め、これ以外の球団とは交渉の席にも着かなかったという<ref name="fullcount"/>。
+
+一時は中日移籍を決め、当時の巨人の[[ゼネラルマネージャー]]の[[堤辰佳]]とは、断りを入れるつもりで礼儀として直接会ったが、話を始める前に「お前を獲れなかったら俺は（GMを）辞める。その覚悟で来ている」と[[辞表]]の入った封筒を目の前に置かれたことで、その熱意を受け入れて感激したことで一転してその場で巨人移籍の意志を伝えたという<ref name="fullcount"/><ref>{{Cite web ja |url=https://www.sponichi.co.jp/entertainment/news/2026/05/09/articles/20260509s00041000278000c.html |title=山口俊氏が衝撃告白！　巨人へのFA移籍の裏で、実は決まっていた球団があった、スタジオ騒然 |website=スポーツニッポン |date=2026-05-09 |accessdate=2026-05-10}}</ref>。12月1日には、巨人が山口から入団の意向を伝えられたことを公表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1745847.html |title=DeNA山口俊が巨人へFA移籍の意向伝える |website=日刊スポーツ |date=2016-11-29 |accessdate=2016-12-01}}</ref>。
+
+山口は2016年に、推定年俸8000万円という条件でDeNAと契約していた。FA権の行使に関する[[日本野球機構|NPB]]の規定では、この年俸がBランク（同年にDeNAへ在籍していた日本人選手の上位4位以下10位以内）に該当するため、巨人にはDeNAに対する人的（または金銭）補償の義務が生じる<ref>{{Cite web ja |url=http://www.hochi.co.jp/giants/20161205-OHT1T50076.html |title=【巨人】山口俊&森福に続き陽も!FAで獲得できる選手数は? |website=スポーツ報知 |date=2016-12-05 |accessdate=2021-06-28 |archiveurl=https://web.archive.org/web/20161206122141/http://www.hochi.co.jp/giants/20161205-OHT1T50076.html |archivedate=2016-12-06}}</ref>。このため、巨人は12月12日までに、DeNAが人的補償措置で獲得できる選手の名簿を同球団へ提出<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1751356.html |title=DeNA、巨人プロテクト28人以外の名簿受け取る |website=日刊スポーツ |date=2016-12-13 |accessdate=2021-06-26}}</ref>。2017年1月5日に人的補償選手として[[平良拳太郎]]をDeNAが獲得した<ref>{{Cite web ja |url=https://www.baystars.co.jp/news/2017/01/0105_01.php |title=平良拳太郎選手 獲得のお知らせ |website=横浜DeNAベイスターズ |date=2017-01-05 |accessdate=2017-01-05}}</ref>。
+
+=== 巨人時代 ===
+[[画像:Shun Yamaguchi 19009c.jpg|thumb|right|巨人時代（2019年 [[東京ドーム]]）]]
+2016年12月5日に、巨人が山口の入団を正式に発表し、ソフトバンクからFA権の行使で移籍した[[森福允彦]]と共に入団記者会見へ臨んだ。背番号は'''42'''。年俸については、入団当初の推定で8000万円とされていた。しかし、NPBのFA規約第7条による「特別な事情の申請」が[[コミッショナー]]に認められていたことが後に判明したため、実際には2億5000万円程度と見られている<ref>{{Cite web ja |url=https://www.sanspo.com/article/20170819-HROL2UZWZNNSHNRWYJY6HFZUJA/3/ |title=巨人・山口俊、罰金1億円超…今季出場停止「今後、酒は自粛。」 |website=SANSPO.COM |date=2017-08-19 |accessdate=2018-06-07}}</ref>。
+
+'''{{by|2017年}}'''は前年から続く右肩痛の影響で、春季キャンプを三軍でスタート。開幕に出遅れたものの6月14日の対[[福岡ソフトバンクホークス]]戦（[[東京ドーム]]）で、先発投手として移籍後初登板を果たした。この試合で6回表終了まで無安打無失点に抑えると、山口の後を受けて登板した[[スコット・マシソン]]と[[アルキメデス・カミネーロ|アルキメデス・カミネロ]]もソフトバンク打線を無安打に抑えたため、セ・リーグ史上初の継投による[[ノーヒットノーラン]]で移籍後初勝利を挙げた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20170615-HY6Q2GP6WVPO5MGXZTWXZJ3XMQ/2/ |title=や～っと巨人デビュー！山口俊、マシソン＆カミネロとセ初のノーヒッ投リレー |website=サンケイスポーツ |date=2017-06-14 |accessdate=2017-06-18}}</ref>。一方で移籍後3試合目となった7月2日の古巣DeNA戦では4回6失点という内容で初黒星を喫する<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1849134.html |title=巨人山口俊６失点で初黒星 古巣ＤｅＮＡに返り討ち |website=日刊スポーツ |date=2017-07-02 |access-date=2023-01-26}}</ref>と、次の登板となった同月9日の阪神戦でも5回6失点と試合を作れず<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/07/10/kiji/20170709s00001173285000c.html |title=巨人・山口俊 ２戦連続６失点 由伸監督「もうちょっと頑張って」 |website=スポニチ Sponichi Annex |date=2017-07-10 |access-date=2023-01-26}}</ref>、防御率は6.43に達した。
+
+30歳の誕生日に当たる7月11日に[[東京都]]内の飲食店で泥酔中に右手の甲を負傷。更に、山口が負傷後に訪れた[[東邦大学医療センター大橋病院]]で、泥酔状態のまま出入口の扉の損壊や男性警備員への暴行に及んだとされる疑いが浮上した。上記の疑いが発覚した7月18日には球団は事態を重く見て、事態の全容が判明するまで山口の登板を見合わせることを決定。先発が予告されていた同日の対中日戦（[[ナゴヤドーム]]）は、中日球団からの承諾を得たうえで[[高木勇人]]を急遽先発させた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1857777.html |title=巨人山口俊が予告先発回避　警備員を負傷させた疑い |website=日刊スポーツ |date=2017-07-18 |accessdate=2017-06-19}}</ref>。8月18日には、上記のトラブルに関して[[傷害罪|傷害]]と[[器物損壊罪|器物損壊]]の疑いで[[書類送検]]に処された。山口は容疑を認めており、記者会見で謝罪を行った<ref>{{Cite web ja |url=http://www3.nhk.or.jp/news/html/20170818/k10011103411000.html |title=巨人 山口俊投手 傷害などの疑いで書類送検 |website=NHK NEWS WEB |publisher=日本放送協会 |date=2017-08-18 |accessdate=2017-08-18 |archiveurl=https://archive.is/20170818081619/http://www3.nhk.or.jp/news/html/20170818/k10011103411000.html |archivedate=2017-08-18}}</ref>。被害者との示談も成立しており、当初被害者が警察署に提出していた[[被害届]]も取り下げられているといい、同月23日に[[東京地検]]は山口を[[起訴猶予処分|不起訴処分]]とした<ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/20170823/gia17082318450005-n1.html |title=巨人・山口俊を不起訴処分　示談成立で起訴猶予か |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2017-08-23 |accessdate=2017-08-24 |archiveurl=https://archive.is/20170824023729/https://www.sanspo.com/baseball/news/20170823/gia17082318450005-n1.html |archivedate=2017-08-24}}</ref>。球団は一連の行為が統一契約書第17条（模範行為）に違反し、プロ野球協約第60条の不品行に該当すると判断。同協約に基づき、8月18日からシーズン終了の11月30日までの出場停止、事件当日の7月11日から出場停止処分が決まるまでの8月17日までは1日につき年俸の300分の1に相当する罰金、出場停止期間中にあたる8月18日から11月30日までも、1日につき年俸の300分の1に相当する減俸を科すことも決まった。罰金と減俸の総額は1億円以上に上るとされている<ref>{{Cite web ja |url=http://www.hochi.co.jp/giants/20170819-OHT1T50035.html |title=【巨人】山口俊、何度も頭下げ謝罪　制裁金は１億円超 |website=スポーツ報知 |date=2017-08-19 |accessdate=2017-08-20 |archiveurl=https://web.archive.org/web/20170818233525/http://www.hochi.co.jp/giants/20170819-OHT1T50035.html |archivedate=2017-08-18}}</ref>。この処分については、甘すぎるとの苦情が球団に寄せられたが<ref>{{Cite web ja |url=https://www.sanspo.com/article/20170820-TYZELJQDIFOZZFGM3C2C22KTSE/ |title=巨人・山口俊の処分甘いと球団に苦情…老川オーナー「慎重に検討した結果」 |website=サンケイスポーツ |date=2017-08-20 |accessdate=2021-06-04}}</ref>、日本プロ野球選手会からは交渉時の経緯等から「処分は不当に重い」として、球団に処分の再検討を求めた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20170829-76X2WM3MSFJH5K7JIMTNYIEOEE/ |title=プロ野球選手会、Ｇ山口俊の処分「重すぎる」と抗議…球団側は「妥当」 |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2017-08-29 |accessdate=2017-08-30}}</ref>。その後、2日後の20日に練習を球場で再開し、チームメイトに謝罪した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1875010.html |title=巨人山口俊練習再開「100％変わった自分見せる」 |website=日刊スポーツ |date=2017-08-20 |accessdate=2021-06-04}}</ref>。前述の抗議については「知らなかった」と困惑していた<ref>{{Cite web ja |url=https://www.sanspo.com/article/20170830-AGTSWMQSWJPFZMUJG53NYZWSZA/ |title=選手会の巨人への抗議に当事者は困惑　山口俊「知らなかった」 |website=サンケイスポーツ |publisher=産業経済新聞社 |date=2017-08-30 |accessdate=2017-08-30}}</ref>。オフの契約更改では、契約期間が1年短縮されたものの現状維持でサインした。移籍1年目の成績は1勝1敗だった。
+
+{{wikinews|読売ジャイアンツ山口俊投手ノーヒットノーラン達成}}
+'''{{by|2018年}}'''は、7月27日に史上79人目の[[ノーヒットノーラン]]を達成<ref name="nikkansports20180727">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201807270000835.html |title=巨人山口俊ノーヒットノーラン達成／写真ライブ詳細 |website=日刊スポーツ |date=2018-07-27 |accessdate=2018-07-28}}</ref><ref>{{Cite web ja |url=https://www.asahi.com/articles/ASL7W6QP1L7WUTQP026.html |title=巨人の山口俊がノーヒットノーラン史上７９人目 |website=朝日新聞 |date=2018-07-27 |accessdate=2018-07-28}}</ref><ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXMZO33510050X20C18A7000000/ |title=巨人・山口俊がノーヒットノーラン |website=日本経済新聞 |date=2018-07-27 |accessdate=2018-07-28}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/07/27/kiji/20180727s00001173331000c.html |title=巨人・山口俊ノーヒットノーラン達成史上７９人目、許した走者は四球一人のみ |website=スポーツニッポン |date=2018-07-27 |accessdate=2018-07-28}}</ref>。出塁を許したのは[[大島洋平]]への四球1つのみで、準完全試合としては史上14人目であった。この日の中日の先発は、前回のセ・リーグのノーヒットノーラン達成者である[[山井大介]]（2013年6月達成）であった{{R|nikkansports20180727}}。また、100セーブ以上を記録してからのノーヒットノーラン達成は、史上初の快挙となった{{R|nikkansports20180728}}。さらに、これがレギュラーシーズンにおける平成最後のノーヒットノーランになった。チーム事情で9月以降は抑えに回り、9月23日の阪神戦で5年ぶりとなるセーブを挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2018/09/24/kiji/20180923s00001173364000c.html |title=５戦目ようやく…巨人・山口俊 抑え転向後初Ｓ「自分の完投よりしびれる」 |website=スポニチ Sponichi Annex |date=2018-09-23 |accessdate=2022-04-17}}</ref>。プロ13年目で自身初となる規定投球回に到達し、成績は30登板、154回、6完投、2完封、9勝9敗1セーブ1ホールド、防御率3.68、144奪三振だった（{{要出典範囲|date=2022年4月|リリーフでは9試合1勝1敗1セーブ1ホールド、防御率1.50}}）。
+
+'''{{by|2019年}}'''からは背番号を横浜時代と同じ'''11'''に変更。3・4月は4勝0敗・防御率1.59を記録して月間MVPを受賞したが、5月は未勝利だった。6月29日の対ヤクルト戦（秋田）では、プロ通算1000投球回を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/06/29/kiji/20190629s00001173329000c.html |title=巨人・山口、秋田でプロ通算1000投球回達成 |website=スポーツニッポン |date=2019-06-29 |accessdate=2021-06-26}}</ref>。6月は4勝0敗、防御率0.77の成績で、同年2度目の月間MVPを受賞した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/07/09/kiji/20190709s00001173233000c.html |title=巨人・山口 今期2度目の月間MVP |website=スポーツニッポン |date=2019-07-09 |accessdate=2021-06-26}}</ref>。オールスターには監督推薦で、自身3度目の出場を果たした<ref>{{Cite web ja |url=https://npb.jp/scores/2019/0712/cl-pl-01/ |title=試合速報 |website=NPB.jp 日本野球機構 |date= |accessdate=2021-06-03}}</ref>。7月16日の対ヤクルト戦（神宮）で、勝利投手になり、10勝目を挙げ、巨人移籍後初の2桁勝利した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/07/17/kiji/20190717s00001173018000c.html |title=巨人・18日にもM点灯！山口 10勝一番乗り |website=スポーツニッポン |author=岡村幸治 |date=2019-07-17 |accessdate=2021-06-26}}</ref>。8月1日時点で、11勝2敗、勝率.846、防御率2.55、131奪三振と4部門でリーグトップの成績を残していたが、右肘周囲の筋肉に張りを訴え、登録を抹消された<ref>{{Cite web ja |url=https://hochi.news/articles/20190801-OHT1T50108.html?page=1 |title=【巨人】ピンチ！投手４冠の山口俊が登録抹消「右肘周囲の筋肉の張り」 |website=スポーツ報知 |date=2019-08-01 |accessdate=2019-08-01 |publisher=報知新聞社}}</ref>。その後無事に復帰し、26登板、170回を投げ15勝4敗（勝率.789）、防御率2.91、188奪三振のキャリアハイの成績を残し、自身初のタイトルとなる[[最多勝利 (日本プロ野球)|最多勝利]]、[[最多奪三振 (日本プロ野球)|最多奪三振]]、[[勝率第一位投手|最高勝率]]を獲得し、自身初の[[ベストナイン (日本プロ野球)|ベストナイン]]も受賞した。防御率もリーグ3位で、援護率6.19という数字を残した。さらに自身初となるチームのリーグ優勝に大きく貢献した<ref>{{Cite web ja |url=https://hochi.news/articles/20190928-OHT1T50135.html?page=1 |title=【巨人】山口俊、奪三振のタイトル確定…勝利数、勝率と合わせて3冠目 |website=スポーツ報知 |date=2019-09-28 |accessdate=2019-10-07}}</ref>。ポストシーズンではCSファイナルステージの対阪神戦（東京ドーム）の第1戦目に先発し7回1/3、1失点の好投で勝利投手になった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/10/09/kiji/20191009s00001173429000c.html |title=巨人・山口「勝つしかないと思ってマウンドに上がった」8回途中4安打1失点、126球力投 |website=スポーツニッポン |date=2019-10-09 |accessdate=2021-06-26}}</ref>。自身初の日本シリーズでは対ソフトバンク戦（ヤフオクドーム）の第1戦目に先発し6回3失点の好投するも敗戦投手になり、チームは4連敗し日本シリーズ優勝はならなかった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/10/20/kiji/20191020s00001173057000c.html |title=巨人・山口 “紙一重”　グラシアルに痛恨被弾 |website=スポーツニッポン |date=2019-10-20 |accessdate=2021-06-26}}</ref>。
+
+オフの11月に開催された[[2019 WBSCプレミア12|第2回WBSCプレミア12]]の[[2019 WBSCプレミア12 日本代表|日本代表]]に選出された。同大会ではオープニングラウンドのベネズエラ戦で4回1失点、スーパーラウンドのオーストラリア戦では4回2失点と試合を作り日本代表初となるプレミア12の決勝進出に貢献した。決勝の韓国戦では1回3失点と打ち込まれたがチームが逆転してくれ勝利し自身初の国際大会での優勝を経験した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201911170000020.html |title=侍ジャパンが悲願世界一！／プレミア12ライブ速報 |website=日刊スポーツ |date=2019-11-17 |accessdate=2019-11-17}}</ref>。シーズン終了後にポスティングシステムを利用してMLBへ挑戦することが明らかとなった。これまで巨人軍ではポスティングシステムの利用は認めてこなかったが、山口は球団から認められたことにより巨人軍としては初となるポスティング移籍となった。また、FAで移籍した選手がポスティング移籍するのも史上初である。
+
+=== ブルージェイズ時代 ===
+2019年12月27日に[[トロント・ブルージェイズ]]と2年総額635万ドルで契約を結んだことが発表された<ref>{{Cite web ja |url=https://www.mlb.com/news/blue-jays-shun-yamaguchi-deal |title=Yamaguchi's deal with Blue Jays finalized |website=MLB.com |date= |accessdate=2019-12-28 |language=en}}</ref>。背番号は'''1'''で<ref>{{Cite web ja |url=https://www.mlb.com/news/shun-yamaguchi-introduced-by-blue-jays |title=Yamaguchi 'really honoured' to join Blue Jays |website=MLB.com |date= |accessdate=2020-01-16 |language=en}}</ref>、ポスティング費用として巨人にはブルージェイズから127万ドルが支払われる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201912290000022.html |title=ブルージェイズ山口正式発表 巨人に譲渡金１・４億 |website=日刊スポーツ |date=2019-12-29 |accessdate=2020-01-09}}</ref>。これにより、FAで移籍した選手並びに巨人としてはポスティングシステムを利用してMLB移籍した初の選手となった。
+
+{{by|2020年}}7月26日の[[タンパベイ・レイズ]]戦、1点リードの10回裏にメジャー初登板を果たした。しかし、[[タイブレーク#野球|タイブレーク]]の無死二塁から[[ホセ・マルティネス (外野手)|ホセ・マルティネス]]に四球、続く[[ケビン・キアマイアー]]に逆転サヨナラ2点適時打を打たれ、[[敗戦投手]]となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202007270000060.html |title=山口は黒星デビュー　タイブレークで登板も逆転許す |website=日刊スポーツ |date=2020-07-27 |accessdate=2020-07-27}}</ref>。続く2試合目の登板となった7月29日の[[ワシントン・ナショナルズ]]戦でもタイブレークの10回から登板するも、4失点で再び負け投手となった<ref>{{Cite web ja |url=https://hochi.news/articles/20200730-OHT1T50077.html?page=1 |title=ブルージェイズ・山口俊はまたもタイブレークで登板し４失点…２敗目 |website=スポーツ報知 |date=2020-07-30 |accessdate=2020-08-27}}</ref>。8月に入ってから主にロングリリーフとして起用されると一転して復調し、8月20日の[[フィラデルフィア・フィリーズ]]戦まで5試合に登板し、計7回2/3を1失点で抑えた<ref>{{Cite web ja |url=https://hochi.news/articles/20200821-OHT1T50121.html?page=1 |title=ブルージェイズ・山口俊、自己最長無失点で大逆転呼び込む |website=スポーツ報知 |date=2020-08-22 |accessdate=2020-08-27}}</ref>。8月26日の[[ボストン・レッドソックス]]戦では3回表から登板し、4回1失点の好投をみせ、メジャー初勝利を収めた<ref>{{Cite web ja |url=https://hochi.news/articles/20200827-OHT1T50075.html?page=1 |title=ブルージェイズ・山口俊がメジャー初勝利！　４回１失点の好救援…開幕延期、本拠地使えず、救援転向などを乗り越えつかむ |website=スポーツ報知 |date=2020-08-27 |accessdate=2020-08-27}}</ref>。8月は月間防御率1.54の好成績を残したが、9月15日の対[[ニューヨーク・ヤンキース]]戦で1回1/3を投げ7失点を喫する<ref>{{Cite web ja |url=https://full-count.jp/2020/09/16/post899064/ |title=山口俊、2番手救援で5者連続四死球7失点　初のヤンキースタジアムで大乱調 |website=Full-Count |date=2020-09-16 |accessdate=2020-10-10}}</ref>とそれ以降は乱調に陥り、最終的にすべてリリーフとして17試合に登板し、2勝4敗1ホールド、防御率8.06という成績でMLB1年目を終えた<ref>{{Cite web ja |url=https://full-count.jp/2020/09/28/post914541/ |title=山口俊、いきなり3連打で2回4安打3失点　4敗目＆2戦連続の大乱調でPO不安 |website=Full-Count |date=2020-09-28 |accessdate=2020-10-10}}</ref>{{R|digest20210214}}。
+チームはポストシーズンに出場したが、山口はロースターから漏れた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202009300000004.html |title=山口俊が出場登録選手外　レイズ筒香と対戦かなわず |website=日刊スポーツ |date=2020-09-30 |accessdate=2020-10-10}}</ref>。
+
+{{by|2021年}}は2年契約最終年となったが、キャンプ直前の2月11日に[[DFA (MLB)|DFA]]となり<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/02/blue-jays-dfa-shun-yamaguchi.html |title=Blue Jays Designate Shun Yamaguchi For Assignment |website=MLB Trade Rumors |date= |accessdate=2021-02-11 |language=en |url-status=dead |url-status-date=2021-06-27 |archiveurl=https://web.archive.org/web/20210211140401/https://www.mlbtraderumors.com/2021/02/blue-jays-dfa-shun-yamaguchi.html |archivedate=2021-02-11}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2021/02/11/post1047856/ |title=山口俊、ブルージェイズから事実上の"戦力外"　他球団移籍、マイナー降格も |website=Full-Count |date=2021-02-11 |accessdate=2021-06-13}}</ref>、13日にFAとなった<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/02/blue-jays-release-shun-yamaguchi.html |title=Blue Jays Designate Shun Yamaguchi For Assignment |website=MLB Trade Rumors |date= |accessdate=2021-02-14 |language=en}}</ref><ref name="digest20210214">{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=35026 |title=「ブルージェイズが望んだ結果は全く訪れなかった」“戦力外”の山口俊に現地メディアは辛辣な声 |website=THE DIGEST |date=2021-02-14 |accessdate=2021-06-13}}</ref>。
+
+=== ジャイアンツ傘下時代 ===
+2021年2月20日に[[サンフランシスコ・ジャイアンツ]]とスプリット契約を結んだ<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/02/giants-to-sign-shun-yamaguchi.html |title=Giants Sign Shun Yamaguchi |website=MLB Trade Rumors |date= |accessdate=2021-02-21 |language=en}}</ref>。シーズン開幕は、傘下のAAA級[[サクラメント・リバーキャッツ]]で迎えた。しかし、5試合に登板して0勝3敗、防御率6.17と不振で、6月2日に契約を破棄して日本へ復帰する意向であることを球団に伝え、翌3日に正式にFAとなった<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/06/giants-release-shun-yamaguchi.html |title=Giants Release Shun Yamaguchi |website=MLB Trade Rumors |date= |accessdate=2021-06-03 |language=en}}</ref><ref>{{Cite web ja |url=https://www.sanspo.com/article/20210603-5QOUGCLDNRIPVEXMKXRRSTU6IA/ |title=山口俊が日本球界復帰を表明、ジャイアンツとのマイナー契約破棄 |website=サンケイスポーツ |date=2021-06-03 |accessdate=2021-06-13}}</ref>。自身のインスタグラムでは「日本に帰国することを決断しました」「夢を追ってメジャーに挑戦しましたが、力及ばずシーズン途中での帰国となります」と発信した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202106030000210.html |title=山口俊がインスタグラムで日本復帰を報告「帰国することを決断しました」 |website=日刊スポーツ |date=2021-06-03 |accessdate=2021-06-13}}</ref>。
+
+=== 巨人復帰 ===
+山口が帰国することを決断したことを受け、古巣である読売ジャイアンツが獲得に乗り出し<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2021/06/03/0014382434.shtml |title=巨人 山口俊を調査 先発不足深刻、帰国後交渉へ 今月上旬メジャー昇格なければFA |website=デイリースポーツ |date=2021-06-03 |accessdate=2021-06-10}}</ref>、6月10日に球団から契約合意が正式発表された<ref>{{Cite web ja |url=https://www.giants.jp/news/1742/ |title=山口俊投手との契約合意について |website=読売巨人軍公式サイト |date=2021-06-10 |accessdate=2021-06-10}}</ref>。背番号は'''99'''。2022年までの契約となり、2021年シーズンの推定年俸は3000万円であった<ref>{{Cite web ja |url=https://hochi.news/articles/20210611-OHT1T51103.html?page=1 |title=【巨人】山口俊が入団会見「体の状態は万全。あとは結果で示していければ」 |website=スポーツ報知 |date=2021-06-11 |accessdate=2021-06-13}}</ref>。6月23日のDeNA戦でNPB復帰後初登板・初先発し、5回2/3を5安打1失点で勝利投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106230001010.html |title=巨人山口俊が復帰後初先発初勝利「どすこい右腕」“地方巡業”はお手の物 |website=日刊スポーツ |date=2021-06-23 |accessdate=2021-12-18}}</ref>。7月7日の中日戦で2勝目を挙げたが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107070001407.html |title=どすこい巨人山口俊、横綱相撲2勝目 復帰後３試合いずれも1失点の安定感 |website=日刊スポーツ |date=2021-07-08 |accessdate=2021-12-18}}</ref>、以降は好投しても援護が獲られない試合や突然崩れる試合が多く7連敗でシーズンを終え、最終成績は2勝8敗、防御率3.56であった{{R|nikkansports20211216}}。オフに、3000万円増となる推定年俸6000万円で契約を更改し<ref name="nikkansports20211216">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112160000728.html |title=巨人山口俊3000万円増 背番号99→17へ「槙原さんのイメージ強い」 |website=日刊スポーツ |date=2021-12-16 |accessdate=2021-12-18}}</ref>、翌年から背番号を'''17'''に変更することを発表した{{R|nikkansports20211216}}。
+
+{{by|2022年}}は、5月26日に[[ファイターズ鎌ケ谷スタジアム]]で開催された[[イースタン・リーグ]]、対[[北海道日本ハムファイターズ (ファーム)|北海道日本ハムファイターズ]]戦では[[古川裕大]]に1球目を投じた直後に左膝の痛みを訴えて、そのまま降板した<ref>{{Cite web ja |url=https://hochi.news/articles/20220526-OHT1T51206.html?page=1 |title=【アクシデント】巨人山口俊１球で降板　左膝付近に手を当てマウンド付近に倒れ込む |website=日刊スポーツ |date=2022-05-27 |accessdate=2022-05-27}}</ref><ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/05/26/0015334699.shtml |title=２軍戦で１球交代した巨人山口は病院で検査　桑田チーフコーチ「明日連絡が入ると思う」 |website=デイリースポーツ online |date=2022-05-26 |accessdate=2022-06-07}}</ref>。この年は、左ふくらはぎの肉離れなど怪我が多く、一軍では1試合のみの登板に終わり<ref name="hochi20230329">{{Cite web ja |url=https://hochi.news/articles/20230328-OHT1T51179.html?page=1 |title=【巨人】山口俊、現役引退を決断　３５歳オファーなく･･･息子から「パパみたいなかっこいい野球選手になる」 |website=スポーツ報知 |date=2023-03-29 |accessdate=2023-03-29}}</ref>、シーズン終了後、戦力外通告を受けた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2022/10/25/0015752531.shtml |title=巨人　１９年最多勝の山口俊と八百板卓丸に戦力外通告　戸田懐生は自由契約に　球団正式発表 |website=デイリースポーツ online |date=2022-10-25 |accessdate=2022-10-25}}</ref>。
+同年11月8日に開催された[[12球団合同トライアウト]]には参加せず、オファーを待つ身となった<ref>{{Cite web ja |url=https://full-count.jp/2022/11/08/post1304974/ |title=戦力外の山口俊は「過信していたのでは」　元同僚がエール「がむしゃらにやってみろ」 |website=Full-Count |date=2022-11-08 |accessdate=2022-11-08}}</ref>。[[独立リーグ]]・[[九州アジアリーグ]]に所属する、[[大分B-リングス]]からオファーがあったものの、NPB球団からのオファーはなく、翌{{by|2023年}}3月29日に現役引退を表明し{{R|hochi20230329}}、4月17日に自身のインスタグラムで報告した<ref>{{Cite web ja |url=https://full-count.jp/2023/04/17/post1322682/ |title=元巨人・山口俊が引退を発表　NPBで現役続行希望も「野球人生に幕をおろす事に」 |website=Full-Count |date=2023-04-17 |accessdate=2023-04-17}}</ref>。
+
+=== 現役引退後 ===
+現役引退を正式に発表する前の2022年12月3日に妻の[[高木加織]]と共に東京・[[六本木]]でちゃんこ屋「TANIARASHI」を開業<ref>{{Cite web ja |url=https://www.news-postseven.com/archives/20221228_1827525.html?DETAIL |title=巨人退団の山口俊、美人妻と六本木にちゃんこ屋オープンで「現役続行はどうなるの？」 |website=NEWSポストセブン |date=2022-12-28 |accessdate=2023-04-30}}</ref>。
+
+== 選手としての特徴 ==
+[[File:20120320 Shun Yamaguchi, pitcher of the Yokohama DeNA BayStars,at Yokohama Stadium.JPG|thumb|投球フォーム<br />（2012年3月20日、横浜スタジアム）]]
+{| class="wikitable floatleft" style="text-align:center; font-size:small;"
+|+ 2019年の投球データ{{Efn2|26先発・170.0回。1point02.jpによる<ref name="1.02">{{Cite web ja |url=https://1point02.jp/op/gnav/leaders/pl/pps_pitchType.aspx?sn=2019&lg=0&tm=1947001&ps=1&sl=1&sr=0&pn=-1 |title=1.02 - Essence of Baseball, DELTA Inc. |website=1point02.jp |date= |accessdate=2020-03-26}}</ref>。}}
+! rowspan="2"| 球種 !! 配分 !! colspan="2" |平均球速
+|-
+! [[百分率|%]] !! [[マイル毎時|mph]] !! [[キロメートル毎時|km/h]]
+|-
+! [[速球#フォーシーム・ファストボール|フォーシーム]]
+| 44 || 90 || 145
+|-
+! [[フォークボール|フォーク]]
+| 27 || 84 || 136
+|-
+! [[スライダー (球種)|スライダー]]
+| 20 || 81 || 131
+|-
+! [[カーブボール|カーブ]]
+| 8 || 72 || 115
+|-
+! [[速球#ツーシーム・ファストボール|ツーシーム]]
+| 1 || 88 || 142
+|}
+[[打者]]に対してやや左足を一塁方向へずらして[[セットポジション|セット]]する[[スリークォーター]]<ref>{{Cite web ja |url=https://www.sanspo.com/article/20190520-B6MCEKGPHJJYVO7WJZLEPG3CXQ/ |title=堀内恒夫氏、山口俊はフォームの乱れを直さないと「次もやられるぞ」 |website=サンケイスポーツ |date=2019-05-20 |accessdate=2021-06-27}}</ref>から、平均球速約145km/h{{Efn2|2019年シーズンデータ{{R|1.02}}。リリーフ時代の2011年シーズンは平均148km/h<ref>{{Cite book ja |year=2011 |title=2011プロ野球オール写真選手名鑑 |publisher=日本スポーツ企画出版社 |page=184 |isbn=978-4-930942-98-2}}</ref>。}}の[[速球#フォーシーム・ファストボール|フォーシーム]]と落差の大きい[[フォークボール]]を軸に、縦横の[[スライダー (球種)|スライダー]]、[[カーブ (球種)|カーブ]]を織り交ぜて勝負する投手。先発転向後は[[シュート (球種)|シュート]]、[[スプリット・フィンガード・ファストボール|SFF]]も使用し始めた<ref>{{Cite web ja |url=https://www.zakzak.co.jp/sports/baseball/news/20140603/bbl1406030830003-n1.htm |title=ＤｅＮＡ・山口、守護神失格も７年ぶり先発で勝利　豊富な球種で生まれ変わった |website=夕刊フジ |date=2014-06-03 |accessdate=2021-06-27|archiveurl=https://web.archive.org/web/20180226211839/https://www.zakzak.co.jp/sports/baseball/news/20140603/bbl1406030830003-n1.htm|archivedate=2018-02-26}}</ref>。さらに、2016年からは[[速球#ツーシーム・ファストボール|ワンシーム]]を習得している<ref>{{Cite web ja |url=http://www.chunichi.co.jp/chuspo/article/npb/news/CK2016012402000144.html |title=ＤｅＮＡの山口、新球ワンシーム習得　右打者えぐる！！ |website=中日スポーツ |author=小林孝一郎 |date=2016-01-24 |accessdate=2021-06-28 |archiveurl=https://web.archive.org/web/20160124091925/http://www.chunichi.co.jp/chuspo/article/npb/news/CK2016012402000144.html |archivedate=2016-01-24}}</ref>。リリーフ時には自己最速157km/hを記録した<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2013/01/05/kiji/K20130105004913310.html |title=ＤｅＮＡ山口　ポスティングで１３年オフ米移籍目指す |website=スポーツニッポン |date=2013-01-05 |accessdate=2021-06-28 |archiveurl=https://web.archive.org/web/20130106183633/http://www.sponichi.co.jp/baseball/news/2013/01/05/kiji/K20130105004913310.html |archivedate=2013-01-06}}</ref>。
+
+[[死球]]によって相手打者の負傷が相次いだことにより、「壊し屋」と呼ぶメディアも存在する。2012年7月8日の中日戦（名古屋）では中日の4番・[[トニ・ブランコ]]の左手に死球。ブランコは左手甲を[[骨折]]し、長期離脱となった。抑えで登板した同年8月2日の広島戦（横浜）では、9回表一死一・二塁、DeNAが5-1でリードした場面で[[代打]]・[[會澤翼]]の右目下部に死球をぶつけ[[死球#日本プロ野球における危険球|危険球]]退場。會澤は鼻骨を骨折して顔面から大量出血し、[[日本の救急車|救急車]]がグラウンド内に乗り入れる騒ぎとなった。試合は[[菊地和正]]が1失点に抑えてDeNAが5-2で勝利したものの、DeNAは広島に配慮し、[[ハイタッチ]]及び[[ヒーローインタビュー]]を自粛<ref name="npn">{{Cite web ja |url=https://naigaitimes.com/entertainment-news/113014/ |title=顔面への死球で横浜スタジアムが凍りついた！ “壊し屋”DeNA・山口に批判の声続出！ |website=リアルライブ |publisher=フェイツ |author=落合一郎 |date=2012-08-03 |accessdate=2018-02-26}}</ref>。先発で登板した2014年7月21日の対中日戦（横浜）では、先頭打者から4球で3連打を打たれて先制を許すと、4番・[[和田一浩]]の左頭部に死球。「試合開始から5球目での危険球退場処分」という当時NPB一軍史上最短記録を残した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/07/21/kiji/K20140721008606120.html |title=DeNA・山口　1死も奪えず５球で危険球退場 |website=スポーツニッポン |date=2014-07-21 |accessdate=2021-06-27}}</ref>{{Efn2|後に[[畠世周]]が4球で退場<ref>{{Cite web ja |url=http://www.hochi.co.jp/giants/20171001-OHT1T50059.html |title=【巨人】畠、史上最少４球目で危険球退場「変に力入った」 |website=スポーツ報知 |publisher=報知新聞社 |date=2017-10-01 |accessdate=2018-02-26 |archiveurl=https://web.archive.org/web/20171003135348/http://www.hochi.co.jp/giants/20171001-OHT1T50059.html |archivedate=2017-10-03}}</ref>。}}。NPBの一軍公式戦で一死も取れずに危険球で退場した先発投手は、史上3人目であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140722-1338461.html |title=山口先発最短5球で危険球退場 |website=日刊スポーツ |date=2014-07-22 |accessdate=2021-06-27}}</ref>。2015年4月4日の対[[東京ヤクルトスワローズ]]戦では、[[田中浩康]]の頭部に死球をぶつけ危険球退場。危険球退場の回数が、NPB最多タイ記録の3回に達した。
+
+== 人物 ==
+父親とは逆に相撲の道には進まなかった理由には「尻を出すのが恥ずかしくなったため」だとコメントをしている<ref>{{Cite news | title = 山口俊、爆笑会見で地元トロントのつかみＯＫ！相撲選ばなかったのは「お尻を出すのが恥ずかしくて」（1/2ページ）| newspaper = サンスポ| date = 2020-01-17| url = https://www.sanspo.com/article/20200117-VLVXEWGKQBIDXOWIFD6EWXQWQA/?outputType=theme_mlb| accessdate = 2026-06-21}}</ref>。
+
+2014年12月25日、前述の[[グラビアアイドル]]の高木加織と結婚。この時点で加織が芸能活動を事実上休止していたことから、当初の発表では、結婚相手を「一般女性」と表現。加織自身も、同日付の公式ブログで結婚と懐妊を伝える記事を掲載した際に、山口への配慮などから結婚相手の氏名を伏せていた<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/2049988/full/ |title=山口投手と菊地投手 加織、結婚お相手はDeNA山口俊投手 昨年報告も氏名明かさず |website=ORICON NEWS |date=2015-03-14 |accessdate=2021-06-27}}</ref>。しかし、夫が山口であることを一部の週刊誌が報じたことから、2015年3月14日に公式ブログを通じて山口との結婚を正式に公表<ref>{{Cite web ja |author=[[高木加織|加織]] |url=http://ameblo.jp/kaori--0723/entry-12001299869.html |title=皆様へ |website=加織オフィシャルブログ『kaori's diary』 |date=2015-03-14 |accessdate=2021-06-28 |url-status=dead |url-status-date=2021-06-27 |archiveurl=https://web.archive.org/web/20150330032205/http://ameblo.jp/kaori--0723/entry-12001299869.html |archivedate=2015-03-30}}</ref>。同月21日には、前日（20日）に第1子（長女）を出産したことを報告した<ref>{{Cite web ja |author=加織 |url=http://ameblo.jp/kaori--0723/entry-12004232516.html |title=Hello Baby |website=加織オフィシャルブログ『kaori's diary』 |date=2015-03-21 |accessdate=2021-06-28 |url-status=dead |url-status-date=2021-06-27 |archiveurl=https://web.archive.org/web/20150620142306/http://ameblo.jp/kaori--0723/entry-12004232516.html |archivedate=2015-06-20}}</ref>。2016年には、山口の先発が予告されていた8月20日の対中日戦（ナゴヤドーム）試合前に、加織が第2子（長男）を出産。山口自身も、当時の自己最多記録に並ぶシーズン8勝目を挙げている<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1697920.html |title=DeNA山口に第2子長男が誕生、吉報祝う8勝 |website=日刊スポーツ |date=2016-08-20 |accessdate=2021-06-27}}</ref>。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{|{{投手成績}}
+|-
+|style="text-align:center;"|{{by2|2006}}
+|rowspan="11" style="text-align:center; white-space:nowrap;"|[[横浜DeNAベイスターズ|横浜<br />DeNA]]
+|5||5||0||0||0||1||2||0||0||.333||93||21.0||22||8||8||0||2||17||0||0||15||15||6.43||1.43
+|-
+|style="text-align:center;"|{{by2|2007}}
+|6||4||0||0||0||0||3||0||0||.000||94||20.0||21||4||10||0||1||14||1||0||16||14||6.30||1.55
+|-
+|style="text-align:center;"|{{by2|2008}}
+|16||0||0||0||0||1||1||0||2||.500||96||23.2||10||1||16||0||1||28||2||0||2||2||0.76||1.10
+|-
+|style="text-align:center;"|{{by2|2009}}
+|51||0||0||0||0||5||4||18||7||.556||223||55.0||44||7||17||0||4||68||5||0||22||20||3.27||1.11
+|-
+|style="text-align:center;"|{{by2|2010}}
+|54||0||0||0||0||2||8||30||2||.200||282||68.2||57||6||24||5||1||78||3||0||20||20||2.62||1.18
+|-
+|style="text-align:center;"|{{by2|2011}}
+|59||0||0||0||0||2||6||34||1||.250||253||61.1||46||5||19||1||4||48||3||0||20||17||2.49||1.06
+|-
+|style="text-align:center;"|{{by2|2012}}
+|60||0||0||0||0||1||2||22||3||.333||258||62.0||46||1||22||4||5||62||2||0||13||12||1.74||1.10
+|-
+|style="text-align:center;"|{{by2|2013}}
+|44||0||0||0||0||5||2||7||6||.714||202||46.2||46||6||16||1||2||48||5||0||28||28||5.40||1.33
+|-
+|style="text-align:center;"|{{by2|2014}}
+|33||17||'''3'''||2||1||8||5||0||3||.615||536||124.0||107||5||60||0||3||96||5||0||58||40||2.90||1.35
+|-
+|style="text-align:center;"|{{by2|2015}}
+|20||20||2||0||0||3||6||0||0||.333||508||114.1||127||13||42||0||3||119||6||1||67||57||4.49||1.48
+|-
+|style="text-align:center;"|{{by2|2016}}
+|19||19||'''5'''||'''3'''||0||11||5||0||0||.688||570||138.2||112||10||44||0||4||121||5||0||48||44||2.86||1.13
+|-
+|style="text-align:center;"|{{by2|2017}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|[[読売ジャイアンツ|巨人]]
+|4||4||0||0||0||1||1||0||0||.500||97||21.0||24||5||16||0||1||22||1||1||15||15||6.43||1.90
+|-
+|style="text-align:center;"|{{by2|2018}}
+|30||21||6||2||0||9||9||1||1||.500||644||154.0||127||18||60||1||9||144||4||0||66||63||3.68||1.21
+|-
+|style="text-align:center;"|{{by2|2019}}
+|26||26||0||0||0||'''15'''||4||0||0||'''.789'''||705||170.0||137||8||'''60'''||1||'''13'''||'''188'''||4||0||60||55||2.91||1.16
+|-
+|style="text-align:center;"|{{by2|2020}}
+|style="text-align:center; white-space:nowrap;"|[[トロント・ブルージェイズ|TOR]]
+|17||0||0||0||0||2||4||0||1||.333||120||25.2||28||6||17||0||2||26||2||1||25||23||8.06||1.75
+|-
+|style="text-align:center;"|{{by2|2021}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|巨人
+|15||15||0||0||0||2||8||0||0||.200||337||78.1||66||6||37||1||3||83||0||0||34||31||3.56||1.32
+|-
+|style="text-align:center;"|{{by2|2022}}
+|1||0||0||0||0||0||0||0||0||----||8||2.0||0||0||2||0||0||4||0||0||0||0||0.00||1.00
+|-
+!colspan="2"|[[日本野球機構|NPB]]：16年
+|443||131||16||7||1||66||66||112||25||.500||4906||1160.2||992||103||453||14||56||1140||46||2||484||433||3.36||1.24
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：1年
+|17||0||0||0||0||2||4||0||1||.333||120||25.2||28||6||17||0||2||26||2||1||25||23||8.06||1.75
+|}
+* 各年度の'''太字'''はリーグ最高
+* 横浜（横浜ベイスターズ）は、2012年にDeNA（横浜DeNAベイスターズ）に球団名を変更
+
+=== WBSCプレミア12での投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em"
+![[年度|年<br /><br />度]]!!style="width:6%"|[[WBSCプレミア12|代<br /><br />表]]!![[登板|登<br /><br />板]]!![[先発投手|先<br /><br />発]]!![[勝利投手|勝<br /><br />利]]!![[敗戦投手|敗<br /><br />戦]]!![[セーブ|セ<br />｜<br />ブ]]!![[打者|打<br /><br />者]]!![[投球回|投<br />球<br />回]]!![[安打|被<br />安<br />打]]!![[本塁打|被<br />本<br />塁<br />打]]!![[四球|与<br />四<br />球]]!![[故意四球|敬<br /><br />遠]]!![[死球|与<br />死<br />球]]!![[三振|奪<br />三<br />振]]!![[暴投|暴<br /><br />投]]!![[ボーク|ボ<br />｜<br />ク]]!![[失点|失<br /><br />点]]!![[自責点|自<br />責<br />点]]!![[防御率|防<br />御<br />率]]
+|-
+|style="text-align:center;"|[[2019 WBSCプレミア12|2019]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||3||0||0||0||40||9.0||11||2||3||0||0||10||0||0||6||6||6.00
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2006
+|rowspan="11" style="text-align:center; white-space:nowrap;"|横浜<br />DeNA
+|5||2||4||0||0||1.000
+|-
+|style="text-align:center;"|2007
+|6||0||3||0||0||1.000
+|-
+|style="text-align:center;"|2008
+|16||1||4||0||0||1.000
+|-
+|style="text-align:center;"|2009
+|51||2||6||0||1||1.000
+|-
+|style="text-align:center;"|2010
+|54||3||7||0||1||1.000
+|-
+|style="text-align:center;"|2011
+|59||2||6||1||0||.889
+|-
+|style="text-align:center;"|2012
+|60||4||14||0||1||1.000
+|-
+|style="text-align:center;"|2013
+|44||2||8||0||0||1.000
+|-
+|style="text-align:center;"|2014
+|33||6||23||2||3||.935
+|-
+|style="text-align:center;"|2015
+|20||6||12||5||0||.783
+|-
+|style="text-align:center;"|2016
+|19||6||18||4||0||.857
+|-
+|style="text-align:center;"|2017
+|rowspan="3" style="text-align:center; white-space:nowrap;"|巨人
+|4||0||3||0||0||1.000
+|-
+|style="text-align:center;"|2018
+|30||5||14||1||1||.950
+|-
+|style="text-align:center;"|2019
+|26||1||21||1||0||.957
+|-
+|style="text-align:center;"|2020
+|rowspan="1" style="text-align:center; white-space:nowrap;"|TOR
+|17||1||3||0||1||1.000
+|-
+|style="text-align:center;"|2021
+|rowspan="2" style="text-align:center; white-space:nowrap;"|巨人
+|15||1||12||3||0||.813
+|-
+|style="text-align:center;"|2022
+|1||0||0||0||0||----
+|-
+!colspan="2"|NPB
+|443||41||155||17||7||.920
+|-
+!colspan="2"|MLB
+|17||1||3||0||1||1.000
+|}
+
+=== タイトル ===
+; NPB
+* [[最多勝利 (日本プロ野球)|最多勝利]]：1回（2019年）
+* [[最多奪三振 (日本プロ野球)|最多奪三振]]：1回（2019年）
+* [[勝率第一位投手|最高勝率]]：1回（2019年）
+
+=== 表彰 ===
+; NPB
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：1回（投手部門：2019年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：5回（投手部門：2009年4月、2014年6月、2014年9月、2019年3・4月、2019年6月）
+* [[最優秀バッテリー賞]]：1回（2019年 捕手：[[小林誠司]]）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]] [[マツダ・プレマシー|マツダ プレマシー]]賞：1回（{{NPBオールスター|2010年}}）
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+;; 投手記録
+* 初登板・初先発登板・初勝利・初先発勝利：2006年6月29日、対[[読売ジャイアンツ]]9回戦（[[横浜スタジアム]]）、6回2安打1失点<ref name="神奈川新聞20060630">[[神奈川新聞]]、2006年6月30日。</ref>
+* 初奪三振：同上、2回表に[[李承燁 (野球)|李承燁]]から空振り三振{{R|神奈川新聞20060630}}
+* 初ホールド：2008年9月23日、対[[阪神タイガース]]20回戦（[[阪神甲子園球場]]）、9回裏に3番手で救援登板、1回無失点<ref>神奈川新聞、2008年9月24日。</ref>
+* 初セーブ：2009年5月5日、対読売ジャイアンツ4回戦（[[東京ドーム]]）、9回裏に4番手で救援登板・完了、1回無失点<ref name="神奈川新聞20090506">神奈川新聞、2009年5月6日。</ref>
+* 初完投・初完投勝利：2014年9月3日、対阪神タイガース18回戦（阪神甲子園球場）、9回5安打1失点11奪三振
+* 初完封勝利：2014年9月10日、対[[東京ヤクルトスワローズ]]21回戦（横浜スタジアム）、9回4安打5奪三振無四球
+;; 打撃記録
+* 初安打：2006年7月15日、対[[広島東洋カープ]]9回戦（横浜スタジアム）、2回裏に[[大島崇行]]から中前安打<ref name="神奈川新聞20060716">神奈川新聞、2006年7月16日。</ref>
+* 初打点：2010年7月17日、対読売ジャイアンツ12回戦（横浜スタジアム）、8回裏に[[久保裕也 (野球)|久保裕也]]から右前2点適時打<ref name="神奈川新聞20100718">神奈川新聞、2010年7月18日。</ref>
+* 初本塁打：2014年7月1日、対[[中日ドラゴンズ]]9回戦（[[石川県立野球場]]）、3回表に[[朝倉健太]]から左越ソロ
+; 節目の記録
+* 100セーブ：2012年9月4日、対東京ヤクルトスワローズ17回戦（横浜スタジアム）、9回表に2番手で救援登板・完了、1回無失点 ※史上25人目<ref name="神奈川新聞20120904">神奈川新聞、2012年9月4日。</ref>
+* 1000投球回：2019年6月29日、対東京ヤクルトスワローズ10回戦（[[秋田こまちスタジアム]]）、7回裏一死目に[[中山翔太]]から見逃し三振 ※史上353人目
+* 1000奪三振：2019年8月12日、対広島東洋カープ18回戦（[[MAZDA Zoom-Zoomスタジアム広島]]）、3回裏に[[鈴木誠也]]から見逃し三振 ※史上150人目
+; その他の記録
+* [[ノーヒットノーラン]]：2018年7月27日、対中日ドラゴンズ12回戦（東京ドーム）、1四球の準完全試合 ※史上79人目、90度目
+* 先発投手最短危険球退場：2014年7月21日、対中日ドラゴンズ11回戦（横浜スタジアム）、1回表に5球目を[[和田一浩]]へ頭部死球
+* 通算危険球退場：4回 ※史上最多
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：3回（{{NPBオールスター|2010年|2011年|2019年}}） ※{{NPBオールスター|2016年}}は選出されるも出場辞退
+
+==== MLB ====
+; 初記録
+* 初登板：2020年7月26日、対[[タンパベイ・レイズ]]3回戦（[[トロピカーナ・フィールド]]）、10回裏に8番手で救援登板、0/3回を1安打2失点（自責点1）で敗戦投手
+* 初奪三振：2020年7月29日、対[[ワシントン・ナショナルズ]]3回戦（[[ナショナルズ・パーク]]）、10回裏に[[ビクター・ロブレス]]から空振り三振
+* 初勝利：2020年8月26日、対[[ボストン・レッドソックス]]5回戦（[[セーレン・フィールド]]）、3回表に2番手で救援登板、4回2被安打1失点
+* 初ホールド：2020年9月20日、対[[フィラデルフィア・フィリーズ]]6回戦（[[シチズンズ・バンク・パーク]]）、8回裏に3番手で救援登板、2/3回無失点
+
+=== 背番号 ===
+* '''11'''（2006年 - 2016年、2019年）
+* '''42'''（2017年 - 2018年）
+* '''1'''（2020年）
+* '''99'''（2021年6月11日 - 同年終了）
+* '''17'''（2022年）
+
+=== 登場曲 ===
+* 「[[WILD WILD WILD]]」[[EXILE THE SECOND]]（2017年）
+* 「[[Rusty Nail]]」[[X JAPAN]]（2017年）
+* 「[[バンビーナ]]」[[布袋寅泰]]（2018年 - 2019年9月、2021年6月 - ）
+* 「[[裸 〜Nude〜]]」[[ゆしん]]（2019年10月）
+
+=== 代表歴 ===
+* 2005年AAAアジア野球選手権大会日本代表
+* [[2019 WBSCプレミア12 日本代表]]
+
+== 脚注 ==
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|3}}
+
+== 関連項目 ==
+* [[大分県出身の人物一覧]]
+* [[横浜DeNAベイスターズの選手一覧]]
+* [[読売ジャイアンツの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 Y]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+
+== 外部リンク ==
+{{NPB|51855112}}
+{{MLBstats|mlb=685493|espn=|br=|fangraphs=27460|cube=|brm=yamagu001shu#}}
+* [https://www.milb.com/player/shun-yamaguchi-685493 Shun Yamaguchi stats] MiLB.com {{en icon}}
+* [https://sp.baseball.findfriends.jp/player/19870051/ 選手情報] - 週刊ベースボールONLINE
+* {{Ameba ブログ|yb11shun|山口俊オフィシャルブログ「いまがしゅん」}}
+* {{Instagram|shun.yamaguchi_official}}
+* {{YouTube|h=YMN-SHUNchan}}
+
+{{Navboxes|title=業績
+|list1=
+{{セントラル・リーグ最多勝投手}}
+{{セントラル・リーグ最多奪三振}}
+{{セントラル・リーグ最優秀勝率投手}}
+{{セントラル・リーグ ベストナイン (投手)}}
+{{セントラル・リーグ ベストナイン|2019}}
+{{日本プロ野球ノーヒットノーラン達成者}}
+{{セントラル・リーグ 最優秀バッテリー賞}}
+}}
+{{横浜ベイスターズ2005年ドラフト指名選手}}
+{{Navboxes|title = {{Flagicon|JPN}} 野球日本代表
+|titlestyle =background:#003; color:#fff
+|list1=
+{{2005 AAAアジア野球選手権大会日本代表}}
+{{2019 WBSCプレミア12日本代表}}
+}}
+
+{{デフォルトソート:やまくち しゆん}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:横浜DeNAベイスターズ及びその前身球団の選手]]
+[[Category:読売ジャイアンツ及び東京巨人軍の選手]]
+[[Category:MLBの日本人選手]]
+[[Category:トロント・ブルージェイズの選手]]
+[[Category:サンフランシスコ・ジャイアンツ傘下の選手]]
+[[Category:最多勝利 (NPB)]]
+[[Category:最多奪三振 (NPB)]]
+[[Category:勝率第一位投手]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2019 WBSCプレミア12選手]]
+[[Category:WBSCプレミア12優勝選手]]
+[[Category:柳ヶ浦高等学校出身の野球選手]]
+[[Category:大分県出身のスポーツ選手]]
+[[Category:中津市出身の人物]]
+[[Category:1987年生]]
+[[Category:存命人物]]

@@ -1,0 +1,3 @@
+munetaka-murakami: MLB league totals for 2026 not published yet, using 2025
+kazuma-okamoto: MLB league totals for 2026 not published yet, using 2025
+tatsuya-imai: no MLB 2026 line yet -> excluded from fitting

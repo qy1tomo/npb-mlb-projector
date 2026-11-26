@@ -1,0 +1,541 @@
+{{current sports transaction}}
+{{画像改訂依頼|ヘッダ画像|[[メジャーリーグベースボール|MLB]]時代 (2022-)|date=2026年9月|cat=野球選手}}
+{{Infobox baseball player
+| 選手名 = 鈴木 誠也
+| 所属球団 = 
+| 背番号 = 
+| 画像 = 鈴木誠也20160617.jpg
+| 画像説明 = [[広島東洋カープ]]時代<br />（2016年6月17日 [[MAZDA Zoom-Zoom スタジアム広島|マツダスタジアム]]）
+| 国籍 = {{JPN}}
+| 出身地 = [[東京都]][[荒川区]]
+| 生年月日 = {{生年月日と年齢|1994|8|18}}
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|5|11}}
+| 体重 = {{ポンドとkg (体重用変換)|182}}
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[外野手]]、[[指名打者]]
+| プロ入り年度 = {{NPBドラフト|2012}}
+| ドラフト順位 = ドラフト2位
+| 初出場 = NPB / 2013年9月14日<br />MLB / 2022年4月7日
+| 最終出場 = 
+| 年俸 = $19,000,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/76198|title=Seiya Suzuki &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[二松學舍大学附属高等学校]]
+* [[広島東洋カープ]] (2013 - 2021)
+* [[シカゴ・カブス]] (2022 - 2026)
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2020年東京オリンピックの野球競技|2021年]]
+| WBC = [[2017 ワールド・ベースボール・クラシック|2017年]]、[[2026 ワールド・ベースボール・クラシック|2026年]]
+| プレミア12 = [[2019 WBSCプレミア12|2019年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[WBSCプレミア12]]}}
+{{MedalGold|[[2019 WBSCプレミア12|2019]]}}
+{{MedalCompetition|[[オリンピックの野球競技|オリンピック]]}}
+{{MedalGold|[[2020年東京オリンピックの野球競技|2020]]|野球}}
+{{MedalCompetition|[[WBSC U-21ワールドカップ]]}}
+{{MedalSilver|[[第1回21U野球ワールドカップ|2014]]|}}
+{{MedalBottom}}
+'''鈴木 誠也'''（すずき せいや、[[1994年]][[8月18日]] - ）は、[[東京都]][[荒川区]]出身の[[プロ野球選手]]（[[外野手]]、[[指名打者]]）。右投右打。現在は[[フリーエージェント (プロスポーツ)|FA]]。
+
+NPBにて首位打者、[[最高出塁率 (日本プロ野球)|最高出塁率]]、[[ベストナイン (日本プロ野球)|ベストナイン]]、[[ゴールデングラブ賞]]、NPBのオールスターゲームに5回選出、MLBにて[[ルーキー・オブ・ザ・マンス]]、[[プレイヤー・オブ・ザ・ウィーク]] など記録や表彰が多数。
+
+== 概説 ==
+広島時代に[[ベストナイン (日本プロ野球)|ベストナイン]]を6年連続で受賞し、[[オールスターゲーム (日本プロ野球)|オールスター]]に5回連続で出場している。[[WBSCプレミア12]]や[[2020年東京オリンピックの野球競技|東京オリンピック]]では日本代表の4番を務め、「[[野球日本代表|侍ジャパン]]不動の4番」「NPB現役最強打者」の呼び声も高い<ref>{{Cite web ja |url=https://wpb.shueisha.co.jp/news/sports/20211216-115086/ |title=侍ジャパン不動の４番 鈴木誠也が幸せになれるメジャー球団はどこだ？ |website=週プレNEWS |date=2021-12-16 |accessdate=2022-04-14}}</ref>。
+
+MLB球団からの評価も高く、「外野手市場ではトップクラスの一人で、打順は上位、つまり1、2、3番として見られている。特に選球眼の良さに感心しており、三振よりも四球が多い選手はメジャーでもそれほど多くない。彼は真の5ツールプレーヤー」と讃えられている<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2021/11/29/0014877975.shtml |title=広島・鈴木誠也はメジャー９球団以上と交渉　代理人が合意に自信　愛妻家ぶりも明かす |website=デイリースポーツ online |publisher=株式会社デイリースポーツ |date=2021-11-29 |accessdate=2022-12-22}}</ref>。
+
+=== 若手時代 ===
+高校時代に50メートル走で最速5秒8を記録したほどの俊足や、投手として最速148km/hの強肩が武器<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/245474 |title=【鈴木誠也】鈴木誠也の2位指名は“凡打ばかりのプレゼン”も一役買った |website=日刊ゲンダイDIGITAL |date=2019-01-16 |accessdate=2021-05-26}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/10/26/kiji/K20121026004413150.html |title=鈴木　野手一本で勝負「逆方向の長打と俊足生かす」 |website=スポニチ Sponichi Annex |date=2012-10-26 |accessdate=2013-04-03}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2013/01/23/kiji/K20130123005038740.html |title=広島2位・鈴木誠　投手から野手転向の大先輩・石井コーチに学ぶ |website=スポニチ Sponichi Annex |date=2013-01-23 |accessdate=2013-04-03}}</ref>。遠投115メートル<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=031-20121119-01 |title=2012ドラフト指名選手CLOSE UP Vol.1 広島2位 鈴木誠也［二松学舎大付高］ |website=週刊ベースボールONLINE |date=2013-01-10 |accessdate=2021-05-26}}</ref>。打撃では、右手でバットを押し込む力が強いため、右打席から逆方向に長打を打つことができる<ref name="thepage20160621-02">{{Cite web ja |url=https://thepage.jp/detail/20160620-00000001-wordleafs?page=2 |archiveurl=https://web.archive.org/web/20180915192518/https://thepage.jp/detail/20160620-00000001-wordleafs?page=2 |archivedate=2018-09-15 |title=担当スカウトが語る広島・鈴木誠也の獲得秘話（2） |website=THE PAGE |date=2016-06-21 |accessdate=2018-10-24}}</ref>。
+
+広島への入団当初は、球団の育成方針の下で、内野手として経験を積んでいた。2015年から、「それまで本格的に教わったことがなかった」という外野の守備に取り組み始めた{{R|weeklybaseball20151127}}。また、2016年の序盤に打撃フォームを根底から見直したところ、「[[打撃 (野球)#練習方法|トスバッティング]]の延長」でトップの位置を深く決めることだけを重視。打撃開眼につなげた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1679771.html |title=トス打撃の延長で2安打1打点／鈴木誠也連載（下） |website=日刊スポーツ |date=2016-07-16 |accessdate=2016-11-16}}</ref>。
+
+=== 打撃 ===
+[[王貞治]]、[[落合博満]]に次ぐNPB史上3人目となる6年連続3割25本を記録するなど、安定して高い打撃力を誇る<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/09/09/kiji/20210909s00001173039000c.html |title=広島・誠也　5戦連発25号　打率も上昇・313　王、落合に次ぐ史上3人目の6年連続3割25発見えた |website=スポニチ |date=2021-09-09 |accessdate=2022-04-14}}</ref>。MLBへの挑戦でこの記録は途絶えたが、この他にも広島時代には[[首位打者 (日本プロ野球)|首位打者]]を2度、最高[[OPS (野球)|OPS]]を3度などの実績を残している。[[セイバーメトリクス]]の指標も高く、2021年には打撃指標[[WOBA#応用|wRAA]]や総合指標[[WAR (野球)|WAR]]で12球団トップを記録した<ref>{{Cite web ja |url=https://full-count.jp/2021/12/10/post1165628/ |title=データで選ぶ「セのベストナイン」　鈴木誠也が圧倒的数値、日本一ヤクルトは3人 |website=Full-Count |date=2021-12-10 |accessdate=2022-04-14}}</ref><ref>{{Cite web ja |url=https://www.baseballchannel.jp/npb/116871/ |title=ジャパンの4番・鈴木誠也が傑出。杉本裕太郎は歴史的遅咲き打者　セイバーメトリクスの視点で過去の打撃ベスト10を振り返ろう　2021年編 |website=ベースボールチャンネル |date=2022-02-08 |accessdate=2022-04-14}}</ref>。
+
+[[選球眼]]にも定評があり、ボール球のスイングや空振りが少ない<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/353281 |title=鈴木誠也は「筒香嘉智や秋山翔吾よりも期待できる」米サイトが特集 長所は空振りの少なさと選球眼 |website=中日スポーツ |date=2021-10-24 |accessdate=2022-04-14}}</ref>。ボール球のスイング率O-Swing%は20%ほどで、2021年にはセ・リーグでトップであった<ref>{{Cite web ja |url=https://full-count.jp/2021/12/27/post1171431/ |title=12球団で最も“選球眼の良い”打者は？　指標トップは自由契約→楽天入りの西川遥輝 |website=Full-Count |date=2021-12-27 |accessdate=2022-04-14}}</ref>。コンタクト率が高いため三振は少なく、見逃し三振が多かった2018年以外では、シーズン三振数が100を超えたことはない<ref>{{Cite web ja |url=https://full-count.jp/2019/03/27/post329133/ |title=空振り三振王、見逃し三振王は誰？　1位は両リーグを代表する強打者 |website=Full-Count |date=2019-03-27 |accessdate=2019-09-30}}</ref>。
+
+打撃フォームは左足を上げるスタイルが基本であるが、状況によっては打席中でもノーステップ打法に切り替えることもある<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201904130000919.html |title=広島鈴木誠也けん引打　打撃フォーム変更する打席も |website=日刊スポーツ |date=2019-04-14 |accessdate=2022-04-14}}</ref><ref>{{Cite web ja |url=https://web.archive.org/web/20220401235839/https://nordot.app/882028931167404032 |title=鈴木誠也　米初安打は中越え本塁打　打席中に打撃フォーム改造　ノーステップ打法で快音 |website=神戸新聞社 |date=2022-03-31 |accessdate=2022-04-14}}</ref>。
+
+=== 守備 ===
+[[ゴールデングラブ賞]]を5回受賞するなど守備能力も高く、2021年度の受賞ではセ・リーグ最多得票であった<ref>{{Cite web ja |url=https://hochi.news/articles/20211202-OHT1T51198.html?page=1 |title=【広島】鈴木誠也、セ最多得票でゴールデン・グラブ賞「守備が打撃に良い影響を与えたりもする時もある」一問一答 |website=スポーツ報知 |date=2021-12-02 |accessdate=2022-04-14}}</ref>。特に強肩を武器としており、最多[[補殺]]を3度記録している。
+
+== 来歴 ==
+=== プロ入り前 ===
+[[東京都]][[荒川区]]出身。小学2年生の時に荒川リトルで野球を始める。中学校時代には荒川シニアに所属していた<ref name="nikkansports20121111">{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/draft/2012/news/p-bb-tp0-20121111-1045362.html |title=広島ドラ2鈴木“赤イチロー”誕生か |website=日刊スポーツ |date=2012-11-11 |accessdate=2013-04-03}}</ref>。
+
+[[二松學舍大学附属高等学校|二松学舍大学附属高校]]へ進学してからは、[[投手]]として1年時の秋からエースの座を確保{{R|nikkansports20121111}}。2年時には、4月下旬に右太ももの肉離れを発症。同年夏の[[全国高等学校野球選手権東東京大会|東東京大会]]では、本調子から程遠い状態でありながら、チームの準決勝進出に貢献。[[関東第一高等学校|関東一高]]との準決勝では、5回に満塁本塁打を打たれるなど不調でチームも0-7で8回コールド負けを喫した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/f-bb-tp3-20110729-812595.html |title=二松学舎大付、準決勝で散る／東東京大会 |website=日刊スポーツ |date=2011-07-29 |accessdate=2013-04-03}}</ref>。3年夏の東東京大会では準々決勝で[[谷岡竜平]]擁する[[成立学園中学校・高等学校|成立学園高校]]と対戦したが2回途中3失点で降板。8回に再び登板したものの4点を追加された末にチームも6-8で敗れた。なお、この大会では成立学園が優勝している。
+
+高校在学中には、前述したように、春夏ともに甲子園へ出場できなかった。しかし、投手として、[[速球|ストレート]]で最速148km/hを記録。打者としても対外試合で通算43本塁打を打ったほか、[[一塁手]]として対外試合に出場することもあった{{R|thepage20160621-01}}。
+
+野手としてのプレー経験がある[[広島東洋カープ]]の[[尾形佳紀]]スカウトが打力と走力を高く評価したこと<ref name="thepage20160621-01">{{Cite web ja |url=https://thepage.jp/detail/20160620-00000001-wordleafs |archiveurl=https://web.archive.org/web/20180915192433/https://thepage.jp/detail/20160620-00000001-wordleafs |archivedate=2018-09-15 |title=担当スカウトが語る広島・鈴木誠也の獲得秘話（1） |website=THE PAGE |date=2016-06-21 |accessdate=2018-10-24}}</ref>を受け、{{by|2012年}}10月25日に行われた[[2012年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]では、広島から2位指名を受け、内野手として<ref>{{Cite web ja |url=https://www.carp.co.jp/news13/2012/s-064.html |title=2012年プロ野球ドラフト会議　交渉権獲得! |website=広島東洋カープ |date=2012-10-25 |accessdate=2013-04-03 |archiveurl=https://web.archive.org/web/20130910210653/https://www.carp.co.jp/news13/2012/s-064.html |archivedate=2013-09-10}}</ref>契約金6000万円、年俸600万円（金額は推定）という条件で入団し<ref name="sponichi20121111">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/11/11/kiji/K20121111004528980.html |title=広島ドラ2の鈴木　背番51で赤ヘルのイチロー目指す |website=スポニチ Sponichi Annex |date=2012-11-11 |accessdate=2013-04-03}}</ref>、投手から内野手へ転向{{R|nikkansports20121111}}。背番号は、自身にとって「小さい頃からの憧れ」であり、同姓でもある[[イチロー]]と同じ'''51'''{{R|sponichi20121111}}。
+
+=== 広島時代 ===
+[[ファイル:Suzuki seiya (cropped).jpg|200px|thumb|2013年7月18日、[[秋田県立野球場|こまちスタジアム]]にて]]
+{{by|2013年}}は、春季キャンプの序盤に[[インフルエンザ]]を発症した[[フレッド・ルイス]]に代わり、2月2日に一軍キャンプへ合流。1日限定の参加だったにもかかわらず、[[オリックス・バファローズ|オリックス・ブルーウェーブ]]時代のイチローを指導していた一軍打撃コーチの[[新井宏昌]]や一軍監督の[[野村謙二郎]]から高い評価を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130203-1080347.html |title=広島鈴木誠に絶賛の嵐　目指せ赤イチロー |website=日刊スポーツ |date=2013-02-03 |accessdate=2016-06-30}}</ref>。公式戦の開幕後は、野手転向1年目ながら二軍のレギュラーに定着すると[[ウエスタン・リーグ]]の公式戦で打率.281を記録した。9月14日にプロ入り後初めての出場選手登録を果たす<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20130913-1188818.html |title=【広島】ルーキー鈴木誠驚き！１軍昇格 |website=日刊スポーツ |date=2013-09-13 |accessdate=2013-09-14}}</ref>と、[[読売ジャイアンツ]]とのカード初戦（[[MAZDA Zoom-Zoom スタジアム広島]]）で、7回裏に代打として一軍デビュー<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20130914-1189361.html |title=【広島】ドラフト2位鈴木誠プロデビュー |website=日刊スポーツ |date=2013-09-14 |accessdate=2013-09-14}}</ref>。広島の高卒新人野手で一軍昇格を果たしたのは、{{by|1999年}}の[[東出輝裕]]以来であった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130914-1189060.html |title=広島鈴木誠　東出以来の高卒新人野手１軍 |website=日刊スポーツ |date=2013-09-14 |accessdate=2013-09-14}}</ref>。9月16日の同カード第3戦では、4回裏に適時打を放ち、一軍初安打・初打点を記録した<ref name="初安打">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20130917-1190689.html |title=広島ドラ２鈴木誠、初安打が先制適時打 |website=日刊スポーツ |date=2013-09-17 |accessdate=2013-09-17}}</ref>。最終的に、一軍公式戦への出場は11試合にとどまったが、かつて自身と同じく背番号51を着用していた[[前田智徳]]の[[引退試合]]（10月3日）には、「1番・[[右翼手]]」として先発出場した。
+
+{{by|2014年}}は、7月17日の[[フレッシュオールスターゲーム]]（[[長崎ビッグNスタジアム]]）で、[[ウエスタン・リーグ]]選抜の「2番・[[遊撃手]]」として先発出場を果たした<ref>{{Cite web ja |url=https://npb.jp/freshas/2014/start.html |title=プロ野球フレッシュオールスターゲーム2014 |website=NPB.jp 日本野球機構 |date=2014-07-17 |accessdate=2016-06-30}}</ref>。一軍公式戦では、9月25日の対[[東京ヤクルトスワローズ]]戦（[[明治神宮野球場]]）に「1番・右翼手」として先発出場すると、1回表の第1打席に先頭打者として一軍初本塁打。その後の打席でも3安打を打ったことで、初めて猛打賞を達成した<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20140925-OHT1T50257.html |title=【広島】大瀬良、10勝!新人王グイッ!鈴木誠、プロ初本塁打が先頭弾！ |website=スポーツ報知 |date=2014-09-25 |accessdate=2014-09-25 |archiveurl=https://web.archive.org/web/20140927025707/https://www.hochi.co.jp/baseball/npb/20140925-OHT1T50257.html |archivedate=2014-09-27}}</ref>。一軍公式戦全体では、36試合の出場ながら、.344という高打率を記録。オフの11月に開催された[[第1回21U野球ワールドカップ]]の[[2014 21U 野球ワールドカップ 日本代表|日本代表]]に選出された。同大会では日本の[[クリーンナップ]]として打率.423で大会の首位打者を獲得するとともに、外野手として大会の[[ベストナイン (日本プロ野球)|ベストナイン]]に選ばれた<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/team/23u/2014/worldcup/overview.html |title=第1回21U野球ワールドカップ2014　試合・大会詳細 |website=野球日本代表 |date=2014-11-16 |accessdate=2016-06-30}}</ref>。
+
+{{by|2015年}}は、公式戦の開幕前にポジション登録を[[内野手]]から[[外野手]]へ変更<ref name="weeklybaseball20151127">{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20151207-10 |title=鈴木誠也外野手・守備に開眼した21歳の若武者 |website=週刊ベースボールONLINE |date=2015-11-27 |accessdate=2015-10-17}}</ref>。3月27日に行われたヤクルトとの開幕戦（[[MAZDA Zoom-Zoom スタジアム広島|マツダスタジアム]]）では、「1番・右翼手」として先発出場。5月9日の対[[阪神タイガース]]戦（[[阪神甲子園球場]]）では9回一死満塁の打席で[[島本浩也]]から自身初の[[満塁本塁打]]を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1474411.html |title=広島鈴木誠が初の満塁弾「反応で打てた」 |website=日刊スポーツ |date=2015-05-10 |accessdate=2025-03-23 |archive-url=https://web.archive.org/web/20150512032321/https://www.nikkansports.com/baseball/news/1474411.html |archive-date=2015-05-12}}</ref>。最終的に、一軍公式戦通算で97試合に出場し、打率.275、本塁打5、打点25、出塁率.335、OPS.746という成績を残した。一軍では内野の守備へ一切就かず{{R|weeklybaseball20151127}}、レギュラーポジションの確保や[[規定打席]]の到達までには至らなかったが、得点圏打率.358を記録。9月中旬の公式戦では、3試合連続で適時打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1541392.html |title=広島鈴木誠3戦連続適時打「思い切っていきました」 |website=日刊スポーツ |date=2015-09-21 |accessdate=2015-10-17}}</ref>。
+
+{{by|2016年}}は、春季キャンプ終盤の練習試合中に右足[[ハムストリング]]の筋挫傷を発症<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2016/02/23/0008828919.shtml |title=鈴木誠也も離脱…ハムストリング筋挫傷 |website=デイリースポーツ |date=2016-02-23 |accessdate=2016-06-30}}</ref>影響で、一軍復帰は公式戦開幕直後の4月5日にまで持ち越された<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2016/04/05/0008958812.shtml |title=鈴木「刺激を与える」5日に一軍へ昇格 |website=デイリースポーツ |date=2016-04-05 |accessdate=2016-06-30}}</ref>。4月26日の対ヤクルト戦（神宮）で「6番・右翼手」として先発出場すると、2回表に一軍でのシーズン1号本塁打を記録。5番打者の[[ブラッド・エルドレッド]]、7番打者・[[堂林翔太]]も鈴木の前後に本塁打を打ったことから一軍公式戦におけるチーム11年ぶりの3者連続本塁打を達成<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/04/26/kiji/K20160426012475280.html |title=エルドレッド、鈴木、堂林3者連発!広島では11年ぶり |website=スポーツニッポン |date=2016-04-26 |accessdate=2016-06-30}}</ref>。さらに鈴木は7回表に満塁本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1638072.html |title=広島ナインの新井愛、３連発含む野手全員17安打 |website=日刊スポーツ |date=2016-04-27 |accessdate=2025-03-23 |archive-url=https://web.archive.org/web/20160429120725/https://www.nikkansports.com/baseball/news/1638072.html |archive-date=2016-04-29}}</ref>。
+[[ファイル:鈴木誠也20160617サヨナラホームラン.jpg|サムネイル|2016年6月17日 オリックス戦にてサヨナラ本塁打を打った後、ダイヤモンドを一周する鈴木誠也]]
+[[セ・パ交流戦]]期間中の[[オリックス・バファローズ]]との3連戦（マツダ）では、第1戦（6月17日）と第2戦（同18日）でサヨナラ本塁打を放った。[[日本野球機構|NPB]]の一軍公式戦における同一打者の2試合連続サヨナラ本塁打は史上10人目、21歳での達成は史上最年少で、広島では[[長嶋清幸]]（{{by|1984年}}）以来2人目の快挙<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/06/19/kiji/K20160619012806730.html |title=84年はリーグV!誠也　2戦連続サヨナラ弾　球団32年ぶり、21歳は最年少 |website=スポニチ Sponichi Annex |date=2016-06-18 |accessdate=2016-06-21}}</ref>だった。続く第3戦（同19日）でも決勝本塁打を放ち3試合連続の決勝本塁打を記録した。これは広島の選手では{{by|1996年}}の[[江藤智 (野球)|江藤智]]以来の事例であった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2016/06/19/0009202892.shtml |title=誠也 3試合連続決勝弾は球団20年ぶり |website=デイリースポーツ |date=2016-06-19 |accessdate=2016-06-30}}</ref>。また、交流戦期間中には、[[セントラル・リーグ]]の規定打席到達選手で最高の打率（.344）を記録。レギュラー右翼手としてチームの[[セ・リーグ]]最高順位（3位）到達にも貢献したことから、[[大谷翔平]]（[[北海道日本ハムファイターズ]]）と並び、優秀選手（[[日本生命|日本生命賞]]）に選ばれた<ref>{{Cite web ja |url=https://npb.jp/interleague/2016/award.html |title=日本生命セ・パ交流戦2016　表彰選手 |website=NPB.jp 日本野球機構 |date=2014-06-21 |accessdate=2016-06-30}}</ref>。
+セ・リーグの監督推薦選手として初めて出場した[[2016年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では、途中から出場した7月15日の第1戦（[[福岡ドーム|福岡ヤフオク!ドーム]]）で内野への[[安打#安打の分類|ポテンヒット]]ながら初打席初安打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1679126.html |title=広島鈴木誠也、球宴でも「神ってる」ミラクル初安打 |website=日刊スポーツ |date=2016-07-15 |accessdate=2016-07-18}}</ref>。「8番・右翼手」として先発出場した7月16日の第2戦（[[横浜スタジアム]]）では、2安打1打点という活躍で敢闘選手賞を受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1679661.html |title=広島鈴木、球宴でもセイヤ!また神った敢闘選手賞 |website=日刊スポーツ |date=2016-07-16 |accessdate=2016-07-18}}</ref>。レギュラーシーズンでは、主に6番打者として5月以降は3割以上の打率を維持。一軍公式戦20試合に出場した8月には、打率.359、7本塁打という好成績を残すとともに、終盤からは5番打者に定着した。9月10日の対巨人戦（[[東京ドーム]]）では、4回表の第2打席から2打席連続本塁打を打って、広島の逆転勝利と25年ぶりのセ・リーグ優勝決定に貢献した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1706095.html |title=広島V鈴木神ってる2発!タナキクマルと打線けん引 |website=日刊スポーツ |date=2016-09-10 |accessdate=2016-07-18}}</ref>。レギュラーシーズン全体では、一軍公式戦129試合に出場するとともに、プロ入り後初めてリーグの最終[[規定打席]]に到達。セ・リーグ2位の打率.335、チームトップの29本塁打を記録したほか、95打点、16盗塁、長打率.612の成績を残した。[[横浜DeNAベイスターズ]]との[[2016年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズ　ファイナルステージ]]でも、マツダスタジアムでの全4試合に「5番・右翼手」として先発出場したが、通算打率.083（12打数1安打）、1打点、1盗塁死と振るわなかった。日本ハムとの[[2016年の日本シリーズ|日本シリーズ]]では、第2戦（10月23日・マツダ）の2回裏に、一死一・三塁という局面から三塁走者として[[ホームスチール|本盗]]を成功させた。打者・[[石原慶幸]]による空振り三振の間に一塁走者・[[安部友裕]]と[[ダブルスチール|重盗]]を仕掛けたことによるもので、日本シリーズにおける本盗の成功は、{{by|1969年}}の[[土井正三]]（巨人）以来47年ぶり5度目であった（いずれも一塁走者との重盗）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1728232.html |title=日本シリーズ本盗は47年ぶり　巨人土井が決める |website=日刊スポーツ |date=2016-10-23 |accessdate=2016-10-25}}</ref>。日本シリーズの終了後には、[[ゴールデングラブ賞]]<ref>{{Cite web ja |url=https://npb.jp/award/2016/voting_glove.html |title=2016年度 三井ゴールデン・グラブ賞　投票結果 |website=NPB.jp 日本野球機構 |date=2016-11-08 |accessdate=2016-11-08}}</ref>と[[ベストナイン (日本プロ野球)|ベストナイン]]（いずれもセ・リーグ外野手部門）を初受賞した。オフの10月18日に「[[侍ジャパン]] 野球オランダ代表 野球メキシコ代表 強化試合」の日本代表に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20161018_1.html |title=11月に東京ドームで開催する侍ジャパン強化試合に出場する選手28名が決定 |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2016-10-18 |accessdate=2016-10-18}}</ref>。11月13日の最終戦（対オランダ戦）延長10回表には、[[タイブレーク]]からの決勝満塁本塁打でチームを勝利に導いた<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/team/topteam/score/20161113_1/index.html |title=侍ジャパン強化試合 オランダ 対 日本 第2戦 |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2016-11-13 |accessdate=2016-11-13}}</ref>。12月14日に4400万円増となる推定年俸6000万円で契約を更改<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2016/12/14/0009750347.shtml |title=鈴木が４４００万増　神ってる男「次は自分の結果で注目」 |website=デイリースポーツ |date=2016-12-14 |accessdate=2025-03-23}}</ref>。同月20日に[[2017 ワールド・ベースボール・クラシック|第4回ワールド・ベースボール・クラシック]]（WBC）の[[2017 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20161220_1.html |title=2017 WORLD BASEBALL CLASSIC™出場一部メンバー18名を発表 |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2016-12-20 |accessdate=2017-01-20}}</ref>。
+
+{{by|2017年}}は4月11日の対巨人戦（[[東京ドーム]]）でプロ初の4番打者として先発出場し、同25日の対巨人戦（東京ドーム）からは後述の離脱まで全試合4番打者を務めた<ref>{{Cite web ja |url=https://baseballking.jp/ns/116078/ |title=確かな実力をつけた広島の4番・鈴木誠也 |website=BASEBALL KING |date=2017-05-12 |accessdate=2017-06-21}}</ref>。セ・パ交流戦期間中の6月14日の対オリックス戦（[[MAZDA Zoom-Zoom スタジアム広島|マツダ]]）では、延長12回に2年連続のサヨナラ本塁打を打った<ref name="usual">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1840311.html |title=広島鈴木誠也サヨナラ弾　神ってない、いつものこと |website=日刊スポーツ |date=2017-06-15 |accessdate=2017-06-21}}</ref>。さらに[[2017年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]のファン投票では、同部門の得票数1位で2年連続の出場に至った<ref>{{Cite web ja |url=https://npb.jp/allstar/2017/ballotresult.html |title=マイナビオールスターゲーム2017　ファン投票結果 |website=NPB.jp 日本野球機構 |date=2017-06-26 |accessdate=2017-06-26}}</ref>。しかし、8月22日の対DeNA戦（横浜）で[[戸柱恭孝]]の打球をジャンピングキャッチした際にフェンスに激突し、右足脛骨内果骨折と三角靱帯損傷で全治3か月の重傷を負い、8月29日に骨接合術と靱帯修復術を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1879777.html |title=誠也　広島鈴木誠也が今季復帰絶望　右足手術で全治3カ月 |website=日刊スポーツ |date=2017-08-29 |accessdate=2017-08-30}}</ref>。シーズン中の復帰は叶わなかったものの、離脱した時点で規定打席には到達しており、打率.300、26本塁打、90打点、リーグトップのOPS.936という成績で、2年連続の[[ベストナイン (日本プロ野球)|ベストナイン]]と[[ゴールデングラブ賞]]を受賞した。オフの11月29日に3000万円増となる推定年俸9000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201711290000509.html |title=広島鈴木誠也3000万円↑終盤離脱し感謝の心宿る |website=日刊スポーツ |date=2017-11-29 |accessdate=2025-03-23}}</ref>。
+
+{{by|2018年}}は、[[中日ドラゴンズ]]との開幕戦（3月30日・マツダ）で、自身初の開幕4番として219日ぶりに公式戦に復帰した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201803310000365.html |title=広島鈴木誠也、219日ぶり復帰戦で見せた「笑顔」 |website=日刊スポーツ |date=2018-03-31 |accessdate=2018-11-07}}</ref>。4月に下半身の張りで一時戦列を離れた<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/04/04/0011132299.shtml |title=鈴木誠也が出場選手登録抹消　下半身に張りを訴えていた |website=デイリースポーツ online |date=2018-04-04 |accessdate=2018-11-07}}</ref>が、同月26日の対阪神戦（マツダ）で2点を追う3回一死満塁の打席で[[小野泰己]]からシーズン初本塁打となる逆転満塁本塁打<ref>{{Cite web ja |url=https://full-count.jp/2018/04/28/post124687/ |title=広島、鈴木誠が今季1号グランドスラム　衣笠氏の追悼試合で逆転満弾 |website=Full-Count |date=2018-04-28 |accessdate=2025-03-23}}</ref>、6月24日の対阪神戦（甲子園）で9回一死満塁の打席で[[ラファエル・ドリス]]からシーズン2本目の満塁本塁打を放った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201806250000172.html |title=広島鈴木誠也、今季２度目の満塁弾で２位に５・５差 |website=日刊スポーツ |date=2018-06-25 |accessdate=2025-03-23}}</ref>。同年はセ・リーグ外野手部門のファン投票で選出され、3年連続の出場となった[[2018年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/06/25/0011386754.shtml |title=鈴木が３年連続球宴選出「ファンから選んでもらえるのは嬉しい」 |website=デイリースポーツ online |date=2018-06-25 |accessdate=2018-11-07}}</ref>7月13日の第1戦で[[菊池雄星]]から初本塁打を打った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/07/13/0011442824.shtml |title=鈴木が球宴初本塁打　３度目の出場で西武・菊池から中越え弾 |website=デイリースポーツ online |date=2018-07-13 |accessdate=2018-11-07}}</ref>。8月は23日の対ヤクルト戦（マツダ）で8-8の同点で迎えた9回一死無走者の打席で[[石山泰稚]]からサヨナラ本塁打を放つ<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/08/24/0011571853.shtml |title=丸だ！鈴木だ！ ミラクル２発で逆転サヨナラ　７点差ひっくり返してＭ２４ |website=デイリースポーツ |date=2018-08-24 |accessdate=2025-03-23}}</ref>など、月間打率.414、12本塁打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201809010000654.html |title=8月は4割1分4厘!広島鈴木誠也が9月初戦27号 |website=日刊スポーツ |date=2018-09-01 |accessdate=2018-11-07}}</ref>。9月20日には自身初の30本塁打の大台に到達<ref>{{Cite web ja |url=https://full-count.jp/2018/09/20/post208659/ |title=広島・鈴木誠也が30号2ラン　初の大台到達、午後10時過ぎの5回に |website=Full-Count |date=2018-09-20 |accessdate=2018-11-07}}</ref>。10月3日の対阪神戦（マツダ）では3-3の同点で迎えた延長11回一死一塁の打席でサヨナラ適時二塁打を放つ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201810030000983.html |title=広島鈴木誠也11回サヨナラ打、残った少年らのため |website=日刊スポーツ |date=2018-10-03 |accessdate=2025-03-23}}</ref>など4番打者としてチームを引っ張り、球団史上初のリーグ3連覇に大きく貢献した。巨人との[[2018年のセントラル・リーグクライマックスシリーズ|クライマックスシリーズファイナルステージ]]では第1戦でシリーズ初本塁打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/10/17/0011739523.shtml |title=主砲・誠也ＣＳ初アーチ　会沢も適時二塁打！ＧメルセデスをＫＯ |website=デイリースポーツ online |date=2018-10-17 |accessdate=2018-11-07}}</ref>。[[福岡ソフトバンクホークス]]との[[2018年の日本シリーズ|日本シリーズ]]ではチームは1勝4敗1分で敗れたものの、第3戦（10月30日・[[福岡ドーム|福岡ヤフオク!ドーム]]）で[[安部友裕]]とともに自身のシリーズ初本塁打を含む2本塁打を記録。1試合で同一チームの2選手が2本塁打を打つのは[[日本選手権シリーズ|日本シリーズ]]史上初の快挙だった<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/10/30/0011777403.shtml |title=誠也＆安部 ２発の空中戦も…同一チーム１試合２人が２本は史上初 |website=デイリースポーツ online |date=2018-10-30 |accessdate=2018-11-10}}</ref>。第4戦（10月31日・福岡ヤフオク!ドーム）でも本塁打を打ち<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/10/31/0011779529.shtml |title=鈴木　また打った!2戦連発反撃の3号ソロ！ |website=デイリースポーツ online |date=2018-10-31 |accessdate=2018-11-10}}</ref>シリーズ球団タイ記録の3本塁打、打率.455の活躍で敢闘賞を受賞した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811040000340.html |title=3本塁打の広島鈴木誠也が敢闘賞「全力出し切れた」 |website=日刊スポーツ |date=2018-11-04 |accessdate=2018-11-06}}</ref>。オフには3年連続のベストナインを受賞。11月19日には球団広報から、2019年シーズンより背番号が[[前田智徳]]が現役を引退した2014年以降空き番号となっていた'''1'''に変更されることが発表された<ref name="carp20181119">{{Cite web ja |url=https://www.carp.co.jp/news18/n-389.html |title=来季の背番号変更選手のお知らせ |website=広島東洋カープ |date=2018-11-19 |accessdate=2018-11-19 |archive-url=https://web.archive.org/web/20181119091923/https://www.carp.co.jp/news18/n-389.html |archive-date=2018-11-19}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201811190000369.html |title=広島鈴木誠也が背番1へ、前田智徳氏の引退後空き番 |website=日刊スポーツ |date=2018-11-19 |accessdate=2018-11-19}}</ref>。12月24日に7000万円増となる推定年俸1億6000万円で契約を更改した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2018/12/24/0011930729.shtml |title=鈴木 大台大幅突破　１億６０００万で更改「全試合出ていい結果を出せたら」 |website=デイリースポーツ |date=2018-12-24 |accessdate=2025-03-23}}</ref>。
+
+[[ファイル:CSuzukiNo1.jpg|サムネイル|背番号1を着用する鈴木]]
+
+{{by|2019年}}は、5月15日の対ヤクルト戦（マツダ）で7-7の同点で迎えた延長10回一死一塁の打席で[[中尾輝]]からこの試合2本目の本塁打となるサヨナラ2点本塁打を放った{{Efn2|NPBでシーズン4年連続でサヨナラ本塁打を放った選手は1991年 - 1994年の[[広沢克己]]以来25年ぶり6人目で、広島の選手では初めて。また、広島で通算5本目のサヨナラ本塁打を放った選手は[[山本浩二]]と並ぶ最多記録となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905150001318.html |title=鈴木誠也４年連続サヨナラ弾は広沢以来／カープ観測 |website=日刊スポーツ |date=2019-05-16 |accessdate=2025-03-23}}</ref>。}}<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905150000145.html |title=広島鈴木誠也サヨナラ弾　ヤクルト最大５点差守れず |website=日刊スポーツ |date=2019-05-15 |accessdate=2025-03-23}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/05/16/kiji/20190516s00001173076000c.html |title=広島・誠也サヨナラ2ラン！4連勝で首位に1差　緒方監督「さすがカープの4番」 |website=スポーツニッポン |date=2019-05-16 |accessdate=2025-03-23}}</ref>。同年は[[2019年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]にファン投票でセントラル・リーグ最多投票となる485,526票を獲得し4年連続で選出され<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2019/06/25/0012457857.shtml |title=誠也、全打席ホームラン狙う！「球宴だけは自分の結果を」セ界最多得票で選出 |website=デイリースポーツ online |date=2019-06-25 |accessdate=2020-01-12}}</ref>、7月13日に行われたホームランダービーで優勝すると<ref>{{Cite web ja |url=https://npb.jp/news/detail/20190713_02.html |title=「マイナビオールスターゲーム2019」ホームランダービー優勝は鈴木誠也（広島東洋） |website=NPB.jp 日本野球機構 |date=2019-07-13 |accessdate=2020-01-12}}</ref>その後の試合（第2戦）でも[[二木康太]]から2年連続となる本塁打を打った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201907140000091.html |title=鈴木誠也２年連続球宴弾 ＨＲ競争も打球速度も１位 |website=日刊スポーツ |date=2019-07-14 |accessdate=2020-01-12}}</ref>。シーズン後半戦に入ると、7月21日の対巨人戦（マツダ）で1-1の同点で迎えた延長10回一死満塁の打席で[[スコット・マシソン]]からシーズン2度目のサヨナラ打となるサヨナラ適時打を放った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/07/22/kiji/20190722s00001173052000c.html |title=広島・誠也サヨナラ打で巨人3連倒！自力V消滅ピンチしのぎ指揮官べた褒め「さすがカープの4番」 |website=スポーツニッポン |date=2019-07-22 |accessdate=2025-03-23}}</ref>。シーズンでは前年に引き続き4番に座っていたが、3番打者の[[サビエル・バティスタ]]が[[ドーピング]]違反で離脱してからは3番を任された。自己最多の140試合に出場し、本塁打こそ前年を下回ったものの自身初のタイトルとなる[[首位打者 (日本プロ野球)|首位打者]]と[[最高出塁率 (日本プロ野球)|最高出塁率]]を獲得<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201909300001040.html |title=広島鈴木誠也が２冠、丸のこだわり継承し最高出塁率 |website=日刊スポーツ |date=2019-09-30 |accessdate=2020-01-12}}</ref>。また、4年連続のベストナインと2年ぶりのゴールデングラブ賞を受賞した。12月18日には1億2000万円増の2億8000万円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201912190000075.html |title=鈴木誠也２・８億「守るもの増えた」愛理夫人と挙式 |website=日刊スポーツ |date=2019-12-19 |accessdate=2020-01-12}}</ref>。
+
+{{by|2020年}}は、[[新型コロナウイルス]]の[[新型コロナウイルス感染症の世界的流行 (2019年-)|感染拡大]]により、開幕日がずれ込んだこともあり、調整に苦しんだが打率.300、25本塁打、75打点を記録。5年連続で打率3割以上と25本塁打以上を記録したのは[[王貞治]]、[[落合博満]]、[[小笠原道大]]に続く史上4人目の快挙だった<ref name="hochi20201112">{{Cite web ja |url=https://hochi.news/articles/20201111-OHT1T50331.html?page=1 |title=【広島】鈴木誠也、５年連続打率３割＆２５本…王・落合・ガッツに続く史上４人目 |website=スポーツ報知 |date=2020-11-12 |accessdate=2021-04-04}}</ref><ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/846356 |title=カープ鈴木誠也が「12月いっぱいは何もしません」 球界屈指の“練習の虫”に何があったのか？（前原淳） |website=Number Web |date=2020-12-23 |accessdate=2021-12-14}}</ref>。同年6月20日の対DeNA戦（横浜）では6回無死無走者の打席で[[マイケル・ピープルズ]]からシーズン初本塁打、8回二死満塁の打席で[[平田真吾]]から満塁本塁打を放った<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2020/06/21/0013441685.shtml |title=誠也２発！追撃＆ダメ押し満塁弾　やっぱりスゴイ…カープの４番はや全開 |website=デイリースポーツ |date=2020-06-21 |accessdate=2025-03-23}}</ref>。オフには5年連続のベストナインと2年連続4回目のゴールデングラブ賞を受賞し、3000万円増の推定年俸3億1000万円で契約を更改した<ref name="nikkansports20201209">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012090000311.html |title=広島鈴木誠也3000万増3・1億円 広島野手最高 |website=日刊スポーツ |date=2020-12-09 |accessdate=2021-05-26}}</ref>。
+
+{{by|2021年}}は、前半戦に新型コロナウイルス感染<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105210000604.html |title=広島鈴木誠也、長野久義、羽月隆太郎が登録抹消、20日検査陽性で特例対象 |website=日刊スポーツ |date=2021-05-21 |accessdate=2021-05-21}}</ref>と[[副反応|コロナワクチン副反応]]<ref>{{Cite web ja |url=https://hochi.news/articles/20210623-OHT1T51158.html?page=1 |title=【広島】鈴木誠也が登録抹消 新型コロナワクチン副反応による「特例２０２１」で |website=スポーツ報知 |date=2021-06-23 |accessdate=2021-12-12}}</ref>で2度の離脱を経験した。2年ぶりの開催となった[[2021年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]には4回連続ファン投票での選出となる5回連続出場を果たした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106280000494.html |title=【球宴】広島鈴木誠也「ホームランを打ちたいです」山本浩以来３回連続弾だ |website=日刊スポーツ |date=2021-06-28 |accessdate=2021-12-12}}</ref>。後半戦は7・8月度の自身初の[[月間MVP (日本プロ野球)|月間MVP]]を受賞すると<ref name="nikkansports20210908">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202109080000065.html |title=広島鈴木誠也が月間MVP初受賞「なかなか取れる賞ではない」侍でも4番 |website=日刊スポーツ |date=2021-09-08 |accessdate=2021-09-09}}</ref>、9月は9月9日の対中日戦（マツダ）で記録した[[リック・ランセロッティ|ランス]]と[[新井貴浩]]に並ぶ球団記録の6試合連続本塁打を含めた13本塁打を放つなどの活躍で2か月連続の月間MVPを受賞した。2か月連続の受賞は球団では2011年の[[栗原健太]]以来であった<ref>{{Cite web ja |url=https://web.archive.org/web/20211006043507/https://www.carp.co.jp/news21/n-269.html |title=鈴木誠也選手「9月度大樹生命・月間最優秀選手(月間MVP)」受賞！ |website=広島東洋カープ公式サイト |date=2021-10-06 |accessdate=2021-12-11}}</ref>。10月7日の対中日戦（バンテリンドーム ナゴヤ）では5回一死満塁の打席で[[大野雄大]]から満塁本塁打を放った<ref>{{Cite web ja |url=https://hochi.news/articles/20211008-OHT1T51003.html?page=1 |title=【広島】鈴木誠也「たまたま」３３号Ｖ満弾　通算６本は江藤智、前田智徳に並ぶ球団５位タイ |website=スポーツ報知 |date=2021-10-08 |accessdate=2025-03-23}}</ref>。シーズンを通し、打撃面では自身2度目の首位打者（打率.317）と最高出塁率（.433）のタイトルを獲得。本塁打38本（リーグ2位）、長打率.639、OPS1.072（いずれもリーグ1位）は自己最高の数字で、両リーグ最多得票で6年連続のベストナインを受賞した<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/132914 |title=広島・鈴木誠が両リーグ最多得票でベストナイン「６年連続いただけることをすごく光栄に思う」 |website=東スポWeb |date=2021-12-14 |accessdate=2021-12-14}}</ref>。守備面でも外野手では両リーグ最多の13[[補殺]]を記録し、セ・リーグ最多得票での3年連続5回目のゴールデングラブ賞を受賞した<ref>{{Cite web ja |url=https://hochi.news/articles/20211202-OHT1T51198.html?page=1 |title=【広島】鈴木誠也、セ最多得票でゴールデン・グラブ賞「守備が打撃に良い影響を与えたりもする時もある」一問一答 |website=スポーツ報知 |date=2021-12-02 |accessdate=2021-12-14}}</ref>。
+
+オフには[[ポスティングシステム]]を利用した[[日本人選手のメジャーリーグ挑戦|MLBへの挑戦]]を表明し<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/carp/2021/11/17/0014847945.shtml |title=鈴木誠也 メジャー挑戦決定で決意表明 カープがポスティング容認、広島から世界へ |website=デイリースポーツ online |date=2021-11-17 |accessdate=2021-12-12}}</ref>、[[ワッサーマン・メディア・グループ]]と代理人契約を結んだ<ref>{{Cite web ja |url=https://twitter.com/WassBaseball/status/1462922725157007364?s=20 |title=Japan's best is coming to MLB. 💪 We are excited to welcome @suzuki_seiya_sb to the #TeamWass family! 鈴木誠也選手、チームワッサーマンへようこそ！ |website=Twitter |language=en |date=2021-11-23 |accessdate=2021-11-23}}</ref>。ポスティングシステムの規定による交渉期間は11月22日にスタートしたが、12月1日にMLBの[[労使協定]]が失効し、{{仮リンク|2021年から2022年のMLBロックアウト|label=ロックアウト|en|2021–22 Major League Baseball lockout}}に突入したため、翌年の2022年3月11日まで中断された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202111220000075.html |title=鈴木誠也の交渉期限は12月23日 ＭＬＢが全30球団に通知 |website=日刊スポーツ |date=2021-11-22 |accessdate=2022-03-18}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202203110000145.html |title=【MLB主要争点の決着金額】ぜいたく税基準額は約265億円に　ボーナスプールを新設 |website=日刊スポーツ |date=2022-03-11 |accessdate=2022-03-18}}</ref>。交渉再開後の3月14日に[[サンディエゴ・パドレス]]と合意したとの報道があったが本人の[[Instagram|インスタグラム]]で否定した<ref>{{Cite web ja |url=https://www.sankei.com/article/20220315-DCJWOYOAJVLZNERAHK775GYXK4/ |title=鈴木誠也がパドレス決定を否定 インスタに「真実ではない」 |website=産経ニュース |date=2022-03-15 |accessdate=2022-03-18}}</ref>。
+
+=== カブス時代 ===
+[[File:Seiya_Suzuki.jpg|thumb|シカゴ・カブス時代<br />（2025年9月7日）]]
+{{by|2022年}}3月18日に[[シカゴ・カブス]]と日本人野手としては史上最高額となる5年総額8500万ドルの契約を結んだ<ref>{{Cite web ja |url=https://www.mlb.com/press-release/press-release-cubs-agree-to-terms-with-outfielder-seiya-suzuki-on-a-five-year-ma |title=Press release: Cubs agree to terms with outfielder Seiya Suzuki on a five-year Major League contract |website=MLB.com |date= |accessdate=2022-03-18}}</ref>。オプションとして全球団に対するトレード拒否権が含まれる<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2022/03/cubs-to-sign-seiya-suzuki.html |title=Cubs Sign Seiya Suzuki |website=MLB Trade Rumors |date= |accessdate=2022-03-18 |language=en}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20220319-OHT1T51009.html?page=1 |title=カブスが鈴木誠也外野手との5年契約を正式発表…渡米時契約としては日本人野手史上最高額8500万ドル |website=スポーツ報知 |date=2022-03-19 |accessdate=2022-03-19}}</ref>。背番号は憧れの選手である[[マイク・トラウト]]にあやかった'''27'''<ref name="hochi20220318">{{Cite web ja |url=https://hochi.news/articles/20220318-OHT1T51124.html?page=1 |title=カブス・鈴木誠也の背番号は憧れのトラウトと同じ「27」に マチャドが27を譲る |website=スポーツ報知 |date=2022-03-18 |accessdate=2025-04-08}}</ref>{{Efn2|背番号27は、招待選手であった[[ディクソン・マチャド]]が着けていたが、鈴木に譲られた{{R|hochi20220318}}。}}。
+
+[[スプリングトレーニング]]では不振だったが開幕[[ロースター (MLB)|ロースター]]入りし、開幕戦に先発出場しメジャーデビューを果たす。4月10日の[[ミルウォーキー・ブルワーズ]]戦の初回に[[フレディ・ペラルタ]]からMLB初本塁打を記録<ref>{{Cite web ja |url=https://www.mlb.com/cubs/news/seiya-suzuki-first-major-league-home-run |title=Take a bow! Suzuki blasts off for 1st MLB homer |website=MLB.com |language=en |author=Jordan Bastian |date=2022-04-11 |accessdate=2022-04-13}}</ref>すると、4月12日の[[ピッツバーグ・パイレーツ]]戦では1試合2本塁打を記録するなど<ref>{{Cite web ja |url=https://www.mlb.com/cubs/news/seiya-suzuki-has-first-multi-homer-mlb-game-cubs-vs-pirates |title=Seiya Suzuki makes history with 2-HR performance |website=MLB.com |language=en |author=Jake Crouse |date=2022-04-13 |accessdate=2022-04-14}}</ref>、6試合で打率.412、3本塁打、5打点の成績を残し、4月18日に自身初となる[[プレイヤー・オブ・ザ・ウィーク]]を受賞した<ref>{{Cite web ja |url=https://www.mlb.com/cubs/news/seiya-suzuki-jose-ramirez-named-players-of-week |title=Suzuki, J-Ram scorch their way to weekly honors |website=MLB.com |language=en |author=Jake Crouse |date=2022-04-19 |accessdate=2022-04-19}}</ref>。5月26日の[[シンシナティ・レッズ]]戦で、二塁へ盗塁した際に左手薬指をベースに強打して痛め、[[故障者リスト#MLB|負傷者リスト]]入りした<ref name="hochi20220705">{{Cite web ja |url=https://hochi.news/articles/20220705-OHT1T51009.html?page=1 |title=鈴木誠也が復帰初戦で78日ぶりの5号アーチ 守護神ヘイダーから中堅左へのランニング本塁打 |website=スポーツ報知 |date=2022-07-05 |accessdate=2022-07-05}}</ref>。約1か月にわたるリハビリと[[マイナーリーグベースボール|3A]]での3試合の調整を経て、7月4日のブルワーズ戦で39日ぶりに復帰{{R|hochi20220705}}。復帰初戦で自身初となる[[本塁打#ランニング本塁打|走本塁打]]を記録した<ref>[https://thedigestweb.com/baseball/detail/id=57880 自身初のランニングHRの鈴木誠也に同僚が驚き！「リトルリーグのようだった」会心の復帰戦に本人は「大きな意味がある試合だった」と安堵] THE DIGEST 2022年7月5日</ref>。8月11日には映画『[[フィールド・オブ・ドリームス]]』の撮影地[[ダイアーズビル]]で行われたシンシナティ・レッズ戦に出場し、同地でプレーした初の日本人となった<ref>{{Cite web ja |url=https://www.afpbb.com/articles/-/3418900?cx_part=top_topstory&cx_position=5 |title=『フィールド・オブ・ドリームス』でMLB戦 カブス鈴木が活躍 |website=AFP |date=2022-08-12 |accessdate=2022-08-12}}</ref>。最終的にメジャー1年目は打率.262、14本塁打で終えた。米専門誌『ベースボール・アメリカ』が新人ベストナインに当たる「オール・ルーキーチーム」を発表し、鈴木がDHとして入った。<ref>[https://www.nikkansports.com/baseball/mlb/news/202210080000152.html 鈴木誠也、DHで新人ベストナイン「オールルーキーチーム」入り　米専門誌発表]</ref>オフの12月8日に自身のインスタグラムで[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に参加する意思を表明した<ref>{{Cite web ja |url=https://www.instagram.com/p/Cl430CzhIkW/ |title=報告遅くなりすいません！ 僕もWBCに出場させていただきます。足引っ張らないように精一杯頑張ります。ではさよなら 栗山監督胴上げするぞぉー |website=Instagram |date=2022-12-08 |accessdate=2022-12-09}}</ref>。
+
+{{by|2023年}}9月22日のロッキーズ戦の4回裏第2打席において、MLBで自身初のシーズン20本塁打を達成。日本人選手のMLBにおけるシーズン20本塁打は[[松井秀喜]]、[[大谷翔平]]に次ぐ達成であり、日本人右打者としては初の快挙となった。最終的には、打率.285、20本塁打、74打点等とほぼ全ての指標で前年を上まわり飛躍の年となった。米大リーグ機構（MLB）は各ポジションの優秀打者に贈られるシルバースラッガー賞の最終候補を発表し、[[ナショナルリーグ]]の外野手部門に鈴木も選ばれた。<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2023/11/03/0016987677.shtml |title=鈴木誠也、シルバースラッガー賞初の最終候補入り　けがと不振を克服　イチロー以来14年ぶり偉業なるか |website=デイリースポーツ |date=2023-11-04 |accessdate=2023-11-04}}</ref>
+
+{{by|2024年}}はスプリングトレーニングを規定打席不足ながら15試合で打率.459、6本塁打は両リーグ3位タイで、二塁打5本と合わせた長打11本は両リーグトップ。OPSは1.593を記録して開幕ロースター入り<ref name="sponichi20240329">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/03/29/kiji/20240328s00001007426000c.html |title=カブス・鈴木誠也は第3打席で二塁打放ち今季初安打 チームは昨季16勝の開幕左腕が負傷降板 |website=スポニチ Sponichi Annex |date=2024-03-29 |access-date=2024-08-17}}</ref>。3月28日、開幕戦となった敵地アーリントンでのレンジャーズ戦に「2番・右翼手」で先発出場。6回の第3打席で二塁打を記録した{{R|sponichi20240329}}。4月15日、ここまで15試合に出場し、18安打、3本塁打、13打点、打率.305と好調を維持していたが、右腹斜筋を負傷して10日間の負傷者リスト（IL）入り<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/04/16/kiji/20240416s00001007084000c.html |title=カブス鈴木誠也が10日間のIL入り 右腹斜筋を負傷 |website=スポニチ Sponichi Annex |date=2024-04-16 |access-date=2024-08-17}}</ref>。5月8日、傘下3Aのアイオワ・カブスで本拠のコロンバス・クリッパーズ戦に「2番・右翼手」で先発出場。2安打を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/08/kiji/20240509s00001007161000c.html |title=右脇腹痛め離脱中のカブス・鈴木誠也 マイナーで実戦復帰し2安打1盗塁 完全復調アピール |website=スポニチ Sponichi Annex |date=2024-05-09 |access-date=2024-08-17}}</ref>。5月9日にも連続出場し、5月10日に出場選手登録。同日のパイレーツ戦はスタメンから外れ、ベンチスタートとなった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/11/kiji/20240511s00001007123000c.html |title=カブス・鈴木誠也が右脇腹痛から復帰「思ったより早かったので良かった」パイレーツ戦はベンチスタート |website=スポニチ Sponichi Annex |date=2024-05-11 |access-date=2024-08-17}}</ref>。6月1日、2回二死満塁でレッズ先発・[[ハンター・グリーン (野球)|ハンター・グリーン]]から自身初となるMLBでの満塁弾を放つ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/entertainment/news/2024/06/02/kiji/20240602s00041000528000c.html |title=カブス・鈴木誠也 自身初満塁弾に球団SNS祝福 ファン興奮「シカゴにずっといて」「セイヤ・スラム」 |website=スポニチ Sponichi Annex |date=2024-06-02 |access-date=2024-08-17}}</ref>。6月28日、ブルワーズ戦に「4番・DH」で先発出場し、4回に10号ソロを放ち、メジャー1年目から3年連続2桁本塁打を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/06/29/kiji/20240629s00001007062000c.html |title=カブス・鈴木誠也 メジャー1年目から3年連続2桁本塁打 米通算44発は井口資仁と並ぶ日本選手歴代5位 |website=スポニチ Sponichi Annex |date=2024-06-29 |access-date=2024-08-17}}</ref>。7月27日、初回に先制の2ランを放つ。これでメジャー通算49本塁打とし、並んでいた[[城島健司]]を抜いて日本選手歴代単独4位に浮上した。日本選手の通算本塁打トップ3は大谷翔平、松井秀喜、イチローといずれも左打者で、右打者では最多となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/07/28/kiji/20240728s00001007121000c.html |title=鈴木誠也 15号先制2ラン！城島健司抜き日本選手歴代4位のメジャー通算49本塁打 右打者では最多 |website=スポニチ Sponichi Annex |date=2024-07-28 |access-date=2024-08-17}}</ref>。8月16日、本拠地でのブルージェイズ戦に「3番・DH」で先発出場し、5-5で突入した延長10回に自身初となるメジャーでのサヨナラヒットを放つ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/08/17/kiji/20240817s00001007047000c.html |title=カブス・鈴木誠也 メジャー初のサヨナラヒットで喜び爆発 連敗を3で止め「最高の勝利を届けられた」 |website=スポニチ Sponichi Annex |date=2024-08-17 |access-date=2024-08-17}}</ref>。シーズン通算で132試合に出場し、打率.283（リーグ9位）、21本塁打、73打点を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/30/kiji/20240930s00001007094000c.html |title=カブス・鈴木誠也　今季最終戦は4打数1安打 リーグ9位の打率・283でシーズン終了 |website=スポーツニッポン |date=2024-09-30 |accessdate=2024-10-09}}</ref>。OPSはナ・リーグの外野手部門で1位となる.848を記録した<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/d01301fdd98840a3bdfa16b5c913797c |title=「もっと騒がれていい」鈴木誠也がナ・リーグ外野手で1位に 自己最高のOPS.848 |website=日テレNEWS NNN |date=2024-10-01 |accessdate=2024-10-09}}</ref>。2年連続でナ・リーグの外野手部門でのシルバースラッガー賞最終候補5選手に選ばれた<ref>{{Cite web ja |url=https://full-count.jp/2024/11/05/post1650210/ |title=大谷翔平＆鈴木誠也、シルバースラッガー賞の最終候補 日本人初同時受賞なるか…13日発表 |website=Full-Count |date=2024-11-05 |access-date=2024-11-04}}</ref>。MLB公式サイトは2024年の無冠ベストナインに鈴木誠也を右翼手部門で選出した<ref>{{Cite web |url=https://www.mlb.com/cubs/news/2024-all-awardless-team |title=Here is the 2024 'All-Awardless' team |website=MLB.com |date=2024-12-01 |access-date=2024-12-02 |language=en}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202412020000162.html |title=無冠ベストナインに鈴木誠也 右翼手部門で選出「守備面のマイナス打ち消す優れた打撃力を示す」 |website=日刊スポーツ |date=2024-12-02 |access-date=2024-12-02 |author=水次祥子}}</ref>。
+
+{{by|2025年}}はオールスター戦前に25本塁打と77打点を記録。これはシカゴ・カブスとしては2001年の[[サミー・ソーサ]]以来のチーム記録となった<ref>{{Cite web ja |url=https://the-ans.jp/news/555625/ |title=鈴木誠也25号で伝説サミー・ソーサ以来の記録達成 米ESPN紹介、この日2打点でMLBトップ独走の77打点に |website=THE ANSWER |date=2025-07-07 |accessdate=2025-07-13}}</ref>。後半戦は不振が続いたが、9月26日の[[セントルイス・カージナルス]]戦で満塁本塁打を記録し、松井秀喜、大谷翔平に次ぐ日本選手3人目となるシーズン30本塁打100打点に到達<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/09/27/kiji/20250927s00001007211000c.html?page=1 |title=カブス 鈴木誠也がシーズン30発＆100打点 松井秀喜、大谷翔平に次ぐ日本選手3人目に「恐れ多い」 |website=スポーツニッポン |date=2025-09-27 |access-date=2025-09-27}}</ref>。MLBでシーズン30本塁打は日本人右打者では史上初で、100打点はNPBを含めて自身初となった<ref>{{Cite web ja |url=https://www.sankei.com/article/20250927-MHXUAOCPLJJBXK4MMT2U22PXE4/ |title=カブスの鈴木誠也が30号満塁本塁打、松井秀喜、大谷翔平に次いで日本勢3人目 |website=産経新聞 |date=2025-09-27 |access-date=2025-09-27}}</ref>。9月28日、レギュラーシーズン最終戦となったカージナルス戦で4試合連続となる32号本塁打を記録し、日本人選手として松井秀喜を抜いてシーズン本塁打数で2位となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2025/09/29/kiji/20250929s00001007119000c.html?page=1 |title=鈴木誠也が“ゴジラ超え”32号締め！4戦5発の大暴れで自身初PSへ弾み カブスもスイープフィニッシュ - スポニチ Sponichi Annex 野球 |website=スポーツニッポン |date=2025-09-29 |access-date=2025-09-29}}</ref>{{Efn2|日本人1位の大谷翔平はシーズン本塁打数としては1位から5位を記録している。}}。
+
+{{by|2026年}}シーズン開幕前に出場した第6回WBCの[[野球ベネズエラ代表|ベネズエラ]]戦でヘッドスライディングで右膝を負傷し、後に右膝[[後十字靭帯]]の軽度損傷と診断され、開幕を故障者リストで迎える<ref>{{Cite web ja |url=https://hochi.news/articles/20260322-OHT1T51022.html?page=1 |title=カブス鈴木誠也、開幕アウト…ＷＢＣで右膝後十字じん帯軽度損傷、代役に前ドジャース外野手追加へ |website=スポーツ報知 |date=2026-03-22 |accessdate=2026-03-24}}</ref>。同年シーズンは打率270、26本塁打、86打点を記録。シーズン終了後に5年契約が満了し、[[フリーエージェント (プロスポーツ)|FA]]となった<ref>{{cite web|url=https://www.reuters.com/jp/life/sports/BXUNKTHMUVNLXITSVAL2LWYSWY-2026-10-30/|title=ＭＬＢ＝鈴木と今永、菅野がフリーエージェントに|date=2026年10月30日|accessdate=2026年11月14日|website=Reuters.jp|publisher=|language=}}</ref>。
+
+== 代表経歴 ==
+2017年シーズン開幕前の3月に選出されていた[[2017 ワールド・ベースボール・クラシック|第4回WBC]]に参加。チームが敗退した準決勝までの5試合に出場したが打率は.214（14打数3安打）で、本塁打も打点も記録できなかった。
+
+2019年オフの10月1日に[[2019 WBSCプレミア12|第2回WBSCプレミア12]]の[[2019 WBSCプレミア12 日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201910010000480.html |title=千賀、岸、秋山ら／プレミア12メンバー＆コメント |website=日刊スポーツ |date=2019-10-01 |accessdate=2020-01-12}}</ref>。同大会では全試合4番で先発出場し、日本代表の4番としては史上初となる3試合連続本塁打を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201911110000753.html |title=鈴木誠也３戦連発「とにかく塁に」侍４番史上初快挙 |website=日刊スポーツ |date=2019-11-11 |accessdate=2020-01-12}}</ref>など打率.444、3本塁打、13打点、9得点は大会1位という活躍で優勝に貢献し、大会MVPと大会ベストナインを獲得した<ref>{{Cite web ja |url=https://full-count.jp/2019/11/20/post611090/ |title=プレミア12MVPの広島鈴木が世界選抜を独占？ WBSC公式「最新版オールワールドチーム」 |website=Full-Count |date=2019-11-20 |accessdate=2020-01-12}}</ref>。
+
+2021年6月16日に[[2020年東京オリンピックの野球競技|東京オリンピック]]の[[2020年東京オリンピックの野球競技・日本代表|野球日本代表]]に選出された<ref>{{Cite web ja |url=https://baseballking.jp/ns/282881/ |title=東京五輪に挑む侍ジャパンメンバー発表！「プロ野球ニュース」解説陣が期待する選手は？ |website=BASEBALL KING |date=2021-06-17 |accessdate=2021-09-09}}</ref>。全5試合に「4番・右翼手」として先発出場し{{R|tokyosports20210808}}、チームは金メダルを獲得した<ref>{{Cite web ja |url=https://www.nikkansports.com/olympic/tokyo2020/baseball-softball/news/202108080000045.html |title=侍鈴木誠也、金メダルに安堵「周りの選手がカバーしてくれた」準決まで不振 |website=日刊スポーツ |date=2021-08-08 |accessdate=2021-09-09}}</ref>。個人としては、打率.167（18打数3安打）、1本塁打、1打点に終わった<ref name="tokyosports20210808">{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/78375 |title=【侍ジャパン】広島・鈴木誠 全5試合で4番の大役「優勝できたのでそれだけで良かった」 |website=東京スポーツ |date=2021-08-08 |accessdate=2021-09-09}}</ref>。
+
+{{by|2023年}}はシーズン開幕前の1月6日に[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の日本代表に選出され<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20230106_5.html |title=2023 WORLD BASEBALL CLASSIC™ 侍ジャパン 一部メンバーについて |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2023-01-06 |accessdate=2023-02-28}}</ref>、2大会連続2度目の選出を果たした。しかし、スプリングトレーニングで負傷し、2月28日に辞退した<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20230228_4.html |title=2023 WORLD BASEBALL CLASSIC™ 侍ジャパン 出場選手の辞退について |website=野球日本代表 侍ジャパン オフィシャルサイト |date=2023-02-28 |accessdate=2023-02-28}}</ref>。
+
+2026年シーズン開幕前に[[2026 ワールド・ベースボール・クラシック|第6回WBC]]の日本代表に選出され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/01/26/articles/20260126s00001004092000c.html |title=【WBC】鈴木誠也　3大会連続選出「日本のために全力で」前回は合流直前に左脇腹負傷で出場辞退 |website=スポーツニッポン |date=2026-01-26 |accessdate=2026-03-24}}</ref>、1次ラウンドでは2本塁打と活躍した。準々決勝の[[2026 ワールド・ベースボール・クラシック ベネズエラ代表|ベネズエラ]]戦で盗塁を試みた時のヘッドスライディングで右膝を負傷して、代走に[[森下翔太]]が入り退いた<ref>{{Cite web ja |url=https://hochi.news/articles/20260315-OHT1T51192.html?page=1 |title=鈴木誠也「最後の最後でチームに迷惑をかけた」右膝負傷で無念の途中交代　侍ジャパンは終戦　足をひきずりながら帰路へ |website=スポーツ報知 |date=2026-03-15 |accessdate=2026-03-24}}</ref>。この後日本はベネズエラに5-8で敗れ、準々決勝で敗退となった。
+
+== 家族 ==
+* 鈴木誠也の父親について　─ 実父は自宅内に野球のための練習場を造った。漫画『[[巨人の星]]』で「（鈴木の出身地である）[[荒川区]][[町屋 (荒川区)|町屋]]の長屋に（主人公の）星一徹・飛雄馬父子が暮らしている」との設定が為されたことから<ref>{{Cite web ja |url=https://www.tv-tokyo.co.jp/adomachi/backnumber/20141018/107061.html |title=「京成　町屋」11位：巨人の星の舞台 |website=出没!アド街ック天国 番組オフィシャルサイト（[[テレビ東京]]） |date= |accessdate=2016-11-16}}</ref>、「町屋」を取り上げた『[[出没アド街ック天国]]』（[[テレビ東京]]）2006年3月18日放送分では、当時小学5年生だった鈴木と実父を「平成の星親子」として紹介<ref>[https://www.nikkansports.com/baseball/news/1665932.html 広島鈴木誠也「アド街」出演、町屋のリアル巨人の星] - 日刊スポーツ 2016年6月20日</ref>。父が造った練習場で鈴木がトスバッティングに取り組んでいる映像も同番組で流された<ref name="adomachi20141018">{{Cite web ja |url=https://www.tv-tokyo.co.jp/adomachi/backnumber/20150307/112429.html |title=アド街の20年BEST20 15位 未来のスターを発見！ |website=出没!アド街ック天国 番組オフィシャルサイト（テレビ東京） |date=2015-03-07 |accessdate=2026-01-26}}</ref>。
+<!--鈴木が広島へ入団した後も、同番組で町屋を特集する場合（2014年10月18日放送分：「京成　町屋」{{R|adomachi20141018}}<ref>{{Cite web ja |url=https://web.archive.org/web/20160818192308/http://tvtopic.goo.ne.jp/program/tx/594/796956/ |title=出没！アド街ック天国　2014年10月18日(土) |website=gooテレビ |date=2014-10-18 |accessdate=2015-08-03}}</ref>、2016年11月12日放送分：「ディープな下町」<ref>{{Cite web ja |url=https://www.tv-tokyo.co.jp/adomachi/backnumber/20161112/128190.html |title=「ディープな下町」5位：町屋 |website=出没!アド街ック天国 番組オフィシャルサイト（テレビ東京） |date= |accessdate=2016-11-16}}</ref>）には、前述した小学生時代の映像を改めて放送。さらに、広島でのプレー映像や番組独自のインタビュー映像などを交えながら鈴木の近況を紹介した。-->
+<!--
+少年時代や、プロ時代の練習環境や練習姿勢については「人物」や「家族」ではなく、来歴の節で説明すべき。
+
+小学生時代から前述したような野球漬けの環境で育ったことを背景に、広島の首脳陣からは、練習量の多さや練習への意識の高さを高く評価されている。鈴木自身も、「集中力が増す」という理由から、深夜に若手合宿所・大野寮の室内練習場で照明を付けずに素振りへ勤しむことがあったという{{R|thepage20160621-02}}。
+-->
+* 父方の祖父・[[羽鳥義一]]はプロボウラーであり、1966年に[[全日本ボウリング協会]]で初の[[ボウリング#主に投球・得点に関するもの|パーフェクトゲーム]]を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/06/24/kiji/K20160624012835000.html |title=広島・鈴木母が回想「本当に手がかかる子」 |website=スポーツニッポン（スポニチアネックス） |date=2016-06-24 |accessdate=2017-05-01}}</ref>。
+* [[妻]]は元新体操選手でスポーツキャスターの[[畠山愛理]]<ref name="nikkansports20191208">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201912070000895.html |title=広島鈴木誠也と畠山愛理ハワイ挙式!遠距離も愛育む |website=日刊スポーツ |publisher=株式会社日刊スポーツ新聞社 |date=2019-12-08 |accessdate=2019-12-08}}</ref>。2019年8月17日に結婚した{{R|nikkansports20191208}}。2人は同じ1994年に2日違いで生まれており、互いの誕生日の間である8月17日に婚姻届を提出し{{R|nikkansports20191208}}、同年12月3日、ハワイで挙式を執り行った<ref>{{Cite web ja |url=https://hochi.news/articles/20191207-OHT1T50266.html?page=1 |title=【広島】鈴木誠也、元新体操の畠山愛理と結婚 広島と東京の遠距離なんの |website=スポーツ報知 |publisher=報知新聞社 |date=2019-12-07 |accessdate=2020-04-09}}</ref>{{R|nikkansports20191208}}。2022年9月27日、第1子男児の誕生を報告<ref>{{Cite web ja |url=https://web.archive.org/web/20220928015851/https://www.jiji.com/jc/article?k=2022092800354&g=spo |title=鈴木に第１子誕生　一時帰国から復帰―米大リーグ・カブス |website=時事ドットコム |publisher=時事通信社 |date=2022-09-28 |accessdate=2022-09-28}}</ref>。
+
+== その他、同級生、地元の応援者など ==
+;同級生
+二松学舎大付属高校時代に、[[竹安大知]]（[[オリックス・バファローズ|オリックス]]を経て、引退後は[[熊本ゴールデンラークス]]コーチ）が同級生にいた。しかし竹安は1年夏に中退し、地元の[[静岡県立伊東商業高等学校|伊東商業]]に編入した<ref>{{Cite web ja |url=https://pacificleague.com/news/17155 |title=竹安大知～ライバルは鈴木誠也。新天地で躍動する若き好投手～（オリックス・バファローズ）【インサイト的選手名鑑】 |website=パ・リーグ.com |date=2019-08-04 |access-date=2022-10-28}}</ref>。
+;地元の熱烈なファン
+[[2020年東京オリンピックの野球競技|東京オリンピック 野球]][[2020年東京オリンピックの野球競技・日本代表|日本代表]]（[[野球日本代表|侍ジャパン]]）として金メダルを獲得した功績をたたえ、2022年1月19日、東京都荒川区の町屋一本松整骨院前に記念のゴールドポスト（第51号）が設置された（[[ゴールドポストプロジェクト]]<ref>{{Cite web ja |url=https://www.cas.go.jp/jp/seisakukaigi/tokyo2020_suishin_honbu/gold_post_project/index.html |title=ゴールドポストプロジェクト |website=内閣官房 オリンピック・パラリンピックレガシー推進室 |date= |accessdate=2022-06-07}}</ref>）。
+<!--
+「家族」にも該当せず、「人物」にも該当しない、雑学。
+これは書かないほうが良いかも知れない。
+
+2017年シーズンには、「せいや」繋がりで、『[[聖闘士星矢]]』とのコラボレーショングッズが広島球団から発売された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1770594.html |title=広島に「聖闘士誠也」誕生 新グッズ披露350種 |website=日刊スポーツ |date=2017-01-27 |accessdate=2021-08-01}}</ref>。
+-->
+
+== その他 ==
+{{Anchors|神ってる}}2016年にオリックスとの交流戦で2試合連続サヨナラ本塁打を打った直後には、監督の[[緒方孝市]]が「神がかっていますね。今時の言葉で言うなら『神（かみ）ってる』よな」とのコメントを残した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1669467.html |title=今どきの言葉で言うなら「神ってる」よな／緒方語録 |website=日刊スポーツ |date=2016-06-27 |accessdate=2016-07-18}}</ref>。このコメントが報じられたことをきっかけに、[[インターネット]]上で既に広まっていたとされる{{Efn2|緖方自身は自宅で長男と[[将棋]]で対戦していた時に、長男が良い手を指すたびに「神ってる」と自称していたことから知ったという<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/12/02/kiji/K20161202013830480.html |title=“神ってる”生みの親は緒方監督の長男　大賞に「跳び上がっていた」 |website=スポーツニッポン |date=2016-12-02 |accessdate=2016-12-23}}</ref>。}}「神ってる」という言葉が、「好調な鈴木やチームを象徴する表現」とのニュアンスでメディアやファンに多用<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20160716-OHT1T50212.html |title=【球宴】誠也、神ってるマルチ…チアリーダーの踊りをまねて笑顔も出た |website=スポーツ報知 |date=2016-07-16 |accessdate=2016-07-18 |archiveurl=https://web.archive.org/web/20160719222122/https://www.hochi.co.jp/baseball/npb/20160716-OHT1T50212.html |archivedate=2016-07-19}}</ref>。広島球団も、鈴木が絶叫する表情を前面、「神ってる」という文字を背面にプリントで入れた[[Tシャツ]]を、2試合連続サヨナラ本塁打記念公式グッズとして発売した{{R|mainichi20161202}}。同年のシーズン終了後には、[[新語・流行語大賞|2016年新語・流行語大賞]]の年間大賞に選ばれた（受賞者は緖方と鈴木）<ref>{{Cite web ja |url=https://www.nikkansports.com/entertainment/news/1745865.html |title=広島「神ってる」が年間大賞　流行語大賞トップテン |website=日刊スポーツ |date=2016-12-01 |accessdate=2016-12-01}}</ref>。野球関連の言葉から唯一「ノミネート語」（全30語）に選ばれた<ref>{{Cite web ja |url=https://www.hochi.co.jp/baseball/npb/20161117-OHT1T50117.html |title=【広島】「神ってる」が野球界から唯一「新語・流行語大賞」にノミネート |website=スポーツ報知 |date=2016-11-17 |accessdate=2016-11-18 |archiveurl=https://web.archive.org/web/20161118040455/https://www.hochi.co.jp/baseball/npb/20161117-OHT1T50117.html |archivedate=2016-11-18}}</ref>ことによるもので、野球関連の言葉としては、前年（2015年）の「[[トリプルスリー]]」に続く受賞であった。なお、東京都内で発表・授賞式が開かれた12月1日には、緖方を初めとする広島の一軍関係者がセ・リーグ優勝記念旅行先の[[ハワイ]]に向けて出発。鈴木は、旅行への出発を1日遅らせた<ref name="mainichi20161202">{{Cite web ja |url=https://mainichi.jp/articles/20161202/spn/00m/050/020000c |title=広島・鈴木誠也「神ってる」大賞も本音は…「“まぐれ”と言われているようで」 |website=毎日新聞 |date=2016-12-02 |accessdate=2016-12-03 |archiveurl=https://web.archive.org/web/20161203123315/https://mainichi.jp/articles/20161202/spn/00m/050/020000c |archivedate=2016-12-03}}</ref>うえで、[[スカパー! ドラマティック・サヨナラ賞]]の表彰式と新語・流行語大賞の発表・授賞式に単独で出席した<ref>{{Cite web ja |url=https://www.nikkansports.com/entertainment/news/1745962.html |title=神ってる鈴木誠也、黒田に「おとこ気」教えられた |website=日刊スポーツ |date=2016-12-01 |accessdate=2016-12-01}}</ref>。新語・流行語大賞の発表後には、「僕自身が言ったわけではないが、（大賞の受賞を）嬉しく思う。この言葉で僕のことを知ってくれた人も多いので、ありがたい」と感謝しながらも、「『神ってる』と言われるのは『まぐれ』と言われているようで、少し嫌だった。来季（2017年）には、『神ってる』ではなく『実力だ』と思われるように頑張りたい」という表現で決意を新たにしていた{{R|mainichi20161202}}。もう1人の受賞者である緖方は、鈴木が2017年6月14日のオリックス戦で2年連続のサヨナラ本塁打を打った直後に、延長12回までマツダスタジアムで声援を送ったファンに向けて「今年は（レギュラーに定着した鈴木というより）ファンが神っていた」というメッセージを出している<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1840243.html |title=緒方監督感謝のサヨナラ「今年はファンが神ってた」 |website=日刊スポーツ |date=2017-06-14 |accessdate=2017-06-21}}</ref>。
+
+== 詳細情報 ==
+=== 年度別打撃成績 ===
+{|{{年度別打撃成績}}
+|-
+|style="text-align:center;"|{{by2|2013}}
+|rowspan="9" style="text-align:center; white-space:nowrap;"|[[広島東洋カープ|広島]]
+|11||14||12||0||1||0||0||0||1||1||0||0||0||0||1||0||1||1||1||.083||.214||.083||.298
+|-
+|style="text-align:center;"|{{by2|2014}}
+|36||68||64||6||22||7||0||1||32||7||0||0||0||0||4||0||0||13||2||.344||.382||.500||.882
+|-
+|style="text-align:center;"|{{by2|2015}}
+|97||238||211||21||58||6||3||5||85||25||6||7||7||2||16||0||2||38||3||.275||.329||.403||.742
+|-
+|style="text-align:center;"|{{by2|2016}}
+|129||528||466||76||156||26||8||29||285||95||16||11||3||3||53||1||3||79||10||.335||.404||.612||1.015
+|-
+|style="text-align:center;"|{{by2|2017}}
+|115||512||437||85||131||28||1||26||239||90||16||6||0||7||62||0||6||80||12||.300||.389||.547||'''.936'''
+|-
+|style="text-align:center;"|{{by2|2018}}
+|124||520||422||86||135||32||2||30||261||94||4||4||0||5||88||2||5||116||4||.320||.438||.618||1.057
+|-
+|style="text-align:center;"|{{by2|2019}}
+|140||612||499||'''112'''||167||31||0||28||282||87||25||'''16'''||0||3||103||'''12'''||7||81||3||'''.335'''||'''.453'''||.565||'''1.018'''
+|-
+|style="text-align:center;"|{{by2|2020}}
+|118||514||430||85||129||26||2||25||234||75||6||4||0||3||72||9||9||73||15||.300||.409||.544||.953
+|-
+|style="text-align:center;"|{{by2|2021}}
+|132||533||435||77||138||26||0||38||278||88||9||4||0||5||87||'''11'''||6||88||7||'''.317'''||'''.433'''||'''.639'''||'''1.072'''
+|-
+|style="text-align:center;"|{{mlby|2022}}
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[シカゴ・カブス|CHC]]
+|111||446||397||54||104||22||2||14||172||46||9||5||0||3||42||3||4||110||8||.262||.336||.433||.770
+|-
+|style="text-align:center;"|{{mlby|2023}}
+|138||583||515||75||147||31||6||20||250||74||6||7||0||7||59||3||2||130||8||.285||.357||.485||.842
+|-
+|style="text-align:center;"|{{mlby|2024}}
+|132||585||512||74||145||27||6||21||247||73||16||6||0||4||63||3||1||160||13||.283||.366||.482||.848
+|-
+|style="text-align:center;"|{{mlby|2025}}
+|151||651||571||75||140||31||3||32||270||103||5||2||0||8||71||3||6||164||6||.245||.326||.478||.804
+|-
+|style="text-align:center;"|{{mlby|2026}}
+|143||634||545||96||147||31||1||26||258||86||3||0||0||3||81||4||5||155||13||.270||.368||.473||.841
+|-
+!colspan="2"|[[日本野球機構|NPB]]：9年
+|902||3539||2976||548||937||182||16||182||1697||562||82||52||10||28||486||35||39||569||57||.315||.414||.570||.985
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：5年
+|675||2899||2540||374||683||142||18||113||1197||382||39||20||0||25||316||16||18||719||41||.269||.351||.472||.823
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== 年度別打撃成績所属リーグ内順位 ===
+{| class="wikitable" style="text-align:center; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!![[年齢|年<br /><br />齢]]!!リ<br />｜<br />グ!!打<br /><br />率!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!打<br /><br />点!!盗<br /><br />塁!!出<br />塁<br />率
+|-
+|style="text-align:center;"|2013<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=00cea8f5 |title=2013 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2015-01-26}}</ref>|| 19
+|style="text-align:center; white-space:nowrap;" rowspan="9"|[[セントラル・リーグ|セ・リーグ]]
+| - || - || - || - || - || - || - || -
+|-
+|style="text-align:center;"|2014<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=cbf62e9e |title=2014 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2015-01-26}}</ref>|| 20
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|2015<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=ef7a4bc6 |title=2015 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2022-04-11}}</ref>||21
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|'''2016'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=fa996fac |title=2016 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2015-10-29}}</ref>||22
+|style="background:silver;"| 2位 || 8位 || 8位 || style="background:#c96;"| 3位 || 5位 || 6位 || 7位 || 4位
+|-
+|style="text-align:center;"|'''2017'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=5ed71981 |title=2017 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2018-10-10}}</ref>||23
+| 10位 || - || 10位 || - || 6位 || 4位 || 7位 || 5位
+|-
+|style="text-align:center;"|'''2018'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=8449fb1b |title=2018 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2022-04-11}}</ref>||24
+| 6位 || - || 5位 || - || 7位 || 6位 || - || style="background:silver;"| 2位
+|-
+|style="text-align:center;"|'''2019'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=7f5a1dca |title=2019 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2022-04-11}}</ref>||25
+|style="background:gold;"| 1位 || 4位 || 5位 || - || 9位 || 9位 || 4位 || style="background:gold;"| 1位
+|-
+|style="text-align:center;"|'''2020'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=4b244907 |title=2020 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2022-04-11}}</ref>||26
+| 10位 || 7位 || 8位 || 9位 || 5位 || 7位 || - ||style="background:#c96;"|3位
+|-
+|style="text-align:center;"|'''2021'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/register/leader.cgi?type=bat&id=0549ac26 |title=2021 Japan Central League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2021-11-16}}</ref>||27
+|style="background:gold;"| 1位 || 9位 || 10位 || - ||style="background:#c96;"| 3位 || 4位 || 9位 ||style="background:gold;"| 1位
+|-
+|style="text-align:center;"|2022<ref>{{Cite web ja |url=https://www.baseball-reference.com/leagues/NL/2022-batting-leaders.shtml |title=2022 National League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2023-10-05}}</ref>|| 28
+| rowspan="5" style="text-align:center; white-space:nowrap;" |[[ナショナル・リーグ|ナ・リーグ]]
+| - || - || - || - || - || - || - || - 
+|-
+|style="text-align:center;"|'''2023'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/leagues/NL/2023-batting-leaders.shtml |title=2023 National League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2023-10-05}}</ref>|| 29
+| 9位 || - || - || 8位 || - || - || - || - 
+|-
+|style="text-align:center;"|'''2024'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/leagues/NL/2024-batting-leaders.shtml |title=2024 National League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2024-10-02}}</ref>|| 30
+| 9位 || - || - || 6位 || - || - || - || 8位
+|-
+|style="text-align:center;"|'''2025'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/leagues/NL/2025-batting-leaders.shtml |title=2025National League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2025-09-30}}</ref>|| 31
+| - || - || - || - || 7位 || 4位 || - || -
+|-
+| style="text-align: center;" |'''2026'''<ref>{{Cite web ja |url=https://www.baseball-reference.com/leagues/NL/2026-batting-leaders.shtml |title=2025National League Batting Leaders |website=Baseball-Reference.com |date= |accessdate=2026-10-03}}</ref>||32
+| - || - || - || - || - || - || - ||9位
+|}
+* '''太字年度'''は規定打席到達年度
+* -は10位未満（打率は規定打席未到達の場合も-と表記）
+
+=== WBCでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2017 ワールド・ベースボール・クラシック|2017]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan/2017?position=RF |title=2017 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-20 |language=en}}</ref>
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|5||18||14||2||3||0||0||0||3||0||1||0||2||0||2||0||0||1||0||.214||.313||.214
+|-
+|style="text-align: center;" |[[2026 ワールド・ベースボール・クラシック|2026]]<ref>{{Cite web |url=https://www.mlb.com/world-baseball-classic/stats/japan?position=CF |title=2026 WBC Player Hitting Stats |website=MLB.com |accessdate=2026-03-20 |language=en}}</ref>
+|4||15||9||4||3||0||0||2||9||3||0||1||0||0||6||0||0||1||0||.333||.600||1.000
+|}
+
+=== WBSCプレミア12での打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!style="width:6%;"|[[WBSCプレミア12|代<br /><br />表]]!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率
+|-
+|style="text-align:center;"|[[2019 WBSCプレミア12|2019]]
+|rowspan="1" style="text-align:center;"|[[野球日本代表|日本]]
+|'''8'''||34||27||'''9'''||'''12'''||3||'''2'''||'''3'''||'''28'''||'''13'''||2||1||0||'''1'''||5||0||1||3||1||'''.444'''||'''.529'''||'''1.037'''
+|}
+* '''太字'''は大会最高
+
+=== オリンピックでの打撃成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em"
+!年<br /><br />度!!style="width:6%"|代<br /><br />表!!試<br /><br />合!!打<br /><br />席!!打<br /><br />数!!得<br /><br />点!!安<br /><br />打!!二<br />塁<br />打!!三<br />塁<br />打!!本<br />塁<br />打!!塁<br /><br />打!!打<br /><br />点!!盗<br /><br />塁!!盗<br />塁<br />死!!犠<br /><br />打!!犠<br /><br />飛!!四<br /><br />球!!敬<br /><br />遠!!死<br /><br />球!!三<br /><br />振!!併<br />殺<br />打!!打<br /><br />率!!出<br />塁<br />率!!長<br />打<br />率!!O<br />P<br />S
+|-
+|style="text-align:center;"|[[2020年東京オリンピック|2021]]
+|rowspan="2" style="text-align:center;"|[[野球日本代表|日本]]
+|5||22||18||2||3||0||0||1||6||1||1||1||0||0||4||0||0||4||0||.167||.318||.333||.652
+|}
+
+=== 年度別守備成績 ===
+; 内野守備
+{| class="wikitable" style="font-size:small; text-align:right; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[三塁手|三塁]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2014
+|rowspan="1" style="text-align:center; white-space:nowrap;"|広島
+|3||0||2||1||0||.667
+|-
+!colspan="2"|NPB
+|3||0||2||1||0||.667
+|}
+
+; 外野守備
+{| class="wikitable" style="font-size:small; text-align:right; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[外野手|外野]]!!colspan="6"|[[右翼手|右翼（RF）]]!!colspan="6"|[[中堅手|中堅（CF）]]!!colspan="6"|[[左翼手|左翼（LF）]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率!!試<br /><br />合!!刺<br /><br />殺!!補<br /><br />殺!!失<br /><br />策!!併<br /><br />殺!!守<br />備<br />率
+|-
+|style="text-align:center;"|2013
+|rowspan="9" style="text-align:center; white-space:nowrap;"|広島
+|4||4||0||0||0||1.000||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2014
+|21||11||1||0||0||1.000||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2015
+|77||91||2||1||0||.989||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2016'''
+|127||211||3||2||1||.991||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2017'''
+|115||209||'''10'''||6||'''2'''||.973||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2018
+|116||180||8||4||3||.979||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2019'''
+|139||242||6||3||1||.988||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2020'''
+|118||210||'''8'''||2||0||.991||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|'''2021'''
+|125||254||'''13'''||3||'''4'''||.989||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2022
+|rowspan="5" style="text-align:center; white-space:nowrap;"|CHC
+|106||201||3||4||2||.981||106||201||3||4||2||.981||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2023
+|132||221||2||3||1||.987||132||221||2||3||1||.987||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+|style="text-align:center;"|2024
+|73||150||5||3||3||.981||72||150||5||3||'''3'''||.981||colspan="6" style="text-align:center;"|-||1||0||0||0||0||.---
+|-
+|style="text-align:center;"|2025
+|48||91||1||3||1||.968||32||58||0||3||0||.951||1||4||0||0||0||1.000||15||29||1||0||1||1.000
+|-
+|style="text-align:center;"|2026
+|111||232||8||2||1||.992||111||232||8||2||1||'''.992'''||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2"|NPB
+|842||1412||51||21||11||.986||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-||colspan="6" style="text-align:center;"|-
+|-
+!colspan="2"|MLB
+|470||895||19||15||8||.984||453||862||18||15||7||.983||1||4||0||0||0||1.000||16||29||1||0||1||1.000
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* '''太字年'''は[[ゴールデングラブ賞]]受賞
+
+=== タイトル ===
+* [[首位打者 (日本プロ野球)|首位打者]]：2回（2019年※、2021年）※2019年は[[森友哉]]と共に平成生まれ初の獲得
+* [[最高出塁率 (日本プロ野球)|最高出塁率]]：2回（2019年、2021年）
+
+=== 表彰 ===
+; NPB
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：6回（外野手部門：2016年 - 2021年）
+* [[ゴールデングラブ賞]]：5回（外野手部門：2016年、2017年、2019年 - 2021年）
+* [[セ・パ交流戦]] 日本生命賞：1回（2016年）
+* [[スカパー! ドラマティック・サヨナラ賞]]年間大賞：1回（2016年<ref>{{Cite web ja |url=https://npb.jp/award/2016/sayonara/win_y.html |title=「2016 スカパー！ドラマティック・サヨナラ賞 年間大賞」受賞選手 {{!}} 2016年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-18}}</ref>）
+* 月間サヨナラ賞：2回（2016年6月<ref>{{Cite web ja |url=https://npb.jp/award/2016/sayonara/win_6.html |title=2016年6月度「スカパー！サヨナラ賞」受賞選手 {{!}} 2016年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-18}}</ref>、2018年8月<ref>{{Cite web ja |url=https://npb.jp/award/2018/sayonara/win_8.html |title=2018年8月度「スカパー！サヨナラ賞」受賞選手 {{!}} 2018年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-18}}</ref>）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞：2回（{{NPBオールスター|2016年}}第2戦、{{NPBオールスター|2018年}}第1戦）
+* [[本塁打競争#ホームランダービー（NPBオールスター）|ホームランダービー]]優勝：1回（{{NPBオールスター|2019年}}）
+* ホームランダービー日産ノート e-POWER賞：1回（2019年）
+* [[日本選手権シリーズ|日本シリーズ]]敢闘賞：1回（[[2018年の日本シリーズ|2018年]]）
+* [[月間MVP (日本プロ野球)|月間MVP]]：2回（打者部門：2021年7・8月<ref>{{Cite web ja |url=https://npb.jp/award/2021/month/win_cl8.html |title=2021年7、8月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-18}}</ref>{{R|nikkansports20210908}}、2021年9月<ref>{{Cite web ja |url=https://npb.jp/award/2021/month/win_cl9.html |title=2021年9月度「大樹生命月間MVP賞」受賞選手 （セントラル・リーグ） {{!}} 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2024-08-18}}</ref>）
+; MLB
+* [[ルーキー・オブ・ザ・マンス]]：1回（2022年4月）
+* [[プレイヤー・オブ・ザ・ウィーク]]：3回（2022年4月11日 - 4月17日<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204190000033.html |title=カブス鈴木誠也が週間MVP　18年大谷翔平以来の１年目４月受賞 |website=日刊スポーツ |date=2022-04-19 |accessdate=2022-04-19}}</ref>、2025年5月19日 - 25日<ref>{{Cite web ja |url=https://hochi.news/articles/20250528-OHT1T51007.html?page=1 |title=鈴木誠也が３年ぶり２度目の週間ＭＶＰ受賞 日本人選手では今季初 昨年の大谷翔平以来 |website=スポーツ報知 |date=2025-05-28 |access-date=2025-05-27}}</ref>、2025年9月22日 - 28日<ref>{{Cite news |title=ＭＬＢ＝カブス鈴木、今季2回目の週間ＭＶＰ 通算3回目 |url=https://jp.reuters.com/life/sports/RFG37EBHDNLH3FG4FNGJQAFFGE-2025-09-30/ |work=Reuters |date=2025-09-30 |access-date=2025-10-01 |language=ja |last=ロイター編集}}</ref>）
+* [[MLB Pipeline's All-Rookie Teams]] SECOND TEAM：1回（2022年）<ref>{{Cite web ja |url=https://www.mlb.com/news/2022-mlb-all-rookie-team |title=MLB Pipeline's 2022 All-Rookie Team |website=MLB.com |date=2022-10-19 |accessdate=2022-10-19}}</ref>）
+; 国際試合
+* [[WBSC U-21ワールドカップ]]・ベストナイン：1回（外野手：[[第1回21U野球ワールドカップ|2014年]]）
+* WBSC U-21ワールドカップ・首位打者：1回（[[第1回21U野球ワールドカップ|2014年]]）
+* [[WBSCプレミア12]]MVP：1回（[[2019 WBSCプレミア12|2019年]]）
+* [[WBSCプレミア12]]ベストナイン：1回（[[2019 WBSCプレミア12|2019年]]）
+; その他
+* [[ユーキャン]][[新語・流行語大賞]]年間大賞：1回（2016年、「神ってる」、[[緒方孝市]]と共同で受賞）
+* 広島県県民栄誉賞（2021年、東京2020オリンピック野球日本代表、広島ゆかりの選手5名として）<ref>{{Cite web ja |url=https://www.pref.hiroshima.lg.jp/site/kennsyou/tokyoolympic2020-yakyuu.html |title=東京2020オリンピック 野球日本代表（広島ゆかりの選手５名） - 広島県 |website=広島県公式ホームページ |date= |access-date=2024-09-18}}</ref>
+
+=== 記録 ===
+==== NPB ====
+; 初記録
+* 初出場・初打席：2013年9月14日、対[[読売ジャイアンツ]]18回戦（[[MAZDA Zoom-Zoom スタジアム広島]]）、7回裏に[[横山竜士]]の代打で出場、[[澤村拓一]]から二ゴロ
+* 初安打・初打点：2013年9月16日、対読売ジャイアンツ20回戦（MAZDA Zoom-Zoom スタジアム広島）、4回裏に[[今村信貴]]から左前適時打{{R|初安打}}
+* 初先発出場：2013年9月25日、対[[中日ドラゴンズ]]22回戦（[[ナゴヤドーム]]）、「1番・右翼手」で先発出場<ref name="初先発">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20130925-1195127.html |title=【広島】鈴木誠「緊張した」初スタメン |website=日刊スポーツ |date=2013-09-25 |accessdate=2013-10-04}}</ref>
+* 初本塁打：2014年9月25日、対[[東京ヤクルトスワローズ]]21回戦（[[明治神宮野球場]]）、1回表に[[石川雅規]]から右越ソロ
+* 初盗塁：2015年3月31日、対[[横浜DeNAベイスターズ]]1回戦（[[横浜スタジアム]]）、8回表に二盗（投手：[[ヨスラン・エレラ]]、捕手：[[黒羽根利規]]）
+; 節目の記録
+* 100本塁打：2019年5月5日、対読売ジャイアンツ（MAZDA Zoom-Zoom スタジアム広島）、[[山口俊]]から右中間越2ラン ※史上290人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201905050000387.html |title=広島鈴木誠也が通算100号本塁打　球団最年少記録 |website=日刊スポーツ |date=2019-05-05 |accessdate=2021-05-26}}</ref>。
+* 150本塁打：2021年4月24日、対読売ジャイアンツ5回戦（[[東京ドーム]]）、5回表に[[戸郷翔征]]から左越2ラン ※史上177人目
+; その他の記録
+* 初本塁打が初回先頭打者本塁打 ※史上28人目、初球を打ったのは史上6人目、セ・リーグの日本人では史上初<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20140926-1372856.html |title=鈴木誠、セ界初の初回先頭初球プロ１号 |website=日刊スポーツ |date=2014-09-26 |accessdate=2022-04-08}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/10/15/kiji/20201015s00001173118000c.html |title=ロッテ・藤原　プロ1号は先頭初球弾　球団初の快挙「タイミングが遅れたけど、体が反応」 |website=スポーツニッポン |date=2020-10-15 |accessdate=2022-04-08}}</ref>
+* 2試合連続サヨナラ本塁打：2016年6月17日・18日、対[[オリックス・バファローズ]]1回戦・2回戦（MAZDA Zoom-Zoom スタジアム広島）{{Efn2|2012年の[[アーロム・バルディリス]]（オリックス）以来史上10人目、球団史上では1984年9月15日・16日の巨人戦（広島市民球場）で[[長嶋清幸]]が打って以来32年ぶり、21歳10か月での達成は最年少。}}
+* 6年連続打率3割・25本塁打（2016年 - 2021年） ※史上3人目<ref>{{Cite web ja |url=https://baseballking.jp/ns/304716/ |title=広島、鈴木誠也が移籍なら後釜どうなる？ 6年連続3割25本塁打の圧倒的存在感 |website=BASEBALL KING |date=2021-11-17 |accessdate=2022-04-08}}</ref>
+* 6試合連続本塁打：2021年9月3日 - 9日 ※史上16人目、球団史上3人目<ref name="nikkansports20210910">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202109100000031.html |title=広島鈴木誠也６戦連発「打撃はホント水物。最低限できることを」 |website=日刊スポーツ |date=2021-09-10 |accessdate=2021-09-11}}</ref>
+** 5試合連続第1打席で本塁打：2021年9月4日 - 9日 ※史上初{{R|nikkansports20210910}}
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2016年|2017年|2018年|2019年|2021年}}）
+
+==== MLB ====
+; 初記録
+* 初出場・初先発出場：2022年4月7日、対[[ミルウォーキー・ブルワーズ]]1回戦（[[リグレー・フィールド]]）、「6番・右翼手」で先発出場<ref name="nikkansports20220408">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204070000173.html |title=カブス鈴木誠也　メジャーデビュー戦は２打数１安打２四球１三振／詳細 |website=日刊スポーツ |date=2022-04-08 |accessdate=2022-04-08}}</ref>
+* 初打席：同上、2回裏に[[コービン・バーンズ]]から四球{{R|nikkansports20220408}}
+* 初安打：同上、5回裏にコービン・バーンズから左前安打{{R|nikkansports20220408}}
+* 初打点：2022年4月9日、対ミルウォーキー・ブルワーズ2回戦（リグレー・フィールド）、1回裏に[[ブランドン・ウッドラフ]]から右犠飛<ref name="nikkansports20220410">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204100000052.html |title=カブス鈴木誠也が３打点　犠飛で初打点→中前タイムリー→押し出し四球　開幕連勝に貢献 |website=日刊スポーツ |date=2022-04-10 |accessdate=2022-04-10}}</ref>
+* 初本塁打：2022年4月10日、対ミルウォーキー・ブルワーズ3回戦（リグレー・フィールド）、1回裏に[[フレディ・ペラルタ]]から左中間越3ラン<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204110000023.html |title=カブス鈴木誠也がメジャー初本塁打　左中間中段へ先制３ラン　相手は昨季球宴選出右腕 |website=日刊スポーツ |date=2022-04-11 |accessdate=2022-04-11}}</ref>
+* 初盗塁：2022年4月23日、対[[ピッツバーグ・パイレーツ]]5回戦（リグレー・フィールド）、2回裏に二盗（投手：[[ザック・トンプソン (右投手)|ザカリー・トンプソン]]、捕手：[[アンドリュー・ナップ|アンドルー・ナップ]]）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202204240001051.html |title=鈴木誠也３安打初盗塁、カ軍95年以来の大勝貢献も「こういう試合の次は何かが…気を引き締め」 |website=日刊スポーツ |date=2022-04-24 |accessdate=2022-04-25}}</ref>
+; 節目の記録
+* 100本塁打：2026年7月1日、対[[サンディエゴ・パドレス]]6回戦（リグレー・フィールド）、1回裏に[[ウォーカー・ビューラー]]から中越3ラン※日本人4人目、日本人右打者史上初<ref>{{Cite web ja |url=https://www.nikkansports.com/m/baseball/mlb/news/202607010001835_m.html |title=カブス鈴木誠也が日本人4人目、右打者初　メジャー100号到達！　通算603試合　13号3ラン  |website=日刊スポーツ |date=2026-07-02 |accessdate=2026-07-02}}</ref>
+; その他の記録
+* デビュー4試合 8打点&4四球：2022年 ※史上初（1920年以降）<ref>{{Cite web ja |url=https://full-count.jp/2022/04/13/post1206055/ |title=鈴木誠也は「すでに球史に名を刻んだ」デビューから4戦8打点＆4四球は“初”の快挙 |website=Full-Count |date=2022-04-13 |accessdate=2024-04-21}}</ref>
+* [[本塁打|ランニング本塁打]]：2022年7月4日 ※日本人3人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202207050000625.html |title=【データ】カブス鈴木誠也、日米通じて初ランニング本塁打　日本選手では10年ぶり３本目 |website=日刊スポーツ |date=2022-07-06 |accessdate=2024-04-21}}</ref>
+* 3打席連続本塁打：2023年5月17日 - 5月18日 ※日本人初<ref>{{Cite web ja |url=https://full-count.jp/2023/05/18/post1382589/ |title=鈴木誠也の“歴史的1日”　日本人初の3打席連発の快挙、5月のOPSは驚異の1.036 |website=Full-Count |date=2023-05-18 |accessdate=2024-04-21}}</ref>
+* シーズン20本塁打：2023年 ※日本人3人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202309230000029.html |title=鈴木誠也20号　松井秀喜、大谷翔平以来、日本人３人目の大台到達　左翼席の中段に叩き込んだ |website=日刊スポーツ |date=2023-09-23 |accessdate=2024-04-21}}</ref>、日本人右打者初<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202309200000592.html |title=鈴木誠也、日本人メジャー右打者最多19号「しっかり記録を伸ばして頑張りたい」 |website=日刊スポーツ |date=2023-09-20 |accessdate=2024-04-21}}</ref>
+
+==== NPB/MLB通算 ====
+; 節目の記録
+* 1000安打：2022年8月9日、対[[ワシントン・ナショナルズ]]3回戦（リグレー・フィールド）、9回裏に[[カール・エドワーズ・ジュニア]]から右前安打（NPB：937、MLB：63）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202208100000467.html |title=カブス鈴木誠也、日米1000安打達成も「どうでもいい」今季３度目猛打賞もチームは敗戦 |website=日刊スポーツ |date=2022-08-10 |accessdate=2022-09-14}}</ref>
+* 1000試合出場：2022年9月9日、対[[サンフランシスコ・ジャイアンツ]]5回戦（リグレー・フィールド）、「2番・右翼手」で先発出場（NPB：902、MLB：98）
+* 200本塁打：2023年5月17日、対[[ヒューストン・アストロズ]]3回戦（[[ダイキン・パーク|ミニッツメイド・パーク]]）、1回表に[[J.P.フランス]]から左越ソロ（NPB：182、MLB：18）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202305180001044.html |title=カブス鈴木誠也、日本人初３打席連続本塁打「今は自分の決めた球をしっかりスイングできている」 |website=日刊スポーツ |date=2023-05-18 |accessdate=2023-05-18}}</ref>
+* 100盗塁：2024年6月7日、対[[シンシナティ・レッズ]]5回戦（[[グレート・アメリカン・ボール・パーク]]）、1回表に二盗（投手：[[ニック・ロドロ]]、捕手：[[タイラー・スティーブンソン]]）（NPB：82、MLB：18）
+* 1000三振：2025年4月27日、対[[フィラデルフィア・フィリーズ]]3回戦（リグレー・フィールド）、4回裏に[[アーロン・ノラ]]から見逃し三振（NPB：569、MLB：431）
+* 250本塁打：2025年5月23日、対シンシナティ・レッズ1回戦（グレート・アメリカン・ボール・パーク）、8回表に[[ブレント・スーター (野球)|ブレント・スーター]]から左越3ラン（NPB：182、MLB：68）
+* 1500安打：2026年5月6日、対シンシナティ・レッズ3回戦（リグレー・フィールド）、4回裏に[[ブレイディ・シンガー]]から左越適時二塁打（NPB：937、MLB：563）<ref>{{Cite web ja |url=https://news.ntv.co.jp/category/sports/8b4c0ae4e0a24d158fdde4d22d0fb82b |title=鈴木誠也が節目の日米通算1500安打に到達　レッズ戦でタイムリー2塁打　カブスは3戦連続サヨナラ勝利 |website=日テレNEWS NNN |date=2026-05-07 |accessdate=2026-05-08}}</ref>
+* 300二塁打：2026年6月12日、対サンフランシスコ・ジャイアンツ4回戦（[[オラクル・パーク]]）、4回表に[[ランデン・ループ]]から中越適時二塁打（NPB：182、MLB：118）
+* 1500試合出場：2026年6月26日、対ミルウォーキー・ブルワーズ4回戦（[[アメリカンファミリー・フィールド]]）、「4番・指名打者」で先発出場（NPB：902、MLB：598）
+
+=== 背番号 ===
+* '''51'''（2013年{{R|sponichi20121111}} - 2018年、[[2017 ワールド・ベースボール・クラシック日本代表|2017年WBC]]、[[2019 WBSCプレミア12|2019年WBSCプレミア12]]、[[2020年東京オリンピックの野球競技|2020年東京オリンピック]]）
+* '''1'''（2019年{{R|carp20181119}} - 2021年）
+* '''27'''（2022年{{R|hochi20220318}} - ）
+
+=== 代表歴 ===
+* [[2014 21U 野球ワールドカップ 日本代表]]
+* [[2017 ワールド・ベースボール・クラシック 日本代表]]
+* [[2019 WBSCプレミア12 日本代表]]
+* [[2020年東京オリンピックの野球競技・日本代表|2020年オリンピック野球日本代表]]
+* [[2026 ワールド・ベースボール・クラシック 日本代表]]
+
+== 出演 ==
+=== CM ===
+* [[パナソニック]] コアトレチェア（2017年）
+* 創建ホーム（2017年 - 2021年）
+* アンフィニ広島（2019年 - 2021年）
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2}}
+=== 出典 ===
+{{Reflist|3}}
+
+== 関連項目 ==
+* [[東京都出身の人物一覧]]
+* [[広島東洋カープの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 S]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[大谷・藤浪世代]]
+
+== 外部リンク ==
+{{commonscat|Seiya Suzuki}}
+*{{Sports links}}
+{{MLBstats}}
+{{NPB|81785137}}
+* [https://sp.baseball.findfriends.jp/player/19940033/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|suzuki_seiya_sb|【公式】鈴木誠也（Seiya Suzuki）#27}}
+* {{Instagram|seiya510127|鈴木誠也}}
+* {{Ameba ブログ|11saesks|鈴木誠也 オフィシャルブログ}}
+* [https://www.synchronous.jp/ud/content/639172eda53aefa9c9000001 SEIYA'S BATTING REPORT] - SYNCHRONOUS
+
+{{Navboxes|title=業績
+|list1=
+{{日本シリーズ敢闘賞}}
+{{日本プロ野球交流戦優秀選手}}
+{{セントラル・リーグ首位打者}}
+{{セントラル・リーグ最高出塁率}}
+{{セントラル・リーグ ベストナイン (外野手)}}
+{{セントラル・リーグ ベストナイン|2016|2017|2018|2019|2020|2021}}
+{{セントラル・リーグ ゴールデングラブ (外野手)}}
+{{セントラル・リーグ ゴールデングラブ|2016|2017|2019|2020|2021}}
+{{セントラル・リーグ スカパー! ドラマティック・サヨナラ賞 年間大賞}}
+}}
+{{Navboxes
+|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle=background-color:#003; color:#fff;
+|list1=
+{{2014 WBSC U-21ワールドカップ 日本代表}}
+{{2017 ワールド・ベースボール・クラシック 日本代表}}
+{{2019 WBSCプレミア12日本代表}}
+{{2020年東京オリンピック野球日本代表}}
+{{2026 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{広島東洋カープ2012年ドラフト指名選手}}
+{{歴代の新語・流行語大賞の受賞者 (年間大賞選定以後・2011-2030)}}
+{{Normdaten}}
+
+{{デフォルトソート:すすき せいや}}
+[[Category:日本の野球選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:ドラフト外のMLB選手]]
+[[Category:二松學舍大学附属高等学校出身の野球選手]]
+[[Category:広島東洋カープ及び広島カープの選手]]
+[[Category:シカゴ・カブスの選手]]
+[[Category:首位打者 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2017 ワールド・ベースボール・クラシック選手]]
+[[Category:2026 ワールド・ベースボール・クラシック選手]]
+[[Category:WBSCプレミア12日本代表選手]]
+[[Category:2019 WBSCプレミア12選手]]
+[[Category:WBSCプレミア12優勝選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:日本のオリンピック金メダリスト]]
+[[Category:野球のオリンピックメダリスト]]
+[[Category:2020年東京オリンピックのメダリスト]]
+[[Category:東京都出身のスポーツ選手]]
+[[Category:荒川区出身の人物]]
+[[Category:1994年生]]
+[[Category:存命人物]]
+[[Category:最高出塁率 (NPB)]]

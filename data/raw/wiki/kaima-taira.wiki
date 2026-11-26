@@ -1,0 +1,399 @@
+{{保護依頼}}
+{{current sports transaction}} 
+{{notice|正式な契約が球団及びクラブから正式発表されるまで、移籍に関する編集を行わないでください。}}
+{{Infobox baseball player
+| 選手名 = 平良 海馬
+| 所属球団 = 埼玉西武ライオンズ
+| 背番号 = 61
+| 画像 = 鎌ヶ谷スタジアム_0320_平良海馬2.jpg
+| 画像説明 = 2022年3月20日 [[横須賀スタジアム]]
+| 国籍 = {{JPN}}
+| 出身地 = [[沖縄県]][[石垣市]]
+| 生年月日 = {{生年月日と年齢|1999|11|15}}
+| 没年月日 = 
+| 身長 = 173
+| 体重 = 93
+| 利き腕 = 右
+| 打席 = 左
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2017}}
+| ドラフト順位 = ドラフト4位
+| 初出場 = 2019年7月19日
+| 最終出場 = 
+| 年俸 = 3億円（2026年）<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/team/koukai-lions.html |title=西武 - 契約更改 - プロ野球 |website=日刊スポーツ |date= |accessdate=2025-12-14}}</ref>
+| 経歴 = 
+* [[沖縄県立八重山商工高等学校]]
+* [[埼玉西武ライオンズ]] (2018 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2020年東京オリンピックの野球競技|2021年]]
+| WBC = 
+}}
+{{MedalTableTop}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[オリンピックの野球競技|オリンピック]]}}
+{{MedalGold|[[2020年東京オリンピックの野球競技|2020]]|野球}}
+{{MedalBottom}}
+{{Infobox YouTube personality
+| name = 平良 海馬
+| logo = 
+| logo caption = 
+| image = 
+| caption = 
+| birth_name = 
+| birth_date = {{生年月日と年齢|1999|11|15}}
+| birth_place = {{JPN}}<br />[[沖縄県]][[石垣市]]
+| death_date = 
+| death_place = 
+| nationality = 
+| occupation = [[プロ野球選手]]<br />[[YouTuber]]
+| height = 173 [[センチメートル|cm]]
+| website = * {{Twitter|KaimaTaira61|⚾️平良海馬/たいらげーむ🎮}}
+* {{Instagram|kaima_taira|平良海馬_KAIMA TAIRA}}
+| pseudonym = 
+| channel_name = 
+| channel_direct_url = 
+| channel_url = UCioLoOqbwgeHZcPdNIMaiEA
+| channel_display_name = 平良海馬
+| years_active = 2022年8月29日 -
+| genre = [[実況プレイ|ゲーム実況]] [[野球]]
+| subscribers = 13,9万人
+| subscriber_date = 
+| views = 1196万回
+| view_date = 
+| network = 
+| associated_acts = 
+| catchphrase(s) = 
+| silver_button = yes
+| silver_year = 2024
+| gold_button = 
+| gold_year = 
+| diamond_button = 
+| diamond_year = 
+| ruby_button = 
+| ruby_year = 
+| stats_update = {{dts|2026-04-15}}
+}}
+{{Infobox Twitch streamer
+| name                 = 
+| logo                 = 
+| logo_caption         = 
+| image                = 
+| caption              = 
+| birth_name           = 
+| birth_date           = 
+| birth_place          = 
+| death_date           = 
+| death_place          = 
+| nationality          = 
+| occupation           = 
+| hometown             =
+| website              = 
+| pseudonym            = 
+| channel_name         = kaima1115
+| channel_display_name = たいらげーむ
+| years_active         = 
+| genre                = [[ゲーム]]
+| games                = [[野球]]
+| teams                =
+| followers            = 2,482人
+| follower_date        = 
+| views                = 
+| view_date            = 
+| associated_acts      = 
+| catchphrase(s)       = 
+| stats_update         = {{dts|2025-04-08}}
+}}
+'''平良 海馬'''（たいら かいま、[[1999年]][[11月15日]] - ）は、[[沖縄県]][[石垣市]]出身<ref>{{Cite web ja |url=https://web.archive.org/web/20220107003501/https://www.y-mainichi.co.jp/news/38099/ |title=平良投手、母校の野球部激励 八商工 |website=八重山毎日新聞社 |date=2022-01-07 |access-date=2022-09-29}}</ref>の[[プロ野球選手]]（[[投手]]）、YouTuber。右投左打。[[埼玉西武ライオンズ]]所属。
+
+[[パシフィック・リーグ]]における連続登板無失点記録（39試合）保持者。
+
+'''たいらげーむ'''のチャンネル名で[[実況プレイ|ゲーム実況]][[YouTuber]]としても活動していたが、2025年より野球動画をメインの活動に変更している。
+
+== 経歴 ==
+=== プロ入り前 ===
+小学校から[[捕手]]として野球を始め、真喜良サンウエーブに所属<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106280001099.html |title=西武平良海馬、剛速球のルーツは捕手だった小中学時代にあり |website=日刊スポーツ |date=2021-06-28 |access-date=2022-09-29}}</ref>。中学校では石垣島唯一の硬式チームである八重山ポニーズに所属。2年から[[投手]]に転向<ref>{{Cite web ja |url=https://www.hb-nippon.com/2017/05/20170526no544/ |title=平良 海馬（八重山商工）「進歩し続ける魅惑の快速右腕！」【前編】 |website=高校野球ドットコム |date=2017-05-27 |accessdate=2021-06-20}}</ref>。3年には[[ポニーリーグ]]で全国大会に出場した<ref>{{Cite web ja |url=https://sp.baseball.findfriends.jp/player/19990045/ |title=平良海馬（埼玉西武ライオンズ） |website=週刊ベースボールONLINE |date= |accessdate=2018-09-20}}</ref>。なお八重山ポニーズは平良の代が卒団すると、人数不足で活動休止となった（2021年に活動再開）<ref>{{Cite web ja |url=https://full-count.jp/2022/04/10/post1204290/ |title=過去に世界3位も人数不足で7年休部…西武・平良を生んだ中学硬式チームの“復活”への道 |website=Full-Count |date=2022-04-10 |access-date=2022-09-29}}</ref>。
+
+中学卒業後は[[沖縄県立八重山商工高等学校]]に進学。進学した八重山商工高校は、平良の在学中に[[伊志嶺吉盛]]監督が退任したり、石垣島内の他の高校の人気が上がっていたりしたため、2006年に[[大嶺祐太]]を擁して春夏連続で甲子園出場した頃の面影は全くなくなっていた<ref name="baseballking20191010">{{Cite web ja |url=https://baseballking.jp/ns/column/205260 |title=“7人の野球部”から2年で西武の切り札に…離島からやってきた158キロ右腕・平良海馬【連載：ドラフト“隠し玉”ヒストリー】 |website=BASEBALL KING |date=2019-10-10 |access-date=2022-09-29}}</ref>。
+
+入部直後の5月には、厳しい練習に耐えかねて退部を検討していたが、当時の監督の伊志嶺に諭されて残留した<ref name="iza20210614">{{Cite web ja |url=https://www.iza.ne.jp/article/20210614-AT3TW6YBYBNAREQ6T7X3ZWKBNE/ |title=西武・平良の八重山商工高時代の恩師が明かした退部騒動、剛速球のルーツは豆乳＆ウエートトレ |website=イザ！ |date=2021-06-14 |accessdate=2023-02-10}}</ref>。1年から[[外野手]]兼投手として公式戦に出場。平良がエースを務めていた2017年春には部員が7人となって[[沖縄県立宮古工業高等学校|宮古工業高校]]と連合チームを組まざるを得ないほどの部員不足に陥り{{R|baseballking20191010}}<ref>{{Cite web ja |url=https://www.hb-nippon.com/2021/01/10/1671578/ |title=春季大会不出場の危機があった！？パ・リーグ新人王の平良海馬（八重山商工出身）の高校3年春 |website=高校野球ドットコム |date=2021-01-10 |accessdate=2021-05-04}}</ref>、3年夏の県大会では[[沖縄県立首里高等学校|首里高校]]を相手に自身の暴投が決勝点となり0-1で1回戦敗退<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/highschool/news/1842537.html |title=プロ注目八重山商工・平良151キロも敗退／沖縄 |website=日刊スポーツ |date=2017-06-19 |accessdate=2018-09-20}}</ref>。3年間で春夏ともに[[阪神甲子園球場|甲子園球場]]での[[日本の高校野球|全国大会]]への出場経験はなく、自身が最上級生となった代では秋春夏を通じて1勝もできなかった。高校入学直後は最速126km/hだったが、2年夏から股関節と下半身を中心に筋力トレーニングに励んだ結果{{R|iza20210614}}、在学中に最速154km/hを記録している<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2017/06/19/0010295599.shtml |title=八重山商工・平良、自己最速154キロも敗退 |website=デイリースポーツ |date=2017-06-19 |accessdate=2021-06-18}}</ref>。なお、3年生の春季大会1回戦で記録した152km/hは当時の高校野球において沖縄県内新記録の球速とされ、この1球が全国的に注目されるきっかけとなった<ref>{{Cite web ja |url=https://news.livedoor.com/article/detail/13132494/ |title=平良 海馬（八重山商工）「進歩し続ける魅惑の快速右腕！」【後編】 |website=livedoor News |date=2017-05-30 |accessdate=2025-08-11}}</ref>。
+
+打撃面では、正確な本数は不明だが、高校通算本塁打については本人曰く「20本以上は絶対に打っています」とのこと。もっとも、石垣島には八重山商工高校以外には[[沖縄県立八重山高等学校|八重山高校]]、[[沖縄県立八重山農林高等学校|八重山農林高校]]しか存在せず、普段はこの2校としか練習試合を行っていなかったため、投手の研究が非常に楽であったという事情もある<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202306030001684.html |title=【西武】平良海馬が４日DeNA戦先発で打席にも　高校時代に通算本塁打数を数えなかった理由 |website=日刊スポーツ |date=2023-06-04 |accessdate=2024-04-14}}</ref>。
+
+{{by|2017年}}10月26日に行われた[[2017年度新人選手選択会議 (日本プロ野球)|ドラフト会議]]で[[埼玉西武ライオンズ]]から4位指名を受け、11月16日に仮契約を結び入団した<ref>{{Cite web ja |url=https://www.okinawatimes.co.jp/articles/-/171291 |title=狙え！ライオンズの未来のエース　平良海馬投手、西武と仮契約 |website=沖縄タイムス |date=2017-11-16 |accessdate=2018-09-20}}</ref>。背番号は'''61'''<ref name="seibulions20171207">{{Cite web ja |url=https://www.seibulions.jp/news/detail/00001177.html |title=本日12/7 「2017ドラフト新入団選手発表会」を実施！ |website=埼玉西武ライオンズ オフィシャルサイト |date=2017-12-07 |accessdate=2021-06-18}}</ref>。担当スカウトは[[高山久]]だった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/14/kiji/20210614s00001173188000c.html |title=西武・平良　春の石垣島で高山コーチ「衝撃」の出会いから4年　止まらぬ進化 |website=スポーツニッポン |date=2021-06-14 |accessdate=2024-04-14}}</ref>。
+
+=== 西武時代 ===
+'''{{by|2018年}}'''は3月31日の二軍戦で公式戦初登板<ref>{{Cite web ja |url=https://npb.jp/bis/2018/games/fs2018033100999.html |title=2018年3月31日 【ファーム】 試合結果 （埼玉西武vs千葉ロッテ） |website=NPB.jp 日本野球機構 |date= |accessdate=2023-01-11}}</ref>。ルーキーイヤーでの一軍登板は無かったものの、[[イースタン・リーグ]]では10試合に登板。0勝0敗・防御率5.40という成績<ref>{{Cite web ja |url=https://npb.jp/bis/2018/stats/idp2_l.html |title=2018年度 埼玉西武ライオンズ 個人投手成績（イースタン・リーグ） |website=NPB.jp 日本野球機構 |date= |accessdate=2019-07-22}}</ref>でオフに現状維持となる推定年俸600万円で契約を更改した<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/467389/ |title=【西武契約更改　2018】 |website=西日本スポーツ |date= |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20210623153942/https://www.nishinippon.co.jp/nsp/item/n/467389/ |archive-date=2021-06-23}}</ref>。
+
+'''{{by|2019年}}'''は7月8日に初の一軍昇格を果たし<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/07/08/kiji/20190708s00001173295000c.html |title=【8日の公示】巨人、田中俊を登録　ヤクルト・バレンティンは復帰 |website=Sponichi Annex |date=2019-07-08 |accessdate=2023-01-11}}</ref>、同19日の[[オリックス・バファローズ]]戦、3点ビハインドの9回表という場面でプロ初登板。1イニングを無失点に抑えると、チームは9回裏に[[金子侑司]]の3点本塁打で同点に追いつき<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/528536/ |title=西武・金子侑「出来すぎ」9回同点3ラン　プロ初登板の平良は1回無失点 |website=西日本スポーツ |date=2019-07-20 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20230111052715/https://www.nishinippon.co.jp/nsp/item/n/528536/ |archive-date=2023-01-11}}</ref>、その後延長11回裏にサヨナラ勝ちを収め、平良は試合後のヒーローインタビューを受けた<ref>{{Cite web ja |url=https://full-count.jp/2019/07/20/post445361/ |title=西武2年目平良、1回無失点デビューで即お立ち台「石垣島から来た平良です」 |website=Full-Count |date=2019-07-20 |accessdate=2019-07-22}}</ref>。8月23日の[[東北楽天ゴールデンイーグルス]]戦でプロ初ホールドを挙げ<ref>{{Cite web ja |url=https://npb.jp/bis/2019/games/s2019082300394.html |title=2019年8月23日 【公式戦】 試合結果 （埼玉西武vs東北楽天） |website=NPB.jp 日本野球機構 |date= |accessdate=2023-01-11}}</ref>、同28日の[[北海道日本ハムファイターズ]]戦では、日没のため8回表途中で[[コールドゲーム]]となり<ref>{{Cite web ja |url=https://full-count.jp/2019/08/28/post517688/ |title=日本ハム対西武で日没コールドの珍事　球審も苦渋の決断「ここが限界と判断」 |website=Full-Count |date=2019-08-28 |accessdate=2023-01-11}}</ref>、平良にプロ初セーブが記録された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201908280000546.html |title=西武平良がプロ初Ｓ　初対戦の清宮を遊直に打ち取る |website=日刊スポーツ |date=2019-08-28 |accessdate=2019-10-22}}</ref>。8月30日の[[福岡ソフトバンクホークス]]戦ではプロ初勝利も挙げ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201908300000322.html |title=西武森Ｖ弾、平良プロ初勝利　ソフトバンクに１差 |website=日刊スポーツ |date=2019-08-30 |accessdate=2019-10-22}}</ref>、シーズン終盤には勝ちパターンの一角を担うなど<ref name="sponichi20191121">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/11/21/kiji/20191121s00001173098000c.html |title=西武・平良、憧れ雄星とUSAトレ「わくわくする」ハタチの“投げるおかわり君”初渡米へ |website=Sponichi Annex |date=2019-11-21 |accessdate=2023-01-11}}</ref>、この年は26試合の登板で2勝1敗6ホールド1セーブ・防御率3.38を記録し<ref name="sponichi20191203">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2019/12/03/kiji/20191203s00001173145000c.html |title=“球団最速男”西武・平良　倍増で倍増目指す |website=Sponichi Annex |date=2019-12-03 |accessdate=2023-01-11}}</ref>、チームのリーグ連覇に貢献{{R|sponichi20191121}}。ソフトバンクとの[[2019年のパシフィック・リーグクライマックスシリーズ|CSファイナルステージ]]では3試合に登板したが、うち2試合では前の投手が残した走者を還してしまう投球内容であった<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/549960/ |title=ソフトバンク長谷川勇、 内川の代打「何も考えなかった」 |website=西日本スポーツ |date=2019-10-10 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20191010051558/https://www.nishinippon.co.jp/nsp/item/n/549960/ |archive-date=2019-10-10}}</ref><ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/551005/ |title=ソフトバンク甲斐　CS初打点 |website=西日本スポーツ |date=2019-10-14 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20230111152846/https://www.nishinippon.co.jp/nsp/item/n/551005/ |archive-date=2023-01-11}}</ref>。オフに倍増となる推定年俸1200万円で契約を更改した{{R|sponichi20191203}}。
+
+'''{{by|2020年}}'''、「先発だと毎日トレーニングできて筋肉量もアップする。（救援の前年は）1か月の計測ごとに減っていった」と先発転向を希望し、春季キャンプからアピールを続けるも<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/584649/ |title=西武平良「先発やりたい」166球熱投アピール　自腹で計測機器も |website=西日本スポーツ |date=2020-02-17 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20230111052712/https://www.nishinippon.co.jp/nsp/item/n/584649/ |archive-date=2023-01-11}}</ref>、この年初の先発登板となった2月27日のソフトバンクとの練習試合で3回5失点と結果を残せず<ref name="hochi20200227">{{Cite web ja |url=https://hochi.news/articles/20200227-OHT1T50202.html?page=1 |title=【西武】平良の先発テストはあえなく不合格　３回５失点の大荒れに「終わり！　後ろ！」と辻監督 |website=スポーツ報知 |date=2020-02-27 |accessdate=2023-01-11}}</ref>、たった1試合<ref name="tospo20221204">{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/247168 |title=【西武】平良海馬が待望の〝先発挑戦権〟獲得「チャンスをもらえない不平等さを感じていた」 |website=東スポ |date=2022-12-04 |accessdate=2023-01-11}}</ref>で中継ぎとして起用されることが[[辻発彦]]監督から明言された{{R|hochi20200227}}。新型コロナウイルスの影響で開幕延期となったが、自主練習期間で筋肉量を増やし<ref>{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/606749/ |title=西武平良「汚いボール」から良質160キロへ　体重は100キロから大幅ダウン |website=西日本スポーツ |date=2020-05-08 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20230111051213/https://www.nishinippon.co.jp/nsp/item/n/606749/ |archive-date=2023-01-11}}</ref>、6月19日の開幕を一軍で迎えると<ref>{{Cite web ja |url=https://baseballking.jp/ns/233266/ |title=開幕一軍メンバーの登録公示　西武はドラ1・宮川、2位の浜屋がメンバー入り |website=BASEBALL KING |date=2020-06-18 |accessdate=2020-07-17}}</ref>、同23日のソフトバンク戦で自己最速タイの158km/hを計測<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/06/24/kiji/20200624s00001173118000c.html |title=西武・平良　158キロ0封！「納得がいくボールが投げられた」 |website=Sponichi Annex |date=2020-06-24 |accessdate=2023-01-11}}</ref>。剛速球を武器に好投を続け<ref name="fullcount20200713">{{Cite web ja |url=https://full-count.jp/2020/07/13/post829725/ |title=「投げる山賊」西武3年目平良に漂う開花の予感　剛速球は「まるで鉄球」？ |website=Full-Count |date=2020-07-13 |accessdate=2020-07-17}}</ref>、10試合目の登板となった7月17日の楽天戦でも1イニングを三者凡退に抑え、開幕からの9回2/3で無安打・無失点を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/07/18/kiji/20200717s00001173576000c.html |title=「投げるおかわり」西武・平良　開幕10戦、9回2/3無安打無得点　実質ノーヒッター |website=Sponichi Annex |date=2020-07-18 |accessdate=2023-01-11}}</ref>。19日の同カードでシーズン初の被安打・失点を喫したものの、自己最速の160km/hを計測<ref name="fullcount20200719">{{Cite web ja |url=https://full-count.jp/2020/07/19/post834567/ |title=西武平良、自己最速更新の160キロもマークも… 直後に同点打＆満塁弾を浴びる |website=Full-Count |date=2020-07-19 |accessdate=2020-07-19}}</ref>。シーズン後半には20試合連続無失点を記録するなど<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/11/20/kiji/20201119s00001173598000c.html |title=160キロ“豪腕”西武・平良、先発ローテ入りを熱望　新人王も「獲りたい」 |website=Sponichi Annex |date=2020-11-20 |accessdate=2023-01-11}}</ref>、この年は8回のセットアッパーに定着し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/09/28/kiji/20200928s00001173040000c.html |title=西武・平良　2日連続浅村を三振斬り　森脇、増田と合わせ防御率1点台の「勝利の方程式」 |website=Sponichi Annex |date=2020-09-28 |accessdate=2023-01-11}}</ref>、リーグトップタイの'''54試合'''に登板し、1勝0敗33ホールド1セーブ・防御率1.87と好成績を収めた<ref name="sponichi20201217">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2020/12/17/kiji/20201217s00001173378000c.html |title=西武・平良が沖縄出身選手初の新人王　意識して獲った賞「恥じないよう来季も頑張る」 |website=Sponichi Annex |date=2020-12-17 |accessdate=2020-12-18}}</ref>。オフに3000万円増となる推定年俸4200万円で契約を更改<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012120000271.html |title=西武平良３・５倍増、来季「最優秀中継ぎ」に照準 |website=日刊スポーツ |date=2020-12-12 |accessdate=2020-12-18}}</ref>。また、前年までの投球回が30イニングを下回っていたため、[[最優秀新人 (日本プロ野球)|新人王]]の権利を有しており、パ・リーグの[[最優秀新人 (日本プロ野球)|最優秀新人]]に選出された{{R|sponichi20201217}}{{Efn2|投票結果は、平良144票、小深田125票、[[安田尚憲]]7票、[[藤原恭大]]1票で、小深田との票差は僅か19票だった<ref>{{Cite web ja |url=https://npb.jp/award/2020/voting_rok.html |title=投票結果（最優秀新人） {{!}} 2020年 表彰選手 |website=NPB.jp 日本野球機構 |date= |accessdate=2020-12-18}}</ref>。記者投票で同時に2名に100票以上入った事例は、直近では2016年のパ・リーグ、2019年のセ・リーグの例がある。}}。プロ入り3年目以上での新人王獲得は史上9人目<ref name="nikkansports20201218">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202012170000689.html |title=西武平良165キロ視野、ＭＶＰ柳田に「負けない」 |website=日刊スポーツ |date=2020-12-18 |accessdate=2020-12-18}}</ref>、沖縄県出身選手の新人王獲得は史上初であった{{R|sponichi20201217}}。
+
+'''{{by|2021年}}'''は開幕からセットアッパーとしてフル回転。4月は球団タイ記録となる『月間10ホールド』を記録すると<ref>{{Cite web ja |url=https://full-count.jp/2021/04/30/post1080254/ |title=西武・平良、月間10ホールドの球団タイ記録　14試合登板で驚異の防御率0.00 |website=Full-Count |date=2021-04-30 |accessdate=2021-04-30}}</ref>、5月4日のオリックス戦で球団新記録となる『14試合連続ホールドポイント』を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202105040001129.html |title=西武平良海馬が球団新14戦連続ホールド　吉田正を１球斬り１回無失点 |website=日刊スポーツ |date=2021-05-05 |accessdate=2021-05-05}}</ref>。抑えの[[増田達至]]が不調で登録を抹消されると、試合展開によっては抑えも務め、同29日の[[阪神タイガース]]戦で[[岡島秀樹]]が持つ『開幕から26試合連続無失点』のパ・リーグ記録に並び<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/05/29/kiji/20210529s00001173631000c.html |title=西武・平良　パ・リーグタイ記録の開幕から26試合連続無失点!　次なる目標は日本記録の31試合だ |website=Sponichi Annex |date=2021-05-29 |accessdate=2021-05-29}}</ref>、6月1日の[[読売ジャイアンツ]]戦でパ・リーグ新記録を樹立<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106010001174.html |title=パ・リーグ新！西武平良海馬、開幕27戦連続無失点　次は日本新「31」 |website=日刊スポーツ |date=2021-05-29 |accessdate=2021-06-02}}</ref>。併用で抑えを務めていた[[リード・ギャレット]]が調子を落とすと抑えに固定され、同10日の[[横浜DeNAベイスターズ]]戦で[[田島慎二]]が持つ『開幕から31試合連続無失点』のプロ野球記録に並び<ref>{{Cite web ja |url=https://hochi.news/articles/20210610-OHT1T51195.html?page=1 |title=【西武】平良海馬が日本記録に並ぶ開幕から３１試合連続無失点をマーク |website=スポーツ報知 |date=2021-06-10 |accessdate=2021-06-10}}</ref>、同13日の[[中日ドラゴンズ]]戦でプロ野球新記録を樹立<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202106130000507.html |title=【日本新】西武平良が開幕32試合連続無失点でプロ野球新記録を樹立 |website=日刊スポーツ |date=2021-06-13 |accessdate=2021-06-13}}</ref>。6月20日の[[千葉ロッテマリーンズ]]戦では、8回表二死一・三塁から5番手として登板。連続四球で1点を与えてしまうも、平良自身に失点は記録されず、1/3回を投げて無失点。1シーズン記録として[[豊田清]]と[[比嘉幹貴]]が持つ『34試合連続無失点』のパ・リーグ記録に並び<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/20/kiji/20210620s00001173347000c.html |title=西武・平良　34試合連続無失点でパ・リーグ記録並んだ |website=Sponichi Annex |date=2021-06-20 |accessdate=2021-06-20}}</ref>、同22日の楽天戦でパ・リーグ新記録を樹立<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/22/kiji/20210622s00001173377000c.html |title=西武・平良　35試合連続無失点でパ・リーグ新記録達成!藤川球児のプロ野球記録まであと3 |website=Sponichi Annex |date=2021-06-22 |accessdate=2021-06-22}}</ref>。同28日のソフトバンク戦で[[藤川球児]]が持つ『38試合連続無失点』のプロ野球記録に並び<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/28/kiji/20210628s00001173547000c.html |title=西武・平良がプロ野球タイ記録の38試合連続無失点　06年藤川球児についに並んだ |website=Sponichi Annex |date=2021-06-28 |accessdate=2021-06-28}}</ref>、7月1日の同カードでプロ野球新記録を樹立<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107010000984.html |title=藤川球児超え！西武平良海馬が39試合連続無失点でプロ野球新記録 |website=日刊スポーツ |date=2021-07-01 |accessdate=2021-07-01}}</ref>。同6日の対日本ハム戦では同点の9回裏に5番手として登板。一死一塁から[[淺間大基]]をファーストゴロに打ち取り、[[高橋敏]]が持つ『開幕から38回1/3連続無失点』のプロ野球記録を82年ぶりに更新したかと思われたが、次の打者[[髙濱祐仁]]にサヨナラ適時二塁打を打たれてシーズン初失点。野球規則によりこの日奪ったアウト2つは記録に加算されず『開幕からの連続イニング無失点記録』は'''38回'''となり、2リーグ制では最長の記録となった<ref name="nikkansports20210706">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202107060001026.html |title=西武平良海馬打たれた！39試合連続無失点記録止まる |website=日刊スポーツ |date=2021-07-06 |accessdate=2021-07-07}}</ref>。また自身が持つプロ野球記録『開幕からの連続試合無失点記録』および『1シーズンの連続試合無失点記録』が'''39試合'''で止まった。『1シーズンの連続試合無失点記録』については2025年に[[阪神タイガース]]の[[石井大智]]が更新したことにより現在はパ・リーグ記録となっている。ファン投票で自身初の[[2021年のオールスターゲーム (日本プロ野球)|オールスター]]に選出され、7月16日の第1戦に5番手として登板。1イニングを三者凡退に抑えた<ref>{{Cite web ja |url=https://hochi.news/articles/20210716-OHT1T51231.html?page=1 |title=【球宴】西武・平良海馬、侍ジャパン予行救援「いい経験になった」最速１５６キロで完璧１回無安打無失点 |website=スポーツ報知 |date=2021-07-17 |accessdate=2021-07-18}}</ref>。東京オリンピックを経て、後半戦2試合目の登板となった8月20日のオリックス戦では先頭打者への四球をきっかけにサヨナラ負けを喫すると<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202109150001320.html |title=平良でも…　オリックスの勢い止められず西武サヨナラ負け　先制後は沈黙 |website=西日本スポーツ |date=2021-08-20 |accessdate=2021-10-15}}</ref>、以降は四球からピンチを招く場面が増え<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/09/24/kiji/20210924s00001173681000c.html |title=西武・辻監督　プロ初勝利の田村に「彼にとってもチームにとっても大きな1勝」 |website=Sponichi Annex |date=2021-09-24 |accessdate=2021-10-15}}</ref>、10月に入ると救援失敗が目立った<ref>{{Cite web ja |url=https://web.archive.org/web/20211003074832/https://www.nishinippon.co.jp/nsp/item/n/810253/ |title=西武痛恨サヨナラ負け　最下位ハムと1差　平良四死球から崩れた… |website=西日本スポーツ |date=2021-10-03 |accessdate=2021-10-15}}</ref><ref>{{Cite web ja |url=https://www.jiji.com/jc/article?k=2021100900475&g=spo |title=西武の平良、４試合で３度失点　プロ野球 |website=時事通信 |date=2021-10-09 |accessdate=2021-10-15}}</ref>。ただ、その中でもセーブ数を積み重ね、10月14日の対日本ハム戦で20セーブ目を記録し、プロ野球史上2人目（[[久保裕也 (野球)|久保裕也]]以来）、パ・リーグでは史上初となる『シーズン20ホールド20セーブ』を達成した<ref name="nikkansports20211014">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202110140001114.html |title=【データ】パ初！西武平良海馬が同一シーズン20セーブ＋20ホールド |website=日刊スポーツ |date=2021-10-14 |accessdate=2021-10-15}}</ref>。右足首の違和感を抱えたままプレーを続けており、チームの[[クライマックスシリーズ|CS]]進出が完全消滅すると、10月15日に出場選手登録を抹消され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202110150001030.html |title=西武平良海馬が右足首痛で登録抹消「たまに痛みでるって、検査して」辻監督 |website=日刊スポーツ |date=2021-10-15 |accessdate=2023-07-21}}</ref>、同23日に『右足後方インピンジメント症候群に対する関節鏡視下骨片除去術』を受けてシーズンを終えた<ref>{{Cite web ja |url=https://full-count.jp/2021/10/27/post1149751/ |title=西武、平良海馬の右足首手術を発表　3か月程度で実戦復帰の見込み |website=Full-Count |date=2021-10-27 |accessdate=2021-10-27}}</ref>。この年は62試合の登板で3勝4敗21ホールド20セーブ・防御率0.90、得点圏では55打数3安打と圧巻のシーズンを送り<ref>{{Cite web ja |url=https://thedigestweb.com/baseball/detail/id=50097 |title=【2021主力選手通信簿｜西武】開幕39試合連続無失点の平良は当然の最高評価。一方、2000安打達成の栗山は？＜SLUGGER＞ |website=THE DIGEST |date=2021-12-13 |accessdate=2022-10-24}}</ref>、オフに5800万円増となる推定年俸1億円で契約を更改した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202112230000443.html |title=西武平良海馬が大台到達1億円でサイン「ケガせず支配的なピッチングを」 |website=日刊スポーツ |date=2021-12-23 |accessdate=2021-12-24}}</ref>。
+
+'''{{by|2022年}}'''は春季キャンプをB班でスタートとなる予定であったが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/01/25/kiji/20220125s00001173063000c.html |title=西武　春季キャンプメンバー発表、ドラ1隅田ら新人3人がA班スタート |website=Sponichi Annex |date=2022-01-25 |accessdate=2022-08-20}}</ref>、キャンプイン直前の1月30日に新型コロナウイルス感染が確認され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/01/30/kiji/20220130s00001173340000c.html |title=西武　平良海馬投手がコロナ感染　濃厚接触の疑いで浜屋、大曲、水上と4人は所沢残留調整 |website=Sponichi Annex |date=2022-01-30 |accessdate=2022-08-20}}</ref>、キャンプへの合流が2月11日と出遅れた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/02/10/kiji/20220210s00001173439000c.html |title=新型コロナから復帰の西武・外崎、金子ら4選手が1軍、平良ら5選手が2軍に11日合流へ |website=Sponichi Annex |date=2022-02-10 |accessdate=2022-08-20}}</ref>。3月13日の[[教育リーグ|春季教育リーグ]]で実戦復帰し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/13/kiji/20220313s00001173432000c.html |title=最速152キロ！西武・平良が右足首手術から実戦復帰　教育Lで1回無失点「足や肩、肘も痛くない」 |website=Sponichi Annex |date=2022-03-13 |accessdate=2022-08-20}}</ref>、開幕は二軍で迎えたものの、3月29日に出場選手登録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/yomimono/kouji/kiji/20220329s000013CB452000c.html |title=【29日の公示】広島マクブルーム、楽天マルモレホスら新助っ人昇格　巨人・湯浅が再調整で抹消 |website=Sponichi Annex |date=2022-03-29 |accessdate=2022-08-20}}</ref>。同日の日本ハム戦で一軍復帰登板を果たした<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/03/29/kiji/20220329s00001173584000c.html |title=昨年右足首手術の西武・平良が復帰登板　最速154キロで1回無失点「投げることができて良かった」 |website=Sponichi Annex |date=2022-03-29 |accessdate=2022-08-20}}</ref>。その後は8回のセットアッパーを務め<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/04/14/kiji/20220414s00001173153000c.html |title=西武・平良　3者連続三振　6試合連続無失点で5ホールド目「体調もばっちり。いい感じ」 |website=Sponichi Annex |date=2022-04-14 |accessdate=2022-08-20}}</ref>、7月12日終了時点で41試合に登板し、1勝2敗28ホールド1セーブ・防御率0.92を記録すると、監督推薦により2年連続で[[2022年のオールスターゲーム (日本プロ野球)|オールスター]]に選出<ref>{{Cite web ja |url=https://hochi.news/articles/20220713-OHT1T51138.html?page=1 |title=【西武】水上由伸、平良海馬、増田達至「勝利の方程式」鉄壁トリオが監督選抜で球宴出場…森友哉も選出 |website=スポーツ報知 |date=2022-07-13 |accessdate=2022-08-20}}</ref>。第1戦に登板し、1イニングを2奪三振を含む三者凡退に抑えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202207260001406.html |title=【西武】平良海馬が満点投球披露「今日の出来は100点ですね！調子も良かった」１回２Ｋ無失点 |website=日刊スポーツ |date=2022-07-26 |accessdate=2022-08-20}}</ref>。ただ、球宴前の7月13日に守護神の[[増田達至]]が新型コロナウイルス陽性判定で離脱し<ref>{{Cite web ja |url=https://baseballking.jp/ns/331138/ |title=西武が源田や増田ら8人の新型コロナ陽性を発表　試合は予定通り開催へ |website=BASEBALL KING |date=2022-07-13 |accessdate=2022-08-20}}</ref>、抑えを務めるようになるも<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/14/kiji/20220714s00001173146000c.html |title=西武、一丸で零封リレー　守護神不在でもコロナに負けない！8回水上、9回平良が配置転換で好投 |website=Sponichi Annex |date=2022-07-14 |accessdate=2022-08-20}}</ref>同17日の日本ハム戦で失点すると<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/17/kiji/20220717s00001173500000c.html |title=日本ハム・新庄監督　連勝は7でストップも9回猛攻に「勝ちゲームより面白いくらい」と粘りを評価 |website=Sponichi Annex |date=2022-07-17 |accessdate=2022-08-20}}</ref>、続く登板では3失点で敗戦投手<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/07/22/kiji/20220722s00001173137000c.html |title=西武まさか…9回に平良が3四球3安打で3失点　7回終了時リードから今季初の逆転負け |website=Sponichi Annex |date=2022-07-22 |accessdate=2022-08-20}}</ref>、同点ソロ本塁打を被弾とプロ入り後初の3試合連続失点を喫した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202207230001655.html |title=【西武】平良海馬に異変「見てて不安そうに投げている」辻監督　3試合連続失点はプロ初 |website=日刊スポーツ |date=2022-07-23 |accessdate=2022-08-20}}</ref>。さらに球宴後の8月10日には右手中指の痛みで出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2022/08/10/kiji/20220810s00001173494000c.html |title=首位・西武　セットアッパー・平良が抹消　右手中指の痛みのため |website=Sponichi Annex |date=2022-08-10 |accessdate=2022-08-20}}</ref>。同31日に実戦復帰し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202208310001270.html |title=【西武】平良海馬、２軍DeNA戦で実戦復帰　１イニング２三振含む３者凡退の完璧投球 |website=日刊スポーツ |date=2022-08-31 |accessdate=2022-10-24}}</ref>、9月6日の一軍復帰<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/233211 |title=【西武】平良海馬　復帰即登板で１回零封＆７セーブ目「パワーがあり余っていました」 |website=東スポ |date=2022-09-06 |accessdate=2022-10-24}}</ref>以降はレギュラーシーズン終了まで、失点を喫したのはわずか1試合<ref>{{Cite web ja |url=https://npb.jp/bis/2022/games/s2022091000915.html |title=2022年9月10日 【公式戦】 試合結果 （埼玉西武vs北海道日本ハム） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-10-24}}</ref>と安定した投球を披露した。この年はリーグ最多タイの'''61試合'''に登板して<ref>{{Cite web ja |url=https://npb.jp/bis/2022/stats/lp_g_p.html |title=2022年度 パシフィック・リーグ 【登板】 リーダーズ（投手部門） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-10-24}}</ref>リーグ最多の'''34ホールド'''<ref>{{Cite web ja |url=https://npb.jp/bis/2022/stats/lp_hld_p.html |title=2022年度 パシフィック・リーグ 【ホールド】 リーダーズ（投手部門） |website=NPB.jp 日本野球機構 |date= |accessdate=2022-10-24}}</ref>、1勝3敗9セーブ・防御率1.56を記録。'''35ホールドポイント'''で初のタイトルとなる[[最優秀中継ぎ投手]]を獲得した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202210020001475.html |title=【西武】平良海馬が初の最優秀中継ぎのタイトルを確定　ホールドポイントは35に |website=日刊スポーツ |date=2022-10-02 |accessdate=2022-10-24}}</ref>。オフの12月2日に行った契約更改交渉では先発転向を直訴するも、球団からは2024年シーズンからの先発転向を提案され、保留<ref name="nishinippon20221202">{{Cite web ja |url=https://www.nishinippon.co.jp/nsp/item/n/1022919/ |title=「さすがに4年目はやれないぞと。個人的にはありえませんね」西武・平良海馬が保留理由明かす　4日に再交渉 |website=西日本スポーツ |date=2022-12-02 |accessdate=2023-07-21 |archive-url=https://web.archive.org/web/20230111152844/https://www.nishinippon.co.jp/nsp/item/n/1022919/ |archive-date=2023-01-11}}</ref>。7000万円増となる推定年俸1億7000万円の提示には納得したものの、「中継ぎで60イニング投げるより、先発で倍のイニングを投げた方がチームへの貢献度は高い」とチームへの貢献度が高い先発へのこだわりは強く<ref>{{Cite web ja |url=https://cocokara-next.com/athlete_celeb/kaimataira-earnest-desire/ |title=西武・平良、先発転向直訴で保留 「切実に求めたもの」とは |website=CoCoKARAnext |date=2022-12-03 |accessdate=2023-01-11}}</ref>、「挑戦すらできないのは、僕は納得できません{{R|nishinippon20221202}}」と2020年2月に一度だけ先発登板して以来、全くチャンスを与えられなかったことに対して、不平等さを感じていたことも明かした{{R|tospo20221204}}。12月4日に2度目の契約更改交渉を行い、2023年シーズンからの先発転向が認められ、7000万円増となる推定年俸1億7000万円でサインした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202212040000624.html |title=【西武】平良海馬、先発転向認められサイン「失敗かもしれないし大成功かも」WBCは辞退の意向 |website=日刊スポーツ |date=2022-12-04 |accessdate=2023-01-11}}</ref>。
+
+'''{{by|2023年}}'''はオープン戦で17イニング無失点と結果を残し、開幕ローテーション入り<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304010000815.html |title=【西武】平良海馬、２日オリックス戦で念願のプロ初先発「楽しみの方が強い」昨オフ先発転向直訴 |website=日刊スポーツ |date=2023-04-01 |accessdate=2023-07-21}}</ref>。開幕3試合目のオリックス戦でプロ初先発となり、勝利投手にこそならなかったが<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304020000698.html |title=【西武】平良７回１失点も先発初白星ならず「森さんとの対戦は面白かった」連続無失点も止まる |website=日刊スポーツ |date=2023-04-02 |accessdate=2023-07-21}}</ref>、7回5安打3四球9奪三振1失点と好投した<ref>{{Cite web ja |url=https://pacificleague.com/news/49274 |title=プロ初先発の埼玉西武・平良海馬が7回9奪三振1失点の快投！ |website=パ・リーグ.com |date=2023-04-02 |accessdate=2023-07-21}}</ref>。続く4月11日のロッテ戦では持ち味である多彩な変化球の制球に苦しみ<ref>{{Cite web ja |url=https://www.asahi.com/articles/DA3S15608810.html |title=先発初勝利、苦しんだ先に　西武・平良海馬　西武８―３ロッテ　プロ野球 |website=朝日新聞DIGITAL |date=2023-04-11 |accessdate=2023-07-21}}</ref>、6イニングで4四球を与え、初回には先制2ランを被弾したが<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230412-J4X2T5YKLZKWRMVWX4UCVNIIFQ/ |title=西武・平良海馬、先発転向１勝　剛腕うなった！一回被弾も二回以降は無安打快投 |website=サンスポ |date=2023-04-12 |accessdate=2023-07-21}}</ref>、2回以降は無安打に抑える粘りの投球を見せ<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/12/kiji/20230412s00001173047000c.html |title=西武・平良　粘って先発転向初勝利　初回被弾も6回2失点8K |website=Sponichi Annex |date=2023-04-12 |accessdate=2023-07-21}}</ref>、6回1安打4四球8奪三振2失点という内容でプロ初の先発勝利を挙げた<ref>{{Cite web ja |url=https://pacificleague.com/news/49560 |title=平良海馬が先発初勝利をマーク！　中盤に得点重ねた埼玉西武が勝利 |website=パ・リーグ.com |date=2023-04-11 |accessdate=2023-07-21}}</ref>。同18日のソフトバンク戦でも4四球を与えながら6回1失点で勝利投手となったが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/04/19/kiji/20230419s00001173066000c.html |title=西武・平良「最低限」粘投6回1失点2勝　満員東京Dの声援に「うれしかった」 |website=Sponichi Annex |date=2023-04-19 |accessdate=2023-07-21}}</ref>、疲労を考慮されて<ref name="nishispo20230503">{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/786708 |title=西武・平良海馬が中14日で先発へ、リフレッシュし剛速球取り戻した |website=西スポWEB OTTO! |date=2023-05-03 |accessdate=2023-07-21}}</ref>翌4月19日に出場選手登録を抹消された<ref>{{Cite web ja |url=https://full-count.jp/2023/04/19/post1368173/ |title=西武が平良海馬を抹消、先発転向で防御率1.89　オリ山岡泰輔も登録外れる…19日の公示 |website=Full-Count |date=2023-04-19 |accessdate=2023-07-21}}</ref>。5月3日の日本ハム戦に中14日で先発すると{{R|nishispo20230503}}、7回1失点の好投で勝利投手<ref>{{Cite web ja |url=https://hochi.news/articles/20230503-OHT1T51240.html?page=1 |title=【西武】平良海馬が中１４日で７回８安打１失点　無傷の３連勝も「僕は全然楽しくなかったんですけど…」 |website=スポーツ報知 |date=2023-05-03 |accessdate=2023-07-21}}</ref>。続く同11日のロッテ戦でも6回2失点と試合を作ったが、打線の援護が無く、先発初黒星を喫した<ref>{{Cite web ja |url=https://hochi.news/articles/20230511-OHT1T51260.html?page=1 |title=【西武】平良海馬６回２失点も今季初黒星「内容的には悪くなかったと思います」 |website=スポーツ報知 |date=2023-05-11 |accessdate=2023-07-21}}</ref>。6月11日の[[東京ヤクルトスワローズ]]戦でも7回3失点（自責点2）ながらも打線の援護が無く、敗戦投手となったものの、12奪三振で自身初の2桁奪三振を記録<ref>{{Cite web ja |url=https://pacificleague.com/news/51507 |title=平良海馬が自己最多12奪三振も…… 追い上げ及ばず埼玉西武が惜敗 |website=パ・リーグ.com |date=2023-06-11 |accessdate=2023-07-21}}</ref>。6月4日のDeNA戦<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/788485 |title=西武、DeNAに痛恨の大逆転負け　平良海馬が7回無失点も…4点リードの8回にリリーフ陣が一挙5失点 |website=西スポWEB OTTO! |date=2023-06-04 |accessdate=2023-07-21}}</ref>からは6試合連続で7イニングを投げ、前半戦を終えて13試合に先発し、全ての登板で自責点2以下に抑え<ref name="sanspo20230713">{{Cite web ja |url=https://www.sanspo.com/article/20230713-H3VSLA2NHBN3ZPCTIH5DQQTAYU/ |title=西武・平良海馬、チーム勝ち頭６勝目「何とか試合をつくれたのは大きい」 |website=サンスポ |date=2023-07-13 |accessdate=2023-07-21}}</ref>、12度の[[クオリティ・スタート|QS]]<ref>{{Cite web ja |url=https://hochi.news/articles/20230713-OHT1T51248.html?page=1 |title=【西武】平良海馬が７回４安打２失点で６勝目　前半戦１３戦で１２度のＱＳに「先発の仕事をできている」 |website=スポーツ報知 |date=2023-07-13 |accessdate=2023-07-21}}</ref>{{Efn2|うち8度はHQS（7回以上自責点2以下）を記録<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/269532 |title=【西武】平良海馬の〝独自軌道〟に米スカウトが注目「今のメジャーでは接点が作りづらい」 |website=東スポ |date=2023-07-14 |accessdate=2023-07-21}}</ref>。}}・防御率2.22と安定した投球を披露{{R|sanspo20230713}}。監督推薦により3年連続で[[2023年のオールスターゲーム (日本プロ野球)|オールスター]]に選出され<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202307050000364.html |title=【球宴】西武平良海馬、先発でも監督選抜　「真っすぐ一本」も球速は「佐々木朗希君にお任せ」 |website=日刊スポーツ |date=2023-07-05 |accessdate=2023-07-21}}</ref>、球宴第2戦に7番手として登板し、19球全てストレートを投じて2回無失点に抑えた<ref>{{Cite web ja |url=https://hochi.news/articles/20230720-OHT1T51254.html?page=1 |title=【球宴】西武・平良海馬がオール直球で２回無失点締め |website=スポーツ報知 |date=2023-07-20 |accessdate=2023-07-21}}</ref>。後半戦も抜群の安定感を誇り、規定投球回に到達<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/09/23/kiji/20230923s00001173367000c.html |title=西武・平良が7回1失点でチームトップ11勝目　規定投球回到達に「先発の仕事をしっかりできた」 |website=Sponichi Annex |date=2023-09-23 |accessdate=2023-12-02}}</ref>。この年は23試合の先発登板で18QS<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASRBD656KR9PUTQP027.html |title=野球を科学する　西武・平良が実践する「投球術」　先駆者はバウアー |website=朝日新聞DIGITAL |date=2023-10-13 |accessdate=2023-12-02}}</ref>、11勝7敗・防御率2.40と先発転向1年目からトップクラスの成績を残し<ref name="nikkansports20231201_01">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202312010000419.html |title=【西武】平良海馬が8000万円増でサイン　先発転向して11勝「個人的には100点」 |website=日刊スポーツ |date=2023-12-01 |accessdate=2023-12-02}}</ref>{{Efn2|11勝はリーグ2位タイ、153奪三振は同3位、防御率2.40は同4位であった。また、月間防御率が3点台以上の期間は一度も無かった<ref>{{Cite web ja |url=https://baseballking.jp/ns/403107/ |title=先発転向1年目で大幅昇給の西武・平良海馬　来季はタイトル争いの主役へ |website=BASEBALL KING |date=2023-12-03 |accessdate=2023-12-15}}</ref>。}}、無走者時の平均投球間隔がリーグ最短の9.8秒であったことから[[スピードアップ賞]]を受賞した<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/804007 |title=先発転向1年目の西武・平良海馬がスピードアップ賞　平均投球間隔9.8秒「来年もこの賞をいただけるよう頑張りたい」 |website=西スポWEB OTTO! |date=2023-11-30 |accessdate=2023-12-02}}</ref>。オフに8000万円増となる推定年俸2億5000万円で契約を更改した{{R|nikkansports20231201_01}}。
+
+'''{{by|2024年}}'''も開幕ローテーションに入り、5試合の先発登板で1勝2敗・防御率1.42を記録していたが、4月30日の登板を最後<ref>{{Cite web ja |url=https://full-count.jp/2024/05/09/post1554096/ |title=西武が平良海馬を抹消、5試合で防御率1.42　4月30日を最後に登板機会なし…9日の公示 |website=Full-Count |date=2024-05-09 |accessdate=2024-10-14}}</ref>に右前腕の張りで5月9日に出場選手登録を抹消された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202405090000935.html |title=【西武】平良海馬が右前腕の張りで出場選手登録抹消　松井監督「無理にはさせません」 |website=日刊スポーツ |date=2024-05-09 |accessdate=2024-10-14}}</ref>。7月22日の三軍戦で実戦復帰を果たし<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/07/22/kiji/20240722s00001173339000c.html |title=西武　右前腕の張りで戦線離脱の平良海馬が実戦復帰　BC・栃木を相手に2回1安打無失点で4奪三振 |website=Sponichi Annex |date=2024-07-22 |accessdate=2024-10-14}}</ref>、首脳陣からの提案<ref>{{Cite web ja |url=https://www.joqr.co.jp/qr/article/132378/ |title=【西武】渡辺久信GM兼監督代行インタビュー　平良海馬を先発ではなくリリーフとして復帰させる理由とは？ |website=文化放送 |date=2024-08-17 |accessdate=2024-10-14}}</ref><ref>{{Cite web ja |url=https://www.joqr.co.jp/qr/article/133196/ |title=【西武】平良海馬投手インタビュー　中継ぎ再転向への想い |website=文化放送 |date=2024-09-02 |accessdate=2024-10-14}}</ref>でリリーフとして8月8日に出場選手登録<ref>{{Cite web ja |url=https://hochi.news/articles/20240808-OHT1T51208.html?page=1 |title=【西武】平良海馬が１軍に復帰「中継ぎですけどチームのために頑張りたい」 |website=スポーツ報知 |date=2024-08-08 |accessdate=2024-10-14}}</ref>。この年は22試合（5先発）の登板で3勝2敗9ホールド・防御率1.66という成績であった<ref>{{Cite web ja |url=https://npb.jp/bis/2024/stats/idp1_l.html |title=2024年度 埼玉西武ライオンズ 個人投手成績（パシフィック・リーグ） |website=NPB.jp 日本野球機構 |date= |access-date=2024-10-14}}</ref>。12月13日、契約更改で来期は中継ぎを希望する球団の条件を飲み、5000万円減となる推定年俸2億円でサインした<ref>{{Cite web ja |url=https://hochi.news/articles/20241213-OHT1T51034.html?page=1&utm_abtest=C |title=【西武】平良海馬が２度目の契約更改でサイン　「来季は中継ぎでやります」 |date=2024-12-13 |website=スポーツ報知 |publisher=報知新聞社 |access-date=2026-04-22 }}</ref>。
+
+'''{{by|2025年}}'''、1月、[[西口文也]]監督からクローザーでの起用が伝えられていたため、セーブ王を目指してトレーニングする<ref>{{Cite web |author=金子真仁 |url=https://www.nikkansports.com/baseball/news/202501190000789.html |title=【西武】実家のシーサーのように…獅子の“守り神”平良海馬のでかい目標「セーブ王＆170キロ」 |website=日刊スポーツ |language=ja |date=2025-01-19 |access-date=2026-04-22}}</ref>。5月から7月に18試合連続無失点をするなど安定したピッチングを見せ、最終的に31セーブで自身初となる最多セーブのタイトルを獲得<ref>{{Cite web  |url=https://pacificleague.com/news/2025/12/78852 |title=今井達也を中心に安定の先発陣　平良海馬は初セーブ王【埼玉西武ライオンズ2025：投手編】 |website=パ・リーグ.com |publisher=パシフィックリーグマーケティング |language=ja |date=2025-12-14|access-date=2026-04-22}}</ref>。11月26日、契約更改で1億円増となる推定年俸3億円でサインし、来季からは先発復帰となった<ref>{{Cite web |url=https://full-count.jp/2025/11/26/post1869391/ |title=西武・平良海馬は3億円で更改　源田と並びチーム最高年俸…来季は“先発”明言、WBC出場にも意欲 |website=Full-Count |publisher=Creative2 |language=ja |date=2025-11-26 |access-date=2026-04-22}}</ref>。
+
+'''{{by|2026年}}'''は再び先発へ転向した。シーズン序盤は登板5試合で2勝0敗、防御率0.49、37投球回、36奪三振の成績で大樹生命月間MVP賞 に選出された<ref>{{Cite web|title=2026年3、4月度「大樹生命月間MVP賞」受賞選手 （パシフィック・リーグ） {{!}} 表彰選手|url=https://npb.jp/award/2026/month/win_pl4.html|website=NPB.jp 日本野球機構|access-date=2026-05-13|language=ja|last=一般社団法人日本野球機構}}</ref>。5月26日の東京ヤクルトスワローズ戦では打席に立ち、プロ初安打を記録した<ref name="sankeisports20260526">{{Cite web|title=西武・平良海馬、プロ初安打は「相手投手の動画を長い時間見ることができていた」|url=https://www.sanspo.com/article/20260526-MZAB3ZXMXRMIZNJLRQNJGZDWUI/|website=サンケイスポーツ|date=2026-05-26|access-date=2026-05-26|language=ja|first=SANKEI DIGITAL|last=INC}}</ref>。7月28日の[[2026年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]・第1戦（[[東京ドーム]]）では3回裏から救援登板し、2回無失点で勝利投手となり、敢闘選手賞を受賞した<ref name="hochi20260728">{{Cite web ja |url=https://hochi.news/articles/20260728-OHT1T51357.html?page=1 |title=【球宴】西武・平良海馬投手が敢闘選手賞を受賞「予想していませんでした」 |website=スポーツ報知 |date=2026-07-28 |accessdate=2026-11-06}}</ref>。8月25日の対日本ハム戦（[[西武ドーム|ベルーナドーム]]）で7回無失点で3年ぶりのシーズン2桁勝利を記録した<ref>{{Cite web ja |url=https://www.daily.co.jp/baseball/2026/08/26/0020746916.shtml |title=西武・平良　３年ぶり２桁勝利到達　１６０キロ連発で７回０封　西口監督脱帽「見事としか言えない」 |website=デイリースポーツ |date=2026-08-26 |accessdate=2026-11-06}}</ref>{{Efn2|シーズン30セーブ以上を記録した翌年にシーズン2桁勝利を記録した投手は{{by|1983年}}の[[斉藤明夫]]、{{by|2016年}}の[[増井浩俊]]に次いで史上3人目で、先発のみで2桁勝利は平良が初めて<ref>{{Cite web ja |url=https://www.sanspo.com/article/20260825-VA2IML6NKFPHXFJNVB7FCRAQRM/?outputType=theme_lions |title=【データBOX】西武・平良海馬が10勝目　30セーブ以上を挙げた翌年に2桁勝利は3人目 |website=サンケイスポーツ |date=2026-08-25 |accessdate=2026-11-06 |archive-url=https://web.archive.org/web/20260828085611/https://www.sanspo.com/article/20260825-VA2IML6NKFPHXFJNVB7FCRAQRM/?outputType=theme_lions |archive-date=2026-08-28}}</ref>。}}。最終的に防御率1.36で[[最優秀防御率 (日本プロ野球)|最優秀防御率]]のタイトルを獲得。この防御率は[[1956年の西鉄ライオンズ]][[島原幸雄]]の1.35に次ぐパ・リーグ歴代6位の好成績。またリーグ最多セーブを挙げた翌年に最優秀防御率のタイトルを獲得したのは、NPB史上{{by|1978年}}最多セーブから{{by|1979年}}最優秀防御率を獲得した[[新浦壽夫]]（巨人）以来48年ぶり4人目、パ・リーグでは{{by|1975年}}最多セーブから{{by|1976年}}最優秀防御率の[[村田兆治]]（ロッテ）以来50年ぶり2人目となった<ref>{{Cite news2|df=ja|date=2026-10-06|url= https://www.sanspo.com/article/20261006-RNOUV7DHDJIZJMIDNKCCHXR7TM/ |title= 【データBOX】ソフトバンク・栗原陵矢、40本塁打＆118打点で2冠 |newspaper=サンスポ|accessdate=2026-10-07}}</ref>ほか、同一投手がキャリアを通じて最優秀中継ぎ投手賞、最多セーブ投手賞、最優秀防御率投手賞の3タイトルを獲得するのは、NPB史上初めてとなった<ref>{{Cite web|title=平良海馬投手が2年連続で個人タイトルを獲得！NPB史上初の快挙も！|url=https://www.seibulions.jp/news/detail/202600726922.html|website=埼玉西武ライオンズ|access-date=2026-10-08|language=ja}}</ref>。
+
+同年11月24(日本時間25日)に[[トロント・ブルージェイズ]]との5年総額8000万ドルの契約を結んだ。<ref>{{Cite web|title=佐藤輝明と平良海馬のメジャー移籍決定の裏側 魅力十分な日本市場への高まる関心 - ＭＬＢ|url=https://www.nikkansports.com/baseball/mlb/news/202611250001814.html|website=日刊スポーツ|access-date=2026-11-26|language=ja|last=四竈衛}}</ref><ref>{{Cite web|title=ブルージェイズ、日本の最優秀防御率右腕・平良海馬と5年8000万ドル（約128億円）契約で合意へ|url=https://www.mlb.com/ja/news/blue-jays-kaima-taira-free-agent-contract|website=MLB.com|access-date=2026-11-26|language=ja}}</ref>
+
+== 代表経歴 ==
+2021年6月16日、東京オリンピックの[[野球日本代表]]に選出された<ref>{{Cite web ja |url=https://baseballking.jp/ns/282881/ |title=東京五輪に挑む侍ジャパンメンバー発表！「プロ野球ニュース」解説陣が期待する選手は？ |website=BASEBALL KING |date=2021-06-17 |accessdate=2021-09-09}}</ref>。同大会では当初はセットアッパーとして起用されたが、オープニングラウンド2試合目のメキシコ戦（[[横浜スタジアム]]）で[[ジョーイ・メネセス]]に2点本塁打を打たれ<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/76619 |title=【侍ジャパン】西武・平良がメネセスに２０２１年初被弾で２失点 |website=東スポ |date=2021-07-31 |accessdate=2021-08-07}}</ref>、その後は好調な[[伊藤大海 (野球)|伊藤大海]]や[[岩崎優]]がセットアッパーを務め、ノックアウトステージ以降の登板は無かった。チームは金メダルを獲得し、沖縄県出身者としては一足前に行われた[[空手道]]の[[喜友名諒]]に次いで史上2人目の金メダリストとなったが、個人としては2試合の登板で1回1/3を2失点という成績であった<ref>{{Cite web ja |url=https://www.okinawatimes.co.jp/articles/-/800618 |title=野球、五輪初の金メダル　平良海馬、沖縄出身2人目の金メダリストに |website=沖縄タイムス＋プラス |date=2021-08-07 |accessdate=2021-08-07}}</ref>。
+
+2025年12月26日、[[2026 ワールド・ベースボール・クラシック|第6回WBC]]の[[2026 ワールド・ベースボール・クラシック 日本代表|日本代表]]に選出された<ref>{{Cite web ja |url=https://www.japan-baseball.jp/jp/news/press/20251226_1.html |title=2026 WORLD BASEBALL CLASSIC™ 侍ジャパン出場予定選手について |website=侍ジャパン |date=2025-12-26 |accessdate=2026-01-22}}</ref>。2月5日の西武春季キャンプでの練習中に左足に違和感があり、7日に宮崎市内の病院を受診した結果左ふくらはぎの軽い肉離れで全治2～3週間と診断された<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/02/08/articles/20260208s00001173053000c.html |title=西武・平良、WBC暗雲「左ふくらはぎの軽い肉離れ」　宮崎事前合宿参加は厳しく |website=スポニチ |date=2026-02-08 |accessdate=2026-04-15}}</ref>。本人は出場に強い意欲をみせていたが監督の[[井端弘和]]の説得もあり11日に[[2026 ワールド・ベースボール・クラシック 日本代表|日本代表]]の辞退が発表された<ref>{{Cite web ja |url=https://hochi.news/articles/20260213-OHT1T51173.html?page=1 |title=井端監督が明かした平良海馬の守護神構想「チームにとっては本当に痛い」　代役は今後見極めへ |website=スポーツ報知 |date=2026-02-13 |accessdate=2026-04-15}}</ref>。
+
+== 選手としての特徴 ==
+{| class="wikitable floatright" style="text-align:center; font-size:small;"
+|+ 2023年シーズンの投球データ<ref>{{Cite web ja |url=https://web.archive.org/web/20240302040625/https://spaia.jp/baseball/npb/player/1700124 |title=平良　海馬（埼玉西武ライオンズ）：プロ野球 選手名鑑【SPAIA】 |website=SPAIA |date= |accessdate=2024-03-02}}</ref>
+! 球種 !! 配分<br />[[百分率|%]] !! 平均球速<br />[[キロメートル毎時|km/h]]
+|-
+! [[速球|ストレート]]
+| 36.0 || 151.4
+|-
+! [[フォークボール#スプリットフィンガード・ファストボール|スプリット]]
+| 20.9 || 133.7
+|-
+! [[スライダー (球種)|スライダー]]
+| 19.5 || 130.8
+|-
+! [[カット・ファスト・ボール|カットボール]]
+| 14.7 || 142.5
+|-
+! [[速球#ツーシーム・ファストボール|ツーシーム]]
+| {{0}}4.8 || 146.2
+|-
+! [[カーブ (球種)|カーブ]]
+| {{0}}4.1 || 119.6
+|}
+
+身長は173cmとプロ野球の投手としては小柄な方である<ref>{{Cite web ja |url=https://baseballking.jp/yakyuiku/354667 |title=埼玉西武・平良海馬「身長や体重に関係なく活躍できるのが野球の魅力」小さなプロ野球選手の履歴書 |website=BASEBALL KING |date=2023-02-10 |accessdate=2023-12-15 |archive-url=https://web.archive.org/web/20230323024402/https://baseballking.jp/yakyuiku/354667 |archive-date=2023-03-23}}</ref>。塁上の走者の有無にかかわらず、[[セットポジション]]から[[クイックモーション]]で投球する<ref>{{Cite web ja |url=https://web.archive.org/web/20210517164911/https://www3.nhk.or.jp/sports/story/5545/index.html |title=西武 平良海馬投手 160キロの先を目指して |website=NHKニュース |date=2020-09-25 |accessdate=2020-12-19}}※インターネットアーカイブ2021年5月17日付保存キャッシュ</ref>。
+
+2022年シーズンまではリリーフとして起用されており、[[速球|ストレート]]の最速は160km/h{{R|fullcount20200719|nikkansports20201218}}、平均では155.4km/h（2022年シーズン）を計測<ref>{{Cite web ja |url=https://full-count.jp/2022/11/26/post1311346/2/ |title=平均球速が最も速かったのは？　オリ23歳や、巨人ルーキー右腕…1位は断トツ |website=Full-Count |date=2022-11-26 |accessdate=2023-12-15}}</ref>。2023年シーズンからは先発へ転向し、平均球速は3～4km/h落ちたものの<ref>{{Cite web ja |url=https://www.nikkan-gendai.com/articles/view/sports/329822/3 |title=西武・平良海馬が明かす先発転向「成功の要因は2つ」 いきなりの二桁勝利には周到な準備が |website=日刊ゲンダイDIGITAL |date=2023-09-29 |accessdate=2023-12-15}}</ref>、得点圏に走者を背負うと、非得点圏時と比べて平均球速が2km/hほど上がるギアチェンジを見せる<ref>{{Cite web ja |url=https://pacificleague.com/news/51853 |title=藤井皓哉と平良海馬、先発への挑戦は吉か。数字で見る先発適正 |website=パ・リーグ.com |date=2023-06-20 |accessdate=2023-12-15}}</ref>。
+
+球界屈指の豪速球を投じる一方で「球の速い変化球投手」と評されるほど、質の高い多彩な変化球も併せ持つ<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20211122-04 |title=西武・平良海馬 「球の速い変化球投手」が投じる“超一級品”の武器／伝家の宝刀 |website=週刊ベースボールONLINE |date=2021-11-17 |accessdate=2023-12-15}}</ref>。持ち球は[[スライダー (球種)|スライダー]]<ref>{{Cite web ja |url=https://full-count.jp/2021/08/20/post1123220/ |title=西武平良の魔球スラは「笑っちゃうくらい曲がる」　試合後“一礼”にも注目「大好き」 |website=Full-Count |date=2021-08-20 |accessdate=2023-12-15}}</ref>、[[カット・ファスト・ボール|カットボール]]<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/785325 |title=西武・平良海馬、順調すぎる仕上がり「左打者にカットボールを投げるのが得意なので」 |website=西スポWEB OTTO! |date=2023-03-19 |accessdate=2023-12-15}}</ref>、[[フォークボール#スプリットフィンガード・ファストボール|スプリット]]{{Efn2|2021年シーズンまでは[[チェンジアップ]]を投じていたが、あまりストライクを投げられなかったことと右打者にも落ちる球を使いたいことを理由に、2022年シーズンから[[フォークボール#スプリットフィンガード・ファストボール|スプリット]]に変更している<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20220919-04 |title=西武・平良海馬　さらなる進化を求めて手にしたスプリット／伝家の宝刀 |website=週刊ベースボールONLINE |date=2022-09-14 |accessdate=2023-12-15}}</ref>。}}、[[カーブ (球種)|カーブ]]、[[速球#ツーシーム・ファストボール|ツーシーム]]<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXZQOKC118RA0R10C23A1000000/ |title=西武・平良海馬、先発転向に「球種を増やしたい」 |website=日本経済新聞 |date=2023-01-11 |accessdate=2023-12-15}}</ref>。
+
+データを重視するリアリストであり<ref>{{Cite web ja |url=https://www.tokyo-sports.co.jp/articles/-/254313 |title=【西武】先発転向・平良海馬が描く理想の投球プラン　データ重視も「基本的には何も変えない」 |website=東京スポーツ |date=2023-02-18 |accessdate=2023-12-15}}</ref>、「感覚が一番当てにならない。データはうそをつかない」をモットーとする<ref name="sponichi20230909">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/09/09/kiji/20230909s00001173039000c.html |title=西武・平良　データに裏付けされたハイボール革命 |website=Sponichi Annex |date=2023-09-09 |accessdate=2023-12-15}}</ref>。2020年にポータブルトラッキングシステム『ラプソード』を自腹で購入し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202002160000661.html |title=西武平良“太っ腹”自己投資、70万円計測器を購入 |website=日刊スポーツ |date=2020-02-17 |accessdate=2023-12-15}}</ref>、2023年からはトップ選手にデータ解析サービスを提供する『ネクストベース』に自腹で配球分析を依頼して話し合う{{R|sponichi20230909}}など、データ解析に余念がない。そうした考え故に、(あくまでプロ野球選手を想定した話だが)解析専門施設などで動きを解析するなどの客観的・科学的な動作を先に行わないまま、メソッドや理論をSNSなどで聞きかじることは危険だと警鐘を鳴らしている<ref>[https://www.youtube.com/watch?v=KqMlbbDOgL4 【平良海馬】〇〇理論や〇〇打ちの危険性について] 平良海馬のガチで170キロへの挑戦 2026/06/01 (2026年6月8日閲覧)</ref>。
+
+球界では外角低めのストレートが“原点”というセオリーがあるが、平良はデータに基づいて意図的にストレートを高めに投げ込んでいる<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/857120?page=3 |title=「もちろん意図的です」西武・平良海馬があえてセオリーの“逆”を突く理由…異例の直談判で叶った先発転向への思いも明かした |website=Number Web |date=2023-04-12 |accessdate=2023-12-15}}</ref><ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/857121 |title=「プロ野球選手兼、ユーチューバー」西武・平良海馬が斬新すぎるライブ配信で伝えたいこと　160km右腕の新婚生活は「ゲームは●時間がリミット」 |website=Number Web |date=2023-04-12 |accessdate=2023-12-15}}</ref>。2020年シーズンはストレートの被打率が一番悪かったことから、翌2021年シーズンは変化球主体の投球に切り替えた<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=015-20210531-04 |title=西武・平良海馬 数値と感覚をマッチングさせた“超一級品のボール”で続ける無失点投球／序盤戦MVP |website=週刊ベースボールONLINE |date=2021-05-26 |accessdate=2021-05-27}}</ref>。また、2023年7月13日の[[福岡ソフトバンクホークス|ソフトバンク]]戦では0-0の5回表二死一・二塁、[[近藤健介]]に対してカウント2ボールとした場面で「近藤さんがパ・リーグで一番いいバッターだと思っている。実際[[OPS (野球)|OPS]]も高いですし」「2ボールから勝負して打ち取れる気が全くしなかったので」と次の打者が[[柳田悠岐]]であったにもかかわらず、自らベンチに申告敬遠を要求した<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/805008 |title=【動画】「勝てないと思った」西武の平良海馬が明かす〝セルフ申告敬遠〟の理由　ファン「こういうストイックなとこ大好き」 |website=西スポWEB OTTO! |date=2023-12-05 |accessdate=2023-12-15}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202307130001471.html |title=【西武】平良海馬、異例の申告敬遠志願→痛恨被打も６勝目「気持ちよく帰りたい。さようなら！」 |website=日刊スポーツ |date=2023-07-13 |accessdate=2023-12-05}}</ref>。
+
+== 人物 ==
+趣味は[[釣り]]<ref>{{Cite web ja |url=https://web.archive.org/web/20080612082744/https://www.sanspo.com/baseball/professional/player/lions/61.html |title=平良　海馬（たいら　かいま） |website=SANSPO.COM |date= |accessdate=2018-09-20}}</ref>とゲーム。
+
+愛称は「'''男梅'''」<ref name="nikkansports20190827">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/201908270000992.html |title=幸運クワガタ飼育する“男梅”／西武平良アラカルト |website=日刊スポーツ |date=2019-08-27 |accessdate=2019-10-22}}</ref>、「'''海魔神'''（かいまじん）」<ref>{{Cite web ja |url=https://full-count.jp/2022/07/14/post1249730/ |title=進化する“海魔神”西武・平良 明かした最速160キロの秘訣は「速く動くこと」 |website=Full-Count |date=2022-07-14 |access-date=2023-12-02}}</ref>。男梅の命名は当時ブルペン捕手を務めていた[[上本達之]]<ref>{{Cite web ja |url=https://friday.kodansha.co.jp/article/72424 |title=西武リーグ連覇を支えた「巨漢の中継ぎ」平良海馬インタビュー |website=FRIDAYデジタル |date=2019-10-21 |accessdate=2019-11-09}}</ref>。海魔神の命名は当時ライオンズアカデミーコーチを務めていた[[髙橋朋己]]<ref>{{Cite web ja |url=https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20210715-17 |title=「海魔神」グッズの発案者は“平良海馬をこよなく愛する”あの男！ |website=週刊ベースボールONLINE |date=2021-07-15 |access-date=2023-12-02}}</ref>。またチームメイトである[[中村剛也]]の愛称「おかわり君」にちなんで「'''投げるおかわり君'''」と呼ばれることもある<ref>『日刊スポーツ』2020年12月17日「[https://www.nikkansports.com/baseball/news/202012170000447.html 西武平良がパ新人王「投げるおかわり君」安定感発揮]」（日刊スポーツ新聞社）</ref>。
+
+2019年、埼玉西武ライオンズリーグ優勝の祝勝会で、当時未成年のため[[ビールかけ]]に参加することができなかった{{Efn2|『[[LIONS CHANNEL]]』（2019年9月30日放送分）での祝勝会インタビューでは、平良のみ会場外でインタビューを受けている。}}。
+
+[[福岡ソフトバンクホークス]]の[[柳田悠岐]]は、2020年シーズン終了時点で最も苦手な投手として平良の名前を挙げている<ref>{{Cite web ja |url=https://web.archive.org/web/20201205063342/https://www.nishinippon.co.jp/nsp/item/n/670766/ |title=ソフトバンク柳田、一番苦手な投手を実名告白「今まで見たことない」 |website=西日本スポーツ |date=2020-12-05 |accessdate=2021-06-20}}</ref>。2020年の柳田との対戦成績は4打数無安打2三振。柳田のみならずソフトバンク打線をも完全に抑え込んでおり、登板9試合8回2/3を投げて無安打無失点だった{{R|nikkansports20201218}}。
+
+[[2020年東京オリンピックの野球競技|東京オリンピック 野球]][[2020年東京オリンピックの野球競技・日本代表|日本代表]]（侍ジャパン）として金メダルを獲得した栄誉を称え、2022年2月4日、沖縄県石垣市の[[八重山郵便局]]前に記念のゴールドポスト（第64号）が設置された（[[ゴールドポストプロジェクト]]<ref>{{Cite web ja |url=https://www.cas.go.jp/jp/seisakukaigi/tokyo2020_suishin_honbu/gold_post_project/index.html |title=ゴールドポストプロジェクト |website=内閣官房 オリンピック・パラリンピックレガシー推進室 |date= |accessdate=2022-06-07}}</ref>）。
+
+2022年12月、一般女性と結婚<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2023/02/10/kiji/20230210s00001173137000c.html |title=西武・平良結婚　正式発表「いろいろ支えてもらっている。恩返しできるように」2年の交際実らせ |website=スポニチ |date=2023-02-10 |accessdate=2023-02-10}}</ref>。2024年10月に第一子（男子）が誕生<ref>{{Cite web ja |url=https://www.sanspo.com/article/20241116-XBABELFX2JLH3KKOCN62M53X4U/ |title=西武・平良海馬「175キロ出したい」 新米パパの自覚シッカリ |website=サンケイスポーツ |date=2024-11-16 |accessdate=2025-05-02}}</ref>。
+
+西武入団後からつける背番号'''61'''は変更を打診されたことがあるが、断っている<ref name="nikkansports20231201_02">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202312010000867.html |title=【西武】やや大きめの「61番」つける平良海馬が先発１年目に活躍しても背番号変更がない理由は |website=日刊スポーツ |date=2023-12-01 |access-date=2023-12-02 |author=金子真仁}}</ref>。その理由について平良は「背番号を変えると、（出した）洗濯物が（間違えて、これまでの返却場所に）返ってこなくなっちゃうかなーと。あと、いろいろ面倒くさいので。61番で定着させていきたいなと思います」と語っている{{R|nikkansports20231201_02}}。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{npby|2019}}
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[埼玉西武ライオンズ|西武]]
+|26||0||0||0||0||2||1||1||6||.667||111||24.0||29||2||9||0||3||23||3||0||13||9||3.38||1.58
+|-
+|style="text-align:center;"|{{npby|2020}}
+|'''54'''||0||0||0||0||1||0||1||33||1.000||214||53.0||22||2||29||0||8||62||5||0||11||11||1.87||0.96
+|-
+|style="text-align:center;"|{{npby|2021}}
+|62||0||0||0||0||3||4||20||21||.429||247||60.0||36||0||28||2||5||70||3||0||6||6||0.90||1.07
+|-
+|style="text-align:center;"|{{npby|2022}}
+|'''61'''||0||0||0||0||1||3||9||'''34'''||.250||226||57.2||36||2||18||'''4'''||2||75||3||0||15||10||1.56||0.94
+|-
+|style="text-align:center;"|{{npby|2023}}
+|23||23||0||0||0||11||7||0||0||.611||611||150.0||115||10||55||2||5||153||0||0||47||40||2.40||1.09
+|-
+|style="text-align:center;"|{{npby|2024}}
+|22||5||0||0||0||3||4||0||9||.600||208||48.2||44||1||21||0||5||43||1||0||11||9||1.66||1.34
+|-
+|style="text-align:center;"|{{npby|2025}}
+|54||0||0||0||0||4||2||'''31'''||8||.667||220||52.2||43||0||21||1||3||53||2||0||12||10||1.71||1.22
+|-
+|style="text-align:center;"|{{npby|2026}}
+|23||22||1||1||0||12||4||0||0||.706||568||146.0||95||4||45||2||7||141||4||0||25||22||'''1.36'''||0.96
+|-
+!colspan="2" style="white-space:nowrap;"|通算：8年
+|325||50||1||1||0||37||24||62||111||.607||2405||592.0||420||21||226||11||38||620||21||0||140||117||1.78||1.09
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== オリンピックでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!代<br /><br />表!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center; white-space:nowrap;"|[[2020年東京オリンピック|2021]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|2||0||0||0||0||6||1.1||1||1||1||0||0||2||0||0||2||2||13.50
+|}
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+![[試合|試<br /><br />合]]!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2019
+|rowspan="8" style="text-align:center; white-space:nowrap;"|[[埼玉西武ライオンズ|西武]]
+|26||1||3||1||0||.800
+|-
+|style="text-align:center;"|2020
+|54||3||11||0||0||1.000
+|-
+|style="text-align:center;"|2021
+|62||4||14||0||0||1.000
+|-
+|style="text-align:center;"|2022
+|'''61'''||2||6||0||1||1.000
+|-
+|style="text-align:center;"|2023
+|23||5||18||2||1||.920
+|-
+|style="text-align:center;"|2024
+|22||2||6||0||0||1.000
+|-
+|style="text-align:center;"|2025
+|54||5||6||0||0||1.000
+|-
+|style="text-align:center;"|'''2026'''
+|23||8||14||0||0||'''1.000'''
+|-
+!colspan="2" style="white-space:nowrap;"|通算
+|325||30||78||3||2||.973
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* '''太字年'''は[[ゴールデングラブ賞]]受賞年
+
+=== タイトル ===
+* [[最優秀防御率 (日本プロ野球)|最優秀防御率]]：1回（2026年）
+* [[最多セーブ投手 (日本プロ野球)|最多セーブ投手]]：1回（2025年）
+* [[最優秀中継ぎ投手]]：1回（2022年）
+
+=== 表彰 ===
+* [[最優秀新人 (日本プロ野球)|新人王]]（2020年）
+* [[ベストナイン (日本プロ野球)|ベストナイン]]：1回（投手部門：2026年）
+* [[ゴールデングラブ賞]]：1回（投手部門：2026年）
+* [[月間MVP (日本プロ野球)|月間MVP]]：1回（投手部門：2026年3・4月）
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]敢闘選手賞：1回（{{NPBオールスター|2026年}}第1戦{{R|hochi20260728}}<ref>{{Cite web ja|title=「マイナビオールスターゲーム2026」第1戦 表彰選手|url=https://npb.jp/news/detail/20260728_04.html|website=日本野球機構|date=2026-07-28|accessdate=2026-07-28}}</ref>）
+* [[スピードアップ賞]]：1回（投手部門：2023年）
+* [[最優秀バッテリー賞]]：1回
+** 2026年 捕手：[[小島大河]]<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2026/10/20/articles/20261020s00001173199000c.html |title=「スポニチ制定最優秀バッテリー賞」決定！セは阪神の高橋遥人―伏見寅威、パは西武の平良海馬―小島大河 |website=スポーツニッポン |date=2026-10-20 |accessdate=2026-11-06}}</ref>
+
+=== 記録 ===
+; 初記録
+;; 投手記録
+* 初登板：2019年7月19日、対[[オリックス・バファローズ]]13回戦（[[西武ドーム|メットライフドーム]]）、9回表に5番手で救援登板、1回無失点
+* 初奪三振：2019年7月21日、対オリックス・バファローズ15回戦（メットライフドーム）、9回表に[[中川圭太]]から空振り三振
+* 初ホールド：2019年8月23日、対[[東北楽天ゴールデンイーグルス]]15回戦（メットライフドーム）、7回表に3番手で救援登板、2/3回無失点
+* 初セーブ：2019年8月28日、対[[北海道日本ハムファイターズ]]23回戦（[[釧路市民球場]]）、6回裏に4番手で救援登板・完了、1回1/3無失点
+* 初勝利：2019年8月30日、対[[福岡ソフトバンクホークス]]21回戦（メットライフドーム）、7回表に3番手で救援登板、1/3回無失点
+* 初先発登板：2023年4月2日、対オリックス・バファローズ3回戦（ベルーナドーム）、7回5安打1失点で勝敗つかず<ref>{{Cite web ja |url=https://www.sanspo.com/article/20230402-H2L7ARDRTZILLLULSAFJCS5QVU/ |title=西武・平良、初先発で７回１失点「全部が初めてのことだったので、本当に楽しめた」 |website=サンケイスポーツ |date=2023-04-02 |accessdate=2023-04-11}}</ref>
+* 初先発勝利：2023年4月11日、対[[千葉ロッテマリーンズ]]1回戦（ベルーナドーム）、6回1安打2失点<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202304110001673.html |title=【西武】平良海馬が先発転向後初の勝利投手「苦しい投球だったんですけど野手の方が打ってくれた」 |website=日刊スポーツ |date=2023-04-12 |accessdate=2023-04-12}}</ref>
+* 初完投・初完投勝利・初完封：2026年3月29日、対千葉ロッテマリーンズ3回戦（[[千葉マリンスタジアム|ZOZOマリンスタジアム]]）、9回無失点<ref>{{Cite web ja |url=https://nishispo.nishinippon.co.jp/article/995685 |title=西武、今季初勝利 平良海馬がプロ初完投初完封 |website=西スポWEB OTTO! |date=2026-03-29 |access-date=2026-03-29}}</ref>
+;; 打撃記録
+* 初打席：2023年6月4日、対横浜DeNAベイスターズ2回戦（横浜スタジアム）、3回表に[[ロバート・ガゼルマン]]から空振り三振
+* 初安打：2026年5月26日、対[[東京ヤクルトスワローズ]]1回戦（[[明治神宮野球場]]）、6回表に[[松本健吾]]から右前安打{{R|sankeisports20260526}}
+; 節目の記録
+* 100ホールド：2024年9月10日、対北海道日本ハムファイターズ21回戦（[[エスコンフィールドHOKKAIDO]]）、8回裏に4番手で救援登板、1回無失点<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/09/10/articles/20240910s00001173384000c.html |title=西武・平良海馬 プロ通算100ホールドを達成 8回わずか9球で三者凡退に仕留める |website=スポニチ Sponichi Annex |date=2024-09-10 |access-date=2026-03-29}}</ref>
+; その他の記録
+* 月間10ホールド：2021年4月 ※[[ブライアン・シュリッター]]と並び球団タイ記録
+* 開幕から39試合連続無失点：2021年3月26日 - 7月1日 ※パ・リーグ記録{{R|nikkansports20210706}}
+* 39試合連続無失点：同上 ※パ・リーグ記録{{R|nikkansports20210706}}
+* 開幕から38イニング連続無失点：同上 ※2リーグ制最長{{R|nikkansports20210706}}
+* 同一シーズンで20ホールド&20セーブ：2021年 ※史上2人目{{R|nikkansports20211014}}
+* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2021年|2022年|2023年|2025年|2026年}}）
+
+=== 背番号 ===
+* '''61'''（2018年{{R|seibulions20171207}} - ）
+
+=== 登場曲 ===
+* 『The Power Of Love』Huey Lewis And The News
+* 『[[Follow Me (E-Girlsの曲)|Follow Me]]』[[E-girls]]（2020年）
+** ケガにより[[育成選手制度 (日本プロ野球)|育成契約]]となった[[髙橋朋己]]の登場曲を、当人の承諾を得て使用<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202007170000999.html |title=西武平良“ノーノー”27アウト　３年前から激変 |date=2020-07-17 |author=栗田成芳 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |accessdate=2020-07-23}}</ref>
+* 『One More Time』[[ダフト・パンク|Duft Punk]]
+
+=== 代表歴 ===
+* [[2020年東京オリンピックの野球競技・日本代表]]
+
+== 脚注 ==
+{{脚注ヘルプ}}
+
+=== 注釈 ===
+{{Notelist2}}
+
+=== 出典 ===
+{{Reflist|2}}
+
+== 関連項目 ==
+* [[沖縄県出身の人物一覧]]
+* [[埼玉西武ライオンズの選手一覧]]
+
+== 外部リンク ==
+{{commonscat|Kaima Taira}}
+{{NPB|31035136}}
+{{BASEBALLstats |brjpn=taira-000kai |cube=224234}}
+* [https://www.seibulions.jp/team/player/detail/2026_00001563.html 選手名鑑] - 埼玉西武ライオンズオフィシャルサイト
+* [https://sp.baseball.findfriends.jp/player/19990045/ 選手情報] - 週刊ベースボールONLINE
+* {{Twitter|KaimaTaira61|平良海馬/たいらげーむ}}
+* {{Instagram|kaima_taira}}
+* {{YouTube|channel=UCioLoOqbwgeHZcPdNIMaiEA|たいらげーむTairaGame}}
+
+{{埼玉西武ライオンズの選手・スタッフ}}
+{{Navboxes|title=業績
+|list1=
+{{パシフィック・リーグ最優秀中継ぎ投手}}
+{{パシフィック・リーグ最多セーブ投手}}
+{{パシフィック・リーグ最優秀防御率}}
+{{パシフィック・リーグ新人王}}
+{{パシフィック・リーグ ゴールデングラブ (投手)}}
+{{パシフィック・リーグ ゴールデングラブ|2026}}
+}}
+{{Navboxes
+|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle = background:#000033; color:#FFFFFF;
+|list1=
+{{2020年東京オリンピック野球日本代表}}
+}}
+{{埼玉西武ライオンズ2017年ドラフト指名選手}}
+
+{{リダイレクトの所属カテゴリ
+|header=この記事は以下のカテゴリでも参照できます
+|redirect1= 海魔神
+|1-1=人物の愛称
+|redirect2= たいらげーむ
+|2-1=YouTubeのチャンネル
+}}
+
+{{デフォルトソート:たいら かいま}}
+[[Category:日本の野球選手]]
+[[Category:埼玉西武ライオンズ及びその前身球団の選手]]
+[[Category:パシフィック・リーグ最優秀新人 (NPB)]]
+[[Category:最優秀中継ぎ投手 (NPB)]]
+[[Category:最多セーブ投手及び最優秀救援投手 (NPB)]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:野球日本代表選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:日本のオリンピック金メダリスト]]
+[[Category:野球のオリンピックメダリスト]]
+[[Category:2020年東京オリンピックのメダリスト]]
+[[Category:日本の男性YouTuber]]
+[[Category:YouTubeのゲーム実況者]]
+[[Category:沖縄県出身のスポーツ選手]]
+[[Category:石垣市出身の人物]]
+[[Category:1999年生]]
+[[Category:存命人物]]

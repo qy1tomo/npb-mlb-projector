@@ -1,0 +1,869 @@
+{{Infobox baseball player
+| 選手名 = ダルビッシュ 有
+| 本名 = ダルビッシュ・セファット・ファリード・有
+| 所属球団 = サンディエゴ・パドレス
+| 背番号 = 11
+| 画像 = Yu Darvish checks a runner, Oct 07 2022 (cropped).jpg
+| 画像サイズ = 280
+| 画像説明 = 2022年10月7日
+| 国籍 = {{JPN}}<ref>{{Cite web ja |url=https://www.sanspo.com/article/20190218-LDMKK4A4JNN33O5MXKNVJEU5Z4/ |title=ダル、人種差別コメントに反論「まず俺日本人だし」 |website=サンケイスポーツ |date=2019-02-18 |accessdate=2021-07-19}}</ref>
+| 出身地 = [[大阪府]][[羽曳野市]]
+| 生年月日 = {{生年月日と年齢|1986|8|16}}
+| 没年月日 = 
+| 身長 = {{フィートとcm (身長用変換)|6|5}}
+| 体重 = {{ポンドとkg (体重用変換)|220}}
+| 利き腕 = 右
+| 打席 = 右
+| 守備位置 = [[投手]]
+| プロ入り年度 = {{NPBドラフト|2004}}
+| ドラフト順位 = ドラフト1巡目
+| 初出場 = NPB / 2005年6月15日<br />MLB / 2012年4月9日
+| 最終出場 = <!--NPB / 2011年10月29日<br />（[[2011年のパシフィック・リーグクライマックスシリーズ|パ・リーグ クライマックスシリーズ]]ファーストステージ第1戦）<br />MLB / -->
+| 年俸 = $16,000,000（2026年）<ref>{{Cite web|url=https://www.spotrac.com/mlb/player/_/id/8680|title=Yu Darvish &#124; MLB Contracts & Salaries|publisher=Spotrac|language=en|accessdate=2026-06-13}}</ref>
+| 経歴 = 
+* [[東北高等学校]]
+* [[北海道日本ハムファイターズ]] (2005 - 2011)
+* [[テキサス・レンジャーズ]] (2012 - 2017)
+* [[ロサンゼルス・ドジャース]] (2017)
+* [[シカゴ・カブス]] (2018 - 2020)
+* [[サンディエゴ・パドレス]] (2021 - )
+| 代表チーム = {{Flagicon|JPN}} [[野球日本代表|日本]]
+| 五輪 = [[2008年北京オリンピックの野球競技|2008年]]
+| WBC = [[2009 ワールド・ベースボール・クラシック|2009年]]、[[2023 ワールド・ベースボール・クラシック|2023年]]
+}}
+{{MedalTableTop}}
+{{MedalSport|男子 [[野球]]}}
+{{MedalCountry|{{JPN}}}}
+{{MedalCompetition|[[ワールド・ベースボール・クラシック]]}}
+{{MedalGold|[[2009 ワールド・ベースボール・クラシック|2009]]}}
+{{MedalGold|[[2023 ワールド・ベースボール・クラシック|2023]]}}
+{{MedalBottom}}
+{{Infobox YouTube personality
+| name = ダルビッシュ 有
+| birth_name = ダルビッシュ・セファット・ファリード・有
+| birth_date = {{生年月日と年齢|1986|8|16}}
+| birth_place = {{JPN}}・[[大阪府]][[羽曳野市]]
+| occupation = [[プロ野球選手]]<br />[[YouTuber]]
+| height = <!--[[Wikipedia:表記ガイド#単位]]に準じて記述-->195.6&nbsp;[[センチメートル|cm]]
+| website = * {{Twitter|faridyu|ダルビッシュ有(Yu Darvish)}}
+* {{Ameba ブログ|darvish-yu-blog|ダルビッシュ有 オフィシャルブログ 「Thoughts of Yu」}}
+* {{Instagram|darvishsefat11|Yu Darvish}}
+| channel_url = UCpRTROg3nHnOWVPVeMq4z_w
+| channel_display_name = Yu Darvish
+| channel_url2 = UCn69pO-Cpt_fQVOnfIq9qbg
+| channel_display_name2 = <br />ダルビッシュのゲームチャンネル
+| years_active = メイン 2017年2月25日（開設日は同月6日） - <br />ゲーム 2020年1月2日 - 
+| genre = メイン [[野球]]<br />ゲーム [[実況プレイ|ゲーム実況]]
+| subscribers = メイン 68,4万人<br />ゲーム 37.1万人
+| views = メイン 225万回<br />ゲーム 4907万回
+| stats_update = {{dts|2026-11-14}}
+| network = [[エイベックス]]
+| pseudonym = ダル<br />Yu Darvish
+| associated_acts = [[ダルビッシュ翔]]（弟）<br />[[KENTA (俳優)|KENTA]]（弟）<br />[[山本聖子]]（妻）<br />[[山本郁榮]]（義父）<br />[[山本美憂|美憂]]（義姉）<br />[[山本徳郁|山本“KID”徳郁]]（義兄）<br />[[紗栄子]]（元妻）<br />[[山本アーセン]]（甥）
+| silver_button = yes
+| silver_year = メイン 2019年<ref>{{Cite tweet |user=faridyu |author=ダルビッシュ有(Yu Darvish) |number=1192256312651984896 |title=「10万人超えたから銀の盾送りますよー」みたいな表示がYouTubeのアナリティクスの所に出てたんやけど住所やらなんやら入れんの面倒くさいから1ヶ月以上無視してたら出てこなくなったわ。 かわりに金の盾ください。 |date=2019-11-07 |accessdate=2021-02-01}}</ref><br />ゲーム 2020年
+| gold_button = 
+| gold_year = 
+}}
+'''ダルビッシュ 有'''（ダルビッシュ ゆう、本名：'''ダルビッシュ・セファット・ファリード・有'''、{{lang-en-short|Sefat Farid Yu Darvish}}、[[1986年]][[8月16日]] - ）は、[[大阪府]][[羽曳野市]]出身の[[プロ野球選手]]（[[投手]]）。右投右打。[[メジャーリーグベースボール|MLB]]の[[サンディエゴ・パドレス]]所属。タレント専属契約は[[エイベックス・マネジメント・エージェンシー]]<ref>{{Cite web |url=https://avexnet.jp/contents/SDARV-XXXX-XXXX|title=ダルビッシュ有|accessdate=2025-09-06|author=|date=|website=エイベックス・ポータル|work=|publisher=エイベックス|language=ja|archiveurl=|archivedate=}}</ref>。
+
+== 概要 ==
+投手として[[北海道日本ハムファイターズ]]では3度の[[パシフィック・リーグ|リーグ]]優勝、1度の[[日本シリーズ]]優勝に貢献。[[メジャーリーグベースボール|MLB]]（[[テキサス・レンジャーズ]]、[[ロサンゼルス・ドジャース]]、[[シカゴ・カブス]]）では3度の地区優勝、1度の[[リーグチャンピオンシップシリーズ|リーグ]]優勝に貢献。個人では[[日本プロ野球|NPB]]で合計13個のタイトル（6個）{{Efn2|NPB・[[最優秀防御率 (日本プロ野球)|最優秀防御率]]2個、[[最多奪三振 (日本プロ野球)|最多奪三振]]3個、[[勝率第一位投手|最高勝率]]1個}}・主要表彰（7個）{{Efn2|NPB・[[沢村栄治賞]]1個、[[最優秀選手 (日本プロ野球)|最優秀選手]]2個、[[ベストナイン (日本プロ野球)|ベストナイン]]2個、[[ゴールデングラブ賞]]2個}}を獲得、[[メジャーリーグベースボール|MLB]]では合計2個のタイトル{{Efn2|MLB・[[最多勝利 (MLB)|最多勝利]]1個、[[最多奪三振 (MLB)|最多奪三振]]1個}}を獲得している<ref>[https://sp.baseball.findfriends.jp/player/19860043/ ダルビッシュ有（パドレス） | プロフィール･成績･速報･ドラフト･ニュースなど選手情報 - 週刊ベースボールONLINE]</ref>。
+
+NPB時代に5年連続[[防御率]]1点台を達成<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/01/25/kiji/K20120125002502530.html |title=５年連続防御率1点台、通算勝率7割超え…記録で見るダルの凄さ |website=スポニチ Sponichi Annex |date=2012-01-25 |access-date=2021-07-19}}</ref>。MLBでは[[アジア系民族|アジア人]]史上2人目・[[日本人]]史上初の[[最多勝利 (MLB)|最多勝利]]と、日本人史上2人目の[[最多奪三振 (MLB)|最多奪三振]]を獲得している<ref>{{Cite web ja |url=https://full-count.jp/2020/09/26/post912006/ |title=ダルビッシュ、日本人初の最多勝当確「すごく自信になります」 圧巻7回無失点で8勝目 |website=Full-Count |date=2020-09-26 |access-date=2021-07-19}}</ref>。
+
+2024年5月19日（日本時間20日）、[[アトランタ・ブレーブス]]戦に先発し[[プロ野球|プロ野球リーグ]]'''通算200勝'''（到達時点で[[メジャーリーグベースボール|メジャーリーグ・ベースボール]]107勝、[[日本野球機構]]93勝）を達成した。
+
+[[野茂英雄]]、[[黒田博樹]]を含めた通算200勝到達者の27人の中で、'''すべて先発勝利'''での到達は史上初（日本時代にリリーフ登板が3試合あるがいずれも勝敗なし。黒田の先発199勝での到達を越えた）。
+
+[[愛称]]は「'''ダル'''」「'''ダルさん'''」<ref>{{Cite web ja |url=https://www.mlb.com/dodgers/news/dodgers-players-weekend-names-breakdown/c-250393424 |title=Dodgers Players Weekend nicknames explained |author=Ken Gurnick |website=MLB.com |language=en |date=2017-08-25 |access-date=2018-02-14}}</ref>。[[YouTuber]]（'''Yu Darvish'''、 '''ダルビッシュのゲームチャンネル'''名義）としても活躍している。
+
+マネジメント窓口は[[エイベックス]]<ref>{{Cite web ja |url=https://avex-management.jp/artists/athlete/SDARV |title=ダルビッシュ有 |website=avex management Web |date=2023-03-10 |accessdate=2024-03-27}}</ref>。[[スポーツエージェント|代理人]]は[[ワッサーマン・メディア・グループ]]。
+
+== 家族 ==
+[[イラン]]の[[テヘラン]]出身であるダルビッシュ・セファット・ファルサ（Farsad Darvishsefat）とアメリカ留学中に知り合った日本人女性との間に生まれる<ref>[http://www.darvish-gallery.com/about-darvish-gallery/about-darvish-gallery About Darvish Gallery]</ref>。ファルサは元[[サッカー]]選手で、母国イランの「{{仮リンク|イラン野球ソフトボール協会|label=イラン野球連盟|en|Islamic Republic of Iran Baseball and Softball Association}}」顧問に就任している他、事業を手広く扱っている。父親が共同経営するジャイレックス（[[大阪市]][[住之江区]]）が「ダルビッシュ」の名称の商標を出願（商願2003-103566号）し、登録されている（登録番号:第4796097号）。なお、父の出身国であるイランは[[シーア派]]の[[ムスリム]]が多数を占めるが、父自身は[[ゾロアスター教|ゾロアスター]]教徒であり<ref>{{Cite web ja |url= https://kobecco.hpg.co.jp/25093/|title=ペルシャ文化の発信 国際交流で、神戸に貢献したい |website=神戸っ子 |date=2013-11-01 |access-date=2026-03-06}}</ref>、ダルビッシュ有自身もムスリムではない<ref>{{Cite tweet |user=faridyu |author=ダルビッシュ有(Yu Darvish) |number=24356448482 |title=してないですよ。 |date=2010-09-13 |accessdate=2019-12-02}}</ref>。元総合格闘家の[[ダルビッシュ翔]]（Dark翔）<ref>{{Cite web ja |url=https://sports.yahoo.co.jp/column/detail/201309080007-spnavi |title=ダル弟、OUTSIDERデビュー戦はドロー 前田日明代表は「楽しみ」と高い評価 |website=スポーツナビ |date=2013-09-08 |access-date=2019-11-15 |archiveurl=https://web.archive.org/web/20191115020524/https://sports.yahoo.co.jp/column/detail/201309080007-spnavi |archivedate=2019-11-15}}</ref>、元俳優の[[KENTA (俳優)|KENTA]]は弟<ref>{{Cite web ja |url=https://www.nikkansports.com/entertainment/news/p-et-tp0-20121128-1052401.html |title=ダルの弟、俳優ＫＥＮＴＡ／気になリスト |website=日刊スポーツ |date=2012-11-28 |access-date=2019-11-15}}</ref>。前妻は[[タレント]]の[[紗栄子]]。
+
+妻は元女子[[アマチュアレスリング|レスリング]]選手の[[山本聖子]]。2015年に聖子との間に男児が誕生<ref name="oricon150730">{{Cite web ja |url=https://www.oricon.co.jp/news/2056848/full/ |title=ダルビッシュ&山本聖子に男児誕生 |website=ORICON |date=2015-07-30 |access-date=2015-07-30}}</ref>。当初は[[事実婚]]であったが、2016年に婚姻届を提出し、正式な夫婦となった<ref>{{Cite web ja |url=http://www.hochi.co.jp/baseball/mlb/20161101-OHT1T50045.html |title=ダル、入籍していた！“事実婚”山本聖子さんと男児誕生から1年 |website=スポーツ報知 |publisher=報知新聞社 |date=2016-11-01 |access-date=2016-11-13 |archive-url=https://web.archive.org/web/20161101164411/http://www.hochi.co.jp/baseball/mlb/20161101-OHT1T50045.html |archive-date=2016-11-01}}</ref>。元格闘家の[[山本徳郁|山本KID徳郁]]は義兄、元格闘家の[[山本美憂]]は義姉、美憂の実子である[[山本アーセン]]は縁戚である。
+
+== 経歴 ==
+=== プロ入り前 ===
+イラン人の父と[[日本人]]の母を両親に持ち<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASR396J3PR35UNHB00P.html |title=ダルに憧れ、東北に進んだエース　「想定外」経て甲子園のマウンドへ |website=朝日新聞デジタル |date=2023-03-18 |accessdate=2023-04-01}}</ref>、3人兄弟の長男として生まれた。幼少時代、幼稚園に入るまで英語を使っていた<ref>{{harvnb|松下茂典|2013 |p=30}}</ref>。当時6歳だった1993年6月9日に[[石川県立野球場]]で行われた[[読売ジャイアンツ|巨人]]対[[東京ヤクルトスワローズ|ヤクルト]]戦が生まれて初めての野球観戦となった。この試合で[[篠塚和典]]が[[伊藤智仁]]からサヨナラ本塁打を打ち、選手の喜ぶ場面を見たことが後に野球を始めるきっかけとなった<ref>{{Cite web ja |url=https://www.chunichi.co.jp/article/197539 |title=ダルビッシュ、野球を始めたきっかけはあの伝説の試合「サヨナラで選手が喜んでいるのを見て楽しそうだと思ったのが…」 |website=中日スポーツ |date=2021-02-05 |access-date=2021-02-06}}</ref>。小学2年生で、地元の野球チーム「羽曳野ブラックイーグルス」で野球を始め<ref name="weeklybaseball20140320">{{Cite book ja |author=週刊ベースボール |title=ダルビッシュ有の変化球バイブル |date=2014-03-20 |publisher=株式会社ベースボール・マガジン社}}</ref>、当時は[[アイスホッケー]]も行っていたが<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/110603/bsj1106030503001-n1.htm |title=ダル「アイスホッケー練習がキツすぎて」 |date=2011-06-03 |accessdate=2021-07-19 |website=産経デジタル |archive-url=https://web.archive.org/web/20110606124751/http://www.sanspo.com/baseball/news/110603/bsj1106030503001-n1.htm |archive-date=2011-06-06}}</ref><ref name="2015/06/05daily">{{Cite web ja |url=https://www.daily.co.jp/newsflash/mlb/2015/06/05/0008094393.shtml |title=ダル　故郷のリンク存続に協力する |website=デイリースポーツ online |publisher=デイリースポーツ |date=2015-06-05 |access-date=2016-11-13}}</ref>、後に野球のみに絞る{{R|2015/06/05daily}}。全羽曳野ボーイズでは中学校3年生時にエースとして全国大会ベスト8、世界大会3位という成績を収めた<ref>{{Cite web ja |url=https://gendai.media/articles/-/31730 |title=栴檀は双葉より芳し_監督たちに聞く　少年野球時代 彼らはすでに天才だったのか |website=現代ビジネス |publisher=講談社 |date=2012-02-10 |accessdate=2016-05-07}}</ref>。3年夏時点での球速は144&nbsp;[[キロメートル毎時|km/h]]であったという{{R|weeklybaseball20140320}}。[[東北高等学校]]に2002年4月に入学した。同校には2年先輩で、その後[[東京ヤクルトスワローズ|ヤクルト]]に入団した[[高井雄平]]がおり、目標としていた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20120303-911848.html |title=ヤクルト野手転向３年目雄平リリーフも |author=前田祐輔 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-03-03 |accessdate=2015-02-11}}</ref>。
+高校進学にあたっては50校を超える高校からスカウトがあった。「寮生活で親元から離れられること」、「上下関係が比較的緩いこと」を条件に[[上宮太子高等学校|上宮太子高校]]（大阪府）、[[広陵高等学校 (広島県)|広陵高校]]（広島県）、[[東海大学菅生高等学校・中等部|東海大学菅生高校]]（西東京）、[[前橋育英高等学校|前橋育英高校]]（群馬県）及び東北高校の5校に絞った上で監督の[[若生正廣]]の人柄、高井雄平の存在やチームの雰囲気から東北を選んだ<ref>{{Cite video |people=Yu Darvish |date=2019-11-24 |url=https://www.youtube.com/watch?v=olWpxlb5F9o |title=高校入学の際、最後に絞った５校と東北高校に入学した理由。 |accessdate=2021-05-19}}</ref>。
+
+入学後いわゆる[[オスグッド・シュラッター病|成長痛]]に苦しみ別メニューを行っていたが<ref>{{harvnb|松下茂典|2013 |p=74}}</ref>、春からベンチ入りし、1年生秋からエースに就き、[[野球の背番号|背番号]]1を着けた{{R|weeklybaseball20140320|hokkaido}}。10月の東北大会で優勝{{R|weeklybaseball20140320}}、2002年11月15日に行われた明治神宮野球大会の[[龍谷大学付属平安中学校・高等学校|平安高校]]戦で全国デビューし、被安打7、12奪三振で完封勝利を飾り{{R|hochi20021115}}球速は最速147&nbsp;km/hを計測した<ref name="hochi20021115">{{Cite web ja |url=http://www.yomiuri.co.jp/hochi/baseball/nov/o20021115_90.htm |title=東北高ダルビッシュ１２Ｋ完封 明治神宮野球大会第１日 |website=スポーツ報知 |date=2002-11-15 |accessdate=2015-02-26 |archive-url=https://web.archive.org/web/20021212143849/http://www.yomiuri.co.jp/hochi/baseball/nov/o20021115_90.htm |archive-date=2002-12-12}}</ref>。その結果、チームはベスト4の成績を残した{{R|weeklybaseball20140320}}。3年生時の2004年6月27日の[[横浜中学校・高等学校|横浜高校]]戦（[[秋田県立金足農業高等学校]]主催の招待試合）では自身初の150&nbsp;km/hを計測している<ref>{{Cite web ja |url=https://www.asahi.com/koshien2004/news/TKY200406270217.html |title=東北高のダルビッシュ有投手、自己最速の１５０キロ記録 |website=asahi.com |publisher=朝日新聞社 |date=2004-06-27 |accessdate=2016-11-13}}</ref>。
+
+甲子園には[[第75回選抜高等学校野球大会|2年春]][[第85回全国高等学校野球選手権大会|夏]]、[[第76回選抜高等学校野球大会|3年春]][[第86回全国高等学校野球選手権大会|夏]]と4度出場。2年[[選抜高等学校野球大会|春]]は開会式後、女性に握手を求められた際に強く引っ張られ右[[棘下筋]]痛で全治2週間と診断される<ref>{{harvnb|松下茂典|2013 |p=79}}</ref> も、3月26日の[[静岡県立浜名高等学校]]戦で、完投勝利（2対1）を果たす{{R|weeklybaseball20140320}}。3回戦では[[花咲徳栄高等学校|花咲徳栄]]に打ち込まれ敗退。2年[[全国高等学校野球選手権大会|夏]]は1回戦で腰を痛め、2回で早期降板したもの<ref>{{harvnb|松下茂典|2013 |p=82}}</ref> の、2番手投手の[[真壁賢守]]の奮闘もあり決勝進出。決勝で[[坂克彦]]を擁する[[常総学院中学校・高等学校|常総学院]]に2対4で敗れて準優勝。東北勢初優勝とはならなかった{{R|weeklybaseball20140320}}。大会後に野球部キャプテンに就任<ref>{{harvnb|松下茂典|2013 |p=92}}</ref>。主将として臨んだ10月の東北大会は2連覇を果たす{{R|weeklybaseball20140320}}。3年春は1回戦で[[熊本県立熊本工業高等学校|熊本工]]相手に大会史上12度目・10年ぶりとなる[[ノーヒットノーラン]]を達成する<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/special/calender/calender_09march/KFullNormal20090301237.html |title=【３月27日】2004年(平16)　ダルビッシュに並んだ！久保裕也“開幕戦”ノーヒットノーラン！ |website=スポーツニッポン |date= |access-date=2016-11-13 |archive-url=https://web.archive.org/web/20131110113452/http://www.sponichi.co.jp/baseball/special/calender/calender_09march/KFullNormal20090301237.html |archive-date=2013-11-10}}</ref><ref>{{Cite web ja |url=http://sportsnavi.yahoo.co.jp/sports/baseball/hs/2012/columndtl/201103130004-spnavi |title=斎藤佑、春の“再試合”　ダルビッシュはノーヒットノーラン |website=スポーツナビ |date=2011-03-13 |access-date=2016-11-13 |archive-url=https://web.archive.org/web/20151223070714/http://sports.yahoo.co.jp/sports/baseball/hs/2012/columndtl/201103130004-spnavi |archive-date=2015-12-23}}</ref>{{Efn2|高校野球全国大会でのノーヒットノーランは2021年現在までダルビッシュが最後である。}}。しかし2回戦を前に今度は右肩を痛め、準々決勝に登板せず敗北<ref>{{harvnb|松下茂典|2013 |p=102}}</ref>。夏の県大会決勝にて[[宮城県利府高等学校|利府高校]]を20対1で下し優勝、4季連続で甲子園出場を果たした。最後の夏の甲子園では1回戦から2試合連続完封<ref>{{Cite web ja |url=https://www.asahi.com/koshien2004/special/TKY200408150143.html |title=【東北】ダルビッシュ連続完封、クールに12奪三振 |website=asahi.com |publisher=朝日新聞社 |date=2004-08-15 |accessdate=2016-11-13}}</ref>。3回戦でも[[千葉経済大学附属高等学校|千葉経大附]]相手に8回まで無失点に抑えるも、今大会通算27イニング目となる9回に初失点を喫し、その後延長戦の末敗戦（延長10回、1対3）。自身が最後の打者となった<ref>{{Cite web ja |url=https://www.asahi.com/koshien2004/special/TKY200408180207.html |title=【東北】ダルビッシュ君、悲願ならず「チームメートに感謝」 |website=asahi.com |publisher=朝日新聞社 |date=2004-08-18 |accessdate=2016-11-13}}</ref>。[[第59回国民体育大会]]決勝戦では6回に三番手として登板。試合は敗戦<ref>{{Cite web ja |url=https://www.hb-nippon.com/?p=1700533 |title=涌井14奪三振で完投勝利、横浜が3年ぶり5回目の国体優勝！ |website=高校野球ドットコム |date=2004-10-27 |accessdate=2023-04-01}}</ref>。
+
+10月末の段階では[[プロ野球再編問題 (2004年)|プロ野球再編問題]]に伴い出身高校所在地の宮城県を[[保護地域 (日本プロ野球)|保護地域]]として参入手続き中だった[[ライブドアベースボール|仙台ライブドアフェニックス]]<ref>{{Cite news |title=ダルビッシュ投手を上位指名へ　参入申請のライブドア |newspaper=[[朝日新聞デジタル|asahi.com]] |date=2004-10-08 |url=https://www.asahi.com/sports/bb/TKY200410080244.html |access-date=2025-01-18 |publisher=[[朝日新聞東京本社]] |language=ja |archive-url=https://web.archive.org/web/20250118123110/https://www.asahi.com/sports/bb/TKY200410080244.html |archive-date=2025年1月18日}}</ref> と[[東北楽天ゴールデンイーグルス]]（11月2日に楽天のみ新規参入決定）<ref>{{Cite news |title=地元ダルビッシュに高い関心　楽天チーム構想 |newspaper=asahi.com |date=2004-11-02 |url=https://www.asahi.com/sports/bb/TKY200411020276.html |access-date=2025-01-18 |publisher=朝日新聞東京本社 |language=ja |archive-url=https://web.archive.org/web/20250118123104/https://www.asahi.com/sports/bb/TKY200411020276.html |archive-date=2025年1月18日}}</ref>、出身地と同じ[[近畿地方|関西]]所在のオリックス・ブルーウェーブ（12月1日に[[大阪近鉄バファローズ]]と合併して[[オリックス・バファローズ]]）、さらに[[北海道日本ハムファイターズ]]の計4球団が獲得意志を明らかにしたが<ref>{{Cite web ja |url=https://www.narinari.com/Nd/2004113544.html |title=東北高校のダルビッシュ有投手が「プロ野球志望届」を提出。 |author=コジマ |website=ナリナリドットコム |publisher=Narinari.com |date=2004-11-02 |accessdate=2016-11-13}}</ref>、11月17日に開催された[[2004年度新人選手選択会議 (日本プロ野球)|プロ野球ドラフト会議]]では日本ハムのみがダルビッシュを1位指名した。楽天は地元で人気だったダルビッシュの獲得を狙っていたが、当時は即戦力の補強が求められていた一方、オリックスとの[[プロ野球再編問題 (2004年)|分配ドラフト]]の結果、[[先発投手]]が十分に確保できなかったため、[[一場事件|裏金授受問題]]で進路が未定だった[[一場靖弘]]を[[希望入団枠制度|自由獲得枠]]で獲得する方針に切り替え、ダルビッシュの獲得は断念した<ref>{{Cite news|和書 |title=あの時、君は若かった　東北楽天、多士済々「ドラ１」列伝・前編（２００４～１１年） |newspaper=[[河北新報]] |date=2022-10-14 |author=編集局コンテンツセンター・佐藤理史 |url=https://kahoku.news/articles/20221014khn000031.html |access-date=2025-01-18 |publisher=[[河北新報社]] |language=ja |archive-url=https://web.archive.org/web/20221016210730/https://kahoku.news/articles/20221014khn000031.html |archive-date=2022年10月16日}}</ref>。また、同様にダルビッシュの獲得を検討していたオリックスは自由獲得枠で[[金子千尋]]を獲得した<ref>{{Cite news |title=ダルビッシュ日ハム、阪神は１５歳も指名　ドラフト会議 |newspaper=asahi.com |date=2004-11-17 |url=https://www.asahi.com/sports/bb/TKY200411170217.html |access-date=2025-01-18 |publisher=朝日新聞東京本社 |language=ja |archive-url=https://web.archive.org/web/20250118122830/https://www.asahi.com/sports/bb/TKY200411170217.html |archive-date=2025年1月18日}}</ref>。ダルビッシュは12月17日に[[契約金]]1億円、[[年俸]]1500万円、出来高5000万円で高卒新人として史上3人目の最高条件で仮契約を締結した{{R|weeklybaseball20140320}}。背番号は'''11'''で、2004年ドラフト指名選手の中で最後の入団決定だった<ref name="47news20041217">{{Cite web ja |url=http://www.47news.jp/CN/200412/CN2004121701001906.html |title=ダルビッシュが日ハム決定　契約金１億円で仮契約 |website=47NEWS |publisher=共同通信社 |date=2004-12-17 |access-date=2016-03-05 |archive-url=https://web.archive.org/web/20141129013700/http://www.47news.jp/CN/200412/CN2004121701001906.html |archive-date=2014-11-29}}</ref>。担当スカウトは[[今成泰章]]<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/852269?page=2 |title=《追悼》“12球団初の新卒スカウト”が「マムシの今成」と呼ばれるまで…明かしていた“無名の有望選手を他球団から隠した”話（2／3） |website=Number Web |date=2022-03-04 |accessdate=2024-06-18}}</ref>。
+
+スポーツナビによるドラフト候補選手（高校生）の記事において、「注目度ナンバーワン」と評された{{R|yahoo2004}}。また「[[松坂大輔]]以来の怪物」と呼ばれた<ref name="yahoo2004">{{Cite web ja |url=http://sportsnavi.yahoo.co.jp/baseball/npb/04season/draft/data/checkit_high.html |title=注目度ナンバーワンは怪物ダルビッシュ　２００４年度高校生の注目選手を探る |website=スポーツナビ |date= |access-date=2024-02-06 |archive-url=https://web.archive.org/web/20070107152039/http://sportsnavi.yahoo.co.jp/baseball/npb/04season/draft/data/checkit_high.html |archive-date=2007-01-07}}</ref><ref>{{Cite web ja |url=https://www.hb-nippon.com/2016/05/05/1627220/ |title=第57回 プレイバック選手権 「2004年、松坂大輔の幻影を打ち破った2人のエース」 |website=高校野球ドットコム |publisher=WoodStock |date=2016-05-05 |accessdate=2024-02-06}}</ref>。
+
+* 高校通算成績：[[登板]]67、[[投球回]]332 1/3、[[奪三振]]375、[[防御率]]1.10{{要出典|date=2024-02}}
+* 甲子園通算成績：登板12、[[完投]]7、[[完封]]4、投球回92、奪三振87、[[四死球]]27、[[自責点]]15、7勝3敗、防御率1.47{{要出典|date=2024-02}}
+** センバツ：登板4、完投2、完封1、投球回30、奪三振29、四死球7、自責点9、2勝1敗、防御率2.70{{要出典|date=2024-02}}
+** 選手権：登板8、完投5、完封3、投球回62、奪三振58、四死球20、自責点6、5勝2敗、防御率0.87{{要出典|date=2024-02}}
+
+=== 日本ハム時代 ===
+{{by|2005年}}、前年12月の[[フィジカルトレーニング|自主トレ]]中に痛めた右膝の[[関節炎]]の影響で、1月の新人合同自主トレでドクターストップがかかり、春季[[キャンプ (日本プロ野球)|キャンプ]]は[[北海道日本ハムファイターズ (ファーム)|二軍]]で迎えた。ところが、2月に発売された写真週刊誌で[[未成年者]]にもかかわらずパチンコ店での[[喫煙]]が報道される。それに対し球団は、同月21日に[[鎌ケ谷市]]の球団寮へ送還・無期限謹慎と謹慎中の社会貢献活動を命じる処分を言い渡した（同月28日の12チーム合同新人研修会には出席）。これを受けて東北高校は同月22日に本人を無期停学処分とした。このため、3月1日の卒業式は停学処分期間中により参加できず、処分が解除された3月8日に他の生徒より1週間遅れで卒業している{{Efn2|一部のメディアでは、この無期停学を以って入団が白紙になる可能性がある旨を報じた。}}。その後二軍で[[リハビリテーション]]を続け、5月5日に[[イースタン・リーグ]]（対[[埼玉西武ライオンズ (ファーム)|インボイス]]）で中継ぎとして初登板{{R|weeklybaseball20140320}}し無失点で初勝利。6月に一軍昇格し、6月15日の対[[広島東洋カープ]]戦で一軍初登板初先発を果たす。8回まで無失点に抑え、1987年の[[近藤真市|近藤真一]]以来となる「高卒新人一軍初登板初先発で初勝利・初完封」という快挙も期待された。9回表に[[新井貴浩]]と[[野村謙二郎]]に2者連続本塁打を打たれて[[完封]]は逃したが、プロ初勝利を挙げた。2度目の登板となった6月27日の西武戦（札幌ドーム）では[[松坂大輔]]と投げ合い、序盤は[[制球力|制球]]に苦しんだが7回2失点と好投し、打線の援護も受けて勝利投手となった<ref>{{Cite book ja |author=やくみつる |authorlink=やくみつる |title=やくみつるの平成ポテンショット |publisher=日刊スポーツ |year=2009 |isbn=978-4-8172-5454-2 |page=61}}</ref>。それ以降[[先発ローテーション]]に定着し、14試合に登板して完封勝利を含む5勝（5敗）を挙げた。9月18日の[[東北楽天ゴールデンイーグルス]]戦（[[札幌ドーム]]）では、2[[安打]]2[[四球]]でプロ初完封を記録した{{R|weeklybaseball20140320}}。
+[[契約更改]]では1500万円増となる推定年俸3000万円で一発サインした<ref name="hokkaido">{{Cite web ja |url=http://www.hokkaido-np.co.jp/cont/oh-sapporo/13535.html |title=日ハムの若きエース　ダルビッシュ　進化の軌跡 |website=北海道新聞 |author=星野真 |author2=細川智子 |publisher=北海道新聞社 |date=2007-10-25 |access-date=2015-05-30 |archive-url=https://web.archive.org/web/20141022140150/http://www.hokkaido-np.co.jp/cont/oh-sapporo/13535.html |archive-date=2014-10-22}}</ref>。
+
+なお、この年の喫煙騒動については、メジャー移籍報告を兼ねた2012年1月の会見で再度謝罪している。その会見の中で、初登板・初勝利の[[ヒーローインタビュー]]の際にファンが温かく迎えてくれたことがその後の頑張りにつながったと語っている<ref>{{Cite web ja |url=http://www.sanspo.com/mlb/news/120125/mla1201250503005-n1.htm |title=ダル、７年前の「喫煙→謹慎」謝罪 |website=産経デジタル |date=2012-01-25 |accessdate=2015-05-30 |archive-url=https://web.archive.org/web/20120704194520/http://www.sanspo.com/mlb/news/120125/mla1201250503005-n1.htm |archive-date=2012-07-04}}</ref>。また、新人当時、チーム内で孤立していた自身をチームの先輩の[[新庄剛志]]が助けてくれたと、後に恩義を語っている。
+
+{{by|2006年}}、2月に右肩を痛めたことで出遅れたが、プロ入り初の開幕ローテーション入りを果たした。前述の出遅れの影響で4月までは防御率5.16と不振であったが、5月30日以降は自身公式戦10連勝を記録。さらに、6月6日の[[阪神タイガース]]戦（札幌ドーム）で、プロ入り初の2桁奪三振を記録。そのままシーズン終了まで1度も[[敗戦投手]]になることは無く、最終的に25試合に登板して規定投球回に到達し[[防御率]]2.89、12勝5敗の成績を記録した。7月7日の[[埼玉西武ライオンズ]]戦（[[西武ドーム|インボイスSEIBUドーム]]）では先発を任されたが、ビジター用のユニフォームを[[札幌ドーム]]のロッカーに置き忘れ、[[八木智哉]]のユニフォームを借りて登板し、7回1失点の好投でチームを勝利に導いた。この日の日本ハムは前身の東映フライヤーズが1961年9月に達成して以来のチーム11連勝（球団タイ記録、当時）がかかった試合だった。ちなみにその時本人は「これで負けたら最悪です」とコメントしている<ref>{{Cite web ja |url=http://hokkaido.nikkansports.com/baseball/professional/fighters/darvish/history/history060707.html |title=ユニホーム忘れた!「ヤギビッシュ」で11連勝 |website=日刊スポーツ |date=2007-07-08 |access-date=2016-11-13 |archive-url=https://web.archive.org/web/20071118101200/http://hokkaido.nikkansports.com/baseball/professional/fighters/darvish/history/history060707.html |archive-date=2007-11-18}}</ref>。この年の終盤あたりから、相性の良さから[[鶴岡慎也]]とバッテリーを組むことが多くなり、2007年も中盤以降からはダルビッシュ登板時の捕手はほぼ鶴岡で固定されていた。
+
+[[2006年のパシフィック・リーグプレーオフ|プレーオフ]]では2ndステージ（[[福岡ソフトバンクホークス]]戦）第1戦に先発し、11奪三振1失点完投で勝利。[[中日ドラゴンズ]]との[[2006年の日本シリーズ|日本シリーズ]]では初戦を任されるも6回3失点で敗戦投手となる。3勝1敗で迎えた第5戦に中4日で再び先発し、7回1/3を1失点で勝ち投手となり、チームは44年ぶり2度目の優勝を果たした。この活躍により日本シリーズ優秀選手賞を受賞した{{R|weeklybaseball20140320}}。
+
+[[2006年のアジアシリーズ|アジアシリーズ]]では[[台湾]]代表の[[La Newベアーズ]]との決勝戦に先発。7回10奪三振無失点の好投で勝ち投手となり、シリーズMVPを受賞{{R|weeklybaseball20140320}}。44年ぶり2度目の日本一、アジアシリーズ制覇に貢献した。
+
+契約更改では4200万円増となる推定年俸7200万円プラス出来高払いでサインした<ref>{{Cite web ja |url=http://hokkaido.nikkansports.com/baseball/professional/fighters/f-hf-tp0-20070127-148049.html |title=日本ハム・ダルビッシュ7200万円でサイン |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2007-01-27 |access-date=2016-11-13 |archive-url=https://web.archive.org/web/20081204233005/http://hokkaido.nikkansports.com/baseball/professional/fighters/f-hf-tp0-20070127-148049.html |archive-date=2008-12-04}}</ref>。
+
+[[File:Darvish 20070829 new.png|right|thumb|日本ハム時代（2007年8月29日）]]
+{{by|2007年}}、 初の[[開幕投手]]を務めた{{R|weeklybaseball20140320}}。7月20日に[[オールスターゲーム (日本プロ野球)|オールスターゲーム]] に初出場、初先発を果たした。8月9日、[[札幌ドーム]]で行われた[[東北楽天ゴールデンイーグルス]]戦に先発して、4-2で勝ち投手となったダルビッシュは「狙っていた」という試合後の[[ヒーローインタビュー]]で、[[紗栄子|サエコ]]との[[できちゃった結婚]]を報告した<ref>{{Cite web ja |url=https://www.oricon.co.jp/news/47099/ |title=ダルビッシュ、結婚を語ったヒーローインタビューは狙い通り |website=ORICON STYLE |publisher=オリコン |date=2007-08-09 |accessdate=2016-11-13}}</ref>。
+
+シーズン成績は15勝5敗、[[防御率]]1.82、完投数は12球団トップの12だった。シーズン終盤には[[成瀬善久]]（[[千葉ロッテマリーンズ]]）と防御率争いを繰り広げ、0.003点差で[[最優秀防御率 (日本プロ野球)|最優秀防御率]]は逃したが、[[今中慎二]]以来14年ぶりに全7項目の選考基準を満たして[[沢村栄治賞|沢村賞]]に選出されたほか、[[最多奪三振 (日本プロ野球)|最多奪三振]]、[[ゴールデングラブ賞]]・[[ベストナイン (日本プロ野球)|ベストナイン]]のタイトルを獲得。チームのリーグ連覇に大きく貢献し、パ・リーグ[[最優秀選手 (日本プロ野球)|シーズンMVP]]に選出。21歳でのMVPは[[沢村栄治]]、[[稲尾和久]]の20歳に次ぐ年少記録となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/p-bb-tp0-20071121-285864.html |title=ダルビッシュMVP！21歳スピード受賞 |website=日刊スポーツ |author=高山通史 |publisher=日刊スポーツ新聞社 |date=2007-11-21 |accessdate=2016-11-13}}</ref>。[[2008年北京オリンピックの野球競技・日本代表|北京オリンピック野球日本代表]]監督の[[星野仙一]]からは、代表のエースにも指名された。
+
+[[2007年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]2ndステージでは第1戦に先発登板し、9回2失点で勝ち投手となる。2勝2敗で迎えた第5戦クライマックシリーズ最終戦でも成瀬相手に勝利し、日本シリーズ進出を果たす。2勝を挙げて日本シリーズ進出の原動力となったダルビッシュは、クライマックスシリーズ第2ステージMVP賞を受賞した。2年連続で中日と対決した[[2007年の日本シリーズ|日本シリーズ]]では、第1戦で先発し、1失点13奪三振で完投、[[川上憲伸]]との投げ合いを制し、勝利投手となる。1勝3敗で迎えた第5戦で再び先発し、7回を1失点11奪三振で抑えるが、味方打線が[[山井大介]]、[[岩瀬仁紀]]のリレーの前に1人の走者も出すことができず（[[完全試合]]＝継投による達成のため参考記録）敗戦投手となり、中日の日本一を許したが、この好投が評価され、シリーズ敢闘選手賞を受賞{{R|weeklybaseball20140320}}。
+
+契約更改では1億2800万円増となる推定年俸2億円プラス出来高払いで一発サインした。プロ4年目の2億円到達は5年目で到達の[[和田毅]]らを抜いて最速であり、史上最年少の2億円プレーヤーとなった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/2008/f-bb-tp1-20071222-298622.html |title=ダルビッシュ、球界史上最速の2億円更改 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2007-12-22 |accessdate=2016-11-13}}</ref>。月刊女性ファッション誌『[[GLAMOROUS]]』同年8月号では初めてヌード写真を披露し<ref>{{Cite web ja |url=http://hokkaido.nikkansports.com/baseball/professional/fighters/p-hf-tp0-20070707-223345.html |title=ダルビッシュが女性誌でヌード写真を披露! |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2007-07-07 |accessdate=2015-02-12 |archive-url=https://web.archive.org/web/20111222111916/http://hokkaido.nikkansports.com/baseball/professional/fighters/p-hf-tp0-20070707-223345.html |archive-date=2011-12-22}}</ref>、次いで女性誌『[[an・an]]』8月号でもグラビアに登場しフルヌード写真を披露している<ref>{{Cite web ja |url=http://news.ameba.jp/2007/08/6207.php |title=男性ヌード掲載の『an・an』のSEX特集号が発売 |website=アメーバニュース |publisher=サイバーエージェント |date=2007-08-02 |access-date=2015-02-12 |archive-url=https://web.archive.org/web/20100218123213/http://news.ameba.jp/2007/08/6207.php |archive-date=2010-02-18}}</ref>。
+
+{{by|2008年}}3月20日、2年連続で開幕投手を務め、ロッテを相手に1-0での完封勝利を挙げる。開幕戦で1-0で完封勝利した上に、2桁奪三振（10奪三振）を奪ったのはNPB史上初の快挙となった<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/special/calender/calender_10march/KFullNormal20100301193.html |title=【3月20日】2008年(平20)　ダルビッシュ　史上初開幕戦で1-0完封＆2ケタ奪三振 |website=スポーツニッポン |date=2010-03-01 |accessdate=2016-11-13 |archive-url=https://web.archive.org/web/20100323095124/http://www.sponichi.co.jp/baseball/special/calender/calender_10march/KFullNormal20100301193.html |archive-date=2010-03-23}}</ref>。前年以上のペースで白星を積み重ね、シーズン前半から勝利数、防御率で楽天の[[岩隈久志]]とタイトル争いを繰り広げた。シーズン唯一の直接の投げ合いとなった4月10日には、両者ともに5回までノーヒットピッチングで、岩隈が100球で被安打3の1失点完投、ダルビッシュが95球で被安打3の完封という投手戦の末に勝利を収めている。7月17日、[[東京ドーム]]で行われた対楽天戦では89球10奪三振無四球完投で11勝目を挙げた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2008/07/17/kiji/K20080717Z00000920.html |title=日本のエースです！ダル2戦連続完投11勝 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2008-07-17 |accessdate=2016-11-13}}</ref>。前半戦最後の登板となった7月24日の対ロッテ戦では165球の完投も、満塁本塁打を打たれるなど5失点を喫して負け投手となった。北京五輪後にチームに復帰した後は5試合に先発して2完投を含む5勝0敗、防御率1.29という投球を見せ、ロッテとの激しい3位争いを制する原動力となった。[[2008年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]では2試合に登板し、1失点14奪三振完投と3安打完封で2勝、防御率0.50を記録。この年は主要タイトルこそ獲得できなかったが、防御率・勝利数・奪三振の全てでリーグ2位、五輪での離脱期間があったにもかかわらず投球回と奪三振は2年連続で200を超え、防御率は2年連続の1点台を記録した。沢村賞の選考基準も2年連続で全項目達成したが、21勝という数字を評価された岩隈の単独選出となり、2年連続での選出はならなかった。基準を全項目達成して沢村賞を獲得できなかったのは基準ができた1982年の[[江川卓 (野球)|江川卓]]以来2人目となる。ただし、1982年は、沢村賞を受賞した[[北別府学]]も基準を全項目達成しているのに対し、岩隈は完投数が選考基準に達していなかった。勝ち星（ダルビッシュ16、岩隈21）、勝率（ダルビッシュ.800、岩隈.840）、防御率（ダルビッシュ1.88、岩隈1.87）、投球回数（ダルビッシュ200回2/3、岩隈201回2/3）、登板数（ダルビッシュ25、岩隈28）は岩隈が上だったが、奪三振（ダルビッシュ208、岩隈159）、完投（ダルビッシュ10、岩隈5）はダルビッシュの方が上だった。
+
+[[2008年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]では1stステージ（対[[オリックス・バファローズ]]戦）第1戦に先発し、9回14奪三振1失点で完投勝ちした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20081012-418247.html |title=ダル松坂超えCS14Ｋ日本ハム王手／CS |website=日刊スポーツ |publisher=スポーツニッポン新聞社 |author=村上秀明 |date=2008-10-12 |accessdate=2016-11-13}}</ref>。この大一番でレギュラーシーズン後半は控えていたフォークボール、ツーシームを解禁し、速球は最速153&nbsp;km/hを計測。また、この試合で奪った14奪三振は日本シリーズを含むポストシーズン史上最多となった。負ければ[[埼玉西武ライオンズ|西武]]に王手がかかるクライマックスシリーズ2ndステージ第2戦に先発。右打者が多い西武打線の内角をえぐるツーシームを多投し、この年打撃が強力だったライオンズ打線を3安打完封した<ref name="number1014-55">{{Cite book ja |author=鷲田康 |chapter={{Bracket|D2 ベストゲームの真相}}武田勝「獅子を翻弄した真逆な2人の2日間」 |title=[[Sports Graphic Number]] |volume=((1014号)) |publisher=文藝春秋 |year=2020 |page=55}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20081019-420612.html |title=ダル完封!死球覚悟の内角攻め/CS |website=日刊スポーツ |publisher=スポーツニッポン新聞社 |author=村上秀明 |date=2008-10-19 |accessdate=2016-11-13}}</ref>。被安打3はポストシーズン史上最少を記録した。
+
+12月1日、契約更改に臨み、7000万円増となる推定年俸2億7000万円プラス出来高払いで一発サインした。プロ5年目としては日本球界史上最高額となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/professional/koukai/2009/news/p-bb-tp1-20081202-435684.html |title=ダル2億7000万円5年目選手の史上最高額 |website=日刊スポーツ |publisher=スポーツニッポン新聞社 |author=村上秀明 |date=2008-12-02 |accessdate=2016-11-13}}</ref>。19日（日本時間20日）にはサエコと[[ハワイ]]・[[ホノルル]]市内の教会で挙式を行った。挙式には、父・ファルサ、同年3月に誕生した長男ら家族のほか、[[藤井秀悟]]、[[川﨑宗則]]、[[西岡剛 (内野手)|西岡剛]]、[[青木宣親]]にV旅行中の西武・[[涌井秀章]]、[[中島裕之]]らが参列して祝福した。
+
+{{by|2009年}}は3年連続開幕投手として岩隈と投げ合ったが、初回にいきなり3点を献上し、9回3失点で自身初の開幕敗戦投手となると共に、岩隈との対戦で初の黒星を喫した<ref>{{Cite web ja |title=ダルいきなり3失点　完投も岩隈に負けた |website=日刊スポーツ |date=2009-04-04 |author=高山通史 |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20090404-478665.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-14}}</ref>。4月24日のオリックス戦では苦手と言われ続けた屋外球場でプロ初完封。その後の試合でも安定したピッチングを続け、5月は4勝0敗、防御率0.90の活躍でパ・リーグ投手部門[[月間MVP (日本プロ野球)|月間MVP]]を受賞した。[[セ・パ交流戦|交流戦]]では12球団で投手3部門で1位で日本生命賞を受賞{{R|weeklybaseball20140320}}。7月15日のソフトバンク戦（[[福岡ドーム|福岡ヤフードーム]]）の完投勝利後ヒーローインタビューでは第二子を授かったことを公表した<ref>{{Cite web ja |url=https://beauty-cdn.oricon.co.jp/news/67731/full/?cat_id=ytp |title=ダルビッシュ・紗栄子夫妻が第2子妊娠を報告 |website=eltha |publisher=oricon ME |date=2009-07-15 |accessdate=2016-11-14}}</ref>。その後も好成績を持続し、7月22日、前半戦最終登板の対ロッテ戦を9回2安打1失点で勝ち投手となり、自身通算60勝目とした。通算107試合目での60勝到達は2リーグ制後、高卒の選手としては松坂の111試合をしのぐ最速記録であった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/07/23/kiji/K20090723Z00002220.html |title=高卒最速107戦目！ダルが松坂超え60勝！ |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2009-07-23 |accessdate=2016-11-14}}</ref>。シーズン前半戦を12勝3敗、防御率1.31、122奪三振の好成績で折り返し、[[2009年のオールスターゲーム (日本プロ野球)|この年のオールスターゲーム]]でもファン投票・選手間投票ともに1位選出となる。7月24日のオールスター第1戦に中1日で先発登板したが、[[アレックス・ラミレス]]の投手強襲打が右肩を直撃し、1回を投げ終えて緊急降板した<ref>{{Cite web ja |title=ダル“泣宴”右肩打球直撃…初回で降板 |website=デイリースポーツ online |date=2009-07-25 |url=http://daily.co.jp/baseball/09allstar/2009/07/25/0002160641.shtml |archive-url=https://web.archive.org/web/20101007135607/http://daily.co.jp/baseball/09allstar/2009/07/25/0002160641.shtml |archive-date=2010-10-07 |publisher=デイリースポーツ |access-date=2016-11-14}}</ref>。以降は防御率2.80と調子を崩し、8月21日の対ソフトバンク戦では自己ワーストの6失点（8回）で黒星を喫した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/08/22/kiji/K20090822Z00000570.html |title=ダルビッシュ登録抹消…右肩疲労で先発を1度回避 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2009-08-22 |accessdate=2016-11-14}}</ref>。打球が肩に当たってから、試合後半に球威が落ち、失点する場面が目立ち、[[内出血]]が引いた後も[[肉離れ]]のような硬さがあり、肩の張りが出やすい状態であったため、翌8月22日、2006年6月に右肩の違和感を訴えて以来となる、故障による登録抹消となった。9月13日に一時復帰し、対ロッテ戦に先発して8回1失点で15勝目を挙げるも、本来の球速は影をひそめ、その次の9月20日の対オリックス戦では7四球の乱調で5回2失点で降板となり、その後右肩と腰の違和感により再び登録を抹消され<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/09/23/kiji/K20090923Z00000340.html |title=やっぱり腰が…ダルビッシュ登録抹消 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2009-09-23 |accessdate=2016-11-14}}</ref>、その後は登板機会もなくシーズンを終えた。
+
+チームはリーグ優勝を果たし、[[2009年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズ]]2ndステージに進出して勝利を収めるが、故障は完全回復せず自身の登板はなかった。しかし、[[2009年の日本シリーズ|日本シリーズ]]では依然不調ながらも、11月1日、第2戦に先発し、[[読売ジャイアンツ]]を相手に普段は多投しない100&nbsp;km/h台前半のスローカーブを有効に使い、6回を7奪三振2失点で切り抜け、4-2で勝利を挙げた{{R|weeklybaseball20140320}}<ref name="number1014-53-54">{{Cite book ja |author=鷲田康 |chapter={{Bracket|D2 ベストゲームの真相}}巨人を翻弄した"立ち投げ"の衝撃。 |title=[[Sports Graphic Number]] |volume=((1014号)) |publisher=文藝春秋 |year=2020 |pages=53-54}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/11/02/kiji/K20091102Z00002340.html |title=ダル強行先発6回2失点「一世一代の投球できた」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2009-11-12 |accessdate=2016-11-14}}</ref>。怪我の箇所に負担がかからぬよう、踏み込みを小さくしたキャッチボールのような投球フォームであったが最速149&nbsp;km/hを記録し、お立ち台では「一世一代の投球ができたと思います」と語った{{R|number1014-53-54}}。シリーズ終了後、3年間オフも休まなかったこともあり、病院の精密検査で右手人差し指を[[疲労骨折]]していたことが判明した{{R|number1014-53-54}}<ref>{{Cite web ja |title=周囲に打ち明けず…日本ハム・ダル、骨折していた! |website=SANSPO.COM |date=2009-11-10 |url=http://www.sanspo.com/baseball/news/091110/bsj0911101321004-n1.htm |archive-url=https://web.archive.org/web/20091113075116/http://www.sanspo.com/baseball/news/091110/bsj0911101321004-n1.htm |archive-date=2009-11-13 |publisher=産経デジタル |access-date=2016-11-14}}</ref>。痛みは登板した11月1日以前の10月28日からあったが、誰にも告げずマウンドに上がり、右手人差し指の疲労骨折と左腰、左[[尻|臀部]]痛の中で巨人打線を抑えて勝利投手となった。
+
+後半戦の戦線離脱があったが、現役の先発投手で唯一となる3年連続WHIP1.00以下を記録。最優秀防御率と[[勝率第一位投手|最高勝率]]を獲得し、[[ベストナイン (日本プロ野球)|ベストナイン]]とMVPを受賞した。プロ入り5年以内で2度目のMVP受賞は[[稲尾和久]]、[[イチロー]]に次ぐ3人目の記録である。契約更改では6000万円増となる3億3000万円プラス出来高払いでサインした。1997年オフに24歳で3億円を超えたイチローを抜く史上最速＆最年少での3億円プレーヤーとなった<ref>{{Cite web ja |title=日本ハム・ダル、史上最速で3億円突破！ |website=SANSPO.COM |date=2009-12-10 |url=http://www.sanspo.com/baseball/news/091210/bsj0912100506000-n2.htm |access-date=2016-11-14 |archive-url=https://web.archive.org/web/20091213115821/http://www.sanspo.com/baseball/news/091210/bsj0912100506000-n2.htm |archive-date=2009-12-13}}</ref>。同年7月15日には自ら培ってきた技術を日本球界に還元したいとの思いから、[[ベースボール・マガジン社]]から10種類の球種の握り方と投げ方を写真付きで自ら解説した『ダルビッシュ有の変化球バイブル』を出版した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20090619-508266.html |title=ダルが「技術書」出版、変化球を詳細解説 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-06-19 |accessdate=2016-11-14}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2009/06/19/kiji/K20090619Z00001630.html |title=投手必読!日本ハムのダルビッシュが「変化球バイブル」を出版!自身の持つ全球種の握り方を公開 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2009-06-19 |accessdate=2010-07-07}}</ref>。同年、[[山崎まさよし]]、[[槇原敬之]]ら男性アーティストの「泣ける歌」を集めた[[コンピレーション・アルバム]]『オトコナキ』のジャケット写真に起用された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20090508-491835.html |title=ダルが「オトコナキ」で泣き顔を公開 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-05-08 |accessdate=2016-11-14}}</ref>。
+
+{{by|2010年}}3月20日に4年連続4度目の開幕投手を務め、ソフトバンク戦に先発。147球13奪三振で史上5人目の4季連続開幕戦完投を果たすも、5失点（自責点3）で敗戦投手となる<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/03/21/kiji/K20100321Z00001960.html |title=ダル 新球多投がアダ…13奪三振も5失点 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-03-21 |accessdate=2016-11-15}}</ref>。この日はロッテ・成瀬善久、楽天・岩隈久志も完投負けを喫しており、開幕戦3投手の完投負けは1951年以来、リーグ2度目<ref>日刊スポーツ 2010年3月21日付東京版1面</ref>。3戦目にしてようやく初勝利を挙げると、4月17日の対西武戦まで、開幕から5試合連続で2桁奪三振という日本プロ野球新記録を樹立した（13K→11K→11K→12K→10K）<ref>{{Cite web ja |url=http://www.daily.co.jp/baseball/2010/04/11/0002861600.shtml |title=史上初!ダルビッシュ開幕4戦2ケタK |website=デイリースポーツ online |publisher=デイリースポーツ |date=2010-04-10 |accessdate=2016-11-15 |archiveurl=https://web.archive.org/web/20100412190020/http://www.daily.co.jp/baseball/2010/04/11/0002861600.shtml |archivedate=2010-04-12 |url-status=dead}}</ref><ref>{{Cite web ja |title=ダルビッシュ、崩れないエース 5試合連続2けたK |website=asahi.com |date=2010-04-18 |author=上山浩也 |url=https://www.asahi.com/sports/baseball/npb/news/TKY201004180096.html |publisher=朝日新聞社 |accessdate=2016-11-15}}</ref>。4月24日の対楽天戦から5月21日の対[[横浜DeNAベイスターズ|横浜ベイスターズ]]戦まで31イニング連続無失点を記録し、これまでの自己最長の25イニング連続無失点記録を更新<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/05/21/kiji/K20100521Z00001250.html |title=白星に見放されているダル 連続無失点記録も途切れ… |website=スポニチ Sponichi Annex |date=2010-05-21 |accessdate=2021-08-16}}</ref>。5月は要所を抑えて防御率0.90と好投したが、打線の援護に恵まれず1勝2敗と負け越した。右膝の違和感により6月5日の先発を回避するが<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/06/05/kiji/K20100605Z00001380.html |title=ダルビッシュ、右ひざの違和感で先発を1度回避 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-06-05 |accessdate=2016-11-15}}</ref>、6月12日の対中日戦では7回無失点の好投で5月1日以来の白星を挙げた。7月3日の対楽天戦ではこれまでの自身の国内最速154&nbsp;km/hを更新する155&nbsp;km/hを記録<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/07/04/kiji/K20100704Z00002340.html |title=国内自己最速155キロ！ダル　力でねじ伏せた |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-07-04 |accessdate=2016-11-15}}</ref>。続く7月17日の同楽天戦では156&nbsp;km/hを記録し、更に自己記録を塗り替えるが、7回3失点で負け投手となり、6月12日からの自身の連勝は5で止まった<ref>{{Cite web ja |title=ダル国内最速156キロも5年連続10勝お預け |website=日刊スポーツ |date=2010-07-18 |author=高山通史 |url=http://cache2.nipc.jp/baseball/news/p-bb-tp0-20100718-655001.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-15}}</ref>。シーズン前半戦は9勝5敗、防御率1.56、143奪三振を記録。4年連続4度目の[[2010年のオールスターゲーム (日本プロ野球)|オールスター]]に選出され、7月23日の第1戦に2番手で登板。ワンシーム、高速チェンジアップに続く新球を披露するなど、2回を1失点（自責点0）に抑えた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/07/24/kiji/K20100724Z00002720.html |title=ダル“常識外”の新魔球は「ジャイロカッター」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-07-24 |accessdate=2016-11-15}}</ref>。シーズン後半戦は69回を投げ、3勝3敗、防御率2.22、79奪三振を記録した。自己ワーストとなる8敗を喫したが、2008年以来となる投球回数200イニングを達成。222奪三振で最多奪三振を獲得し、{{by|1959年}}の稲尾和久以来となる4年連続の防御率1点台を達成し、2年連続の最優秀防御率も獲得。同じイニング数を平均的な投手が投げる場合に比べてどれだけ失点を防いだかを表す[[RSAA]]でも1959年の[[稲尾和久]]以来、NPB史上2人目となる4年連続40点以上を達成。オフには[[アリゾナ・ダイヤモンドバックス]]が獲得資金として8000万ドル（約65億6000万円）を用意するなど<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/10/13/kiji/K20101013Z00001400.html |title=Dバックス“ダル資金”65億円に、日本ハム驚き |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-10-13 |accessdate=2016-11-15}}</ref>、[[ポスティングシステム]]でのメジャー挑戦が取り沙汰されたが、10月19日に自身の公式ブログで日本ハム残留を宣言した<ref>{{Cite web ja |author=ダルビッシュ有 |date=2010-10-19 |url=https://ameblo.jp/darvish-yu-blog/entry-10681654380.html |title=来年の事。 |website=ダルビッシュ有公式ブログ |publisher=サイバーエージェント |accessdate=2016-11-15}}</ref>。契約更改では、前年までの総額8億円プラス出来高払いの3年契約から出来高なしの単年契約を結び、現役日本人選手では球界最高年俸となる5億円でサインした。24歳での5億円到達は、{{by|1998年}}に当時[[オリックス・バファローズ|オリックス・ブルーウェーブ]]に在籍したイチローの25歳を抜いて史上最速＆最年少での到達となり、先発投手で5億円を突破したのも史上初となった<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2011/01/07/kiji/K20110107000003600.html |title=来季はメジャー?ダルビッシュ5億円単年契約 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-01-07 |accessdate=2016-11-15 |archiveurl=https://web.archive.org/web/20150915184408/http://www.sponichi.co.jp/baseball/news/2011/01/07/kiji/K20110107000003600.html |archivedate=2015-09-15}}</ref>。
+
+{{by|2011年}}4月12日に球団史上最長となる5年連続開幕投手を務めたが<ref>{{Cite web ja |url=http://www.sanspo.com/mlb/japanese/darvish/profile.html |title=ダルビッシュ有（レンジャーズ） |website=産経デジタル |date= |accessdate=2016-03-22 |archiveurl=https://web.archive.org/web/20160702202049/http://www.sanspo.com/mlb/japanese/darvish/profile.html |archivedate=2016-07-02}}</ref>、自己ワーストの7失点を記録<ref>{{Cite web ja |title=ダルビッシュ、打たれても“男を上げた”開幕戦 |website=日本経済新聞 |author=島田健 |date=2011-04-19 |url=https://www.nikkei.com/article/DGXZZO26961350Y1A410C1000000/ |publisher=日本経済新聞社 |accessdate=2018-11-10}}</ref>。4月26日の対ソフトバンク戦で史上129人目となる通算1000奪三振を達成した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/04/26/kiji/K20110426000703780.html |title=ダルビッシュ1000奪三振！ハム、首位奪回 |website=スポニチ Sponichi Annex |date=2011-04-26 |accessdate=2021-08-16}}</ref>。6月15日の阪神戦で3回裏二死三塁の場面で、打者の[[新井貴浩]]に投じた3球目が高く浮いて[[暴投]]となり、この間に三塁走者の[[マット・マートン]]が本塁に生還し、この失点で5月10日楽天戦から続く連続無失点記録がプロ野球歴代11位（現役選手では[[藤川球児]]に次いで2位）の46回2/3で止まり、パ・リーグ新記録の4試合連続完封も逃した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/06/15/kiji/K20110615001024930.html |title=ダルビッシュ甲子園に沈む 連続無失点止まり2敗目 |website=スポニチ Sponichi Annex |date=2011-06-15 |accessdate=2021-08-16}}</ref>。交流戦では43回1自責点で防御率歴代1位の0.21を記録。6月30日のロッテ戦で[[21世紀]]最速となる56試合目での10勝目を挙げた<ref>{{Cite web ja |url=http://www.daily.co.jp/baseball/2011/07/01/0004227003.shtml |title=ダル21世紀最速10勝!ファンに感謝 |website=デイリースポーツ |date=2011-07-01 |accessdate=2012-04-04 |archiveurl=https://web.archive.org/web/20110704011306/http://www.daily.co.jp/baseball/2011/07/01/0004227003.shtml |archivedate=2011-07-04}}</ref>。シーズン前半戦は13勝2敗、防御率1.44、140奪三振を記録。ファン投票、選手間投票共に1位で、5年連続5度目の[[2011年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]に選出された。シーズン後半戦は5勝4敗、防御率1.43、136奪三振を記録。最終的には自己最高の232イニングを投げ、自己最高の防御率1.44、自己最多の18勝、シーズン250奪三振、日本プロ野球史上初の5年連続防御率1点台を記録し、RSAAでも史上初となる5年連続40点以上を達成。また6年連続で2桁勝利を挙げたが、6年連続2桁勝利の記録は現役の投手では西武の[[西口文也]]の7年連続以来の記録となる。[[2011年のパシフィック・リーグクライマックスシリーズ|クライマックスシリーズファーストステージ]]では西武と対戦。初戦に先発し、7回1失点の好投を見せて後を中継ぎに託したが、9回に抑えの[[武田久]]が同点打を打たれ、勝利投手を逃した。結果的に延長10回に勝ち越され敗戦。次の試合でも敗れCS敗退となり、CS第1戦の先発が日本最後の登板となった。この年は2008年以来3年ぶりに自身の記録を更新する3度目の沢村賞選考基準の全項目を達成したが、実際に受賞したのは同じく基準を全項目を達成した[[田中将大]]であった。'''沢村賞の選考基準の全項目達成しながら受賞を逃した回数が複数回となるのは史上初で、2023年シーズン終了時点でも唯一である'''。勝ち星（ダルビッシュ18、田中19）、勝率（ダルビッシュ.750、田中.792）、防御率（ダルビッシュ1.44、田中1.27）、完投数（ダルビッシュ10、田中14）は田中が上、奪三振（ダルビッシュ276、田中241）、登板数（ダルビッシュ28、田中27）、投球回数（ダルビッシュ232回、田中226回1/3）はダルビッシュが上だった。オフには[[ポスティングシステム]]の行使を申請したことを自身のブログで表明<ref>{{Cite web ja |author=ダルビッシュ有 |date=2011-12-08 |url=https://ameblo.jp/darvish-yu-blog/entry-11101105300.html |title=ファンの皆様へ〜ご報告〜 |website=ダルビッシュ有 オフィシャルブログ |publisher=サイバーエージェント |accessdate=2011-12-09}}</ref>。12月20日に[[テキサス・レンジャーズ]]がポスティングにおいてドルベースで[[松坂大輔]]を上回る史上最高額の5170万3411ドル（約38億7800万円）で交渉権を得たことが発表された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20111221-879164.html |title=ダルに史上最高入札額！レンジャーズ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2011-12-21 |accessdate=2011-12-21}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2014/01/23/post1323/ |title=田中将大の高額契約で再評価されるダルビッシュ 「有はなんてお買い得だったんだ！」 |website=Full-Count |date=2014-01-23 |accessdate=2021-08-16}}</ref>。
+
+=== レンジャーズ時代 ===
+[[ファイル:Yu Darvish on July 16, 2016.jpg|サムネイル|レンジャーズ時代（2016年7月16日）]]
+{{by|2012年}}1月18日にレンジャーズと6年5600万ドル＋出来高400万ドルの総額6000万ドル<ref>{{Cite web ja |title=Rangers don't let Japanese pitching star get away |website=Star-Telegram |date=2012-01-18 |author=Jeff Wilson |url=http://www.star-telegram.com/2012/01/18/3670084/rangers-dont-let-japanese-pitching.html |language=en |accessdate=2012-01-19}}</ref> で契約合意したことを発表し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/01/19/kiji/K20120119002461320.html |title=ダル、レンジャーズと合意! 残り5時間で歩み寄り |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2012-01-19 |accessdate=2012-01-19}}</ref><ref>{{Cite web ja |author=ダルビッシュ有 |date=2012-01-19 |url=https://ameblo.jp/darvish-yu-blog/entry-11139822048.html |title=契約 |website=ダルビッシュ有 オフィシャルブログ |publisher=サイバーエージェント |accessdate=2012-01-19}}</ref>、背番号は日本ハム時代と同じ'''11'''に決まった<ref name="sponichi20120119">{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/01/19/kiji/K20120119002463760.html |title=ダル 5年目終了でFAに 背番号は「11」 |website=スポニチ Sponichi Annex |date=2012-01-19 |accessdate=2021-08-16}}</ref>。同日に妻[[紗栄子]]との離婚も発表<ref>{{Cite web ja |author=ダルビッシュ有 |date=2012-01-19 |url=https://ameblo.jp/darvish-yu-blog/entry-11140255058.html |title=ご報告 |website=ダルビッシュ有 オフィシャルブログ |publisher=サイバーエージェント |accessdate=2012-01-19}}</ref>。ダルビッシュは以前「メジャーに行くなら、野球をやめる」と公言していたが、24日の日本ハム退団会見の席で「僕は、相手打者に強い気持ちで向かっていくのが好き。その相手に試合前から『打てないよ』とか『投げないで』とかいわれ、フェアな対戦をしていないんじゃないかと思った。純粋に、すごい勝負がしたかった」とMLB移籍に至った心境の変化を語った<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/01/24/kiji/K20120124002497930.html |title=ダル　日本で「野球をやるモチベーションを保つのが難しかった」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-01-25 |accessdate=2011-02-28}}</ref>。
+
+4月9日の[[シアトル・マリナーズ]]戦でメジャー初先発<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120411-932191.html |title=ダル洗礼1勝 4万2000人が満場総立ち |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-04-11 |accessdate=2012-04-11}}</ref>。初回に4失点を喫するなど、5回2/3を8安打、5失点、5奪三振、5四死球の内容だったが、打線の援護に恵まれメジャー初勝利を挙げる。初回4失点以上でのメジャー初登板初勝利は{{by|1910年}}に[[セントルイス・カージナルス]]の[[ビル・スティール]]が達成して以来102年ぶりの記録だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120412-932804.html |title=ダル白星は102年ぶり珍記録だった |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-04-19 |accessdate=2012-04-19}}</ref>。24日の[[ニューヨーク・ヤンキース]]戦では[[黒田博樹]]と投げ合い、8回1/3を7安打、無失点、10奪三振、2四球で最速97&nbsp;mph（約156&nbsp;km/h）も記録する投球で3勝目を挙げる<ref>{{Cite web ja |title=ダル、ヤンキース粉砕！Aロッド黙らせた |website=日刊スポーツ |date=2012-04-26 |author=高山通史 |author2=四竈衛 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120426-940342.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-15}}</ref>。4月は5試合の登板で4勝0敗、防御率2.18の成績でリーグ[[ルーキー・オブ・ザ・マンス|月間最優秀新人]]を受賞<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120503-944436.html |title=ダル「うれしい」4月の最優秀新人選出 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-05-03 |accessdate=2016-11-15}}</ref>。5月27日の[[トロント・ブルージェイズ]]戦では腰の張りで5回を投げて降板するも、NPB/MLB通算100勝目を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120529-958912.html |title=ダル感謝感謝の日米100勝 |website=日刊スポーツ |publisher=日刊スポーツ |date=2012-05-29 |accessdate=2016-11-15}}</ref>。前半戦は16試合の先発で10勝5敗、防御率3.59を記録し、[[オールスターゲーム最終投票|最終投票]]で[[2012年のMLBオールスターゲーム|オールスターゲーム]]に選出される<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120706-978600.html |title=ダル一問一答「打たれないようにしたい」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-06 |accessdate=2016-11-15}}</ref>。最終投票の直前には[[Twitter]]での投票が可能になり、チームメイトと共に自身のTwitterで投票を呼びかけた。オールスターゲーム前日の会見では「すごい選手ばかりなので変な感じがする。どういう形であれ、ここにいるということは、成長したなと思う」とコメント<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120710-980842.html |title=「誰とかは教えたくない」／ダル一問一答 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-10 |accessdate=2016-11-15}}</ref>。オールスターゲーム当日の登板はなかったが、[[デビッド・プライス]]や[[ジョー・マウアー]]らと会話し<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/07/12/kiji/K20120712003657990.html |title=ダル 登板なしでも…「凄い選手」のスゴ技吸収 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2012-07-12 |accessdate=2016-11-15}}</ref>、「僕にとって初めてのオールスターで何人かの選手といろいろな話ができて楽しかった」とコメントした<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120711-981486.html |title=ダル出番なしも…楽しかった |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-07-11 |accessdate=2016-11-15}}</ref>。
+
+2012年7月にWBCについて世界と日本の認知に違いについてにTwitterにて「WBCの結果を知らない選手も多いし米国、ドミニカ、ベネズエラはベストメンバーが出てないから何とも思われてません。これが現実」と発言した<ref>{{Cite web|url=https://number.bunshun.jp/articles/-/241291?page=1|title=ダルビッシュの発言を真摯に聞け！WBC参加問題の元凶を考える――。|website=MLB|publisher=Number Web|date=2012-07-27|accessdate=2025-10-05}}</ref><ref>{{Cite tweet|author=ダルビッシュ有(Yu Darvish)|user=faridyu|number=223680255011979265|title=WBCの結果を知らない選手も多いし米国、ドミニカ、ベネズエラはベストメンバーが出てないから何とも思われてません。これが現実。RT @Ginchan_hk @faridyu 結局は上に従わせるか、自由にやらすか、じゃないでしょうか。筋トレがいいなら|date=2012-07-13|accessdate=2025-10-05}}</ref>。
+
+後半戦は最初の6試合で与四球率6.15を記録する制球難に陥り、8月2日の[[ロサンゼルス・エンゼルス]]戦ではプロ入り後のキャリアワーストとなる1イニング6失点を喫するが、[[ゼネラルマネージャー|GM]]補佐の[[グレッグ・マダックス]]から指導を受けたり<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120812-999580.html |title=ダルにマダックス氏が身ぶり手ぶりで助言 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-08-12 |accessdate=2016-11-16}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/08/14/kiji/K20120814003899360.html |title=マダックス兄弟から金言！新型ダルで12勝目 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2012-08-14 |accessdate=2016-11-16}}</ref>、デビッド・プライスの投球フォームを参考にするなどして投球フォームを改良<ref>{{Cite web ja |url=http://www6.nhk.or.jp/special/detail/index.html?aid=20121104 |title=ダルビッシュ有 大リーグと闘った男 |website=NHKスペシャル |publisher=日本放送協会 |date=2012-11-04 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20151208222517/http://www6.nhk.or.jp/special/detail/index.html?aid=20121104 |archivedate=2015-12-08}}</ref>。以降の7試合では与四球率1.77と制球が安定し、9月8日の[[タンパベイ・レイズ]]戦では奪三振の球団新人記録を更新<ref>{{Cite web ja |title=ダル連続14人斬りも15勝お預け |website=日刊スポーツ |date=2012-09-10 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120910-1014539.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。14日のマリナーズ戦では[[岩隈久志]]と投げ合い、7回2安打1失点の好投で15勝目を挙げ、200奪三振に到達<ref>{{Cite web ja |title=ダル1年目松坂に並ぶ15勝＆200K超え |website=日刊スポーツ |date=2012-09-15 |author=高山通史 |author2=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120916-1017771.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。20日のエンゼルス戦では8回4安打1失点の好投で新人の日本人選手史上最多となる16勝目を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20120921-1020714.html |title=ダル16勝 8回1失点9Kで新人記録更新 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-09-21 |accessdate=2016-11-16}}</ref>、シーズン通算ではリーグ6位の16勝と同5位の221奪三振を記録するが、チームはレギュラーシーズン最終戦で地区優勝を逃す。ポストシーズンでは[[ボルチモア・オリオールズ]]との[[ワイルドカードゲーム]]に先発し、6回1/3を5安打3失点の投球を見せるも、チームは敗退して自身も敗戦投手となり、ディビジョンシリーズ進出を逃した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20121006-1028447.html |title=ダル終戦、7回途中3失点敗戦投手 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-10-06 |accessdate=2016-11-16}}</ref>。[[ルーキー・オブ・ザ・イヤー (MLB)|新人王]]投票では3位に入る<ref>{{Cite web ja |url=http://www.sanspo.com/baseball/news/20121113/mlb12111308530001-n1.html |title=ダル新人王逃す、受賞は満票でトラウト |website=サンケイスポーツ |date=2012-11-13 |accessdate=2015-02-17 |archiveurl=https://web.archive.org/web/20130403093259/http://www.sanspo.com/baseball/news/20121113/mlb12111308530001-n1.html |archivedate=2013-04-03}}</ref>。
+
+{{by|2013年}}は開幕2戦目となる4月2日の[[ヒューストン・アストロズ]]戦でシーズン初先発。9回二死まで無安打、無四球、自己最多の14奪三振、最速97&nbsp;mph（約156&nbsp;km/h）を記録する快投を見せるが、27人目の打者[[マーウィン・ゴンザレス]]に111球目となる初球を中前安打され、[[完全試合]]を逃し降板。[[マイケル・カークマン]]が後続を抑えシーズン1勝目を挙げる<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130403-1106849.html |title=ダルあと1人で完全試合逃すも1勝／詳細 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-04-03 |accessdate=2016-11-16}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130403-1106971.html |title=ダル完全試合逃すも1勝、自己最多14K |website=日刊スポーツ新聞社 |date=2013-04-03 |accessdate=2016-11-16}}</ref>。9回二死から完全試合を逃したのは史上11人目だった<ref>{{Cite web ja |title=Yu Darvish pitched near-perfect game with a finger blister |website=NBCスポーツ |date=2013-04-03 |author=Matthew Pouliot |url=http://hardballtalk.nbcsports.com/2013/04/03/yu-darvish-pitched-near-perfect-game-with-a-finger-blister/ |publisher=NBC |language=en |accessdate=2016-11-16}}</ref>。19日のマリナーズ戦ではNPB/MLB通算1500奪三振を達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130420-1115147.html |title=ダル3勝目 日米通算1500K達成 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-04-20 |accessdate=2016-11-16}}</ref>。5月5日の[[ボストン・レッドソックス]]戦では、アメリカン・リーグでは2000年の[[ペドロ・マルティネス]]と[[マイク・ムシーナ]]以来となるシーズン2度目の14奪三振を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130507-1123432.html |title=ダル2度目14K ア13年ぶり |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-05-07 |accessdate=2016-11-16}}</ref>。11日のアストロズ戦では、[[ドワイト・グッデン]]に次ぐメジャー史上2番目の速さとなる37試合目での通算300奪三振に到達<ref>{{Cite web ja |title=ダル300K メジャー2人目スピード到達 |website=日刊スポーツ |date=2013-05-13 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130513-1126421.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。5月27日の[[アリゾナ・ダイヤモンドバックス]]戦では自己最多タイの14奪三振を記録し、日本人選手初の両リーグ最速でのシーズン100奪三振に到達<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130529-1134568.html |title=ダル日本人初＆両リーグ1番100K到達 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-05-29 |accessdate=2016-11-16}}</ref>。前半戦を18試合の先発で8勝4敗、防御率3.02、リーグ1位の157奪三振の成績で折り返し、選手間投票で2年連続の[[2013年のMLBオールスターゲーム|オールスターゲーム]]に選出される<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130707-1153722.html |title=ダルビッシュ球宴 選手間投票選出喜ぶ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-07 |accessdate=2016-11-16}}</ref>。右僧帽筋の張りで7月10日に[[故障者リスト|DL]]入りしたため<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130712-1155922.html |title=ダル球宴アウト 無念2年連続ベンチ観戦 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-12 |accessdate=2016-11-16}}</ref>、2年連続でオールスターゲーム当日の登板はなかったが、当日は[[ジャスティン・バーランダー]]らと英語で会話するなどして、「素晴らしい選手たちに囲まれながら、楽しむことができました。またぜひ戻ってきたいです」と語った<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130718-1159318.html |title=ダルビッシュ英語で投球談議／MLB球宴 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-07-18 |accessdate=2016-11-16}}</ref>。MLB通算50登板目となった8月1日のダイヤモンドバックス戦では7回を5安打、無失点、自己最多タイの14奪三振の投球で10勝目を挙げ、シーズン4度の14奪三振は球団新記録となり、3度目の無四球での14奪三振以上は{{by|1997年}}の[[ロジャー・クレメンス]]と{{by|2001年}}の[[ランディ・ジョンソン]]以来となった<ref>{{Cite web ja |title=記録尽くし！ダルビッシュ2年連続10勝 |website=日刊スポーツ |date=2013-08-03 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130803-1167327.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。12日のアストロズ戦では8回一死までノーヒットノーランの好投で自己最多の15奪三振を奪いシーズン200奪三振に到達<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130813-1172475.html |title=ダル惜しいノーヒッター「1勝は1勝」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-08-13 |accessdate=2016-11-16}}</ref>。30日の[[ミネソタ・ツインズ]]戦で球団新記録となる月間64奪三振を記録<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20130831-1181842.html |title=ダルビッシュ、月間64Kで球団記録更新 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-08-31 |accessdate=2016-11-16}}</ref>。9月4日の[[オークランド・アスレチックス]]戦では日本人シーズン最多記録となる240奪三振に到達するが、シーズン自己ワーストの5失点で7敗目を喫する<ref>{{Cite web ja |title=ダル心も技術も乱れ野茂超え240Kも7敗 |website=日刊スポーツ |date=2013-09-06 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130906-1184716.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。24日のアストロズ戦でMLB移籍後初の200イニングに到達<ref>{{Cite web ja |title=ダル14勝逃すもレ軍WC争い1差死守 |website=日刊スポーツ |date=2013-09-26 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130926-1195226.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref>。後半戦は14試合の先発で防御率2.59を記録するが、{{by|1989年}}の[[オーレル・ハーシュハイザー]]以来となる4度の0-1での黒星を喫するなどもあり<ref>{{Cite web ja |title=ダルビッシュ4度目0-1負けは不運記録 |website=日刊スポーツ |author=佐藤直子 |date=2013-09-16 |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20130916-1190144.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16}}</ref> 勝敗数は5勝5敗に終わる。シーズン通算では13勝9敗、リーグ4位の防御率2.83、両リーグ最多の277奪三振を記録し、[[野茂英雄]]に次ぎ日本人史上2人目の[[最多奪三振 (MLB)|最多奪三振]]を獲得<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20131001-1197989.html |title=ダルが奪三振王 野茂以来12年ぶり |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-10-01 |accessdate=2016-11-16}}</ref>。このシーズンの奪三振率11.89はメジャー歴代9位となった。チームはレイズとのワイルドカードゲーム残り1枠を争う[[メジャーリーグベースボールワンゲームプレイオフ|ワンゲームプレーオフ]]に敗れポストシーズン進出を逃す。サイ・ヤング賞投票では[[マックス・シャーザー]]に次いで、日本人史上最高位となる2位に入る<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20131114-1218010.html |title=ダル2位、岩隈3位でサイ・ヤング賞逃す |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2013-11-14 |accessdate=2016-11-16}}</ref>。
+
+{{by|2014年}}3月30日に首の凝りで15日間の故障者リスト入りし開幕を迎える<ref>{{Cite press release |title=Texas Rangers announce 2014 Opening Day roster |publisher=テキサス・レンジャーズ |date=2014-03-30 |url=http://texas.rangers.mlb.com/news/article.jsp?ymd=20140330&content_id=70458138&vkey=pr_tex&c_id=tex |language=en |accessdate=2014-03-31}}</ref>。4月6日にリストから外れ<ref>{{Cite press release |title=RHP Yu Darvish activated from 15-day disabled list |publisher=テキサス・レンジャーズ |date=2014-04-06 |url=http://texas.rangers.mlb.com/news/article.jsp?ymd=20140406&content_id=71143694&vkey=pr_tex&c_id=tex |language=en |accessdate=2014-04-07}}</ref>、5月9日のレッドソックス戦では7回二死まで完全試合としたが、[[デビッド・オルティーズ]]の打席で初出塁を許す（打球は二塁手と右翼手の間に落ち、右翼手の失策と判定される）。その後も9回二死まで無安打無得点を続け、ノーヒッター達成まであと1人の場面で再びオルティーズが二遊間を抜く打球を打ち初安打を許す。試合は3対0でレンジャースが勝利したが、このオルティーズの安打で降板し、MLB史上3人目となる9回二死からノーヒッターを2度以上逃した投手となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/05/11/kiji/K20140511008136230.html |title=ダル　あと1人再び「逆に世界記録をつくって伝説に」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2014-05-11 |accessdate=2016-11-16}}</ref>（14日にMLB機構がこの試合の7回にオルティーズが失策で出塁した記録を安打に訂正し、被安打は2となった<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/05/15/kiji/K20140515008164970.html |title=ダル、被安打数2に変更　「あと1人」Rソックス戦、失策が安打に |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2014-05-15 |accessdate=2016-11-16}}</ref>）。6月11日の[[マイアミ・マーリンズ]]戦では6安打無失点の投球でMLB初完封勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140612-1316394.html |title=ダル、メジャー初完封「できてよかった」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-06-12 |accessdate=2016-11-16}}</ref>。前半戦を17試合の先発で8勝5敗、防御率2.97の成績で折り返し、選手間投票で3年連続の[[2014年のMLBオールスターゲーム|オールスターゲーム]]に選出。オールスターゲーム当日は3回に初登板を果たし1回を無安打無失点に抑えた<ref>{{Cite web ja |url=https://gyao.yahoo.co.jp/mlb/newsdetail/2014-0716-0002/ |title=ダルビッシュ、オールスター初登板後の一問一答 |website=GYAO! |publisher=Yahoo! JAPAN |date=2014-07-16 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20140727041701/https://gyao.yahoo.co.jp/mlb/newsdetail/2014-0716-0002/ |archivedate=2014-07-27 |url-status=dead}}</ref>。7月28日のヤンキース戦で日本人選手では野茂英雄以来となるデビューから3年連続2桁勝利を達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20140730-1342771.html |title=ダル10勝！イチ最上級賛辞「ゴッつい」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-07-30 |accessdate=2016-11-16}}</ref>。また、日本ハム時代の2006年からNPB/MLB通じて9年連続で2桁勝利を挙げたことになる。しかし8月13日に右肘の炎症で15日の故障者リスト入り<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140815-1351076.html |title=ダル軽度炎症「投げられるが無理しない」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-08-15 |accessdate=2016-11-16}}</ref>。その後リハビリを続けていたが、MLB歴代最多のシーズン出場選手記録を更新するほど故障者が続出する<ref>{{Cite web ja |url=http://www.sponichi.co.jp/baseball/news/2014/09/03/kiji/K20140903008864290.html |title=レンジャーズ、今季出場選手60人 メジャー最多記録更新 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2014-09-03 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20140907012953/http://www.sponichi.co.jp/baseball/news/2014/09/03/kiji/K20140903008864290.html |archivedate=2014-09-07}}</ref> などの低迷でリーグ最下位となったチーム状況もあり、9月6日にGMの[[ジョン・ダニエルズ (野球エグゼクティブ)|ジョン・ダニエルズ]]がシーズン残り試合で登板しないことを発表した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/f-bb-tp2-20140907-1362970.html |title=ダル「悔しい」今季残り試合で登板せず |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2014-09-07 |accessdate=2016-11-16}}</ref>。オフには[[山本聖子]]と交際中であることを自身の[[Twitter]]にて公表<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2014/11/19/kiji/K20141119009309490.html |title=ダル、聖子と交際!自ら宣言“直球愛”「自分たちはハッピー」 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2014-11-19 |accessdate=2016-11-16}}</ref>。
+
+{{by|2015年}}はスプリングトレーニングの初登板で右上腕三頭筋の張りを訴え12球で降板する<ref>{{Cite web ja |title=ダル右腕異変…1回12球緊急降板4・6開幕影響も |website=日刊スポーツ |date=2015-03-07 |author=佐藤直子 |url=https://www.nikkansports.com/baseball/mlb/news/1443320.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-17}}</ref>。翌日の3月6日に受けた[[核磁気共鳴画像法|MRI]]検査で右肘[[内側側副靱帯]]の損傷が判明<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1444232.html |title=ダル右肘靱帯部分損傷、長期契約レ軍は手術望む |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2015-03-09 |accessdate=2016-11-17}}</ref>。[[トミー・ジョン手術]]を受けることを13日に発表し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1446987.html |title=ダル闘病記!? 17日ヒジ手術もポジティブ「本に書く」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2015-03-15 |accessdate=2016-11-17}}</ref>、17日に[[ジェームズ・アンドリュース]]の執刀で手術を受けた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1448758.html |title=ダル手術ツイッターで報告「無事終わりました」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2015-03-19 |accessdate=2016-11-17}}</ref>。7月30日に山本聖子との間に男児が誕生したことを自身のツイッターで発表{{R|oricon150730}}。
+
+{{by|2016年}}5月28日のパイレーツ戦で、2014年8月9日以来となるMLB復帰登板を果たす<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1654764.html |title=ダル復活勝利　５回３安打１失点７Ｋ／投球詳細 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2016-05-29 |accessdate=2016-11-17}}</ref>。8月24日のレッズ戦ではNPB/MLB通じての初本塁打を記録した<ref>{{Cite web ja |url=http://full-count.jp/2016/08/25/post43359/ |title=【米国はこう見ている】ダルビッシュのプロ初本塁打に米メディア大興奮「打撃練習じゃないぜ！」 |website=Full-Count |date=2016-08-25 |accessdate=2016-11-17}}</ref>。プレーオフでは10月7日の地区シリーズの第2戦に先発したが、5回5失点で敗戦投手となった<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXLSSXK60009_Y6A001C1000000/ |title=ダルビッシュ４発浴びる、レンジャーズ連敗　地区シリーズ |website=日本経済新聞 |publisher=日本経済新聞社 |date=2016-10-08 |accessdate=2016-11-17}}</ref>。レギュラーシーズンでは17試合に先発登板。7勝5敗、防御率3.41を記録した。
+
+{{by|2017年}}5月13日のフィリーズ戦でMLB通算50勝目を記録<ref>{{Cite web ja |url=https://full-count.jp/2017/05/17/post68853/ |title=ダルビッシュ球団記録を大幅更新！　109試合でメジャー50勝は球団最速 |website=Full-Count |date=2017-05-17 |accessdate=2017-05-24}}</ref>。6月24日のヤンキース戦では10奪三振を記録し、日本人投手最多タイとなる通算31度目の2桁奪三振を記録した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1845430.html |title=ダルビッシュが野茂に並ぶ　通算31度目２桁奪三振 |website=日刊スポーツ |date=2017-06-25 |accessdate=2017-06-26}}</ref>。
+
+=== ドジャース時代 ===
+[[File:Yu_Darvish_on_August_5,_2017.jpg|thumb|ロサンゼルス・ドジャース時代<br />（2017年8月5日）]]
+2017年7月31日、マイナーリーグ所属選手3名との交換トレードで[[ロサンゼルス・ドジャース]]に移籍した。背番号は'''21'''<ref name="nikkansports20170801">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/1865286.html |title=ダルビッシュ「心の準備してた」最強ドジャース移籍 |website=日刊スポーツ |date=2017-08-01 |accessdate=2017-08-01}}</ref><ref>{{Cite web ja |url=http://m.dodgers.mlb.com/news/article/245570576/dodgers-trade-for-yu-darvish-bolster-bullpen/ |title=Dodgers acquire Darvish, upgrade 'pen |author=Ken Gurnick |website=MLB.com |language=en |date=2017-07-31 |accessdate=2017-08-01}}</ref>。8月4日のメッツ戦で移籍後初先発登板を果たし、勝利投手となったが、ドジャースでの初登板で10奪三振を記録したのは、2002年の[[石井一久]]以来のことだった<ref>{{Cite web ja |url=http://m.dodgers.mlb.com/news/article/246496366/dodgers-hit-3-homers-yu-darvish-stops-mets/ |title=Yu are not alone: LA pop backs star in debut |website=MLB.com |language=en |date=2017-08-04 |accessdate=2017-08-05}}</ref>。9月8日の[[コロラド・ロッキーズ]]戦でMLB史上最速となる128試合目・812投球回で通算1000奪三振を達成した（従来の最速記録は[[ケリー・ウッド]]の134試合・853投球回）<ref name="MLB1000K">{{Cite web ja |url=https://jp.reuters.com/article/darvish-idJPKCN1BL00L/ |title=ＭＬＢ＝ダルビッシュが1000奪三振、史上最速で到達 |website=ロイター |date=2017-09-09 |accessdate=2018-02-11}}</ref>。ドジャース加入後は9試合に登板、4勝3敗、防御率3.44、レンジャーズとの2球団合算では31試合に先発登板、10勝12敗、防御率3.86の成績<ref name="MLBstats">[[#MLBstats|MLB公式プロフィール]]参照。2017年11月3日閲覧。</ref> で、自身3年ぶりの2桁勝利<ref>{{Cite web ja |url=https://www.baseball-reference.com/players/d/darviyu01.shtml |title=Yu Darvish Stats Stats Baseball-Reference.com |website=Baseball Reference |language=en |date= |accessdate=2017-11-02}}</ref>。チームは5年連続のナ・リーグ西地区優勝を果たし、ポストシーズンでは[[アリゾナ・ダイヤモンドバックス]]との[[ディビジョンシリーズ]]第3戦、[[シカゴ・カブス]]との[[リーグチャンピオンシップシリーズ]]第3戦にそれぞれ先発。ダイヤモンドバックス戦では5回0/3を2安打1失点、7奪三振の投球で自身のポストシーズン初勝利を挙げると<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201710100000172.html |title=ダルビッシュ死球降板も１失点好投で白星 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2017-10-10 |accessdate=2017-11-02}}</ref>、続くカブス戦でも6回1/3を6安打1失点に抑え勝利投手となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201710180000076.html |title=ドジャース王手　ダルビッシュ１失点好投白星 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2017-10-18 |accessdate=2017-11-02}}</ref>。チームは{{by|1988年}}以来29年ぶりのリーグ優勝・[[2017年のワールドシリーズ|ワールドシリーズ]]への進出を果たし、[[ヒューストン・アストロズ]]とのワールドシリーズでは敵地[[ダイキン・パーク|ミニッツメイド・パーク]]での第3戦と本拠地[[ドジャー・スタジアム]]での第7戦にそれぞれ先発したが、第3戦では1回2/3を6安打4失点<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/10/28/kiji/20171028s00001173126000c.html |title=ダル　ＷＳ初登板もメジャー最短ＫＯ　まさかの２回途中４失点 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2017-10-28 |accessdate=2017-11-02}}</ref>、第7戦では1回2/3を3安打5失点でそれぞれ敗戦投手となり、先発としての役割を果たすことはできなかった。同一年度のワールドシリーズで先発投手が2イニング未満で2回降板したのは、1960年の{{仮リンク|アート・ディトマー|en|Art Ditmar}}に次ぐ史上2人目の記録だった<ref>{{Cite web ja |url=https://www.truebluela.com/2017/11/1/16594434/yu-darvish-terrible-dodgers-offense-mia-world-series-game-7-recap-29-years |title=Yu Darvish, Dodgers fall short in Game 7 |website=True Blue LA |date= |accessdate=2017-11-01}}</ref>。また、防御率21.60は3イニング以上登板した投手の中でワースト2位<ref>{{Cite web ja |url=https://www.mlb.com/news/dodgers-yu-darvish-allows-5-runs-in-game-7-c260395174 |title=Darvish again can't escape 2nd inning |website=MLB.com |date= |accessdate=2019-08-05}}</ref>。チームは3勝4敗でワールドシリーズ敗退に終わった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201711020000204.html |title=ダルまた２回途中ＫＯ　ドジャース敗れ世界一逃す |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2017-11-02 |accessdate=2017-11-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/11/02/kiji/20171102s00001007156000c.html |title=ダルビッシュ　第３戦に続き自己最短ＫＯ　２回途中５失点…大一番でリベンジならず |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2017-11-02 |accessdate=2017-11-02}}</ref><ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2017/11/02/kiji/20171102s00001007186000c.html |title=ダル、５失点で負け投手…アストロズ歓喜をベンチから見つめる |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2017-11-02 |accessdate=2017-11-02}}</ref>。11月2日に[[フリーエージェント (プロスポーツ)|FA]]となった<ref>{{Cite web ja |url=https://www.mlb.com/news/key-free-agents-for-all-30-mlb-teams-c260335436 |title=Key free agents for all 30 MLB teams |author=David Adler |website=MLB.com |language=en |date=2017-11-05 |accessdate=2018-02-14}}</ref>。
+
+=== カブス時代 ===
+[[File:Yu_Darvish_(40309069150)_(cropped).jpg|thumb|シカゴ・カブス時代<br />（2018年3月26日）]]
+{{by|2018年}}2月13日に[[シカゴ・カブス]]と6年1億2600万ドルで契約を結んだ<ref>{{Cite web ja |url=https://www.mlb.com/news/yu-darvish-signs-with-cubs-c266253950 |title=Cubs sign Darvish to 6-year deal |website=MLB.com |language=en |date=2018-02-13 |accessdate=2018-02-14}}</ref>。背番号は'''11'''<ref name="sanspo20180214">{{Cite web ja |url=https://www.sanspo.com/baseball/news/20180214/mlb18021407480004-n1.html |title=ダルビッシュがカブス入団会見「ワールドシリーズで優勝したい」 |website=サンケイスポーツ |date=2018-02-14 |accessdate=2018-02-15 |archiveurl=https://web.archive.org/web/20180215023505/https://www.sanspo.com/baseball/news/20180214/mlb18021407480004-n1.html |archivedate=2018-02-15}}</ref>。しかし、8試合に登板し、1勝3敗防御率4.95の成績を残した後に右肘を故障。復帰に強い意志を見せていたが加療に最低6週間を要すると診断され、2018年シーズン中の登板はなくなった<ref>{{Cite web ja |url=https://www.daily.co.jp/mlb/2018/08/22/0011565636.shtml |title=ダル、今季復帰絶望　年俸２７億円　球団編成本部長は落胆 |website=デイリースポーツ |date=2018-08-22 |accessdate=2018-08-22}}</ref>。
+
+{{by|2019年}}4月15日、[[ローンデポ・パーク|マーリンズ・パーク]]で行われた[[マイアミ・マーリンズ]]戦で序盤に失点したが、5回2/3、1本塁打を含む4安打2失点、8三振5四死球で同年初勝利を挙げた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201904160000261.html |title=ダルビッシュが今季初勝利 ６回途中２失点 |website=日刊スポーツ |date=2019-04-16 |accessdate=2019-04-21}}</ref>。ダルビッシュが白星を挙げたのは2018年5月21日以来、330日ぶりであった<ref>{{Cite web ja |url=https://full-count.jp/2019/04/17/post348903/ |title=ダルビッシュ今季初勝利 待ちわびた地元ファンも歓喜「ユウゥゥゥゥゥ」 |website=Full-Count |date=2019-04-17 |accessdate=2021-07-19}}</ref>。前半戦は18試合登板で防御率5.01と不振。97回で111三振を奪った一方、49四球6死球と制球難に苦しんだ。しかし後半戦、低迷していた成績は同僚の[[クレイグ・キンブレル]]から伝授された新球種の[[ナックルカーブ]]を武器に劇的な成長を見せ<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/70650/ |title=カブス・ダルビッシュ有、新球ナックルカーブは難攻不落？ 伝授したキンブレルも「彼は望むままに何でもできてしまう」 |website=ベースボールチャンネル |date=2019-08-29 |accessdate=2019-08-30}}</ref>、13試合登板で防御率2.76と復活。81回2/3を投げて驚異の118奪三振数を記録し、7四球5死球と与四死球は激減。8月27日の対[[ニューヨーク・メッツ]]戦（[[シティ・フィールド]]）で6回に[[J.D.デービス]]からこの日4個目の三振を奪い、MPB/MLB通算2500奪三振（NPB1250、MLB1250）を達成<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201908280000032.html |title=ダルビッシュ８回１失点５勝 日米2500Ｋ／詳細 |website=日刊スポーツ |date=2019-08-28 |accessdate=2019-08-28}}</ref>。日本人投手の通算2500奪三振は史上11人目。NPB/MLB通算では、[[野茂英雄]]（3122）、[[石井一久]]（2550）に次ぐ3人目となった<ref>{{Cite web ja |url=https://full-count.jp/2019/08/28/post516710/ |title=ダルビッシュが通算2500奪三振 日米通算では野茂氏、石井氏に続いて3人目 |website=Full-Count |date=2019-08-28 |accessdate=2021-07-19}}</ref>。また、この試合でMLB100年間で史上3人目となる月間42奪三振1四球を達成した<ref>{{Cite web ja |url=https://full-count.jp/2019/08/28/post517970/ |title=「サイ・ヤング・ダルビッシュ」―5勝目＆圧巻の奪三振動画に地元ファン大興奮 |website=Full-Count |date=2019-08-28 |accessdate=2021-07-19}}</ref>。142者連続無四球は同年MLB最長で、通算奪三振率は11・01となり、これはレッドソックスの[[クリス・セール]]（11・08）に次ぐ歴代2位（1000投球回以上）である<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201908280000644.html |title=ダルビッシュ2500奪三振以外にも“怪”記録 |website=日刊スポーツ |date=2019-08-28 |accessdate=2019-08-30}}</ref>。9月17日の対レッズ戦で、7回6安打4失点13奪三振の好投を見せながら敗戦を喫したが、この試合で8者連続奪三振を記録、カブスでは[[ケリー・ウッド]]が1998年5月6日のアストロズ戦で記録した7者連続を上回る球団新記録。日本人投手では1998、2001年の野茂英雄と同年の[[前田健太]]が記録した7者連続を上回る新記録。また、同月12日のパドレス戦で14奪三振を記録しており、日本人投手の2試合連続13個以上は1995年野茂英雄が13個ずつを記録して以来24年ぶり2度目。連続2試合で27奪三振はカブスでは最多となった<ref>{{Cite web ja |url=https://www.sanspo.com/baseball/news/20190919/mlb19091905020002-n1.html |title=ダル、球団新の８者連続Ｋ！７回４失点も１３Ｋ |website=SANSPO.COM（サンスポ） |date=2019-09-19 |accessdate=2019-09-19 |archiveurl=https://web.archive.org/web/20200205162901/https://www.sanspo.com/baseball/news/20190919/mlb19091905020002-n1.html |archivedate=2020-02-05}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/201909180000516.html |title=ダルビッシュ、日本人２戦連続13Ｋ以上は野茂以来 |website=日刊スポーツ |date=2019-09-19 |accessdate=2021-07-19}}</ref>。前半戦は本拠地で[[ブーイング]]を受けることもあったが、後半戦は「ユーイング」が響き渡るようになり、結果でファンの反応を変えてみせた。31試合登板で6勝8敗、防御率3.98、178回1/3を投げて229奪三振、56四球という成績でシーズンを終えた<ref>{{Cite web ja |url=https://full-count.jp/2019/09/30/post555449/ |title=ダルビッシュ復活が「遺産」に!?　退任のマドン監督「彼は頭のいい若者」 |website=Full-Count |date=2019-09-30 |accessdate=2021-07-19}}</ref>。オフから以前より開設していた[[YouTube]]チャンネルを活発に更新しはじめ<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/91e19cd405ad12b9a7baa0b5f5da8517444f115c |title=ダルビッシュ投手の神対応に学ぶ、有名人とファンの新しい関係の形 |website=Yahoo!ニュース |date=2019-11-02 |accessdate=2019-11-15}}</ref>、球界に物申す動画内容は日本のメディアでもしばしば取り上げられている<ref>{{Cite web ja |url=https://www.j-cast.com/2019/11/08372203.html?p=all |title=ダルビッシュ、スポーツ紙に苦言→相次ぎ記事削除　動画ネタバレで「営業妨害」指摘 |website=J-CASTニュース |date=2019-11-08 |accessdate=2019-11-15}}</ref>。
+
+{{by|2020年}}は[[2019年コロナウイルス感染症によるスポーツへの影響#野球|新型コロナウイルス]]の影響で開幕が遅れ60試合制で始まり、2年連続で開幕2番手に選ばれたが、4回3失点で黒星スタートを喫するが、前年後半戦での覚醒をそのままに、前半戦では初戦後の6試合で6戦連続[[クオリティ・スタート]]（6回以上、自責3以下）で自身初の6連勝。日本人投手の勝敗なしを挟まない連続登板勝利は、野茂英雄（1995年）と石井一久（2002年）の6連勝と並びタイ記録。また、5試合以上を全て1失点以下で記録したのは日本人投手では初となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202008240000570.html |title=５戦５勝ダルビッシュ、全戦１失点以下は日本選手初 |website=日刊スポーツ |date=2020-08-24 |accessdate=2020-08-31}}</ref>。防御率はリーグ2位の1・47と圧巻の投球で、奪三振数を与四球数で割った「[[K/BB]]」ではリーグ3位の6.50。投球回数も43.0回で3位タイ<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/844854 |title=ダルビッシュが続ける歴史的快投。すでにMLB史上1位の記録は……。（広尾晃） |website=Number Web |date=2020-08-31 |accessdate=2020-08-31}}</ref>。米全国紙「[[USAトゥデイ]]」の「MLB前半戦のオールスターズ」特集でナ・リーグのベストナインに選出された<ref>{{Cite web ja |url=https://full-count.jp/2020/08/28/post876138/ |title=ダルビッシュが前半戦ベストナイン選出 米全国紙「バウアー、フリードより上」 |website=Full-Count |date=2020-08-28 |accessdate=2020-08-31}}</ref>。また、8月の[[ピッチャー・オブ・ザ・マンス]]に選ばれた。後半戦初戦で日本人投手として初の7戦7連勝を記録。前述の野茂、石井を抜き単独最多記録となった。また、7戦7勝かつ全登板で1失点以下は、球団では[[1906年のメジャーリーグベースボール|1906年]]の[[エド・ロイルバック]]以来114年ぶり。MLBでは[[2014年のメジャーリーグベースボール|2014年]]の[[クレイトン・カーショウ]]（ドジャース）以来。投球回6イニング以上かつ1失点以下を開幕から40試合以内で7度以上達成は、ナ・リーグでは[[1985年のメジャーリーグベースボール|1985年]]の[[マリオ・ソト (野球)|マリオ・ソト]]（レッズ）以来35年ぶり、球団では[[1919年のメジャーリーグベースボール|1919年]]の[[ヒッポ・ボーン]]以来101年ぶりの快挙となった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202009050000612.html |title=快投ダルビッシュ、カブスでは114年ぶり快挙も |website=日刊スポーツ |date=2020-09-05 |accessdate=2020-09-27}}</ref>。その後はやや調子を落としたが、最終登板を7回無失点で締め、リーグ単独トップとなる8勝目を記録。これにより日本人初となる[[最多勝利 (MLB)|最多勝]]のタイトルを獲得した<ref>{{Cite web ja |url=https://full-count.jp/2020/09/27/post913719/ |title=ダルビッシュ有、日本人初の最多勝が確定！ 13年奪三振以来、2度目のタイトル |website=Full-Count |date=2020-09-27 |accessdate=2020-11-25}}</ref>。最終成績は、12先発で76回（リーグ3位）を投げ、8勝3敗、防御率2.01（同2位）、93奪三振（同4位）という好成績を残した。
+オフには[[サイ・ヤング賞]]投票で2位にランクインした<ref>{{Cite web ja |url=https://www.sankei.com/article/20201112-6F7MO7TXWBPOPGC3GPDCCRVU2I/ |title=ダルビッシュ「また頑張る」 サイ・ヤング賞ならず バウアーが受賞 |website=産経ニュース |date=2020-11-12 |accessdate=2020-11-25}}</ref>。10月16日に日米間の友好親善と対日理解の促進や、さまざまな慈善活動を通じた社会貢献、MLBで日本人初の最多勝に輝いたことなどを評価され、在[[シカゴ]]日本国総[[領事館]]で夕食会が催され、岡田健一から表彰された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202010160000569.html |title=ダルビッシュ、日本人初最多勝で総領事館から表彰 |website=日刊スポーツ |date=2020-10-16 |accessdate=2020-12-10}}</ref>。12月9日に[[オールMLBチーム]]のファーストチーム先発投手の1人として初選出された<ref>{{Cite web ja |url=https://www.mlb.com/news/2020-all-mlb-team |title=Here is the star-studded 2020 All-MLB Team |website=MLB.com |language=en |author=Anthony Castrovince |date=2020-12-10 |accessdate=2021-11-27}}</ref>。ファーストチームに日本人選手が選出されるのは初めてのことだった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202012100000106.html |title=ダルビッシュ、オールＭＬＢチームの先発投手に選出 |website=日刊スポーツ |date=2020-12-10 |accessdate=2020-12-10}}</ref>。
+
+=== パドレス時代 ===
+2020年12月29日に[[ザック・デイビーズ]]、[[オーウェン・ケイシー]]、[[レジナルド・プレシアード]]、イスマエル・メナ、イェイソン・サンタナとのトレードで、[[ビクター・カラティーニ]]と共に[[サンディエゴ・パドレス]]へ移籍した。背番号は変わらず'''11'''となった<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2020/12/padres-to-acquire-yu-darvish-victor-caratini.html |title=Padres Acquire Yu Darvish, Victor Caratini |website=MLB Trade Rumors |date= |accessdate=2020-12-30 |language=en}}</ref><ref name="nikkansports20210117">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202101170000070.html |title=パドレス・ダルビッシュの背番号は変わらず「11」 |website=日刊スポーツ |date=2021-01-17 |accessdate=2025-06-08}}</ref>。
+
+[[ファイル:Yu_Darvish_8.27.21.jpg|サムネイル|[[サンディエゴ・パドレス]]でのダルビッシュ。（2021年8月27日）]]
+{{by|2021年}}4月1日のダイヤモンドバックスとの開幕戦で移籍1年目ながら開幕投手を務めた<ref>{{Cite web ja |url=https://www.mlb.com/padres/news/padres-offense-spurs-opening-day-win |title=Padres rally to win Opening Day slugfest |website=MLB.com |language=en |author=AJ Cassavell |date=2021-04-02 |accessdate=2021-04-14}}</ref>。6月21日、本拠地サンディエゴでのドジャース戦にて先発。6回に先頭の[[スティーブン・スーザ・ジュニア]]にカッターでこの日11個目の三振を奪いMLB通算1500奪三振を達成した。MLB通算197試合での到達は、[[ランディ・ジョンソン]]の206試合、1220回1/3は[[スティーブン・ストラスバーグ]]の1272回1/3を上回るMLB史上最速での記録達成となった<ref>{{Cite web ja |url=https://full-count.jp/2021/06/22/post1100381/ |title=ダルビッシュ、MLB史上最速1500奪三振 ランディ・ジョンソン抜く197試合目で達成 |website=Full-Count |date=2021-06-22 |accessdate=2021-06-22}}</ref>。7月4日に選手間投票で通算5度目となる[[2021年のMLBオールスターゲーム|オールスターゲーム]]に選出されたが、辞退している<ref>{{Cite web ja |url=https://www.mlb.com/news/2021-mlb-all-stars-by-position |title=Your 2021 MLB All-Stars by position |website=MLB.com |language=en |author1=Sarah Langs |author2=Thomas Harrigan |date=2021-07-11 |accessdate=2021-07-13}}</ref>。8月13日の登板で腰の張りを訴え降板し<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202108130000432.html |title=ダルビッシュ7敗目 腰の張りで降板、監督は今後について慎重な姿勢 |website=日刊スポーツ |date=2021-08-13 |accessdate=2021-08-16}}</ref>、8月15日に10日間の故障者リスト入りとなった<ref>{{Cite web ja |url=https://www.mlbtraderumors.com/2021/08/padres-activate-fernando-tatis-jr-place-yu-darvish-on-il.html |title=Padres Activate Fernando Tatis Jr., Place Yu Darvish On IL |author=Darragh McDonald |website=MLB Trade Rumors |language=en |date=2021-08-15 |accessdate=2021-08-16}}</ref>。シーズン全体では防御率がキャリアワーストとなる4.22を記録した他、7連敗、10登板連続勝ち星なしに終わった。
+
+{{by|2022年}}はメジャー1年目の2012年に並ぶ16勝を記録。オフの11月16日に[[全米野球記者協会]] (BBWAA) から4位票が3、5位票が1の計7ポイントで[[サイ・ヤング賞]]8位となった<ref>{{Cite web ja |url=https://bbwaa.com/22-nl-cy/ |title=Marlins’ Sandy Alcantara rolls to unanimous victory in Cy Young race |website=BBWAA – Baseball Writers' Association of America |language=en |date=2022-11-16 |accessdate=2022-11-17}}</ref>。12月6日に自身のツイッターで「栗山監督に「来年のWBC出場しなさい」と言われたので出場します😊」とツイートし、自身において3大会ぶりとなる[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に参加する意思を表明した<ref>{{Cite tweet |user=faridyu |author=ダルビッシュ有(Yu Darvish) |number=1600015446673014784 |title=栗山監督に「来年のWBC出場しなさい」と言われたので出場します😊 |date=2022-12-06 |accessdate=2022-12-06}}</ref><ref>{{Cite web ja |url=https://hochi.news/articles/20221206-OHT1T51144.html?page=1 |title=ダルビッシュＷＢＣ参戦「栗山監督に『来年のＷＢＣ出場しなさい』と言われたので出場します」とツイート |website=スポーツ報知 |date=2022-12-06 |accessdate=2023-01-16}}</ref>。
+
+{{by|2023年}}2月9日、最終年の契約を置き換え新たに6年総額1億800万ドルで契約を延長した<ref>{{Cite web ja |url=https://full-count.jp/2023/02/10/post1336053/ |title=異例の“42歳までプレー保証”…ダルビッシュの142億円契約の裏に滲む「信頼と報い」 |website=Full-Count |date=2023-02-10 |accessdate=2023-02-11}}</ref>。2023年の年俸は2400万ドルで、2024年が1500万ドル、2025年は2000万ドル、2026年に1500万ドル、2027年、2028年はいずれも1400万ドルとなっている<ref>{{Cite web ja |url=https://news.yahoo.co.jp/expert/articles/2a63631c3ab4a193b2b10ff593148aba8a705ea8 |title=30代後半での6年契約はMLB初！36歳のダルビッシュが手にした長期大型契約の異例さを解説 |website=Yahoo!ニュース |date=2023-02-15 |accessdate=2023-02-15}}</ref>。この契約内容には全球団へのトレード拒否権が含まれているため、事実上“生涯MLB”での活躍が約束された。同年は後述のWBC日本代表合宿への早期参加等の影響で、実戦不足からマイナー等での調整を要し、シーズン初登板は4月4日の[[アリゾナ・ダイヤモンドバックス]]戦までずれ込んだ<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202304050000196.html |title=ダルビッシュ有「そこそこ投げられた」初登板は５回１失点も勝敗つかず　パドレスは逆転負け |website=日刊スポーツ |date=2023-04-05 |accessdate=2023-04-05}}</ref>。6月9日、対ロッキーズ戦で[[野茂英雄]]に次ぐ日本人史上二人目となる'''メジャー通算100勝'''を達成した<ref name="BLT">{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202306100000569.html |title=【データ】ダルビッシュ有、野茂英雄より１試合少なくメジャー通算100勝達成 |website=日刊スポーツ |date=2023-06-10 |accessdate=2023-06-12}}</ref>。
+
+{{by|2024年}}3月11日、MLB史上初めて[[大韓民国|韓国]]の[[ソウル特別市|ソウル]]で行われる古巣ドジャースとの開幕戦で3年連続通算4度目となる開幕投手を務めることが発表された<ref name="mlb20240318">{{Cite web ja |url=https://www.mlb.com/news/seoul-series-2024-probable-starters |title=Dodgers, Padres probables set for season-opening Seoul Series |website=MLB.com |language=en |author=AJ Cassavell, Juan Toribio |date=2024-03-18 |accessdate=2024-03-21}}</ref>。ダルビッシュ自身は「韓国に行ったことがないのでワクワクしている」とコメントを寄せた{{R|mlb20240318}}。3月15日にはソウルでダルビッシュファンが経営するコーヒーショップに立ち寄り話題となった<ref>{{Cite web ja |url=https://www.mlb.com/padres/news/yu-darvish-visits-his-superfan-at-coffee-shop-in-seoul |title=A day this fan won't forget: Darvish walks into his coffee shop |website=MLB.com |language=en |author=Do-Hyoung Park |date=2024-03-20 |accessdate=2024-03-21}}</ref><ref>{{Cite web ja |url=https://www.tokyo-np.co.jp/article/315947 |title=ダルビッシュがソウルで電撃訪問 交流深めたカフェ店主、夢かなう |website=東京新聞 |date=2024-03-19 |accessdate=2024-03-27}}</ref>。3月20日に開幕ロースター入りし<ref>{{Cite web ja |url=https://www.mlb.com/padres/news/press-release-padres-announce-2024-opening-day-roster |title=Padres announce 2024 Opening Day roster |website=MLB.com |language=en |date=2024-03-20 |accessdate=2024-03-21}}</ref>、同日の開幕戦で先発登板<ref>{{Cite web ja |url=https://www.mlb.com/news/seoul-series-2024-best-moments-game-1 |title=7 memorable moments from the Seoul Series opener |website=MLB.com |language=en |author=Juan Toribio |date=2024-03-20 |accessdate=2024-03-21}}</ref>。5月19日のブレーブス戦（[[トゥルーイスト・パーク]]）に先発して7回を99球2安打9奪三振と好投し無失点に抑え、野茂・[[黒田博樹]]に次いで史上3人目となる'''NPB/MLB通算200勝'''を達成した<ref>{{Cite web ja |url=https://www.asahi.com/articles/ASS5K2RYSS5KUTQP00YM.html |title=ダルビッシュ有が3人目の日米通算200勝 すべて先発での達成は初 |website=朝日新聞 |date=2024-05-20 |accessdate=2025-06-08}}</ref>。先発勝利数での[[日本プロ野球名球会|名球会]]入りは2016年の黒田以来8年ぶり、高卒入団の投手としては2008年の[[山本昌]]以来16年ぶり、高卒の右投手に限ると1984年の[[東尾修]]以来40年ぶりのことであった（ダルビッシュは2018年に自身の[[X (ソーシャル・ネットワーキング・サービス)|X]]で200勝の難しさについて自身の見解を明かしていた<ref>https://x.com/faridyu/status/1065980965997215744 {{Bare URL inline|date=2026年1月}}</ref>）。また、北海道移転後の日本ハムに在籍経験のある選手および1980年以降に生まれた選手の200勝達成はいずれも初であり、「200勝達成時点での勝ち星が全て先発勝利」という日本人投手初の記録も打ち立てた{{Efn2|それまでの200勝達成時点での先発勝利数最多記録は黒田博樹の199勝で、残りの1勝はリリーフ登板時の勝利であった。ダルビッシュ自身も日本時代にリリーフ登板が3試合あるがいずれも勝敗なしだったためこの記録が誕生することとなった。}}。名球会の入会セレモニーについては「落ち着いてから」と語っている。9月22日のホワイトソックス戦では9奪三振を記録し、日本人初となるMLB通算2000奪三振を達成した<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240923-5HTDSD3OIVM2TMJJ6443VRF3OM/ |title=【MLB】パドレス・ダルビッシュが日本投手初の2000奪三振　10種類以上の球種を操る探求心と向上心の象徴 |website=サンスポ |date=2024-09-23 |accessdate=2025-01-13}}</ref>。
+
+{{by|2025年}}3月27日、右肘の炎症により、15日間の故障者リスト入りして、開幕を迎えた<ref>{{Cite web |url=https://www.mlb.com/padres/press-release/press-release-padres-announce-2025-opening-day-roster |title=Padres Announce 2025 Opening Day Roster |website=MLB.com |language=en |date=2025-03-28 |accessdate=2025-04-03}}</ref>。7月7日(日本時間8日)のダイヤモンドバックス戦で先発して復帰した<ref>{{Cite web |title=ダルビッシュ有、メジャー今季初登板は４回途中２失点で１敗目 監督、同僚、ファンが復帰を大歓迎 |url=https://hochi.news/articles/20250708-OHT1T51062.html |website=スポーツ報知 |date=2025-07-08 |access-date=2025-08-03 |language=ja}}</ref>。同月30日、今季5度目の先発となるメッツ戦で今季初勝利を挙げ、これで日米通算204勝目となり、日米通算勝利数としては黒田博樹を抜いて'''日本人選手歴代単独一位'''となった<ref>{{Cite web |title=ダルビッシュ日米204勝、シルト監督「ファンタスティックだった。そして、おめでとう」と祝福 - ＭＬＢ : 日刊スポーツ |url=https://www.nikkansports.com/baseball/mlb/news/202507310000339.html |website=nikkansports.com |access-date=2025-08-03 |language=ja |last=斎藤庸裕}}</ref>。
+
+{{by|2026年}}は前年シーズン終了後に右肘靭帯再建手術を受け、回復に12ヶ月から15ヶ月の期間を要することが明らかにされた<ref name="Asahi 20251106">{{Cite news ja|title=ダル右ひじ手術、来季登板できず 3月のWBCも 大リーグ |newspaper=朝日新聞|date=2025-11-06|agency=朝日新聞社|url=https://www.asahi.com/articles/DA3S16338389.html|accessdate=2026-01-18}}</ref>。このため、2026年シーズンでメジャーでの登板は不可能となるが<ref name="Asahi 20251106"/>、パドレス首脳陣は「試合に登板出来なくてもチームに帯同して影の戦力になって欲しい」ことを希望していることを明らかにしている<ref>{{Cite news ja|title=来季全休のダルビッシュ有、チームには帯同へ「大きな戦力になる」 新監督からの信頼も絶大 |newspaper=スポーツ報知|date=2025-12-09|agency=報知新聞社|url=https://hochi.news/articles/20251209-OHT1T51004.html|accessdate=2026-01-18}}</ref>。
+
+== 代表経歴 ==
+2008年シーズン途中の8月に開催された[[2008年北京オリンピック|北京オリンピック]]の[[2008年北京オリンピックの野球競技・日本代表|野球日本代表]]に選出された。予選リーグでは初戦となる[[2008年北京オリンピックの野球競技・キューバ代表|キューバ]]戦に先発登板し、4回0/3を投げて4失点で敗戦投手になる<ref>{{Cite web ja |url=http://beijing2008.nikkansports.com/wnpa/BB/html/bbm400.html |title=北京オリンピック 野球の記録 |website=日刊スポーツ |date= |accessdate=2015-05-03}}</ref>。試合後は長髪をバッサリと切り、[[丸刈り]]にして球場に現れた<ref>{{Cite web ja |url=http://beijing2008.nikkansports.com/baseball/f-bb-tp0-20080815-396556.html |title=ダルビッシュ丸刈りで球場入り |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2008-08-15 |accessdate=2016-11-13}}</ref>。「おれもやるからお前もやれ」と半ば強要されて[[田中将大]]も丸刈りにし、田中は「僕は道連れにされました」とコメントしている。ダルビッシュの頭をバリカンで刈ったのは[[川﨑宗則]]であり、この翌日には2人に続いて川崎や[[阿部慎之助]]も丸刈りとなって球場に現れた<ref>{{Cite web ja |url=http://beijing2008.nikkansports.com/baseball/f-bb-tp0-20080816-397014.html |title=ダル、マー君に続き阿部、川崎も丸刈り！ |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2008-08-16 |accessdate=2016-11-13}}</ref>。北京オリンピックでは計3試合に登板し0勝1敗、防御率5.14と<ref>{{Cite web ja |url=https://npb.jp/olympic/2008/olympic_stats_jpn.html |title=第29回オリンピック競技大会（2008_北京）　日本代表個人成績 |website=NPB.jp 日本野球機構 |date= |accessdate=2015-05-03}}</ref> 結果を出せなかった{{R|weeklybaseball20140320}}。
+
+2009年はシーズン開幕前の3月に開催された[[2009 ワールド・ベースボール・クラシック|第2回ワールド・ベースボール・クラシック]] (WBC) の[[2009 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された。同大会では[[松坂大輔]]、岩隈とともに先発3本柱として代表監督の[[原辰徳]]から指名される。3月5日、日本代表の初戦である[[2009 ワールド・ベースボール・クラシック中国代表|中国]]戦に先発投手として出場し、4回を無安打無失点に抑え勝利投手となる。また、3月18日の対[[2009 ワールド・ベースボール・クラシック韓国代表|韓国]]戦でも先発投手として出場するも、この試合では初回に失策も絡み3失点を喫し、5回7奪三振3失点（自責点2）で敗戦投手となる。3月23日の準決勝、3月24日の決勝では先発を松坂、岩隈が務め、ダルビッシュはいずれの試合も[[リリーフ|抑え投手]]として出場し、決勝では勝利投手となった。この試合では球速100&nbsp;[[マイル毎時|mph]]（約161&nbsp;km/h）を計時し、現地の放送では108&nbsp;mph（約174&nbsp;km/h）も計時されたが、こちらは球場内の電光掲示板では表示されず誤計測と見られた<ref>{{Cite web ja |title=ダル新守護神1回無失点2K締め／WBC |website=日刊スポーツ |date=2009-03-24 |author=高山通史 |url=https://www.nikkansports.com/baseball/wbc/2009/news/p-bb-tp0-20090324-474686.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-14}}</ref>。大会通算で13回を投げ、2勝1敗、防御率2.08、大会最多の20奪三振の記録を残し、[[マニー・ラミレス]]や[[ケン・グリフィー・ジュニア]]らといったMLBの強打者からの賞賛も受けた<ref>{{Cite web ja |author=[[鉄矢多美子]] |url=http://www5.nikkansports.com/baseball/mlb/tetsuya/77253.html |title=勃発した？ダルビッシュ争奪戦 |website=日刊スポーツ |date=2009-04-02 |accessdate=2016-11-14}}</ref>。
+
+2023年はシーズン開幕前の3月に開催された[[2023 ワールド・ベースボール・クラシック|第5回WBC]]の[[2023 ワールド・ベースボール・クラシック日本代表|日本代表]]に選出された。宮崎合宿からチームに合流し、後輩投手に球種を教えた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/samurai/wbc2023/news/202303100001760.html |title=【とっておきメモ】宮崎合宿から加わったダルビッシュの覚悟　すべては日本球界の将来のため |website=日刊スポーツ |date=2023-03-10 |accessdate=2023-03-28}}</ref>。3月10日の[[2023 ワールド・ベースボール・クラシック韓国代表|韓国]]戦で先発し、3回に[[梁義智]]に2点本塁打を打たれ、3回3安打3失点だった<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202303100001765.html |title=【WBC】日韓戦先発ダルビッシュ有は3回3安打3失点　2回までパーフェクトも被弾 |website=日刊スポーツ |date=2023-03-10 |accessdate=2023-03-28}}</ref>。直後に打線が4点を取って勝利投手となった。3月16日の[[2023 ワールド・ベースボール・クラシック・イタリア代表|イタリア]]戦では7回から4番手として登板したが、[[ドミニク・フレッチャー]]にソロ本塁打を打たれた<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/samurai/wbc2023/news/202303160001672.html |title=【WBC】ダルビッシュ被弾は「ほんとにホームラン？」フェンス最上段に打球当たりスタンドイン |website=日刊スポーツ |date=2023-03-16 |accessdate=2023-03-28}}</ref>。3月21日の[[2023 ワールド・ベースボール・クラシック・アメリカ合衆国代表|アメリカ合衆国]]戦では8回から6番手で登板し、[[カイル・シュワーバー]]に本塁打を打たれ1点差とされたが後続を抑え、9回を[[大谷翔平]]に託した<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/samurai/wbc2023/news/202303220000510.html |title=【WBC】ダルビッシュ有が14年ぶり世界一に喜び爆発　胴上げ投手の大谷翔平と抱き合った |website=日刊スポーツ |date=2023-03-22 |accessdate=2023-03-28}}</ref>。
+
+== 選手としての特徴 ==
+=== 球種 ===
+{| class="wikitable"
+|+投球データ（2024年レギュラーシーズン）<ref>https://baseballsavant.mlb.com/savant-player/yu-darvish-506433?stats=statcast-r-pitching-mlb {{Bare URL inline|date=2026年1月}}</ref>
+!rowspan="2" |[[球種 (野球)|球種]]!!割合!!colspan="2" |平均球速
+|-
+!%!![[マイル毎時|mph]]!![[キロメートル毎時|km/h]]
+|-
+|[[スライダー (球種)|スライダー]]
+|23.3||85.9||138.2
+|-
+|[[速球|フォーシーム]]
+|18.4||94.1||151.4
+|-
+|[[速球#ツーシーム・ファストボール|シンキング・ファストボール]]
+|17.1||93.6||150.6
+|-
+|[[スライダー (球種)#スイーパー|スイーパー]]
+|14.0||82.1||132.1
+|-
+|[[フォークボール|スプリッター]]
+|9.0||87.9||141.5
+|-
+|[[カーブ (球種)|カーブ]]
+|8.6||73.8||118.8
+|-
+|[[カーブ (球種)#ナックルカーブ|ナックルカーブ]]
+|5.1||78.7||126.7
+|-
+|[[カット・ファスト・ボール|カットボール]]
+|4.6||90.8||146.1
+|}
+[[スリークォーター]]<ref>{{Cite web ja |url=https://www.espn.com/mlb/notebook?page=bbtn/090308 |title=Japan's Darvish has all the tools to succeed |website=ESPN.com |date=2009-03-07 |author=Orel Hershiser |language=en |accessdate=2016-05-02}}</ref> から平均球速95&nbsp;mph（約152.9&nbsp;km/h、2022年シーズン）<ref>{{Cite web ja |url=http://www.fangraphs.com/statss.aspx?playerid=13074&position=P#pitchtype |title=FanGraphs Pitch Type |website=FanGraphs |language=en |date= |accessdate=2023-03-23}}</ref>、レギュラーシーズンでの最速99.46&nbsp;mph（約160&nbsp;km/h）<ref>{{Cite web|title=ダルビッシュ、ついに１６０キロを計測していた！？「拡散よろしく」|url=https://www.sanspo.com/article/20160730-L2RSBNDKAFM3FNNCGNQJ2KQU6U/|website=サンスポ|date=2016-07-30|access-date=2026-02-09|language=ja}}</ref> のノビのある[[速球]]（フォーシーム、[[速球#ツーシーム・ファストボール|ツーシーム]]、[[速球#ツーシーム・ファストボール|ワンシーム]]）と、数種類の[[スライダー (球種)|スライダー]]<ref>{{Cite book ja |year=2011 |title=[[野球小僧 (雑誌)|野球小僧]] 世界野球選手名鑑2011 |publisher=白夜書房 |page=51 |isbn=978-4-86191-710-3}}</ref>、[[カット・ファスト・ボール|カットボール（カッター）]]、球速の違う数種類の[[カーブ (球種)|カーブ]]<ref name="sb201126">{{Cite journal |和書 |title=変化球ラーニング カーブ編 ダルビッシュ有 |journal=[[週刊ベースボール]] |year=2011 |issue=26号 |publisher=ベースボール・マガジン社 |pages=12 - 13 |id=雑誌20441-6/20}}</ref>、数種類の[[フォークボール]]（[[フォークボール|スプリッター]]）、まれに[[チェンジアップ]]など多彩な変化球を投げ分ける<ref name="henka">{{Cite book ja |author=ダルビッシュ有 |year=2009 |title=ダルビッシュ有の変化球バイブル |publisher=ベースボール・マガジン社 |page={{要ページ番号 |date=2016年11月}} |isbn=978-4-5836-1614-8}}</ref><ref>週刊現代2010年8月14日号より捕手の鶴岡慎也の証言{{要ページ番号 |date=2016年11月}}</ref>。フォーシームの回転数が多く、最高2,700[[rpm (単位)|rpm]]超を記録した<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2016/08/31/kiji/K20160831013263210.html |title=ダルのスピン 浮き上がる直球は回転数世界最高レベル 投手コーチ絶賛 |website=スポーツニッポン |date=2016-08-31 |accessdate=2024-06-25}}</ref>。
+
+速球の平均球速は2010年には146&nbsp;km/hだったが<ref>{{Cite book ja |year=2011 |title=2011プロ野球オール写真選手名鑑 |publisher=日本スポーツ企画出版社 |page=183 |isbn=978-4-930942-98-2}}</ref>、同年オフに取り組んだ肉体改造により翌2011年には平均球速を149&nbsp;km/hまで増加させ{{R|sb201126}}、9回でも平均球速148&nbsp;km/hを下回らなくなった<ref name="sb201152">{{Cite journal |和書 |title=2011年型・ダルビッシュ有 数字が語る真実 |journal=週刊ベースボール |year=2011 |issue=52 |publisher=ベースボール・マガジン社 |pages=20 - 23 |id=雑誌20441-11/7}}</ref>。MLB移籍後も肉体改造を続け球速を増加させた他<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/18184/ |title=ダルビッシュ有、復帰登板で目を引いた球速アップ。リハビリ期間中の肉体改造で進化 |website=baseballchannel |publisher=ベースボールチャンネル |date=2016-05-31 |accessdate=2020-09-27}}</ref>、カブス時代には[[ジャスティン・バーランダー]]を参考に回転効率の向上にも着手し球速及び球質を向上させた<ref name="sr2020-11">ダルビッシュ有　サイ・ヤング賞への道 『月刊スラッガー』2020年11月号、日本スポーツ企画出版社、雑誌15509-11、20-23頁。</ref>。MLB移籍後の速球の平均球速についても最も遅かった年で2014年の148.6&nbsp;km/hであり、同年以外のシーズンでは全て149&nbsp;km/h以上を記録し、2016年以降のシーズンは全て150&nbsp;km/h以上を記録している<ref name="number1014-3637">{{Cite book ja |chapter=[ダルビッシュを語ろう]データで読み解く34歳の進化と真価。 |title=[[Sports Graphic Number]] |volume=((1014号)) |publisher=文藝春秋 |year=2020 |pages=36-37}}</ref>。2020年シーズンはMLB先発投手のストレートの空振り率ランキングにおいて、[[ルイス・カスティーヨ (1992年生の投手)|ルイス・カスティーヨ]]を5%以上上回って第1位の数値となる42.3%を記録した{{R|number1014-3637}}。
+
+NPB時代には全ての球種が平均的なNPBの投手を上回る質を持つことが示されていた<ref>{{Cite web ja |author=岡田友輔 |url=http://archive.baseball-lab.jp/column_detail/&blog_id=7&id=42 |title=投手の球種価値（Pitch Type Value）〜Part1 ダルビッシュ投手 |website=Baseball Lab「Archive」 |date=2011-01-06 |accessdate=2016-11-18}}</ref>。中でもスライダーはMLB移籍後には「[[ジョン・スモルツ]]以来、最高の代物」と評され<ref>{{Cite journal |和書 |title=スカウト・GM・監督・対戦選手によるダルビッシュ実力診断 |journal=[[スラッガー (雑誌)|スラッガー]] |date=2012年7月 |publisher=日本スポーツ企画出版社 |pages=16 - 17 |id=雑誌15509-7}}</ref>、MLBの打者からは「速いスライダーは視界から消えてしまうんだ。ボールの縫い目すらよく見えないくらいだ」、「緩い方のスライダーはあれだけ遅いとスラーブのように変化しそうなもんだが、そうじゃない。フリスビーみたいじゃなくて、右打者から遠ざかるように曲がり落ちていくんだ」と言われている<ref>{{Cite journal |和書 |title=最高の決め球を投げるのは誰だ!? |journal=スラッガー |date=2013年8月 |publisher=日本スポーツ企画出版社 |pages=16 - 18 |id=雑誌15509-8}}</ref>。MLB全球団の監督を対象にした2014年の部門別ベスト選手アンケートではアメリカン・リーグのスライダー部門1位に入っている<ref>{{Cite web ja |url=http://www.baseballamerica.com/majors/2014-major-league-best-tools/ |title=2014 Major League Best Tools |website=Baseball America |language=en |date=2014-08-05 |accessdate=2016-11-18}}</ref>。
+
+2019年からはカットボール（カッター）の投球割合を速球以上に増やしており、投球割合は同年が34.2%、2020年は40.2%を記録した{{R|number1014-3637}}。種類としては90&nbsp;mph台前半の速いカッターと80&nbsp;mph台後半の曲がりの大きいカッターを投げ分けている{{R|sr2020-11}}<ref>{{Cite web ja |url=https://full-count.jp/2020/03/30/post737154/ |title=ダルビッシュのカットボールは球界最高の「えげつなさ」　MLB公式が5人の剛腕を選出 |website=Full-Count |publisher=Full-Count |date=2020-03-30 |accessdate=2020-09-27}}</ref>。バッテリーを組んだ[[ビクター・カラティーニ]]はダルビッシュの決め球としてこのカッターを挙げている<ref>{{Cite web ja |url=https://full-count.jp/2020/08/15/post863637/ |title=ダルビッシュ、圧巻の11K＆3連勝の要因は？　女房役「カットボールが彼の武器だ」 |website=Full-Count |publisher=Full-Count |date=2020-08-15 |accessdate=2020-09-27}}</ref>。カットボールを中心に投球することで与四球率を大幅に減少させており、2012年シーズンの与四球率は年間を通しての数値が4.19、ワーストは4月の5.19であったが、カットボール中心の投球に切り替えた9・10月は1.72に減少させ{{R|number1014-3637}}、2020年はメジャー移籍後最高の数値となる1.66を記録した{{R|number1014-3637}}。
+
+数種類投げ分けるカーブもメディアで多く取り上げられており、中でも[[カーブ (球種)#スローカーブ|スローカーブ]]は60&nbsp;mph（約96&nbsp;km/h）を下回ることもある遅球として取り上げられた他<ref>{{Cite web ja |url=https://sportiva.shueisha.co.jp/clm/baseball/mlb/2014/07/03/post_117/ |title=ダルビッシュのカーブに全米騒然。最古の変化球の魅力 |website=Web Sportiva |publisher=集英社 |date=2014-07-03 |accessdate=2019-09-27}}</ref>、[[カーブ (球種)|パワーカーブ]]は最大41センチの落差を誇ることが取り上げられた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/05/08/kiji/K20120508003202730.html |title=ダル　驚嘆のカーブで11K 最大落差は約41センチ |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2012-05-08 |accessdate=2016-11-18}}</ref>。カブス時代に投げ始めた[[カーブ (球種)#ナックルカーブ|ナックルカーブ]]は[[クレイグ・キンブレル]]から握りと投球アプローチを教わった<ref>{{Cite web ja |url=https://www.baseballchannel.jp/mlb/70650/ |title=ダルビッシュ有、新球ナックルカーブは難攻不落？　伝授したキンブレルも「彼は望むままに何でもできてしまう」 |website=ベースボールチャンネル |date=2019-08-29 |accessdate=2020-09-27}}</ref>。
+
+過去には[[ナックルボール]]や[[シンカー・スクリューボール|シンカー]]も投げたが、2007年以降公式戦では投げていない{{R|henka}}。ルーキーイヤーの2005年はシンカーを決め球にした変化球中心のピッチングで、ストレートの球速も140&nbsp;km/h程度だったが、2006年からはチェンジアップ、フォークボールの精度が向上したためシンカーをほとんど投げなくなり、翌2007年には封印した{{R|henka}}。2007年からはカットボールと縦スライダーを、2008年からは[[フォークボール#スプリットフィンガード・ファストボール|スプリットフィンガー・ファストボール]]を習得し投げ始めた{{R|henka}}。
+
+他の投手が投げない新球の習得にも取り組んでおり、2010年には[[バディ・カーライル]]に教わったワンシームを日本人投手として初めて投げ始める<ref>『[[報道ステーション]]』2010年3月19日放送より</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/p-bb-tp0-20100320-608024.html |title=ダル魔球開幕「ワンシーム」ついに解禁! |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2010-03-08 |accessdate=2016-11-18}}</ref>。同年6月19日の[[オリックス・バファローズ]]戦からは140&nbsp;km/h台の高速チェンジアップを投げ始めた。高速チェンジアップの利点は、直球に近い球速で曲がるため、打者が直球と見分けが付きづらいこと、通常のチェンジアップに比べて制球がしやすい点があるという<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2010/06/20/kiji/K20100620Z00001830.html |title=ダル「新魔球」は１４０キロ高速チェンジアップ |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2010-06-20 |accessdate=2016-11-18}}</ref>。さらに同年の[[2010年のオールスターゲーム (日本プロ野球)|オールスターゲーム]]では打者の手元で浮き上がるカットボールを投げ<ref name="cutter">{{Cite web ja |title=プロ野球球宴：日ハム・ダルビッシュと巨人・阿部が力勝負 |website=毎日jp |date=2010-07-23 |author=大島祥平 |url=http://mainichi.jp/enta/sports/baseball/news/20100724k0000m050155000c.html |publisher=毎日新聞社 |accessdate=2010-07-26 |archiveurl=https://web.archive.org/web/20100726144315/http://mainichi.jp/enta/sports/baseball/news/20100724k0000m050155000c.html |archivedate=2010-07-26}}</ref>、対戦した[[阿部慎之助]]は同球種を「サイドとかアンダースローのようなふわっと浮くボール」と説明した{{R|cutter}}。カーブは球速の違う数種類のカーブを使い分けていたが、2011年にはカットボールの握りで投げる100&nbsp;km/h前後の遅いカーブを投げた{{R|sb201126}}。2020年には'''スプリーム'''と仮称した新変化球を考案。本人は「スプリットとツーシームの間のような球です。ブルペンでのストレートの球速は93～96マイル（149～154キロ）ぐらいなんですがこの球は92～94マイル（148～151キロ）ぐらい出ます。どれぐらい変化しているかというと4シームに比べ、<!-- [[Wikipedia:表記ガイド#単位]]に準じて記述 -->約18&nbsp;cm落ちていて、約10&nbsp;cmシュートしている感じです」と解説している<ref>{{Twitter status2|faridyu|1277856148750622720|2020年6月30日 |accessdate=2020-09-27}}</ref>。
+
+=== 投球フォーム ===
+<gallery caption="ダルビッシュの投球フォーム" perrow="4">
+ファイル:Yu Darvish on March 13, 2012 (3).jpg
+ファイル:Yu Darvish on March 13, 2012 (1).jpg
+ファイル:Yu Darvish on March 13, 2012 (2).jpg
+ファイル:Yu Darvish on March 13, 2012 (4).jpg
+</gallery>
+投球フォームは[[セットポジション]]からのスリークォーター。2011年には[[サイドスロー]]<ref>[https://www.sponichi.co.jp/baseball/news/2011/08/20/kiji/K20110820001447410.html ダル圧巻!「適当に」横手投げで自己最速タイ156キロ] スポニチ、2011年8月20日。</ref> やワインドアップからの投球も見せた<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/08/26/kiji/K20110826001486830.html |title=ダル ワインドアップで15Kも16勝目はお預け |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-08-26 |accessdate=2016-11-18}}</ref>。しかし本人曰く「もともとサイドスローなため、サイドの方が球速が出る」とのこと<ref>{{Twitter status2|faridyu|104925775282712576|2011年8月20日 |accessdate=2016-11-18}}</ref>。2016年のスプリングトレーニングではノーワインドアップの投球も見せた<ref>{{Cite web ja |title=ダル、完全復活も間違いない！実を結びつつあるリハビリを見た |website=スポーツ報知 |date=2016-03-03 |author=西村茂展 |url=http://www.hochi.co.jp/baseball/mlb/20160303-OHT1T50136.html |publisher=報知新聞社 |accessdate=2016-03-12 |archiveurl=https://web.archive.org/web/20160312124223/http://www.hochi.co.jp/baseball/mlb/20160303-OHT1T50136.html |archivedate=2016-03-12}}</ref>。
+
+[[クイックモーション|クイック]]は1.3秒台と盗塁阻止の意識は薄く<ref>{{Cite book ja |author1=小関順二 |authorlink1=小関順二 |author2=西尾典文 |authorlink2=西尾典文 |author3=泉直樹 |authorlink3=泉直樹 |year=2010 |title=プロ野球スカウティングレポート2010 |publisher=アスペクト |page=12 |isbn=978-4-7572-1744-7}}</ref>、[[2011年の日本シリーズ]]第6戦のTBSテレビ中継でゲスト解説を担当した際には「僕は一塁から二塁への盗塁は『走りたいならどうぞ』という感じ」「走者が二塁に進んでから力を入れて投げれば良い」「警戒しすぎて打たれた方が悔いが残る」と語った。[[牽制球]]についても過去はあまり好んでおらず、2019年のインタビューでは「自分からは牽制しない」と語っていたが<ref>{{Cite web ja |url=https://real-sports.jp/page/articles/266435682434548571?fbclid=IwAR3QRrAV8GSAlp5SuUPpZbiKRzAZpO-wYAUrjQOUHx2fdvbmsn4X77tuJPA |website=REAL SPORTS |access-date=2023-03-29 |title=ダルビッシュ有が考える、日本野球界の問題「時代遅れの人たちを一掃してからじゃないと、絶対に変わらない」 |date=2019-06-09}}</ref>、2020年に久しぶりの牽制刺を記録、「[[西勇輝]]の動画を見て練習した」「今シーズンの目標だった」と明かした<ref>{{Cite web ja |url=https://full-count.jp/2020/08/01/post848904/ |title=ダルビッシュ、今季初勝利を報告 初回巧みな牽制球に「今季の目標でした」 |website=Full-Count |date=2020-08-01 |access-date=2023-03-29}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2020/08/01/post849000/ |title=ダルビッシュ、絶妙牽制の“師匠”は阪神・西？ 「動画を見て練習したら刺せました！」 |website=Full-Count |date=2020-08-01 |access-date=2023-03-29}}</ref>。
+
+=== 制球力 ===
+2008年には日本ハムでコーチを務めた[[白井一幸]]から「非常に高いレベルにあるのは確かだが、細かいコントロールは当時の[[松坂大輔|松坂]]のほうがまだいい」と評されていた他<ref>{{Cite journal |和書 |title=大舞台でスイッチが入る男 |journal=スラッガー |date=2008年9月 |publisher=日本スポーツ企画出版社 |pages=15 - 17 |id=雑誌15509-9}}</ref>、MLBのスカウトからは「コントロール（ストライクを投げる能力）は平均以上である一方でコマンド（狙ったスポットに投げる能力）は平均的」<ref>{{Cite journal |和書 |title=現役スカウト部長による“本物”のスカウティング・レポート |journal=スラッガー |date=2008年9月 |publisher=日本スポーツ企画出版社 |pages=8 - 11 |id=雑誌15509-9}}</ref>「球数を減らす必要がある」<ref name="sl0906">{{Cite journal |和書 |title=WBCで輝いたMLB未経験選手9人の評価は？ MLBのスカウトから見た日韓の選手たち |journal=スラッガー |date=2009年6月 |publisher=日本スポーツ企画出版社 |pages=50 - 52 |id=雑誌15509-6}}</ref>「制球を良くすれば、[[ティム・リンスカム]]と肩を並べる存在となる」<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2011/09/01/kiji/K20110901001530920.html |title=サイ・ヤング賞右腕と同等…ジャイアンツもダルに最高評価 |website=Sponichi Annex |publisher=スポーツニッポン新聞社 |date=2011-09-01 |accessdate=2016-11-18}}</ref>「コントロールは優れている。最大の課題はコマンド。20 - 80段階で50」と評価されていた<ref>{{Cite journal |和書 |title=Yu Got the Look |journal=スラッガー |date=2012年2月 |publisher=日本スポーツ企画出版社 |pages=4 - 6 |id=雑誌15509-2}}</ref>。MLBのスカウトが[[岩隈久志]]の制球力を評価した際に「コマンド（狙ったスポットに投げる能力）と球を低めに集めるコントロール（ストライクに投げる能力）はダルビッシュよりずっと上」と比較対象にされたことがあり{{R|sl0906}}、ダルビッシュ自身も「ストライクゾーンには投げられるけど、コマンドはもともとそれほど優れている方ではなかったし、あまり必要としていなかった。でも、こっち（MLB）ではどうしても欲しい技なので、どうやったら上達するか考えながらやっています」と語っている<ref>{{Cite journal |和書 |title=独占ロングインタビュー ダルビッシュ有 |journal=週刊ベースボール |year=2012 |issue=39号 |publisher=ベースボール・マガジン社 |pages=3 - 14 |id=雑誌20444-8/27}}</ref>。
+
+レンジャーズ時代の2013年に[[ノーラン・ライアン]]は速球系の制球力を課題に挙げている。打者を2ストライクに打ち取れる状況に追い込みながら、速球の制球ミスで仕留めるチャンスを逃す点を指摘された{{R|weeklybaseball20140320}}。
+
+カブス時代には投手コーチの[[トミー・ホットビー]]の助言により、「投球テンポを速くすることを辞める」ことで制球が安定したことで与四球が激減した{{R|sr2020-11}}。前述のようにカットボールの投球割合を増やしたことも与四球の減少につながり、2020年の与四球率はメジャー移籍後最高の数値となる1.66を記録した{{R|number1014-3637}}。ダルビッシュ自身も「アメリカ（MLB）に来てから、多くのコーチが出来るだけ早く投げさせようとしてきましたが、僕には上手くいかなかった。テンポを早くしようとすると自分の投球に集中できなくなって、四球が多くなってしまうんです」と語り、投球テンポの見直しにより投球間隔はMLBワーストとなる平均30秒近い数字を記録するようになったが、配球や打者考察にも余裕が生まれた{{R|sr2020-11}}。
+
+=== 調整法 ===
+[[File:Yu Darvish on June 30, 2014.jpg|thumb|right|2014年6月30日<br />調整のため利き腕とは逆の左腕でキャッチボールをするダルビッシュ]]
+[[シャドーピッチング]]をしてフォームを固めることをしないなど、独自の調整法を採用している。これについて日本ハムチーフトレーナーの中垣征一郎は「体感的、もしくは体験的な時間や空間的な位置を本人のなかの感覚で細かく調整できる。内部感覚による身体運動の具現力が彼は非常に優れている」「体全体を使って最後は腕を振るということではなく、体全体から生み出される力で自然に腕が振られているという感覚を彼は持っている」と証言している{{R|henka}}。体の左右のバランスを取る目的で、利き腕ではない左腕でも60メートルほどの[[キャッチボール]]をしており、球速は130キロほどであるが変化球を投げることも出来る<ref>{{Cite web ja |url=http://www.daily.co.jp/newsflash/2011/02/06/0003788321.shtml |title=ダルビッシュが左投げで約60メートルの遠投 |website=デイリースポーツ online |publisher=デイリースポーツ |date=2011-02-06 |accessdate=2016-11-18 |archiveurl=https://web.archive.org/web/20110412070458/http://www.daily.co.jp/newsflash/2011/02/06/0003788321.shtml |archivedate=2011-04-12}}</ref><ref>{{Cite web ja |url=http://www.zakzak.co.jp/sports/baseball/news/20110207/bbl1102071250003-n1.htm |title=ダル左投げでも勝てる!? 年々球威増し変化球も |website=ZAKZAK |publisher=産経デジタル |date=2011-02-07 |accessdate=2011-11-18 |archiveurl=https://web.archive.org/web/20110209232739/http://www.zakzak.co.jp/sports/baseball/news/20110207/bbl1102071250003-n1.htm |archivedate=2011-02-09}}</ref><ref>{{Cite web ja |url=http://www5.nikkansports.com/baseball/professional/team/fighters/darvish/photo/entry/20090829_84205.html |title=左投げでキャッチボール |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2009-08-29 |accessdate=2016-11-18}}</ref><ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120313-916580.html |title=米メディアびっくりダル「左は130キロ」 |website=日刊スポーツ |publisher=日刊スポーツ新聞社 |date=2012-03-13 |accessdate=2016-11-18}}</ref><ref>{{Cite web ja |url=http://www.nhk-g.co.jp/program/sports/2012/043/index.html |title=いざメジャーへ!ダルビッシュ有が切り開く新時代 |website=日本放送協会 |date=2012-04-07 |accessdate=2016-11-18 |archiveurl=https://web.archive.org/web/20150203002525/http://www.nhk-g.co.jp/program/sports/2012/043/index.html |archivedate=2015-02-03}}</ref><ref>{{Twitter status2 |CBS11BillJones|574619703261298689 |4=スポーツキャスターのビル・ジョーンズのツイート（2015年3月9日）|2016年11月18日}}</ref>。また、登録上は右打であるが左打席で打撃を行うことも可能であり、実際にMLBでも安打を放っている<ref>{{Cite web ja |url=http://www.hochi.co.jp/baseball/mlb/20170903-OHT1T50113.html |title=ダル、今季初安打は左打席で バットでも器用ぶり見せる |website=スポーツ報知 |date=2017-09-03 |accessdate=2017-09-05 |archiveurl=https://web.archive.org/web/20170903094756/http://www.hochi.co.jp/baseball/mlb/20170903-OHT1T50113.html |archivedate=2017-09-03 |url-status=dead}}</ref>。
+
+=== その他 ===
+[[フィールディング]]も良く、レンジャーズ移籍当初に監督を務めていた[[ロン・ワシントン]]からは、バックハンド捕球からのホームへの送球を賞賛された<ref>{{harvnb|松下茂典|2013 |p=53}}</ref>。
+
+防御率も高く、2011年には数少ない防御率1.50以下を記録したこともある<ref>{{Cite web ja |url=https://www.daily.co.jp/tigers/2022/06/16/0015392232.shtml |title=阪神・青柳　「防御率０点台」なら村山実以来５２年ぶり　１７日からリーグ戦再開 |website=デイリースポーツ online |date=2022-06-16 |accessdate=2022-06-16}}</ref>。
+
+196&nbsp;cmの長身に対して「手は小さく、腕も短い」と自ら語っている<ref>{{Cite web ja |url=https://news.livedoor.com/article/detail/4050146/ |title=【Sports Watch】ダルビッシュの意外な事実 “皆、全然気付いてないんです” |website=livedoorスポーツ |publisher=ライブドア |date=2009-03-07 |accessdate=2016-11-18}}</ref>。
+
+50メートルを6秒フラットで走ることができるという<ref>{{Cite web ja |url=http://sportiva.shueisha.co.jp/clm/baseball/2011/08/06/50/ |title=【プロ野球】ダルビッシュ有、50メートル６秒フラットの衝撃 |website=web Sportiva |publisher=集英社 |date=2011-08-06 |accessdate=2016-03-12 |archiveurl=https://web.archive.org/web/20160312125745/http://sportiva.shueisha.co.jp/clm/baseball/2011/08/06/50/ |archivedate=2016-03-12}}</ref>。
+
+使用する用具については、かつては[[ナイキ]]を使用していたが、2013年から[[アシックス]]社の製品を使用している<ref name="postseven">{{Cite web ja |url=https://www.news-postseven.com/archives/20210612_1667525.html?DETAIL |title=大谷翔平とダルビッシュの活躍を支える「アシックス」スパイクの秘密 |website=NEWSポストセブン |date=2021-06-12 |accessdate=2021-07-17}}</ref><ref name="asics">{{Cite web ja |url=https://www.asics.com/jp/ja-jp/mk/baseball/advisory/y-darvish |title=【ASICS公式】ダルビッシュ 有選手 |website=アシックス |date= |accessdate=2021-07-18}}</ref>。メジャー1年目の2012年シーズン終了後に「アシックスのスパイクの履き心地に惚れ込んだ」とされ{{R|postseven}}、グローブはアシックスの「a」ではなく、ダルビッシュの「D」マークが入った特注品を使用している{{R|postseven|asics}}。
+
+養生の一つとして自家製の蜂蜜漬けと、レモンと生姜の蜂蜜漬けを飲食している<ref>{{Cite web ja |url=https://www.daily.co.jp/newsflash/mlb/2014/12/22/0007603123.shtml |title=ダルビッシュの風邪対策とは？ |website=デイリースポーツ online |date=2014-12-22 |accessdate=2022-08-18}}</ref>。
+
+== 評価 ==
+2014年3月に『[[週刊ベースボール]]』が発表した「球界200人が選ぶ歴代投手ランキング」では1位に選出されている<ref>{{Cite web ja |url=http://column.sp.baseball.findfriends.jp/?pid=column_detail&id=001-20140623-13 |title=「最強投手ランキング」 1位 ダルビッシュ有 完全無欠のスーパーヒーロー |website=週刊ベースボールONLINE |date=2014-03-17 |accessdate=2017-01-12}}</ref>。
+
+2008年から2011年まで日本ハムの監督だった[[梨田昌孝]]は「[[野茂英雄|野茂]]や[[阿波野秀幸|阿波野]]などいい投手を何人も見てきたけど、あれだけ器用な投手はいないんじゃないかな」と語っている<ref>{{Cite journal |和書 |journal=[[Sports Graphic Number]] |date=2012-04-19 |publisher=文藝春秋 |page=31}}</ref>。
+
+[[広岡達朗]]は「ダルビッシュが投げているのを見ると、身体に柔軟性はあるし、身体全体をバランスよく使っているから、ボールがピューッといく。これはやっぱりプロのピッチャーだなと思うね」と述べている<ref>{{Cite book ja |author1=王貞治 |authorlink1=王貞治 |author2=広岡達朗 |author3=藤平信一 |authorlink3=藤平信一 |title=動じない。超一流になる人の心得 |year=2012 |publisher=幻冬舎 |page=158 |isbn=9784344022065}}</ref>。
+
+[[野村克也]]は、ダルビッシュについて「150キロ台後半のストレートを持ちながら、スライダー、カーブ、ツーシーム、カットボール、スプリット、チェンジアップといった七色の変化球を操り、その全てが一級品。ストレート、変化球、どのボールでもストライクが取れる。加えて、野球頭脳も優秀で、試合中に状況に合わせて投球を変えることができる。本格派にして技巧派。過去にこのような投手は存在しなかった。投手としての能力は、ほぼ完ぺきに近い」と自身の著書「最強のエースは誰か？（彩図社）」等で絶賛している<ref>{{Cite web ja |url=https://number.bunshun.jp/articles/-/853612 |title=野村克也が絶賛した「完ぺきに近い投手」ダルビッシュ…敵なし状態の11年前、なぜ沢村賞を逃した？ 立ちはだかった“もう一人の天才”とは（太田俊明） |website=Number Web |date=2022-06-17 |access-date=2023-04-28}}</ref>。
+
+渡米した際に新労使協定が改定され、「新労使協定の海外選手に対する『新人枠』から外れる」という報道から「ダルに新人王資格なし」という飛ばし記事<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/p-bb-tp2-20120131-897114.html |title=ダルに新人王資格なし - MLBニュース |website=日刊スポーツ |date=2012-01-31 |accessdate=2022-08-24}}</ref> が出たが誤報であり、「労使協定の規定は新人王の資格に影響しない」<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2012/02/06/kiji/K20120206002577610.html |title=ダル 新人王資格ある！全米野球記者協会が見解 |website=スポニチ Sponichi Annex |date=2012-02-06 |accessdate=2022-08-24}}</ref> とされた。過去に[[野茂英雄]]、[[佐々木主浩]]、[[イチロー]]と日本で実績のある選手が新人王を取っていたことから新人王資格が盛んに議論され、ダルビッシュも有力候補だったが、同年には[[マイク・トラウト]]がア・リーグ新人王を獲得した<ref>{{Cite web ja |url=https://www.nikkei.com/article/DGXNASFK13008_T11C12A1000000/ |title=ダルビッシュ、ア・リーグ新人王ならず |website=日本経済新聞 |date=2012-11-13 |accessdate=2022-08-24}}</ref>。
+
+=== サイ・ヤング賞投票 ===
+2013年には日本人過去最高の93ポイントを獲得<ref>{{Cite web ja |url=https://full-count.jp/2013/11/24/post717/ |title=ダルビッシュがサイ・ヤング賞を獲るために必要な、5つのファクター |website=Full-Count |date=2013-11-24 |accessdate=2017-01-12}}</ref>。2020年には123ポイントを獲得した<ref name="baseballking20201112">{{Cite web ja |url=https://baseballking.jp/ns/255091/ |title=MLBのサイヤング賞はバウアーとビーバーが受賞！ ダルビッシュとマエケンは健闘も2位に |website=BASEBALL KING |date=2020-11-12 |accessdate=2022-12-01}}</ref>。
+
+{| class="wikitable" style="text-align:left; font-size:small"
+!年
+!順位
+!ポイント
+!所属リーグ
+!出典
+|-
+|2012年
+|9位
+|1.0
+|[[アメリカン・リーグ|ア・リーグ]]
+|<ref>{{Cite web ja |url=https://www.baseball-reference.com/awards/awards_2012.shtml#ALcya |title=2012 Awards Voting |website=Baseball-Reference.com |date= |accessdate=2017-01-12}}</ref>
+|-
+|2013年
+|2位
+|93.0
+|ア・リーグ
+|<ref>{{Cite web ja |url=https://www.baseball-reference.com/awards/awards_2013.shtml#ALcya |title=2013 Awards Voting |website=Baseball-Reference.com |date= |accessdate=2017-01-12}}</ref>
+|-
+|2020年
+|2位
+|123
+|[[ナショナル・リーグ|ナ・リーグ]]
+|{{R|baseballking20201112}}
+|-
+|2022年
+|8位
+|7
+|ナ・リーグ
+|<ref>{{Cite web ja |url=https://full-count.jp/2022/11/17/post1308287/ |title=大谷翔平、サイ・ヤング賞4位　メジャー5年目で初得票、39歳バーランダー満票受賞 |website=Full-Count |date=2022-11-17 |accessdate=2022-11-19}}</ref>
+|}
+
+== 社会貢献活動 ==
+2005年1月30日、地元大阪のホテルで行われた「励ます会」に出席。その席で中学時代に所属した[[ボーイズリーグ]]「オール[[羽曳野市|羽曳野]]」に[[マイクロバス]]購入のため200万円を寄付した。
+
+2007年からは開発途上国への水の支援を行うため、[[世界水フォーラム|日本水フォーラム]]と協力して、「ダルビッシュ有 水基金」を設立。公式戦で1勝するたびに10万円を日本水フォーラムに寄付している<ref>{{Cite web ja |title=「ダルビッシュ水基金」を設立 |website=日刊スポーツ |date=2007-02-15 |author=北尾洋徳 |url=http://hokkaido.nikkansports.com/baseball/professional/fighters/darvish/news20070215-31399.html |publisher=日刊スポーツ新聞社 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20070216224343/http://hokkaido.nikkansports.com/baseball/professional/fighters/darvish/news20070215-31399.html |archivedate=2007-02-16}}</ref>。
+
+2008年からは同じく1勝するたびに生まれ育った大阪府羽曳野市に10万円の寄付を行っている。「子どもの[[福祉]]に役立ててほしい」との希望で、市は同年5月に「ダルビッシュ有 子ども福祉基金」を設立した。この「子ども福祉基金」の一部を活用して、大阪府羽曳野市立中央図書館内に、野球をはじめスポーツ関連の書籍31冊を集めた「ダルビッシュ有文庫」が2009年12月18日開設された<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/f-bb-tp0-20091020-557414.html |title=ダル故郷が「ダルビッシュ文庫」開設へ |website=日刊スポーツ |date=2009-10-20 |accessdate=2023-12-11}}</ref><ref>{{Cite web ja |url=http://www.yomiuri.co.jp/e-japan/osaka/news/20091127-OYT8T00086.htm |title=大阪の羽曳野市に 「ダルビッシュ有文庫」 が開設されました |website=読売新聞 |date= |accessdate=2023-12-11 |archiveurl=https://kajika-eps.hatenadiary.org/entry/20091127/p2 |archivedate=2009-11-27}}</ref><!--<ref>[http://www.yomiuri.co.jp/book/news/20091127bk01.htm 故郷に「ダルビッシュ文庫」…大阪]{{リンク切れ|date=2016年11月}}読売新聞</ref> -->。また、ダルビッシュから「故郷への恩返しのため、グラウンドの建設費用を出したい」との申し出により、大阪府羽曳野市が、ダルビッシュからの寄付金をもとに硬式野球専用グラウンドを整備し、2013年度内の完成を目指すことを2010年発表した。硬式野球場建設の費用についてはダルビッシュ側と今後協議を進めていくという<ref>{{Cite web ja |url=http://sankei.jp.msn.com/politics/local/100629/lcl1006291212002-n1.htm |title=故郷に恩返しタケッシュ球場” 大阪・羽曳野、寄付金で3年内に建設 |website=MSN産経ニュース |publisher=産経デジタル |date=2010-06-29 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20101104051646/http://sankei.jp.msn.com/politics/local/100629/lcl1006291212002-n1.htm |archivedate=2010-11-04}}</ref>。
+
+2010年、家畜伝染病・[[口蹄疫]]の被害を受けた紗栄子の実家がある[[宮崎県]]の畜産農家に対し、5月下旬に300万円の義援金を送った。さらに6月19日の登板から、1アウトごとに3万円を社会福祉法人宮崎県共同募金会へ寄付することを発表し<ref>{{Cite web ja |title=口蹄疫：1アウトで3万円　宮崎被害、日本ハム・ダルビッシュ投手が寄付 |website=毎日jp |date=2010-06-18 |author=三沢邦彦 |url=http://mainichi.jp/hokkaido/sports/news/20100618ddr041040002000c.html |publisher=毎日新聞社 |accessdate=2016-11-16 |archiveurl=https://web.archive.org/web/20100624033245/http://mainichi.jp/hokkaido/sports/news/20100618ddr041040002000c.html |archivedate=2010-06-24}}</ref>、合計981万円を寄付した<ref name="brcle">{{Cite web ja |url=http://hochi.yomiuri.co.jp/baseball/npb/news/20101025-OHT1T00291.htm |title=途上国に井戸、子供基金、口蹄疫寄付金…ダルビッシュにゴールデンスピリット賞 |website=スポーツ報知 |publisher=報知新聞社 |date=2010-10-26 |accessdate=2010-10-26 |archiveurl=https://web.archive.org/web/20101104055304/http://hochi.yomiuri.co.jp/baseball/npb/news/20101025-OHT1T00291.htm |archivedate=2010-11-04}}</ref>。これらの活動が評価され、2010年度[[ゴールデンスピリット賞]]が贈られることが決定した{{R|brcle}}。
+
+2011年には、3月11日に発生した[[東日本大震災]]（[[東北地方太平洋沖地震]]）の義援金として[[日本赤十字社]]を通じ5000万円を寄付した<ref>{{Cite web ja |url=http://www.daily.co.jp/baseball/2011/03/18/0003874628.shtml |title=ダルビッシュ 義援金破格の5000万円 |website=デイリースポーツ online |publisher=デイリースポーツ |date=2011-03-17 |accessdate=2011-03-21 |archiveurl=https://web.archive.org/web/20110321015400/http://www.daily.co.jp/baseball/2011/03/18/0003874628.shtml |archivedate=2011-03-21}}</ref>。
+
+2013年10月16日、{{仮リンク|ジャッキー・ロビンソン財団|en|Jackie Robinson Foundation}}に4万2000[[アメリカ合衆国ドル|ドル]]を寄付した<ref>{{Cite web ja |url=https://www.cinemacafe.net/article/2013/10/17/19760.html |title=ダルビッシュ有、奨学金団体に42,000ドルを寄付！ |website=www.cinemacafe.net |date=2013-10-17 |accessdate=2016-12-18}}</ref>。
+
+2014年9月、犬の里親探しに取り組むアメリカ合衆国のボランティア組織「PET CONNECT RESCUE」に2万7千ドルを寄付したことが報じられた<ref>{{Cite web ja |url=https://www.daily.co.jp/newsflash/mlb/2014/09/08/0007311950.shtml |title=ダル　犬の里親組織に２万７千ドル寄付 |website=デイリースポーツ online |date=2014-09-07 |accessdate=2016-03-02}}</ref>。
+
+2018年9月18日、[[北海道胆振東部地震]]の復興支援を目的として日本ハムに1000万円を寄託したことが球団から発表された<ref>[https://www.daily.co.jp/mlb/2018/09/18/0011650745.shtml ダルビッシュが北海道被災地へ１０００万円を寄付] デイリースポーツ 2018年9月18日</ref><ref>[https://baseballgate.jp/p/332236/ 日本ハム　地震被災地に義援金約2000万円寄付　ダルから1000万円] BASEBALL GATE 2018年11月8日</ref>。
+
+2024年1月19日、能登半島地震で被災した人を支援しようと、大阪府（出身:大阪・羽曳野市）に義援金5000万円を寄付。19日、目録の贈呈式が行われた<ref>[https://web.archive.org/web/20240122082925/https://www3.nhk.or.jp/kansai-news/20240119/2000081314.html 大阪出身 ダルビッシュ有投手 能登半島地震で府に義援金寄付] - NHK 関西 NEWS WEB 2024年1月19日</ref>。
+
+== 詳細情報 ==
+=== 年度別投手成績 ===
+{| {{投手成績}}
+|-
+|style="text-align:center;"|{{npby|2005}}
+|rowspan="7" style="text-align:center; white-space:nowrap;"|[[北海道日本ハムファイターズ|日本ハム]]
+|14||14||2||1||0||5||5||0||0||.500||410||94.1||97||7||48||1||3||52||2||0||37||37||3.53||1.54
+|-
+|style="text-align:center;"|{{npby|2006}}
+|25||24||3||2||0||12||5||0||1||.706||627||149.2||128||12||64||0||6||115||5||1||55||48||2.89||1.28
+|-
+|style="text-align:center;"|{{npby|2007}}
+|26||26||'''12'''||3||1||15||5||0||0||.750||790||207.2||123||9||49||1||'''13'''||'''210'''||4||0||48||42||1.82||'''0.83'''
+|-
+|style="text-align:center;"|{{npby|2008}}
+|25||24||'''10'''||2||2||16||4||0||0||.800||764||200.2||136||11||44||0||9||208||4||1||44||42||1.88||'''0.90'''
+|-
+|style="text-align:center;"|{{npby|2009}}
+|23||23||8||2||1||15||5||0||0||'''.750'''||701||182.0||118||9||45||0||6||167||5||0||36||35||'''1.73'''||'''0.90'''
+|-
+|style="text-align:center;"|{{npby|2010}}
+|26||25||'''10'''||2||3||12||8||0||0||.600||805||202.0||158||5||47||0||7||'''222'''||6||0||48||40||'''1.78'''||'''1.01'''
+|-
+|style="text-align:center;"|{{npby|2011}}
+|28||'''28'''||10||'''6'''||2||18||6||0||0||.750||'''885'''||'''232.0'''||156||5||36||0||6||'''276'''||'''10'''||1||42||37||1.44||'''0.83'''
+|-
+|style="text-align:center;"|{{mlby|2012}}
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[テキサス・レンジャーズ|TEX]]
+|29||29||0||0||0||16||9||0||0||.640||816||191.1||156||14||89||1||10||221||8||0||89||83||3.90||1.28
+|-
+|style="text-align:center;"|{{mlby|2013}}
+|32||32||0||0||0||13||9||0||0||.591||841||209.2||145||26||80||1||8||'''277'''||7||1||68||66||2.83||1.07
+|-
+|style="text-align:center;"|{{mlby|2014}}
+|22||22||2||1||1||10||7||0||0||.588||605||144.1||133||13||49||1||2||182||14||1||54||49||3.06||1.26
+|-
+|style="text-align:center;"|{{mlby|2016}}
+|17||17||0||0||0||7||5||0||0||.583||416||100.1||81||12||31||1||3||132||6||0||43||38||3.41||1.12
+|-
+|rowspan="2" style="text-align:center;"|{{mlby|2017}}
+|22||22||0||0||0||6||9||0||0||.400||564||137.0||115||20||45||0||5||148||9||1||63||61||4.01||1.17
+|-
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[ロサンゼルス・ドジャース|LAD]]
+|9||9||0||0||0||4||3||0||0||.571||202||49.2||44||7||13||1||1||61||3||0||20||19||3.44||1.15
+|- style="background-color: #f2f2f2;"
+!style="text-align:center; white-space:nowrap;"|'17計
+|31||31||0||0||0||10||12||0||0||.455||766||186.2||159||27||58||1||6||209||12||1||83||80||3.86||1.16
+|-
+|style="text-align:center;"|{{mlby|2018}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|[[シカゴ・カブス|CHC]]
+|8||8||0||0||0||1||3||0||0||.250||180||40.0||36||7||21||0||4||49||2||1||24||22||4.95||1.43
+|-
+|style="text-align:center;"|{{mlby|2019}}
+|31||31||0||0||0||6||8||0||0||.429||731||178.2||140||'''33'''||56||1||11||229||11||0||82||79||3.98||1.10
+|-
+|style="text-align:center;"|{{mlby|2020}}
+|12||12||0||0||0||'''8'''||3||0||0||.727||297||76.0||59||5||14||1||2||93||3||0||18||17||2.01||0.96
+|-
+|style="text-align:center;"|{{mlby|2021}}
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[サンディエゴ・パドレス|SD]]
+|30||30||0||0||0||8||11||0||0||.421||681||166.1||138||28||44||1||8||199||9||0||81||78||4.22||1.09
+|-
+|style="text-align:center;"|{{mlby|2022}}
+|30||30||0||0||0||16||8||0||0||.667||771||194.2||148||22||37||0||12||197||4||1||67||67||3.10||0.95
+|-
+|style="text-align:center;"|{{mlby|2023}}
+|24||24||0||0||0||8||10||0||0||.444||574||136.1||134||18||43||0||8||141||1||1||71||69||4.56||1.30
+|-
+|style="text-align:center;"|{{mlby|2024}}
+|16||16||0||0||0||7||3||0||0||.700||331||81.2||65||12||22||0||3||78||2||0||32||30||3.31||1.07
+|-
+|style="text-align:center;"|{{mlby|2025}}
+|15||15||0||0||0||5||5||0||0||.500||296||72.0||66||14||19||0||6||68||4||0||44||43||5.38||1.18
+|-
+!colspan="2"|[[日本プロ野球|NPB]]：7年
+|167||164||55||18||9||93||38||0||1||.710||4982||1268.1||916||58||333||2||50||1250||36||3||310||281||1.99||0.98
+|-
+!colspan="2"|[[メジャーリーグベースボール|MLB]]：13年
+|297||297||2||1||1||115||93||0||0||.553||7305||1778.0||1460||231||563||8||83||2075||83||6||756||721||3.65||1.14
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+
+=== オリンピックでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|代<br /><br />表!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2008年北京オリンピック|2008]]
+|style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|3||2||0||1||0||34||7.0||8||0||5||0||1||10||2||0||4||4||5.14
+|}
+
+=== WBCでの投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small;"
+|-style="line-height:1.25em;"
+!年<br /><br />度!!style="width:6%;"|[[ワールド・ベースボール・クラシック|代<br /><br />表]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率
+|-
+|style="text-align:center;"|[[2009 ワールド・ベースボール・クラシック|2009]]
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[野球日本代表|日本]]
+|5||2||2||1||0||51||13.0||7||0||6||0||0||20||0||0||4||3||2.08
+|-
+|style="text-align:center;"|[[2023 ワールド・ベースボール・クラシック|2023]]
+|3||1||1||0||0||26||6.0||7||'''3'''||0||0||1||2||0||0||5||4||6.00
+|}
+* '''太字'''は大会最高
+
+=== MLBポストシーズン投手成績 ===
+{| class="wikitable" style="text-align:right; font-size:small"
+|-style="line-height:1.25em; text-align:center;"
+!年<br /><br />度!!球<br /><br />団!!style="width:6%"|[[ポストシーズン|シ<br />リ<br />｜<br />ズ]]!!登<br /><br />板!!先<br /><br />発!!勝<br /><br />利!!敗<br /><br />戦!!セ<br />｜<br />ブ!!ホ<br />｜<br />ル<br />ド!!勝<br /><br />率!!打<br /><br />者!!投<br />球<br />回!!被<br />安<br />打!!被<br />本<br />塁<br />打!!与<br />四<br />球!!敬<br /><br />遠!!与<br />死<br />球!!奪<br />三<br />振!!暴<br /><br />投!!ボ<br />｜<br />ク!!失<br /><br />点!!自<br />責<br />点!!防<br />御<br />率!!W<br />H<br />I<br />P
+|-
+|style="text-align:center;"|{{mlby|2012}}
+|rowspan="2" style="text-align:center; white-space:nowrap;"|[[テキサス・レンジャーズ|TEX]]
+|style="text-align:center;"|[[2012年のアメリカンリーグワイルドカードゲーム|ALWC]]
+|1||1||0||1||0||0||.000||27||6.2||5||0||0||0||1||7||0||0||3||2||2.70||0.75
+|-
+|style="text-align:center;"|{{mlby|2016}}
+|style="text-align:center;"|[[:en:2016 American League Division Series|ALDS]]
+|1||1||0||1||0||0||.000||22||5.0||5||4||1||0||1||4||0||0||5||5||9.00||1.20
+|-
+|rowspan="3" style="text-align:center;"|{{mlby|2017}}
+|rowspan="3" style="text-align:center; white-space:nowrap;"|[[ロサンゼルス・ドジャース|LAD]]
+|style="text-align:center;"|[[:en:2017 National League Division Series|NLDS]]
+|1||1||1||0||0||0||1.000||18||5.0||2||1||0||0||1||7||0||0||1||1||1.80||0.40
+|-
+|style="text-align:center;"|[[2017年のナショナルリーグチャンピオンシップシリーズ|NLCS]]
+|1||1||1||0||0||0||1.000||25||6.1||6||1||1||0||0||7||0||0||1||1||1.42||1.10
+|-
+|style="text-align:center;"|[[2017年のワールドシリーズ|WS]]
+|2||2||0||2||0||0||.000||22||3.1||9||2||2||0||0||0||0||0||9||8||21.60||3.30
+|-
+|style="text-align:center;"|{{mlby|2020}}
+|style="text-align:center; white-space:nowrap;"|[[シカゴ・カブス|CHC]]
+|style="text-align:center;"|[[:en:2020 National League Wild Card Series|NLWC]]
+|1||1||0||1||0||0||.000||26||6.2||5||1||2||1||1||6||0||0||2||2||2.70||1.05
+|-
+|rowspan="3" style="text-align:center;"|{{mlby|2022}}
+|rowspan="5" style="text-align:center; white-space:nowrap;"|[[サンディエゴ・パドレス|SD]]
+|style="text-align:center;"|[[:en:2022 National League Wild Card Series|NLWC]]
+|1||1||1||0||0||0||1.000||28||7.0||6||1||0||0||1||4||0||0||1||1||1.29||0.86
+|-
+|style="text-align:center;"|[[2022年のナショナルリーグディビジョンシリーズ|NLDS]]
+|1||1||1||0||0||0||1.000||23||5.0||7||3||2||0||0||7||0||0||3||3||5.40||1.80
+|-
+|style="text-align:center;"|[[2022年のナショナルリーグチャンピオンシップシリーズ|NLCS]]
+|2||2||0||1||0||0||.000||50||13.0||7||3||4||0||2||12||1||0||4||4||2.77||0.85
+|-
+|rowspan="1" style="text-align:center;"|{{mlby|2024}}
+|style="text-align:center;"|[[2024年のナショナルリーグディビジョンシリーズ|NLDS]]
+|2||2||1||1||0||0||.500||48||13.2||6||2||3||0||0||7||0||0||3||3||1.98||0.66
+|-
+|style="text-align:center;"|{{mlby|2025}}
+|style="text-align:center;"|[[:en:2025 National League Wild Card Series|NLWC]]
+|1||1||0||1||0||0||.000||7||1.0||4||0||0||0||1||1||0||0||2||2||18.00||4.00
+|-
+!colspan="3"|出場：7回
+|14||14||5||8||0||0||.385||296||72.2||62||18||15||1||8||62||1||0||34||32||3.96||1.06
+|}
+* 2026年度シーズン終了時
+
+=== 年度別守備成績 ===
+{| class="wikitable" style="text-align:right; font-size:small; border-collapse:collapse; padding:1px;"
+!rowspan="2"|年<br />度!!rowspan="2"|球<br />団!!colspan="6"|[[投手]]
+|-style="line-height:1.25em;"
+!試<br /><br />合!![[刺殺|刺<br /><br />殺]]!![[補殺|補<br /><br />殺]]!![[失策|失<br /><br />策]]!![[併殺|併<br /><br />殺]]!![[守備率|守<br />備<br />率]]
+|-
+|style="text-align:center;"|2005
+|rowspan="7" style="text-align:center; white-space:nowrap;"|日本ハム
+|14||2||15||0||1||1.000
+|-
+|style="text-align:center;"|2006
+|25||12||19||0||'''4'''||'''1.000'''
+|-
+|style="text-align:center;"|'''2007'''
+|25||5||'''36'''||2||2||.953
+|-
+|style="text-align:center;"|'''2008'''
+|25||6||37||1||'''4'''||.977
+|-
+|style="text-align:center;"|2009
+|23||2||33||1||1||.972
+|-
+|style="text-align:center;"|2010
+|26||8||26||2||0||.944
+|-
+|style="text-align:center;"|2011
+|28||'''18'''||36||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2012
+|rowspan="5" style="text-align:center; white-space:nowrap;"|TEX
+|29||19||14||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2013
+|32||9||14||0||1||'''1.000'''
+|-
+|style="text-align:center;"|2014
+|22||6||16||0||1||1.000
+|-
+|style="text-align:center;"|2016
+|17||3||9||0||2||1.000
+|-
+|rowspan="2" style="text-align:center;"|2017
+|22||5||13||1||2||.947
+|-
+|rowspan="2" style="text-align:center;"|LAD
+|9||3||5||0||1||1.000
+|- style="background-color: #f2f2f2;"
+!style="text-align:center; white-space:nowrap;"|'17計
+|31||8||18||1||3||.963
+|-
+|style="text-align:center;"|2018
+|rowspan="3" style="text-align:center; white-space:nowrap;"|CHC
+|8||4||2||1||0||.857
+|-
+|style="text-align:center;"|2019
+|31||14||13||1||1||.964
+|-
+|style="text-align:center;"|2020
+|12||4||10||1||2||.933
+|-
+|style="text-align:center;"|2021
+|rowspan="5" style="text-align:center; white-space:nowrap;"|SD
+|30||14||8||0||1||1.000
+|-
+|style="text-align:center;"|2022
+|30||15||5||1||0||.952
+|-
+|style="text-align:center;"|2023
+|24||6||10||0||1||1.000
+|-
+|style="text-align:center;"|2024
+|16||4||9||0||0||1.000
+|-
+|style="text-align:center;"|2025
+|15||6||8||1||0||.933
+|-
+!colspan="2"|NPB
+|167||53||202||6||13||.977
+|-
+!colspan="2"|MLB
+|297||112||136||6||13||.976
+|}
+* 2026年度シーズン終了時
+* 各年度の'''太字'''はリーグ最高
+* NPB時代の'''太字年'''は[[ゴールデングラブ賞]]受賞
+
+=== タイトル ===
+<!-- [[Help:箇条書き]]に準じて記述。行頭の：は除去しない。 -->
+; NPB
+:* [[最優秀防御率 (日本プロ野球)|最優秀防御率]]：2回（2009年、2010年）{{Efn2|2年連続は[[稲尾和久]]、[[山本由伸]]に次ぐパ・リーグ3位タイ}}
+:* [[最多奪三振 (日本プロ野球)|最多奪三振]]：3回（2007年、2010年、2011年）
+:* [[勝率第一位投手|最高勝率]]：1回（2009年）{{Efn2|[[最優秀投手]]として表彰}}
+: <!-- バグ回避のための行。[[Help:箇条書き]]を参照。 -->
+; MLB
+:* [[最多勝利 (MLB)|最多勝利]]：1回（2020年）※アジア人史上2人目、日本人史上初
+:* [[最多奪三振 (MLB)|最多奪三振]]：1回（2013年）※アジア人史上2人目、日本人史上2人目
+
+=== 表彰 ===
+<!-- [[Help:箇条書き]]に準じて記述。行頭の：は除去しない。 -->
+; NPB
+:* [[沢村栄治賞]]：1回（2007年）
+:* [[最優秀選手 (日本プロ野球)|最優秀選手]]：2回（2007年、2009年）
+:* [[ベストナイン (日本プロ野球)|ベストナイン]]：2回（投手部門：2007年、2009年）
+:* [[ゴールデングラブ賞]]：2回（投手部門：2007年、2008年）
+:* パ・リーグ連盟特別表彰：1回（リーグ特別賞：2011年）{{Efn2|両リーグ初の5年連続防御率1点台}}
+:* [[月間MVP (日本プロ野球)|月間MVP]]：5回（投手部門：2007年8月、2008年3月・4月、2008年9月、2009年5月、2011年5月）
+:* [[最優秀投手]]：1回（2009年）
+:* [[ゴールデンスピリット賞]]：1回（2010年）
+:* パ・リーグ[[クライマックスシリーズ]]第2ステージMVP：1回（[[2007年のパシフィック・リーグクライマックスシリーズ|2007年]]）
+:* [[日本選手権シリーズ|日本シリーズ]]敢闘選手賞：1回（[[2007年の日本シリーズ|2007年]]）
+:* 日本シリーズ優秀選手賞：1回（[[2006年の日本シリーズ|2006年]]）
+:* [[セ・パ交流戦]] 日本生命賞：1回（2009年）
+:* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]優秀選手賞：1回（2007年第1戦）
+:* [[フレッシュオールスターゲーム]]優秀選手賞：1回（2005年）
+:* 最優秀[[JA全農Go・Go賞]]：1回（2011年）
+:* JA全農Go・Go賞：2回（最多奪三振賞：2009年5月、2011年6月）
+:* [[「ジョージア魂」賞]]：2回（2010年度第4回、2011年度第4回）
+:* [[札幌ドーム#札幌ドームMVP賞|札幌ドームMVP]]：3回（2005年、2008年、2011年）
+:* 札幌ドームMVP特別賞：1回（2007年）
+: <!-- バグ回避のための行。[[Help:箇条書き]]を参照。 -->
+; MLB
+:* [[ピッチャー・オブ・ザ・マンス]]：2回（投手部門：2020年7月・8月、2022年9月）※日本人投手4人目
+:* [[ルーキー・オブ・ザ・マンス]]：1回（2012年4月）
+:* {{仮リンク|Topps ルーキーオールスターチーム|en|Topps All-Star Rookie Team}}（右投手部門：2012年）{{Efn2|通称「新人ベストナイン」。選出対象となる新人扱い選手を両リーグ統一した中で、各守備位置ごとに各球団監督の投票により選出される（例えば[[シルバースラッガー賞]]のように各リーグごとに選出されるのではない）。[[投手]]部門には2009年まで「右投手」「左投手」の2部門があり、2010年以降は「リリーフ投手」が追加されて基本3部門がある。}}
+:* [[オールMLBチーム]]<ref>{{Cite web ja |url=https://www.mlb.com/awards/all-mlb |title=All-MLB Team |website=MLB.com |language=en |date= |accessdate=2021-11-27}}</ref>
+:** ファーストチーム先発投手：1回（2020年）※日本人選手初
+: <!-- バグ回避のための行 -->
+; その他
+:* [[アジアシリーズ]]MVP：1回（2006年）
+:* [[報知プロスポーツ大賞]]：1回（パ・リーグ部門：2006年）
+
+=== 記録 ===
+==== NPB ====
+<!-- [[Help:箇条書き]]に準じて記述。行頭の：は除去しない。 -->
+; 初記録
+:; 投手記録
+:* 初登板・初先発登板・初勝利・初先発勝利：2005年6月15日、対[[広島東洋カープ]]5回戦（[[札幌ドーム]]）、8回0/3を2失点{{R|nikkansports20160616}}
+:* 初奪三振：同上、4回表に[[グレッグ・ラロッカ]]から空振り三振
+:* 初完投：2005年8月6日、対[[埼玉西武ライオンズ|西武ライオンズ]]13回戦（札幌ドーム）、9回3失点で敗戦投手
+:* 初完投勝利・初完封勝利：2005年9月18日、対[[東北楽天ゴールデンイーグルス]]20回戦（札幌ドーム）
+:* 初ホールド：2006年9月27日、対[[福岡ソフトバンクホークス]]20回戦（札幌ドーム）、6回表に2番手で救援登板、2回無失点
+:; 打撃記録
+:* 初打席：2006年5月18日、対[[阪神タイガース]]2回戦（[[阪神甲子園球場]]）、[[下柳剛]]から捕ゴロ
+:* 初安打：同上、5回表に下柳剛から左前安打
+:* 初打点：2008年6月17日、対広島東洋カープ3回戦（[[広島市民球場 (初代)|広島市民球場]]）、2回表に[[大竹寛]]から右中間へ同点適時二塁打
+: <!-- バグ回避のための行。[[Help:箇条書き]]を参照。 -->
+; 節目の記録
+:* 1000投球回：2010年8月28日、対[[オリックス・バファローズ]]18回戦（[[大阪ドーム|京セラドーム大阪]]）、8回裏二死目に[[後藤光尊]]を二塁ゴロ ※史上321人目
+:* 1000奪三振：2011年4月26日、対福岡ソフトバンクホークス1回戦（札幌ドーム）、8回表に[[本多雄一]]から空振り三振 ※史上129人目
+: <!-- バグ回避のための行 -->
+; その他の記録
+:* 公式戦12連勝：2006年5月30日 - 2007年4月14日 ※史上5人目
+:* 高卒新人の初登板初勝利：2005年6月15日 ※{{by|1999年}}の[[松坂大輔]]以来史上12人目<ref name="nikkansports20160616">{{Cite web ja |url=https://www.nikkansports.com/baseball/news/1658791.html |title=日本ハム高卒新人ダルビッシュが初登板１勝／復刻 |website=日刊スポーツ |date=2016-06-16 |accessdate=2023-06-05}}</ref>
+:* 高卒新人の完封勝利：2005年9月18日 ※史上14人目
+:* 20歳以下の日本シリーズ勝利：2006年第5戦 ※史上5人目
+:* 2試合連続14奪三振以上（9回まで）：2007年3月30日 - 4月7日 ※史上2人目
+:* 日本シリーズ1試合13奪三振：2007年10月27日 ※史上3人目
+:* 同一日本シリーズ24奪三振：2007年 ※歴代2位、5試合での奪三振数では歴代1位
+:* クライマックスシリーズ1試合14奪三振：2008年10月11日 ※日本シリーズを含み、ポストシーズン史上最多
+:* 開幕から5試合連続2桁奪三振：2010年4月17日 ※{{by|1991年}}の[[野茂英雄]]以来、史上2人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/news/202204170000292.html |title=【ロッテ】佐々木朗希４戦連続２桁奪三振、シーズン初登板からは野茂、ダルビッシュ以来３人目 |website=日刊スポーツ |date=2022-04-17 |accessdate=2023-06-05}}</ref>
+:* 46回2/3連続無失点 ※プロ野球歴代11位、パ・リーグ歴代2位、日本ハム球団記録
+:* 3試合連続完封 ※パ・リーグ&日本ハム球団タイ記録
+:* [[オールスターゲーム (日本プロ野球)|オールスターゲーム]]出場：5回（{{NPBオールスター|2007年|2008年|2009年|2010年|2011年}}）
+
+==== MLB ====
+<!-- [[Help:箇条書き]]に準じて記述。行頭の：は除去しない。 -->
+; 初記録
+; 投手記録
+:* 初登板・初先発登板・初勝利・初先発勝利：2012年4月9日、対[[シアトル・マリナーズ]]1回戦（[[チョクトー・スタジアム|レンジャーズ・ボールパーク・イン・アーリントン]]）、5回2/3を5失点5奪三振
+:* 初奪三振：同上、1回表に[[ダスティン・アクリー]]から空振り三振
+:* 初完投・初完投勝利・初完封勝利：2014年6月11日、対[[マイアミ・マーリンズ]]2回戦（グローブライフ・パーク・イン・アーリントン）、9回6安打無失点10奪三振
+; 打撃記録
+:* 初打席・初安打：2012年6月20日、対[[サンディエゴ・パドレス]]交流戦（[[ペトコ・パーク]]）、3回表に[[アンソニー・バス]]から右前安打
+:* 初本塁打・初打点：2016年8月24日、対[[シンシナティ・レッズ]]交流戦（[[グレート・アメリカン・ボール・パーク]]）、5回表に[[ティム・エーデルマン]]から中越えソロ<ref>{{Cite web ja |url=https://www.sankei.com/article/20160906-X4L5FIOKCZLQZA3B4P3NM6WGT4/ |title=【大リーグ通信】ダルビッシュが放ったプロ初となる特大本塁打に全米が仰天！　肉体強化の産物か？　二刀流のススメも（1/2ページ） |website=産経ニュース |date=2016-09-06 |accessdate=2021-08-16}}</ref>
+: <!-- バグ回避のための行。[[Help:箇条書き]]を参照。 -->
+; 節目の記録
+:* 1000奪三振：2017年9月8日、対[[コロラド・ロッキーズ]]戦（[[ドジャー・スタジアム]]）、[[カルロス・ゴンザレス (野球)|カルロス・ゴンザレス]]から空振り三振 ※128試合目・812投球回は史上最速{{R|MLB1000K}}
+:* 1000投球回：2019年8月9日、対シンシナシティ・レッズ戦（グレート・アメリカン・ボール・パーク）、2回裏二死目に[[タッカー・バーンハート]]を遊ゴロ ※日本人投手4人目
+:* 1500奪三振：2021年6月21日、対[[ロサンゼルス・ドジャース]]8回戦（ペトコ・パーク）、6回表に[[スティーブン・スーザ・ジュニア]]から見逃し三振 ※197試合・1220回1/3での到達は史上最速<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2021/06/22/kiji/20210622s00001007253000c.html |title=ダルビッシュ　メジャー最速1500奪三振　7連続空振り三振など圧巻投球 |website=スポーツニッポン |date=2021-06-22 |accessdate=2021-06-22}}</ref><ref>{{Cite web ja |url=https://full-count.jp/2021/06/22/post1100381/ |title=ダルビッシュ、MLB史上最速1500奪三振　ランディ・ジョンソン抜く197試合目で達成 |website=Full-Count |date=2021-06-22 |accessdate=2021-06-22}}</ref>
+:* 100勝：2023年6月9日、対[[コロラド・ロッキーズ]]5回戦（[[クアーズ・フィールド]]）、5回1/3を4失点 ※日本人史上2人目<ref name="BLT"/>
+:* 2000奪三振：2024年9月23日、対[[シカゴ・ホワイトソックス]]3回戦（ペトコ・パーク）、3回表に[[ルイス・ロベルト・ジュニア|ルイス・ロベルト]]から見逃し三振※日本人史上初<ref>{{Cite web ja |url=https://www.sanspo.com/article/20240923-5HTDSD3OIVM2TMJJ6443VRF3OM/ |title=【MLB】パドレス・ダルビッシュが日本投手初の2000奪三振　10種類以上の球種を操る探求心と向上心の象徴 |website=サンケイスポーツ |date=2024-09-23 |accessdate=2024-09-24}}</ref>
+: <!-- バグ回避のための行。[[Help:箇条書き]]を参照。 -->
+; その他の記録
+:* 1四球以下での月間奪三振数：42奪三振1四球（2019年8月） ※メジャー歴代3位、史上3人目
+:* 8者連続奪三振：2019年9月17日 ※日本人投手最多記録、シカゴ・カブス球団記録
+:* 2試合連続13奪三振以上：2019年9月12日 - 9月17日 ※日本人投手2人目
+:* 連続2試合での奪三振数：27（2019年9月12日 - 17日） ※シカゴ・カブス球団最多記録
+:* [[MLBオールスターゲーム]]選出：5回（2012年、2013年、2014年、2017年、2021年）
+
+==== NPB/MLB通算 ====
+<!-- [[Help:箇条書き]]に準じて記述。行頭の：は除去しない。 -->
+; 節目の記録
+:* 100勝：2012年5月27日、対[[トロント・ブルージェイズ]]（[[レンジャーズ・ボールパーク・イン・アーリントン]]）
+:* 2500奪三振：2019年8月27日、対[[ニューヨーク・メッツ]]5回戦（[[シティ・フィールド]]）、6回裏二死に[[J.D.デービス]]から空振り三振 ※日本人投手3人目
+:* 3000奪三振：2022年9月2日、対[[ロサンゼルス・ドジャース]]11回戦（[[ドジャー・スタジアム]]）、5回裏無死に[[コディ・ベリンジャー]]から空振り三振 ※日本人投手2人目<ref>{{Cite web ja |url=https://www.nikkansports.com/baseball/mlb/news/202209020000833.html |title=ダルビッシュ有が日米3000奪三振到達　日本人投手では野茂英雄に続く２人目の大台 |website=日刊スポーツ |date=2022-09-02 |accessdate=2023-06-05}}</ref>
+:* 200勝：2024年5月20日、対[[アトランタ・ブレーブス]]2回戦（[[トゥルーイスト・パーク]]）、7回無失点 ※日本人投手3人目<ref>{{Cite web ja |url=https://www.sponichi.co.jp/baseball/news/2024/05/20/kiji/20240520s00001007254000c.html |title=ダルビッシュ日米通算200勝　古巣・日本ハムが祝福！　記念グッズの販売も開始「偉業を祝して」 |website=Spohnichi Annex |date=2024-05-20 |accessdate=2024-05-20}}</ref>
+
+=== 背番号 ===
+* '''11'''（2005年{{R|47news20041217|sponichi20120119}} - 2017年7月30日、2018年{{R|sanspo20180214|nikkansports20210117}} - 、[[2023 ワールド・ベースボール・クラシック|2023年WBC]]）
+** '''18'''（[[2007年アジア野球選手権大会日本代表|2007年アジア野球選手権大会]]、[[2008年北京オリンピックの野球競技|2008年北京五輪]]）
+* '''21'''（2017年8月2日{{R|nikkansports20170801}} - 同年終了）
+
+=== 代表歴 ===
+* [[2008年北京オリンピックの野球競技・日本代表|2008年オリンピック野球日本代表]]
+* [[2009 ワールド・ベースボール・クラシック日本代表]]
+* [[2023 ワールド・ベースボール・クラシック日本代表]]
+
+== 関連情報 ==
+=== 野球以外での受賞 ===
+* 第2回[[ペアレンティング・アワード]]（2009年）<ref>{{Cite press release ja|publisher=株式会社リクルート|title=リクルート『赤すぐ』など、人気子育て雑誌5誌が選ぶ「第2回ペアレンティング・アワード」ヒト・モノ・コトを紹介！|url=https://mypage.atpress.ne.jp/smart/news/0770071|date=2009-12-15|accessdate=2025-11-27}}</ref>
+* [[GQ JAPAN|GQ Men of the Year]] 2011（2011年）
+* 第16回[[ベスト・ファーザー賞 in 関西]] スポーツ部門（2023年）<ref>{{Cite web ja |url=https://www.yomiuri.co.jp/national/20230613-OYT1T50047/ |title=「ベストファーザーｉｎ関西」にダルビッシュさんら６人、西川きよしさん「女房を大切にした」 |website=読売新聞 |date=2023-06-13 |accessdate=2023-06-14}}</ref>
+
+=== CM ===
+* [[北海道旅客鉄道|JR北海道]] 2006年3月ダイヤ改正関連（2006年）<small>北海道限定</small>
+* [[久光製薬]] 『エアーサロンパスEX』（2007年3月 - ） ※このCMで共演した[[宮里藍]]は同じ高校の1つ上の先輩である。
+* [[ダイドードリンコ]] 『[[D-1 COFFEE]]』（2008年）
+* [[宝ホールディングス|宝酒造]] タカラCANチューハイ『直搾り』（2008年）
+* [[セイコーホールディングス|SEIKO]] 『BRIGHTZ PHOENIX』（2008年）
+* [[日本ハム]] 『モーニングサーブ リンクス』（2008年）
+* [[消防試験研究センター|財団法人消防試験研究センター]] イメージキャラクター（2008年）
+* 株式会社[[ナイキ]]ジャパン
+** 「SWOOSH12」「NIKE PRO」（2010年）
+** 「JUST DO IT NEW BEGINNINGS」（2011年）
+* [[アサヒビール]]
+** 『アサヒスーパードライ ドライブラック（Black Sizzle篇）』（2012年）
+** 『アサヒスーパードライ ドライブラック（Black City篇）』（2012年）
+** 『アサヒスーパードライ ドライブラック（Sparkle Vison篇）』（2012年）
+* エブリデイ出版『英会話教材「エブリデイイングリッシュ2」』（2012年）
+* [[大塚製薬]]『[[ポカリスエット]]』（2012年）
+* [[ドーム (企業)|ドーム]]『DNSパワーゼリー』（2012年）
+* [[カゴメ]]『アーモンド・ブリーズ』（2025年）<ref>{{Cite web |url=https://www.oricon.co.jp/news/2373744/full/ |title=ダルビッシュ有&ローラ、健康的なライフスタイルの秘密は…?「アーモンド・ブリーズ」新CMが全国放映開始 |website=[[ORICON NEWS]] |publisher=株式会社oricon ME |date=2025-03-13 |accessdate=2025-03-16}}</ref>
+
+=== 配信映画 ===
+* Shohei Ohtani - Beyond the Dream（[[Disney+]]・[[ESPN+]]、2023年配信）<ref>{{Cite web ja |url=https://nordot.app/1084348306660311822 |title=大谷翔平ドキュメンタリー配信 「ディズニー＋」来月17日から |website=共同通信 |date=2023-10-10 |access-date=2023-11-19|archiveurl=https://web.archive.org/web/20231014084228/https://nordot.app/1084348306660311822|archivedate=2023-10-14}}</ref><ref>{{Cite web ja |url=https://natalie.mu/eiga/news/547342 |title=大谷翔平ドキュメンタリーの予告解禁！松井秀喜、ダルビッシュ有、栗山英樹ら出演 |website=映画ナタリー |publisher=ナターシャ |date=2023-11-01 |accessdate=2023-11-01}}</ref>
+
+=== 書籍 ===
+* 『ダルビッシュ有の変化球バイブル』（監修、[[ベースボール・マガジン社]]：2009年7月）
+* 『ダルビッシュ有の変化球バイブルアンコール』（監修、ベースボール・マガジン社：2013年5月）
+
+==== 関連書籍 ====
+* [[若生正廣]]著『日本最強右腕の原点：東北の名将が授けた「大投手への道10カ条」』（ベースボール・マガジン社：2012年6月）
+* [[山田朝生]]著『猛将の教え：私が知る素顔のダルビッシュ有』（[[廣済堂出版]]：2012年10月）
+* [[松下茂典]]著『ダルビッシュ有はどこから来たのか』（[[潮出版社]]：2013年3月）
+* [[本郷陽二]]編『侍メジャーリーガー列伝 ダルビッシュ有』（[[汐文社]]：2015年1月）
+* 『新スポーツスーパースター伝3 ダルビッシュ有』（ベースボール・マガジン社：2022年8月）
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 注釈 ===
+{{Notelist2|2}}
+=== 出典 ===
+{{Reflist|30em}}
+
+== 参考文献 ==
+* {{Cite book |和書 |author=松下茂典 |authorlink=松下茂典 |title=ダルビッシュ有はどこから来たのか |year=2013 |publisher=潮出版社 |isbn=9784267019302 |ref=harv}}
+
+== 関連項目 ==
+* [[大阪府出身の人物一覧]]
+* [[北海道日本ハムファイターズの選手一覧]]
+* [[メジャーリーグベースボールの選手一覧 D]]
+* [[日本出身のメジャーリーグベースボール選手一覧]]
+* [[日本人のメジャーリーグベースボール選手が獲得したタイトル・表彰一覧]]
+* [[トミー・ジョン手術を受けた野球選手一覧]]
+
+== 外部リンク ==
+{{Commonscat|Yu Darvish}}
+{{Anchors|MLBstats}}{{MLBstats |mlb=506433 |espn=32055 |br=d/darviyu01 |fangraphs=13074 |cube=58979 |brm=darvis001yu-}}
+* [https://www.milb.com/player/yu-darvish-506433 Yu Darvish stats] MiLB.com {{en icon}}
+{{NPB|61965110}}
+* [https://sp.baseball.findfriends.jp/player/19860043/ 選手情報] - 週刊ベースボールONLINE
+* {{Official website|https://darvish-yu.jp/|Darvish Yu official site}}
+* {{Ameba ブログ|darvish-yu-blog|ダルビッシュ有 オフィシャルブログ 「Thoughts of Yu」}}（2008年7月2日 - ）
+* [https://www.nikkansports.com/baseball/special/darvish/top-darvish.html ダルビッシュ特集] - 日刊スポーツ
+
+{{サンディエゴ・パドレス}}
+{{Navboxes|title=業績
+|list1=
+{{Navboxes|title=業績（[[日本プロ野球|NPB]]）</span>
+|list1=
+{{沢村栄治賞}}
+{{ゴールデンスピリット賞}}
+{{アジアシリーズMVP}}
+{{日本シリーズ敢闘賞}}
+{{日本シリーズ優秀選手}}
+{{日本プロ野球交流戦優秀選手}}
+{{パシフィック・リーグMVP}}
+{{パシフィック・リーグ・クライマックスシリーズMVP}}
+{{パシフィック・リーグ最優秀防御率}}
+{{パシフィック・リーグ最優秀投手}}
+{{パシフィック・リーグ最優秀勝率投手}}
+{{パシフィック・リーグ最多奪三振}}
+{{パシフィック・リーグ ベストナイン (投手)}}
+{{パシフィック・リーグ ゴールデングラブ (投手)}}
+{{日本シリーズ第1戦先発投手 (パ・リーグ)}}
+{{報知プロスポーツ大賞受賞者-パ・リーグ}}
+}}
+{{Navboxes|title=業績（[[メジャーリーグベースボール|MLB]]）
+|list1=
+{{アメリカンリーグ最多奪三振}}
+{{ナショナルリーグ最多勝投手}}
+{{2020年オールMLBチーム}}
+}}
+{{Navboxes|title=開幕投手
+|list1=
+{{北海道日本ハムファイターズ開幕投手|北海道日本ハムファイターズ}}
+{{テキサス・レンジャーズ開幕投手}}
+{{サンディエゴ・パドレス開幕投手}}
+}}
+}}
+{{Navboxes|title={{Flagicon|JPN}} 野球日本代表
+|titlestyle = background:#000033; color:#FFFFFF;border:2px solid #BF1E33;
+|list1=
+{{2004 AAA世界野球選手権大会 日本代表}}
+{{2007 アジア野球選手権大会 日本代表}}
+{{北京オリンピック野球日本代表}}
+{{2009 ワールド・ベースボール・クラシック 日本代表}}
+{{2023 ワールド・ベースボール・クラシック 日本代表}}
+}}
+{{北海道日本ハムファイターズ2004年ドラフト指名選手}}
+
+{{Normdaten}}
+
+{{デフォルトソート:たるひつしゆ ゆう}}
+[[Category:ダルビッシュ有|*]]
+[[Category:日本の野球選手]]
+[[Category:MLBの日本人選手]]
+[[Category:在アメリカ合衆国日本人の野球選手]]
+[[Category:東北高等学校出身の野球選手]]
+[[Category:北海道日本ハムファイターズ及びその前身球団の選手]]
+[[Category:テキサス・レンジャーズの選手]]
+[[Category:ロサンゼルス・ドジャースの選手]]
+[[Category:シカゴ・カブスの選手]]
+[[Category:サンディエゴ・パドレスの選手]]
+[[Category:最優秀選手 (NPB)]]
+[[Category:最優秀防御率 (NPB)]]
+[[Category:最多奪三振 (NPB)]]
+[[Category:勝率第一位投手]]
+[[Category:アメリカンリーグ最多奪三振]]
+[[Category:ナショナルリーグ最多勝投手]]
+[[Category:沢村栄治賞]]
+[[Category:ゴールデンスピリット賞受賞者]]
+[[Category:NPBオールスターゲーム選出選手]]
+[[Category:MLBオールスターゲーム選出選手]]
+[[Category:オールMLBチーム選出選手]]
+[[Category:アジアシリーズ選手]]
+[[Category:ワールド・ベースボール・クラシック日本代表選手]]
+[[Category:2009 ワールド・ベースボール・クラシック選手]]
+[[Category:2023 ワールド・ベースボール・クラシック選手]]
+[[Category:ワールド・ベースボール・クラシック優勝選手]]
+[[Category:オリンピック野球日本代表選手]]
+[[Category:2008年北京オリンピック出場選手]]
+[[Category:トミー・ジョン手術を受けた野球選手]]
+[[Category:エイベックス・グループ所属者]]
+[[Category:日本の男性YouTuber]]
+[[Category:元NPB選手のYouTuber]]
+[[Category:山本郁榮家|たるひつしゆ]]
+[[Category:イラン系日本人]]
+[[Category:大阪府出身のスポーツ選手]]
+[[Category:羽曳野市出身の人物]]
+[[Category:1986年生]]
+[[Category:存命人物]]
